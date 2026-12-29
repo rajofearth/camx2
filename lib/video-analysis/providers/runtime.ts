@@ -8,7 +8,7 @@ export function defaultProviderConfig(): VideoAnalysisProviderConfig {
   if (process.env.CAMX2_LOCAL_AI === "1") {
     return {
       provider: "local-openai",
-      baseUrl: process.env.CAMX2_VLM_URL ?? "http://vlm:8080",
+      baseUrl: (process.env.CAMX2_VLM_URL ?? "http://vlm:8080").replace(/\/$/, ""),
       apiToken: "",
       frameModelKey: "lfm2.5-vl-450m-q4",
       summaryModelKey: "lfm2.5-vl-450m-q4",

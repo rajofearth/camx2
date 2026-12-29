@@ -18,7 +18,28 @@ The build checks the two original v2 model files (YOLO11n and RF-DETR Seg Nano) 
 - Local file relay: put authorized recordings in `media/`, mount is read-only; use `/media/filename.mp4` in source settings. Paths outside the directory and network relay requests are denied by default.
 - Browser camera access requires explicit user action; device discovery itself doesn't open streams. Monitoring starts stopped. Use only cameras and recordings you are authorized to use.
 
-### Recorded analysis and chat need LM Studio
+### Recorded analysis and chat without LM Studio (optional CPU local-AI overlay)
+
+```bash
+docker compose -f compose.yaml -f compose.local-ai.yaml up --build -d
+```
+
+Open **http://localhost:3000/analysis**. First build downloads 416,235,360 bytes (~397 MiB) of vision, projector and embedding weights, plus the normal detector assets and Linux container layers. No paid API, camera access, or separate desktop model app is required for recorded analysis/query. This overlay does not replace the older live watch or legacy verification LM Studio SDK paths. Recorded-analysis model settings are selected by the server; the browser's saved LM Studio settings remain intact.
+
+- Vision/summary: LiquidAI LFM2.5-VL-450M Q4_K_M (229,313,568 B) + Q8_0 projector (102,815,168 B).
+- Retrieval: Nomic Embed Text v1.5 Q4_K_M (84,106,624 B), actual 768D embeddings with document/query prefixes.
+- Both native CPU services use checksum-pinned official llama.cpp b13792 (commit 4ce0974e7), with Linux amd64 and arm64 artifacts. The native Linux x64 pipeline has been tested, not ARM64 or a Docker daemon.
+- Memory caps are 3 GiB vision and 1 GiB embeddings, not total system memory usage. A 16 GB host must budget Windows, Docker VM, and the app too. CPU thread count is four + two. Actual inference time varies.
+- [LFM Open License v1.0](https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/blob/1abed04b6fe71314d8c446a1371c03d7c332266d/LICENSE) includes a commercial revenue threshold; review model terms before distributing images or commercial use. See [Nomic model](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/tree/0188c9bf409793f810680a5a431e7b899c46104c) and [llama.cpp release](https://github.com/ggml-org/llama.cpp/releases/tag/b13792). No weights are redistributed in the source archive.
+- Small-model outputs can be inaccurate even on ordinary images. This is a functional baseline, not an accuracy guarantee. The user's [custom fine-tune](https://huggingface.co/rajofearth/lfm-ucf-gguf) has experimental vision compatibility and requires 1.585 GB for Q4 plus F16 projector; it is not the default or verified here.
+- The inference services are unexposed, non-root, memory-limited and on an internal network. Health checks gate app startup. Separate volume `camx2-local-ai-data` prevents reuse of old LM Studio embeddings.
+
+To stop while retaining the local-AI cache:
+```bash
+docker compose -f compose.yaml -f compose.local-ai.yaml down
+```
+
+### Recorded analysis with existing LM Studio
 The original frame-caption, query, embedding, and summary workflow expects LM Studio. This is the native LM Studio SDK (WebSocket, image preparation, structured responses and embeddings), not a generic OpenAI-compatible provider. A different container backend is not a drop-in replacement. Run your existing local LM Studio server and load the models selected in the app's model configuration. Docker's default URL is `http://host.docker.internal:1234`; local non-Docker development uses `http://127.0.0.1:1234`. The LM Studio host endpoint must be reachable from Docker, not exposed publicly. Change `LMSTUDIO_BASE_URL` before building if needed. For token-protected LM Studio set LM_API_TOKEN in your private .env (never commit it). The application does not secretly download or claim to run these LLMs. It will report provider errors when unavailable.
 
 If LM Studio is already installed, use the existing downloaded models:
@@ -27,7 +48,7 @@ If LM Studio is already installed, use the existing downloaded models:
 3. In CamX2, open Settings → Model Configuration, set the endpoint to `http://host.docker.internal:1234`, click **Check Connection**, select the loaded models and save. If the container cannot reach the localhost-bound server, bind LM Studio only to an appropriate Docker-reachable host interface, enable token authentication and restrict the firewall to that interface. Do not expose its API to the public network. No CORS setting is needed for server-to-server requests.
 4. Upload the included synthetic test clip first. Analyze/Query completes only when the configured vision, summary and embedding backend is actually available.
 
-Primary docs: [LM Studio ARM64 Windows download](https://lmstudio.ai/download?arch=arm64&os=win32), [server configuration/authentication](https://lmstudio.ai/docs/cli/serve/server-start), [model memory estimates and identifiers](https://lmstudio.ai/docs/cli/local-models/load), [native SDK and REST capabilities](https://lmstudio.ai/docs/developer). An optional fully bundled VLM is intentionally not preselected: the original user-specific model weights are not available in this repository, and there is no verified Docker runtime/model on this cloud host.
+Primary docs: [LM Studio ARM64 Windows download](https://lmstudio.ai/download?arch=arm64&os=win32), [server configuration/authentication](https://lmstudio.ai/docs/cli/serve/server-start), [model memory estimates and identifiers](https://lmstudio.ai/docs/cli/local-models/load), [native SDK and REST capabilities](https://lmstudio.ai/docs/developer). The optional local-AI overlay above is separately selected; the original custom weights are not part of it.
 
 ## Local data and safety
 - The Compose service publishes only to loopback, has no device mappings, runs non-root with dropped capabilities and a read-only root filesystem.
