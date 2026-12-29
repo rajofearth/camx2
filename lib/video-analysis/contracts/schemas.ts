@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 export const providerConfigSchema = z.object({
-  provider: z.literal("lmstudio"),
+  provider: z.enum(["lmstudio", "local-openai"]),
   baseUrl: z.string().min(1),
   apiToken: z.string(),
   frameModelKey: z.string().min(1),
@@ -67,7 +67,7 @@ export const jobRecordSchema = z.object({
   sourceFileName: z.string().min(1),
   status: progressSchema.shape.stage,
   progress: progressSchema,
-  provider: z.literal("lmstudio"),
+  provider: z.enum(["lmstudio", "local-openai"]),
   providerConfig: providerConfigSchema,
   cache: z.object({
     fingerprint: z.string().min(1),

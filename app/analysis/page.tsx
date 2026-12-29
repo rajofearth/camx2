@@ -68,7 +68,7 @@ function buildPipelineSteps(
     {
       id: "analyzing",
       icon: "radar",
-      label: "Object Detection (YOLOv8)",
+      label: "Frame analysis",
       stat:
         uploadPhase === "analyzing"
           ? `${Math.round((analyzedFrames / Math.max(totalFrames, 1)) * 100)}%`
@@ -76,13 +76,6 @@ function buildPipelineSteps(
             ? "100%"
             : "--",
       status: status("analyzing"),
-    },
-    {
-      id: "face",
-      icon: "face",
-      label: "Face Recognition Track",
-      stat: "--",
-      status: "pending",
     },
     {
       id: "combining",

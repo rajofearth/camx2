@@ -1,0 +1,29 @@
+# Optional CPU-only inference services. Pinned official release and public model artifacts.
+FROM ubuntu:24.04 AS runtime
+ARG TARGETARCH
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl libstdc++6 libgomp1 libssl3t64 zlib1g libzstd1 && rm -rf /var/lib/apt/lists/*
+RUN set -eux; case "$TARGETARCH" in \
+  amd64) arch=x64; sha=7529fb6e7737c5cabea88703ca02d604482d3557c81c079ae6a5c9054fac32b5 ;; \
+  arm64) arch=arm64; sha=08bd8552b53f4973dfc0788c76c216048188bfec7205a9cd983b639b2cd47967 ;; \
+  *) echo "Unsupported architecture $TARGETARCH"; exit 1 ;; esac; \
+  curl -fL --retry 3 "https://github.com/ggml-org/llama.cpp/releases/download/b13792/llama-b13792-bin-ubuntu-${arch}.tar.gz" -o /tmp/llama.tgz; \
+  echo "$sha  /tmp/llama.tgz" | sha256sum -c -; \
+  mkdir /opt/llama; tar -xzf /tmp/llama.tgz -C /opt/llama --strip-components=1; rm /tmp/llama.tgz; \
+  mkdir /models; useradd -u 10001 --no-create-home -s /usr/sbin/nologin inference
+ENV LD_LIBRARY_PATH=/opt/llama
+EXPOSE 8080
+ENTRYPOINT ["/opt/llama/llama-server"]
+
+FROM runtime AS vlm
+RUN curl -fL --retry 3 https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/1abed04b6fe71314d8c446a1371c03d7c332266d/LFM2.5-VL-450M-Q4_K_M.gguf -o /models/vlm.gguf && \
+    curl -fL --retry 3 https://huggingface.co/LiquidAI/LFM2.5-VL-450M-GGUF/resolve/1abed04b6fe71314d8c446a1371c03d7c332266d/mmproj-LFM2.5-VL-450m-Q8_0.gguf -o /models/projector.gguf && \
+    echo '1093f1331319199bbcacdbd7ecc9aa6e5678db6b55073948d0f508be90c8ab68  /models/vlm.gguf' | sha256sum -c - && \
+    echo 'ebfc428baa37efad8bae93864f914b2634a09009f91ad59f974fe1a1565d8561  /models/projector.gguf' | sha256sum -c -
+USER inference
+CMD ["-m","/models/vlm.gguf","--mmproj","/models/projector.gguf","-c","8192","-t","4","-np","1","--host","0.0.0.0","--port","8080","--alias","lfm2.5-vl-450m-q4","-ngl","0","--no-mmproj-offload"]
+
+FROM runtime AS embedding
+RUN curl -fL --retry 3 https://huggingface.co/nomic-ai/nomic-embed-text-v1.5-GGUF/resolve/0188c9bf409793f810680a5a431e7b899c46104c/nomic-embed-text-v1.5.Q4_K_M.gguf -o /models/embed.gguf && \
+    echo 'd4e388894e09cf3816e8b0896d81d265b55e7a9fff9ab03fe8bf4ef5e11295ac  /models/embed.gguf' | sha256sum -c -
+USER inference
+CMD ["-m","/models/embed.gguf","-c","2048","-t","2","-np","1","--host","0.0.0.0","--port","8080","--alias","nomic-embed-text-v1.5-q4","--embeddings","--pooling","mean","-ngl","0"]

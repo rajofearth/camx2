@@ -14,7 +14,7 @@ export interface VideoAnalysisProgress {
 }
 
 export interface VideoAnalysisProviderConfig {
-  readonly provider: "lmstudio";
+  readonly provider: "lmstudio" | "local-openai";
   readonly baseUrl: string;
   readonly apiToken: string;
   readonly frameModelKey: string;

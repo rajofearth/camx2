@@ -5,6 +5,16 @@ import {
 import type { VideoAnalysisProviderConfig } from "@/types/video-analysis";
 
 export function defaultProviderConfig(): VideoAnalysisProviderConfig {
+  if (process.env.CAMX2_LOCAL_AI === "1") {
+    return {
+      provider: "local-openai",
+      baseUrl: process.env.CAMX2_VLM_URL ?? "http://vlm:8080",
+      apiToken: "",
+      frameModelKey: "lfm2.5-vl-450m-q4",
+      summaryModelKey: "lfm2.5-vl-450m-q4",
+      embeddingModelKey: "nomic-embed-text-v1.5-q4",
+    };
+  }
   return {
     provider: "lmstudio",
     baseUrl: process.env.LMSTUDIO_BASE_URL ?? DEFAULT_MODEL_CONFIGURATION.baseUrl,
@@ -20,6 +30,7 @@ export function defaultProviderConfig(): VideoAnalysisProviderConfig {
 export function parseProviderConfigFromFormData(
   raw: FormDataEntryValue | null,
 ): VideoAnalysisProviderConfig {
+  if (process.env.CAMX2_LOCAL_AI === "1") return defaultProviderConfig();
   if (typeof raw !== "string" || raw.trim() === "") {
     return defaultProviderConfig();
   }

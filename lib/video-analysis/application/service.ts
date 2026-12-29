@@ -15,6 +15,7 @@ import { answerChatQuestion } from "../pipeline/answer-chat";
 import { buildTimeline } from "../pipeline/build-timeline";
 import { extractVideoFrames } from "../pipeline/extract-video";
 import { LmStudioVideoAnalysisProvider } from "../providers/lmstudio-provider";
+import { LocalOpenAiVideoAnalysisProvider } from "../providers/local-openai-provider";
 import type { VideoAnalysisProvider } from "../providers/types";
 import {
   ensureRetrievalArtifacts,
@@ -43,7 +44,7 @@ class VideoAnalysisApplicationService {
   private providerFor(
     config: VideoAnalysisProviderConfig,
   ): VideoAnalysisProvider {
-    return new LmStudioVideoAnalysisProvider(config);
+    return config.provider === "local-openai" ? new LocalOpenAiVideoAnalysisProvider(config) : new LmStudioVideoAnalysisProvider(config);
   }
 
   private toPublicJob(job: PersistedVideoAnalysisJob): VideoAnalysisJob {

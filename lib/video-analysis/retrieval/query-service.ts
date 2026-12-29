@@ -214,7 +214,7 @@ export async function resolveVideoQueryContext(input: {
     normalizedQuestion,
     input.request.conversation ?? [],
   );
-  const [queryVector] = await input.provider.embedTexts([semanticQuery]);
+  const [queryVector] = await input.provider.embedTexts([semanticQuery], "query");
   const vectraStore = new LocalVectraStore(input.job.fingerprint);
   const semanticResults = await vectraStore.query(queryVector, 6);
   const chunkById = new Map(retrieval.chunks.map((chunk) => [chunk.id, chunk]));

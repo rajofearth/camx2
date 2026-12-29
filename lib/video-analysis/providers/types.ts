@@ -17,8 +17,8 @@ export interface ProviderFrameInput {
 }
 
 export interface VideoAnalysisProvider {
-  readonly kind: "lmstudio";
-  embedTexts(inputs: readonly string[]): Promise<readonly number[][]>;
+  readonly kind: "lmstudio" | "local-openai";
+  embedTexts(inputs: readonly string[], purpose?: "query" | "document"): Promise<readonly number[][]>;
   analyzeFrame(
     input: ProviderFrameInput,
   ): Promise<
