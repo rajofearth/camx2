@@ -19,14 +19,19 @@ export default function AnalysisQueryPage(): React.JSX.Element {
     uploadPhase,
   } = useAnalysisSession();
 
-  const sessions = job ? [{
-    id: job.jobId,
-    title: job.sourceFileName,
-    ts: job.updatedAt.slice(11,19) + "Z",
-    msgCount: messages.length,
-    active: true,
-    dot: job.status === "completed" ? "nominal" : null,
-  }] : [];
+  const evidenceMode = job?.provider === "local-evidence";
+  const sessions = job
+    ? [
+        {
+          id: job.jobId,
+          title: job.sourceFileName,
+          ts: job.updatedAt.slice(11, 19) + "Z",
+          msgCount: messages.length,
+          active: true,
+          dot: job.status === "completed" ? "nominal" : null,
+        },
+      ]
+    : [];
   const [inputValue, setInputValue] = useState("");
   const [videoExpanded, setVideoExpanded] = useState(true);
 
@@ -46,7 +51,7 @@ export default function AnalysisQueryPage(): React.JSX.Element {
 
   const cameraLabel = selectedVideoName
     ? selectedVideoName.replace(/\.[^.]+$/, "").toUpperCase()
-    : "CAM_04";
+    : "NO FILE";
 
   const systemStatus =
     uploadPhase === "completed"
@@ -65,7 +70,9 @@ export default function AnalysisQueryPage(): React.JSX.Element {
         : "bg-op-warning";
 
   const placeholder = isVideoReady
-    ? "Query the intelligence layer..."
+    ? evidenceMode
+      ? "Ask about sampled colors, changes, objects or times…"
+      : "Ask about the model descriptions…"
     : uploadPhase === "idle"
       ? "Upload a video on the Analysis tab first..."
       : "Analysis in progress, please wait...";
@@ -107,11 +114,15 @@ export default function AnalysisQueryPage(): React.JSX.Element {
             CURRENT SESSION
           </div>
 
-          {sessions.length === 0 && <p className="px-1 text-xs text-op-text-sec">No analyzed recording yet.</p>}
+          {sessions.length === 0 && (
+            <p className="px-1 text-xs text-op-text-sec">
+              No analyzed recording yet.
+            </p>
+          )}
           {sessions.map((s) => (
             <div
               key={s.id}
-              className={`p-3.5 cursor-pointer transition-all duration-75 ${
+              className={`p-3.5 transition-all duration-75 ${
                 s.active
                   ? "bg-op-elevated border border-op-silver hover:border-foreground"
                   : "bg-transparent border border-op-border hover:bg-op-elevated/70 hover:border-op-border-active"
@@ -120,15 +131,6 @@ export default function AnalysisQueryPage(): React.JSX.Element {
               <div className="flex justify-between items-start">
                 <span className="font-mono text-[13px] text-foreground leading-tight pr-2 line-clamp-2">
                   {s.title}
-                </span>
-                <span
-                  className="material-symbols-outlined text-[16px] shrink-0"
-                  style={{
-                    color: s.active ? "#C0C0C0" : "#5C5C5C",
-                    fontVariationSettings: '"wght" 300',
-                  }}
-                >
-                  more_vert
                 </span>
               </div>
               <div className="flex justify-between items-center mt-3 text-[10px] font-mono text-op-text-sec">
@@ -163,10 +165,14 @@ export default function AnalysisQueryPage(): React.JSX.Element {
           </div>
           <div className="flex items-center space-x-4">
             <span className="font-mono text-xs text-op-text-sec">
-              VLM_MODE: ON
+              {job
+                ? evidenceMode
+                  ? "EVIDENCE MODE"
+                  : "MODEL MODE"
+                : "NO RECORDING"}
             </span>
             <span className="font-mono text-xs text-op-text-sec hidden sm:inline">
-              MODEL: SEC-L-V3
+              {job?.summary?.modelKey ?? "—"}
             </span>
           </div>
         </div>
@@ -187,11 +193,18 @@ export default function AnalysisQueryPage(): React.JSX.Element {
               </div>
               {isVideoReady && (
                 <div className="flex flex-wrap justify-center gap-2 max-w-125 mt-4">
-                  {[
-                    "Summarize all events in this footage",
-                    "What objects were detected?",
-                    "Identify any unusual activity",
-                  ].map((q) => (
+                  {(evidenceMode
+                    ? [
+                        "Describe sampled color patterns",
+                        "What generic objects were detected?",
+                        "What changed between samples?",
+                      ]
+                    : [
+                        "Describe the sampled frames",
+                        "What objects were described?",
+                        "What remains uncertain?",
+                      ]
+                  ).map((q) => (
                     <button
                       key={q}
                       type="button"
@@ -236,7 +249,9 @@ export default function AnalysisQueryPage(): React.JSX.Element {
                       smart_toy
                     </span>
                   )}
-                  <span>{isUser ? "USER" : "VLM"}</span>
+                  <span>
+                    {isUser ? "USER" : evidenceMode ? "OBSERVATIONS" : "MODEL"}
+                  </span>
                 </div>
 
                 {/* Bubble */}
@@ -246,7 +261,7 @@ export default function AnalysisQueryPage(): React.JSX.Element {
                   </div>
                 ) : (
                   <div className="bg-op-base border border-op-border p-4 w-full text-sm font-mono text-op-silver space-y-3">
-                    <p>{msg.content}</p>
+                    <p className="whitespace-pre-wrap">{msg.content}</p>
                   </div>
                 )}
               </div>
@@ -263,7 +278,9 @@ export default function AnalysisQueryPage(): React.JSX.Element {
                 >
                   smart_toy
                 </span>
-                <span>VLM // PROCESSING...</span>
+                <span>
+                  {evidenceMode ? "READING SAMPLES…" : "MODEL PROCESSING…"}
+                </span>
               </div>
               <div className="bg-op-base border border-op-border p-4 w-full">
                 <div className="flex items-center space-x-2">
@@ -318,26 +335,6 @@ export default function AnalysisQueryPage(): React.JSX.Element {
           </div>
 
           <div className="flex justify-between items-center mt-2 px-1">
-            <div className="flex space-x-3">
-              <button
-                type="button"
-                className="text-[0.65rem] font-mono text-op-text-sec hover:text-op-silver flex items-center space-x-1 transition-colors"
-              >
-                <span className="material-symbols-outlined text-[12px]">
-                  attachment
-                </span>
-                <span>ADD REF</span>
-              </button>
-              <button
-                type="button"
-                className="text-[0.65rem] font-mono text-op-text-sec hover:text-op-silver flex items-center space-x-1 transition-colors"
-              >
-                <span className="material-symbols-outlined text-[12px]">
-                  history
-                </span>
-                <span>HISTORY</span>
-              </button>
-            </div>
             <span className="text-[0.65rem] font-mono text-op-text-muted">
               CMD+ENTER TO SEND
             </span>
@@ -375,7 +372,7 @@ export default function AnalysisQueryPage(): React.JSX.Element {
                   {/* eslint-disable-next-line jsx-a11y/media-has-caption */}
                   <video
                     src={selectedVideoUrl}
-                    className="w-full h-full object-contain grayscale"
+                    className="w-full h-full object-contain"
                     muted
                     playsInline
                   />
@@ -405,89 +402,25 @@ export default function AnalysisQueryPage(): React.JSX.Element {
             ) : (
               <>
                 <div className="text-sm font-mono text-op-silver">
-                  47 RECORDINGS
+                  No analyzed recording
                 </div>
                 <div className="text-[0.65rem] font-mono text-op-text-sec mt-1">
-                  TIME WINDOW: 4H 00M
+                  No source time range
                 </div>
               </>
             )}
           </div>
 
-          {/* Referenced Cams */}
-          <div>
-            <div className="text-[0.65rem] font-mono text-op-text-sec mb-2 border-b border-op-border pb-1">
-              REFERENCED CAMS
+          <div className="border border-op-border bg-op-base p-3">
+            <div className="text-xs font-mono text-op-silver mb-2">
+              Evidence limits
             </div>
-            <div className="space-y-1 mt-2">
-              {[
-                { id: "LDK_CAM_01", dot: "nominal" },
-                { id: "LDK_CAM_02", dot: "nominal" },
-                { id: "LDK_CAM_04_A", dot: "warn" },
-              ].map((cam) => (
-                <div
-                  key={cam.id}
-                  className="flex items-center justify-between group cursor-pointer"
-                >
-                  <div className="flex items-center space-x-2">
-                    <span
-                      className={`w-1 h-1 rounded-full ${
-                        cam.dot === "warn" ? "bg-op-warning" : "bg-op-nominal"
-                      }`}
-                    />
-                    <span className="font-mono text-xs text-op-silver group-hover:text-foreground transition-colors">
-                      {cam.id}
-                    </span>
-                  </div>
-                  <span
-                    className="material-symbols-outlined text-[12px] text-op-text-muted group-hover:text-op-text-sec transition-colors"
-                    style={{ fontVariationSettings: '"wght" 200' }}
-                  >
-                    visibility
-                  </span>
-                </div>
-              ))}
-            </div>
+            <p className="text-xs text-op-text-sec leading-relaxed">
+              {evidenceMode
+                ? "Only sampled timestamps, coarse colors, pixel differences and tentative generic detections. Unsampled times, actions, identities and confirmed absence are not inferred."
+                : "Model descriptions are unverified and may be inaccurate. Consult the original recording; no event or identity is independently confirmed."}
+            </p>
           </div>
-
-          {/* VLM Parameters */}
-          <div className="border border-op-border bg-op-base p-2">
-            <div className="text-[0.65rem] font-mono text-op-text-sec mb-1">
-              VLM PARAMETERS
-            </div>
-            <div className="flex justify-between items-center mt-1">
-              <span className="font-mono text-[0.65rem] text-op-text-sec">
-                TEMP
-              </span>
-              <span className="font-mono text-xs text-op-silver">0.2</span>
-            </div>
-            <div className="flex justify-between items-center mt-1">
-              <span className="font-mono text-[0.65rem] text-op-text-sec">
-                TOP_K
-              </span>
-              <span className="font-mono text-xs text-op-silver">40</span>
-            </div>
-            <div className="flex justify-between items-center mt-1 pt-1 border-t border-op-border">
-              <span className="font-mono text-[0.65rem] text-op-text-sec">
-                TOKENS
-              </span>
-              <span className="font-mono text-xs text-op-silver">1,402</span>
-            </div>
-          </div>
-
-          {/* Export Log */}
-          <button
-            type="button"
-            className="w-full bg-transparent border border-op-border text-op-silver font-mono text-xs py-2 hover:border-op-silver hover:bg-op-elevated duration-75 flex items-center justify-center space-x-2"
-          >
-            <span
-              className="material-symbols-outlined text-[14px]"
-              style={{ fontVariationSettings: '"wght" 200' }}
-            >
-              download
-            </span>
-            <span>EXPORT LOG</span>
-          </button>
         </div>
       </aside>
     </div>

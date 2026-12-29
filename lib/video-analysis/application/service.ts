@@ -14,6 +14,13 @@ import { analyzeFrames } from "../pipeline/analyze-frames";
 import { answerChatQuestion } from "../pipeline/answer-chat";
 import { buildTimeline } from "../pipeline/build-timeline";
 import { extractVideoFrames } from "../pipeline/extract-video";
+import {
+  analyzeEvidenceFrames,
+  answerEvidence,
+  buildEvidenceTimeline,
+  summarizeEvidence,
+} from "../pipeline/evidence";
+import { evidenceModeEnabled } from "../providers/evidence-mode";
 import { LmStudioVideoAnalysisProvider } from "../providers/lmstudio-provider";
 import { LocalOpenAiVideoAnalysisProvider } from "../providers/local-openai-provider";
 import type { VideoAnalysisProvider } from "../providers/types";
@@ -44,7 +51,11 @@ class VideoAnalysisApplicationService {
   private providerFor(
     config: VideoAnalysisProviderConfig,
   ): VideoAnalysisProvider {
-    return config.provider === "local-openai" ? new LocalOpenAiVideoAnalysisProvider(config) : new LmStudioVideoAnalysisProvider(config);
+    if (config.provider === "local-evidence")
+      throw new Error("Evidence mode does not use a generative provider");
+    return config.provider === "local-openai"
+      ? new LocalOpenAiVideoAnalysisProvider(config)
+      : new LmStudioVideoAnalysisProvider(config);
   }
 
   private toPublicJob(job: PersistedVideoAnalysisJob): VideoAnalysisJob {
@@ -92,6 +103,16 @@ class VideoAnalysisApplicationService {
     readonly providerConfig: VideoAnalysisProviderConfig;
   }): Promise<VideoAnalysisJob> {
     await this.store.ensureRoot();
+    if (
+      (input.providerConfig.provider === "local-evidence") !==
+      evidenceModeEnabled()
+    ) {
+      throw new VideoAnalysisError(
+        "BAD_REQUEST",
+        400,
+        "Analysis provider does not match the selected server profile",
+      );
+    }
     const fingerprint = sha256(input.videoBuffer);
     if (
       input.clientFingerprint &&
@@ -168,7 +189,8 @@ class VideoAnalysisApplicationService {
     const current = await this.loadById(jobId);
     if (!current) return;
     try {
-      const provider = this.providerFor(providerConfig);
+      const evidenceMode = providerConfig.provider === "local-evidence";
+      const provider = evidenceMode ? null : this.providerFor(providerConfig);
       let job = await this.persist({
         ...current,
         status: "extracting",
@@ -184,6 +206,7 @@ class VideoAnalysisApplicationService {
           sourceByteLength,
           sourcePath: sourceVideoPath(job.fingerprint, job.sourceFileName),
           store: this.store,
+          evidenceMode,
         }));
 
       job = await this.persist({
@@ -193,27 +216,33 @@ class VideoAnalysisApplicationService {
         updatedAt: new Date().toISOString(),
       });
 
-      const frames = await analyzeFrames({
+      const onFrameComplete = async (completed: number, total: number) => {
+        const fresh = await this.loadById(jobId);
+        if (!fresh) return;
+        await this.persist({
+          ...fresh,
+          status: "analyzing",
+          progress: withProgressFrameCount(
+            createProgress("analyzing", total, completed),
+            completed,
+            total,
+          ),
+          updatedAt: new Date().toISOString(),
+        });
+      };
+      const shared = {
         fingerprint: job.fingerprint,
         manifest,
-        provider,
         store: this.store,
-        concurrency: 1,
-        onFrameComplete: async (completed, total) => {
-          const fresh = await this.loadById(jobId);
-          if (!fresh) return;
-          await this.persist({
-            ...fresh,
-            status: "analyzing",
-            progress: withProgressFrameCount(
-              createProgress("analyzing", total, completed),
-              completed,
-              total,
-            ),
-            updatedAt: new Date().toISOString(),
+        onFrameComplete,
+      };
+      const frames = evidenceMode
+        ? await analyzeEvidenceFrames(shared)
+        : await analyzeFrames({
+            ...shared,
+            provider: provider!,
+            concurrency: 1,
           });
-        },
-      });
 
       job = await this.persist({
         ...job,
@@ -226,21 +255,26 @@ class VideoAnalysisApplicationService {
         updatedAt: new Date().toISOString(),
       });
 
-      const timeline = buildTimeline(frames);
+      const timeline = evidenceMode
+        ? buildEvidenceTimeline(frames)
+        : buildTimeline(frames);
       await this.store.saveTimeline(job.fingerprint, timeline);
-      const summary = await provider.summarizeTimeline(timeline);
+      const summary = evidenceMode
+        ? summarizeEvidence(frames)
+        : await provider!.summarizeTimeline(timeline);
       await this.store.saveSummary(job.fingerprint, summary);
-      await ensureRetrievalArtifacts({
-        fingerprint: job.fingerprint,
-        timeline,
-        store: this.store,
-        provider,
-      }).catch((error: unknown) => {
-        console.warn(
-          `[video-analysis] retrieval bootstrap failed for ${job.fingerprint}`,
-          error,
-        );
-      });
+      if (provider)
+        await ensureRetrievalArtifacts({
+          fingerprint: job.fingerprint,
+          timeline,
+          store: this.store,
+          provider,
+        }).catch((error: unknown) => {
+          console.warn(
+            `[video-analysis] retrieval bootstrap failed for ${job.fingerprint}`,
+            error,
+          );
+        });
 
       await this.persist({
         ...job,
@@ -317,6 +351,13 @@ class VideoAnalysisApplicationService {
         400,
         "Video analysis summary is not ready yet",
       );
+    }
+    if (job.providerConfig.provider === "local-evidence") {
+      return answerEvidence({
+        frames: await this.store.readFrameArtifacts(job.fingerprint),
+        question: input.question,
+        timeRange: input.timeRange,
+      });
     }
     const timeline = await this.store.readTimeline(job.fingerprint);
     const provider = this.providerFor(job.providerConfig);

@@ -1,7 +1,7 @@
 import { z } from "zod";
 
 export const providerConfigSchema = z.object({
-  provider: z.enum(["lmstudio", "local-openai"]),
+  provider: z.enum(["lmstudio", "local-openai", "local-evidence"]),
   baseUrl: z.string().min(1),
   apiToken: z.string(),
   frameModelKey: z.string().min(1),
@@ -34,6 +34,28 @@ export const frameArtifactSchema = z.object({
   rawText: z.string(),
   modelKey: z.string().min(1),
   latencyMs: z.number().nonnegative(),
+  observation: z
+    .object({
+      version: z.literal(1),
+      colors: z
+        .array(
+          z.object({ label: z.string(), percent: z.number().min(0).max(100) }),
+        )
+        .max(12),
+      meanBrightnessPercent: z.number().min(0).max(100),
+      changedPixelPercent: z.number().min(0).max(100).nullable(),
+      detector: z.enum(["yolo26", "unavailable"]),
+      candidates: z
+        .array(
+          z.object({
+            label: z.string(),
+            confidence: z.number().min(0).max(1),
+            count: z.number().int().positive(),
+          }),
+        )
+        .max(16),
+    })
+    .optional(),
   imagePath: z.string().min(1),
   width: z.number().int().positive().nullable(),
   height: z.number().int().positive().nullable(),
@@ -67,7 +89,7 @@ export const jobRecordSchema = z.object({
   sourceFileName: z.string().min(1),
   status: progressSchema.shape.stage,
   progress: progressSchema,
-  provider: z.enum(["lmstudio", "local-openai"]),
+  provider: z.enum(["lmstudio", "local-openai", "local-evidence"]),
   providerConfig: providerConfigSchema,
   cache: z.object({
     fingerprint: z.string().min(1),

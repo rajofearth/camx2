@@ -26,6 +26,16 @@ For non-Docker setup, `CAMX2_FETCH_YOLO26=1 node scripts/hydrate-models.mjs`. It
 - Local file relay: put authorized recordings in `media/`, mount is read-only; use `/media/filename.mp4` in source settings. Paths outside the directory and network relay requests are denied by default.
 - Browser camera access requires explicit user action; device discovery itself doesn't open streams. Monitoring starts stopped. Use only cameras and recordings you are authorized to use.
 
+### Recommended low-overhead recorded evidence mode
+
+For factual sampled observations and fast bounded queries without VLM narration or embedding models:
+
+```bash
+docker compose -f compose.yaml -f compose.evidence.yaml up --build -d
+```
+
+Use the existing Analysis and Query screens. The profile samples actual decoder timestamps, measures coarse colors and adjacent-sample pixel differences, and optionally reports tentative non-person generic YOLO26 candidates (not confirmed object counts or events). Queries cover only actual sampled frames; unsupported questions abstain. No identity, activity, or confirmed absence inference. Up to 300 samples, no claim of continuous coverage. Separate local cache; no extra LLM services. See [grounding tests and model decisions](docs/GROUNDED-EVIDENCE-2026.md). The Compose configuration and native equivalent are tested; actual Docker engine launch remains unverified.
+
 ### Recorded analysis and chat without LM Studio (optional CPU local-AI overlay)
 
 ```bash

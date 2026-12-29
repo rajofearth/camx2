@@ -1,13 +1,15 @@
 import path from "node:path";
 import { dataDirectory } from "@/app/lib/local-runtime";
+import { evidenceModeEnabled } from "../providers/evidence-mode";
 
 export const VIDEO_ANALYSIS_ROOT = path.join(
   dataDirectory(),
-  "video-analysis",
+  evidenceModeEnabled() ? "video-analysis-evidence-v1" : "video-analysis",
 );
 
 export function jobDir(fingerprint: string): string {
-  if (!/^[a-f0-9]{64}$/.test(fingerprint)) throw new Error("Invalid video fingerprint");
+  if (!/^[a-f0-9]{64}$/.test(fingerprint))
+    throw new Error("Invalid video fingerprint");
   return path.join(VIDEO_ANALYSIS_ROOT, fingerprint);
 }
 

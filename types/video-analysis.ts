@@ -14,12 +14,28 @@ export interface VideoAnalysisProgress {
 }
 
 export interface VideoAnalysisProviderConfig {
-  readonly provider: "lmstudio" | "local-openai";
+  readonly provider: "lmstudio" | "local-openai" | "local-evidence";
   readonly baseUrl: string;
   readonly apiToken: string;
   readonly frameModelKey: string;
   readonly summaryModelKey: string;
   readonly embeddingModelKey: string;
+}
+
+export interface VideoSampleObservation {
+  readonly version: 1;
+  readonly colors: readonly {
+    readonly label: string;
+    readonly percent: number;
+  }[];
+  readonly meanBrightnessPercent: number;
+  readonly changedPixelPercent: number | null;
+  readonly detector: "yolo26" | "unavailable";
+  readonly candidates: readonly {
+    readonly label: string;
+    readonly confidence: number;
+    readonly count: number;
+  }[];
 }
 
 export interface VideoAnalysisFrameArtifact {
@@ -33,6 +49,7 @@ export interface VideoAnalysisFrameArtifact {
   readonly rawText: string;
   readonly modelKey: string;
   readonly latencyMs: number;
+  readonly observation?: VideoSampleObservation;
   readonly imagePath: string;
   readonly width: number | null;
   readonly height: number | null;
