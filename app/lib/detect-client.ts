@@ -3,7 +3,7 @@ import { parseDetectResponse } from "./types";
 
 export interface FetchDetectOptions {
   readonly signal?: AbortSignal;
-  readonly model?: "rfdetr" | "yolo";
+  readonly model?: "rfdetr" | "yolo" | "yolo26";
 }
 
 export interface FetchDetectResult {

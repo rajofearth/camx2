@@ -45,3 +45,5 @@ next-env.d.ts
 /media/
 /public/models/*.download
 /.docker-lab/
+
+/public/models/yolo26n.onnx

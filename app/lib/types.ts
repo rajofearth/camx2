@@ -1,4 +1,4 @@
-export type DetectionModel = "rfdetr" | "yolo";
+export type DetectionModel = "rfdetr" | "yolo" | "yolo26";
 
 export interface DetectionMask {
   readonly width: number;

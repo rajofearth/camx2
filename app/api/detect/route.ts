@@ -3,7 +3,7 @@ import type { NextRequest } from "next/server";
 import type { Detection, DetectionModel } from "@/app/lib/types";
 import { BadRequestError, InferenceError } from "./_lib/errors";
 import { getInputName, getOutputNames, getSession } from "./_lib/model";
-import { postprocessRfDetr, postprocessYolo } from "./_lib/postprocess";
+import { postprocessRfDetr, postprocessYolo, postprocessYolo26 } from "./_lib/postprocess";
 import { preprocess } from "./_lib/preprocess";
 import {
   createErrorResponse,
@@ -21,9 +21,10 @@ function parseDetectionModel(value: FormDataEntryValue | null): DetectionModel {
   const normalized = value.trim().toLowerCase();
   if (normalized === "" || normalized === "rfdetr") return "rfdetr";
   if (normalized === "yolo") return "yolo";
+  if (normalized === "yolo26") return "yolo26";
   throw new BadRequestError("Unsupported detection model", {
     model: value,
-    supportedModels: ["rfdetr", "yolo"],
+    supportedModels: ["rfdetr", "yolo", "yolo26"],
   });
 }
 
@@ -116,7 +117,7 @@ export async function POST(req: NextRequest): Promise<Response> {
       }
       detections = postprocessRfDetr(predBoxes, logits, image, masks);
     } else {
-      const outputNames = getOutputNames(session, "yolo");
+      const outputNames = getOutputNames(session, detectionModel);
       const output = results[outputNames.output];
 
       if (!output) {
@@ -130,7 +131,7 @@ export async function POST(req: NextRequest): Promise<Response> {
           },
         );
       }
-      detections = postprocessYolo(output, image);
+      detections = detectionModel === "yolo26" ? postprocessYolo26(output, image) : postprocessYolo(output, image);
     }
 
     // If downstream returned an error, propagate

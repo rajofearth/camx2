@@ -492,3 +492,25 @@ export function postprocessYolo(
 
   return applyClassAwareNms(detections, YOLO_NMS_IOU_THRESHOLD);
 }
+
+
+/** Exact official v8.4.0 YOLO26n FP32 NMS-free export: 300 rows of xyxy, score, class. */
+export function postprocessYolo26(output: ort.Tensor, imageInfo: ImageInfo): Detection[] {
+  if (JSON.stringify(output.dims) !== "[1,300,6]" || !(output.data instanceof Float32Array) || output.data.length !== 1800) {
+    throw new InferenceError("Unexpected YOLO26n output contract");
+  }
+  const box = imageInfo.letterbox;
+  if (!box || box.scaledWidth <= 0 || box.scaledHeight <= 0) throw new InferenceError("Missing YOLO26 letterbox metadata");
+  const scaleX = imageInfo.origWidth / box.scaledWidth, scaleY = imageInfo.origHeight / box.scaledHeight;
+  const detections: Detection[] = [];
+  for (let i = 0; i < 1800; i += 6) {
+    const [l,t,r,b,confidence,cls] = output.data.subarray(i,i+6);
+    if (![l,t,r,b,confidence,cls].every(Number.isFinite) || confidence < YOLO_CONFIDENCE_THRESHOLD || confidence > 1 || !Number.isInteger(cls) || cls < 0 || cls >= 80) continue;
+    const x1 = clamp((l-box.left)*scaleX,0,imageInfo.origWidth), y1 = clamp((t-box.top)*scaleY,0,imageInfo.origHeight);
+    const x2 = clamp((r-box.left)*scaleX,0,imageInfo.origWidth), y2 = clamp((b-box.top)*scaleY,0,imageInfo.origHeight);
+    if (x2 <= x1 || y2 <= y1) continue;
+    detections.push({ x1, y1, x2, y2, confidence, class: cls });
+  }
+  // The official model is end-to-end; applying legacy NMS would discard model-selected outputs.
+  return detections.sort((a,b)=>b.confidence-a.confidence).slice(0,MAX_DETECTIONS);
+}
