@@ -4,6 +4,11 @@
 
 @custom-variant dark (&:is(.dark *));
 
+:root {
+  --font-ibm-plex-sans: "IBM Plex Sans", Arial, sans-serif;
+  --font-ibm-plex-mono: "IBM Plex Mono", monospace;
+}
+
 /* ============================================================
    THEME: Operational Goth + Material Design 3
    Fonts: IBM Plex Sans (UI), IBM Plex Mono (data/labels)

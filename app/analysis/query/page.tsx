@@ -4,35 +4,6 @@ import type React from "react";
 import { useState } from "react";
 import { useAnalysisSession } from "@/components/analysis/video-watch-session";
 
-// ─── Mock sessions (left sidebar) ────────────────────────────────────────────
-
-const MOCK_SESSIONS = [
-  {
-    id: "s1",
-    title: "Anomalies at Bay Entrance",
-    ts: "14:22:05Z",
-    msgCount: 4,
-    active: true,
-    dot: "nominal",
-  },
-  {
-    id: "s2",
-    title: "Vehicle Count Analysis",
-    ts: "11:45:12Z",
-    msgCount: 12,
-    active: false,
-    dot: null,
-  },
-  {
-    id: "s3",
-    title: "Suspicious Behavior Log",
-    ts: "09:12:00Z",
-    msgCount: 2,
-    active: false,
-    dot: null,
-  },
-] as const;
-
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
 export default function AnalysisQueryPage(): React.JSX.Element {
@@ -48,6 +19,14 @@ export default function AnalysisQueryPage(): React.JSX.Element {
     uploadPhase,
   } = useAnalysisSession();
 
+  const sessions = job ? [{
+    id: job.jobId,
+    title: job.sourceFileName,
+    ts: job.updatedAt.slice(11,19) + "Z",
+    msgCount: messages.length,
+    active: true,
+    dot: job.status === "completed" ? "nominal" : null,
+  }] : [];
   const [inputValue, setInputValue] = useState("");
   const [videoExpanded, setVideoExpanded] = useState(true);
 
@@ -125,10 +104,11 @@ export default function AnalysisQueryPage(): React.JSX.Element {
         {/* Recent Sessions */}
         <div className="flex-1 overflow-y-auto px-3 py-4 space-y-3">
           <div className="text-[10px] text-op-text-sec font-mono uppercase tracking-widest mb-3 px-1">
-            RECENT SESSIONS
+            CURRENT SESSION
           </div>
 
-          {MOCK_SESSIONS.map((s) => (
+          {sessions.length === 0 && <p className="px-1 text-xs text-op-text-sec">No analyzed recording yet.</p>}
+          {sessions.map((s) => (
             <div
               key={s.id}
               className={`p-3.5 cursor-pointer transition-all duration-75 ${
@@ -166,8 +146,8 @@ export default function AnalysisQueryPage(): React.JSX.Element {
 
         {/* Footer */}
         <div className="border-t border-op-border p-3 text-[10px] font-mono text-op-text-sec text-center shrink-0">
-          {MOCK_SESSIONS.length} SESSIONS •{" "}
-          {MOCK_SESSIONS.reduce((a, s) => a + s.msgCount, 0)} MSGS TOTAL
+          {sessions.length} SESSIONS •{" "}
+          {sessions.reduce((a, s) => a + s.msgCount, 0)} MSGS TOTAL
         </div>
       </aside>
 

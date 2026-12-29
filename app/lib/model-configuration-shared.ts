@@ -12,7 +12,7 @@ export interface ModelConfigurationPersisted {
 }
 
 export const DEFAULT_MODEL_CONFIGURATION: ModelConfigurationPersisted = {
-  baseUrl: "http://127.0.0.1:1234",
+  baseUrl: process.env.NEXT_PUBLIC_LMSTUDIO_BASE_URL ?? "http://127.0.0.1:1234",
   apiToken: "",
   preferredWatchModelKey: "lfm-2.5-ucf-1.6b",
   frameAnalysisModelKey: "lfm-ucf-400m",

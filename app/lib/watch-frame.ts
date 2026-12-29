@@ -107,9 +107,10 @@ function runWorkerOnce(
       };
       if (!d || d.id !== messageId) return;
       if (d.success && d.arrayBuffer) {
+        const bytes = d.arrayBuffer;
         finish(() =>
           resolve({
-            blob: new Blob([d.arrayBuffer], {
+            blob: new Blob([bytes], {
               type: d.mimeType || "image/webp",
             }),
             timings: d.timings,

@@ -106,7 +106,7 @@ export async function POST(request: Request) {
     for (const handle of loadedHandles) {
       const handleObj = handle as unknown as Record<string, unknown>;
       const rawInfo = await handle.getModelInfo();
-      const info = (rawInfo ?? {}) as Record<string, unknown>;
+      const info = (rawInfo ?? {}) as unknown as Record<string, unknown>;
 
       const modelKey =
         typeof info.modelKey === "string"

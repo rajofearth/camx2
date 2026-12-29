@@ -73,6 +73,8 @@ export async function POST(req: NextRequest): Promise<Response> {
       );
     }
 
+    if (file.size > 8 * 1024 * 1024) return createErrorResponse(requestId, "BAD_REQUEST", "Frame exceeds the 8 MiB limit.");
+
     // Read file buffer
     let buffer: Buffer;
     try {

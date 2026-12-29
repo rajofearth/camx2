@@ -1,12 +1,13 @@
 import path from "node:path";
+import { dataDirectory } from "@/app/lib/local-runtime";
 
 export const VIDEO_ANALYSIS_ROOT = path.join(
-  process.cwd(),
-  "tmp",
+  dataDirectory(),
   "video-analysis",
 );
 
 export function jobDir(fingerprint: string): string {
+  if (!/^[a-f0-9]{64}$/.test(fingerprint)) throw new Error("Invalid video fingerprint");
   return path.join(VIDEO_ANALYSIS_ROOT, fingerprint);
 }
 

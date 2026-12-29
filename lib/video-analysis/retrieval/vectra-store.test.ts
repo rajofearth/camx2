@@ -1,12 +1,12 @@
 import assert from "node:assert/strict";
-import { randomUUID } from "node:crypto";
+import { randomBytes } from "node:crypto";
 import { promises as fs } from "node:fs";
 import test from "node:test";
 import { jobDir } from "../storage/paths";
 import { LocalVectraStore } from "./vectra-store";
 
 test("LocalVectraStore rebuilds and queries vectors", async () => {
-  const fingerprint = `test-${randomUUID()}`;
+  const fingerprint = randomBytes(32).toString("hex");
   const store = new LocalVectraStore(fingerprint);
 
   try {

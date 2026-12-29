@@ -2,6 +2,7 @@ import { join } from "node:path";
 import * as ort from "onnxruntime-node";
 import type { DetectionModel } from "@/app/lib/types";
 import { ModelError } from "./errors";
+import { modelAvailable, modelDirectory } from "@/app/lib/local-runtime";
 
 // Model configuration info
 const MODEL_CONFIG = {
@@ -31,10 +32,17 @@ export async function getSession(
   if (existingSession) return existingSession;
   const config = MODEL_CONFIG[modelType];
   try {
-    const modelPath = join(process.cwd(), "public", "models", config.fileName);
-    const session = await ort.InferenceSession.create(modelPath, {
-      executionProviders: ["webgpu", "cpu"],
-    });
+    const modelPath = join(modelDirectory(), config.fileName);
+    if (!await modelAvailable(config.fileName)) {
+      throw new Error("Model file missing or still a Git LFS pointer. Restore the repository model with git lfs pull.");
+    }
+    let session: ort.InferenceSession;
+    if (process.env.CAMX2_EXECUTION_PROVIDER === "webgpu") {
+      try { session = await ort.InferenceSession.create(modelPath, { executionProviders: ["webgpu","cpu"] }); }
+      catch { session = await ort.InferenceSession.create(modelPath, { executionProviders: ["cpu"] }); }
+    } else {
+      session = await ort.InferenceSession.create(modelPath, { executionProviders: ["cpu"] });
+    }
     sessions.set(modelType, session);
 
     // Only log model info once per process for each type

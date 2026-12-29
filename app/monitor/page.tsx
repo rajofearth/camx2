@@ -62,32 +62,6 @@ type VlmStatus = "NOMINAL" | "ANALYZING" | "THREAT" | "OFFLINE";
 const MINI_CAMERA_LIMIT = 4;
 const MAX_LOG_ENTRIES = 50;
 
-/** Seed entries shown before real events arrive. */
-const SEED_LOG: LogEntry[] = [
-  {
-    id: "seed-1",
-    timestamp: "14:09:45",
-    source: "SYS",
-    message: "· Routine diagnostic complete. All sensors nominal.",
-  },
-  {
-    id: "seed-2",
-    timestamp: "14:10:02",
-    source: "SYS",
-    message: (
-      <>
-        · System initialised. <IntelTag>CAMERAS</IntelTag> registry active.
-      </>
-    ),
-  },
-  {
-    id: "seed-3",
-    timestamp: "14:10:05",
-    source: "SYS",
-    message: "· Detection engine ready. Waiting for frames…",
-  },
-];
-
 function nowTimestamp(): string {
   return new Date().toLocaleTimeString("en-GB", { hour12: false });
 }
@@ -187,13 +161,14 @@ export default function LiveMonitorPage() {
 
   const [isCameraReady, setIsCameraReady] = useState(false);
   const [cameraError, setCameraError] = useState<string | null>(null);
-  const [isWatchActive] = useState(true);
+  const [isWatchActive, setIsWatchActive] = useState(false);
+  const [monitoring, setMonitoring] = useState(false);
 
-  const { devices } = useCameraDevices();
+  const { devices, refreshDevices } = useCameraDevices();
   const { rows } = useCameraSettings(devices);
   const enabledCameras = useMemo(
-    () => rows.filter((row) => row.enabled),
-    [rows],
+    () => monitoring ? rows.filter((row) => row.enabled) : [],
+    [rows, monitoring],
   );
   const [activeCameraKey, setActiveCameraKey] = useState<string | null>(null);
   const [sessionDetectionCounts, setSessionDetectionCounts] = useState<
@@ -232,7 +207,7 @@ export default function LiveMonitorPage() {
     .filter((camera) => camera.id !== activeCameraKey)
     .slice(0, MINI_CAMERA_LIMIT);
 
-  const [logEntries, setLogEntries] = useState<LogEntry[]>(SEED_LOG);
+  const [logEntries, setLogEntries] = useState<LogEntry[]>([]);
   const intelStreamScrollRef = useRef<HTMLDivElement>(null);
 
   // biome-ignore lint/correctness/useExhaustiveDependencies: scroll when log content changes
@@ -480,6 +455,12 @@ export default function LiveMonitorPage() {
 
       {/* ── Main content ── */}
       <main className="flex flex-1 flex-col gap-2 overflow-hidden p-2">
+        <div className="flex flex-wrap items-center gap-3 border border-op-border bg-op-surface px-3 py-2 text-xs text-op-text-sec">
+          <span>{monitoring ? "Monitoring enabled cameras" : "Monitoring stopped. No camera streams opened."}</span>
+          <button type="button" className="underline" onClick={() => void refreshDevices()}>Refresh devices</button>
+          <button type="button" className="border border-op-border px-2 py-1 text-op-text-primary" onClick={() => { setMonitoring(v => !v); setIsWatchActive(false); }}>{monitoring ? "Stop monitoring" : "Start monitoring"}</button>
+          {monitoring && <button type="button" className="underline" onClick={() => setIsWatchActive(v => !v)}>{isWatchActive ? "Stop verification" : "Start verification"}</button>}
+        </div>
         {/* ── TOP ROW: Feeds ── */}
         <div className="flex min-h-0 flex-1 flex-col gap-2 md:flex-row">
           {/* Primary feed (60%) */}

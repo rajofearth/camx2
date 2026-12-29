@@ -13,7 +13,7 @@ import { resolveWatchRequestRuntime } from "./_lib/watch-request-runtime";
 
 export const runtime = "nodejs";
 
-const DEBUG_DIR = path.join(process.cwd(), "tmp", "watch-debug");
+const DEBUG_DIR = path.join(process.env.CAMX2_DATA_DIR || path.join(process.cwd(),"tmp"), "watch-debug");
 
 export async function POST(req: NextRequest): Promise<Response> {
   const requestId = generateRequestId();
@@ -56,6 +56,9 @@ export async function POST(req: NextRequest): Promise<Response> {
       return createErrorResponse(requestId, "BAD_REQUEST", "Empty frame file");
     }
 
+    if (processedFile.size > 8 * 1024 * 1024 || (originalFile instanceof Blob && originalFile.size > 8 * 1024 * 1024)) {
+      return createErrorResponse(requestId, "BAD_REQUEST", "Frame exceeds the 8 MiB limit.");
+    }
     const mimeType = processedFile.type || "image/webp";
 
     const preprocessStart = performance.now();
@@ -207,8 +210,8 @@ export async function POST(req: NextRequest): Promise<Response> {
       }
     }
 
-    // Save debugging artifacts: original capture, processed (sent) image, and agent response metadata.
-    try {
+    // Raw debug captures are opt-in, not retained on every verification request.
+    if (process.env.CAMX2_SAVE_WATCH_DEBUG === "1") try {
       await fs.mkdir(DEBUG_DIR, { recursive: true });
 
       // Determine extensions for processed and original files

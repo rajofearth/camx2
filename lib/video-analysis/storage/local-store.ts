@@ -78,6 +78,7 @@ export class LocalVideoAnalysisStore implements VideoAnalysisStore {
     await this.ensureRoot();
     const entries = await fs.readdir(VIDEO_ANALYSIS_ROOT).catch(() => []);
     for (const entry of entries) {
+      if (!/^[a-f0-9]{64}$/.test(entry)) continue;
       const job = await this.loadJobByFingerprint(entry);
       if (job?.jobId === jobId) return job;
     }

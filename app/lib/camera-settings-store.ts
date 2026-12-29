@@ -197,7 +197,7 @@ function buildDefaultDeviceRecord(
     sourceType: "device",
     sourceKey: device.deviceId,
     sourceUrl: `device://${device.deviceId}`,
-    enabled: true,
+    enabled: false,
     createdAt: timestamp,
     updatedAt: timestamp,
   };

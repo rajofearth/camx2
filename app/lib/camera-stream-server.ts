@@ -1,5 +1,5 @@
-import { access } from "node:fs/promises";
-import { resolve } from "node:path";
+import { access, realpath, stat } from "node:fs/promises";
+import { resolve, relative, isAbsolute, extname, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 export type ServerCameraSourceKind =
@@ -176,6 +176,9 @@ export async function resolveAccessibleCameraSource(
   }
 
   if (descriptor.kind !== "file") {
+    if (descriptor.kind !== "device" && process.env.CAMX2_ENABLE_NETWORK_RELAY !== "1") {
+      throw new Error("Network relay is disabled. Only user-authorized local media is enabled.");
+    }
     return descriptor;
   }
 
@@ -183,16 +186,23 @@ export async function resolveAccessibleCameraSource(
     throw new Error("The specified local file source could not be resolved.");
   }
 
+  let filePath: string;
   try {
-    await access(descriptor.filePath);
+    const mediaRoot = await realpath(process.env.CAMX2_MEDIA_ROOT || resolve(process.cwd(), "media"));
+    filePath = await realpath(descriptor.filePath);
+    const child = relative(mediaRoot, filePath);
+    if (!child || child === ".." || child.startsWith(".." + sep) || isAbsolute(child)) throw new Error("outside media root");
+    if (!/^(\.mp4|\.m4v|\.webm|\.ogg|\.ogv|\.mov|\.avi|\.mkv)$/i.test(extname(filePath))) throw new Error("unsupported extension");
+    if (!(await stat(filePath)).isFile()) throw new Error("not a file");
+    await access(filePath);
   } catch {
-    throw new Error("The specified local file path could not be accessed.");
+    throw new Error("Source must be a readable video inside the configured media directory.");
   }
 
   return {
     ...descriptor,
-    normalizedSource: descriptor.filePath,
-    filePath: descriptor.filePath,
+    normalizedSource: filePath,
+    filePath,
   };
 }
 

@@ -26,6 +26,7 @@ function errorResponse(
 export async function GET(req: NextRequest): Promise<Response> {
   const jobId = req.nextUrl.searchParams.get("jobId");
   const fingerprint = req.nextUrl.searchParams.get("fingerprint");
+  if (fingerprint && !/^[a-f0-9]{64}$/.test(fingerprint)) return errorResponse(400,"BAD_REQUEST","Invalid video fingerprint.");
 
   if (!jobId && !fingerprint) {
     return errorResponse(
@@ -66,6 +67,7 @@ export async function POST(req: NextRequest): Promise<Response> {
       return errorResponse(400, "BAD_REQUEST", "Missing video upload");
     }
 
+    if (video.size > 128 * 1024 * 1024) return errorResponse(400,"BAD_REQUEST","Video exceeds the 128 MiB upload limit.");
     const buffer = Buffer.from(await video.arrayBuffer());
     const job = await createOrResumeVideoJob({
       sourceFileName:
@@ -95,6 +97,7 @@ export async function POST(req: NextRequest): Promise<Response> {
 export async function DELETE(req: NextRequest): Promise<Response> {
   const jobId = req.nextUrl.searchParams.get("jobId");
   const fingerprint = req.nextUrl.searchParams.get("fingerprint");
+  if (fingerprint && !/^[a-f0-9]{64}$/.test(fingerprint)) return errorResponse(400,"BAD_REQUEST","Invalid video fingerprint.");
 
   if (!jobId && !fingerprint) {
     return errorResponse(

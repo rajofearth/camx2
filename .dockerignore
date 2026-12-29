@@ -1,0 +1,14 @@
+.git
+.next
+node_modules
+tmp
+media
+coverage
+.env*
+*.pem
+*.key
+*.tsbuildinfo
+new-design-reference-files
+*.log
+public/models/*.download
+.docker-lab

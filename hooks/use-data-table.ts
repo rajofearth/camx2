@@ -29,7 +29,7 @@ import * as React from "react";
 import type {
   ExtendedColumnSort,
   QueryKeys,
-} from "@/components/data-table/data-table";
+} from "@/types/data-table";
 import { useDebouncedCallback } from "@/hooks/use-debounced-callback";
 import { getSortingStateParser } from "@/lib/parsers";
 

@@ -1,6 +1,7 @@
 import path from "node:path";
+import { dataDirectory } from "@/app/lib/local-runtime";
 
-export const CACHE_ROOT = path.join(process.cwd(), "tmp", "video-watch-cache");
+export const CACHE_ROOT = path.join(dataDirectory(), "video-watch-cache");
 
 /** Bump when analysis pipeline or persisted shape changes (invalidates disk cache). */
 export const CONFIG_VERSION = "video-watch-v15-lm-runtime-from-settings";

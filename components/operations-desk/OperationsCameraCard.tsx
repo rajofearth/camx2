@@ -94,6 +94,7 @@ export function OperationsCameraCard({
     devices,
     isLoading: isLoadingDevices,
     error: devicesError,
+    refreshDevices,
   } = useCameraDevices();
   const [selectedDeviceId, setSelectedDeviceId] = useState<string | null>(null);
   const [cameraError, setCameraError] = useState<string | null>(null);
@@ -117,6 +118,7 @@ export function OperationsCameraCard({
     try {
       const stored = window.sessionStorage.getItem(storageKey);
       if (!stored) {
+        setIsSessionReady(true);
         return;
       }
 
@@ -129,9 +131,9 @@ export function OperationsCameraCard({
       }>;
 
       setSelectedDeviceId(parsed.selectedDeviceId ?? null);
-      setIsCameraActive(Boolean(parsed.isCameraActive));
+      setIsCameraActive(false);
       setIsDetectionActive(parsed.isDetectionActive ?? true);
-      setIsWatchActive(Boolean(parsed.isWatchActive));
+      setIsWatchActive(false);
       if (
         parsed.detectionModel === "yolo" ||
         parsed.detectionModel === "rfdetr"
@@ -194,7 +196,6 @@ export function OperationsCameraCard({
     const targetDevice = devices[targetIndex];
     if (targetDevice) {
       setSelectedDeviceId(targetDevice.deviceId);
-      setIsCameraActive(true);
     }
   }, [
     devices,
@@ -299,11 +300,7 @@ export function OperationsCameraCard({
     const deviceId = e.target.value;
     setSelectedDeviceId(deviceId);
     setCameraError(null);
-    if (deviceId) {
-      setIsCameraActive(true);
-    } else {
-      setIsCameraActive(false);
-    }
+    setIsCameraActive(false);
   };
 
   const handleUserMedia = () => {
@@ -501,6 +498,7 @@ export function OperationsCameraCard({
                 </>
               )}
             </select>
+            <button type="button" className="text-xs underline" onClick={() => void refreshDevices()}>Refresh devices</button>
 
             {/* File input for local video testing */}
             <div style={{ display: "flex", alignItems: "center", gap: "6px" }}>

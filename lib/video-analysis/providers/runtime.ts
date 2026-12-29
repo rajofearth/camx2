@@ -7,7 +7,7 @@ import type { VideoAnalysisProviderConfig } from "@/types/video-analysis";
 export function defaultProviderConfig(): VideoAnalysisProviderConfig {
   return {
     provider: "lmstudio",
-    baseUrl: DEFAULT_MODEL_CONFIGURATION.baseUrl,
+    baseUrl: process.env.LMSTUDIO_BASE_URL ?? DEFAULT_MODEL_CONFIGURATION.baseUrl,
     apiToken: process.env.LM_API_TOKEN ?? "",
     frameModelKey: DEFAULT_MODEL_CONFIGURATION.frameAnalysisModelKey,
     summaryModelKey: DEFAULT_MODEL_CONFIGURATION.summaryChatModelKey,

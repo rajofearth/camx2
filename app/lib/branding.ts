@@ -1,3 +1,3 @@
-export const SITE_NAME = "rfdetr/yolo WebGPU Local Detector";
+export const SITE_NAME = "RF-DETR / YOLO Local Detector";
 export const SITE_TAGLINE =
-  "Real-time (ONNX) inference on WebGPU — fully local.";
+  "Local ONNX inference, with CPU or a configured GPU.";

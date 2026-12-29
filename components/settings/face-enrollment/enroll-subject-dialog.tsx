@@ -84,7 +84,7 @@ export function EnrollSubjectDialog({
     reader.readAsDataURL(file);
   };
 
-  const onDrop: React.DragEventHandler<HTMLDivElement> = (e) => {
+  const onDrop: React.DragEventHandler<HTMLButtonElement> = (e) => {
     e.preventDefault();
     setDragOver(false);
     const file = e.dataTransfer.files[0];

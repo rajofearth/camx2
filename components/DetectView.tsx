@@ -2,6 +2,7 @@
 
 import type React from "react";
 import { useState } from "react";
+import { RuntimeStatus } from "./RuntimeStatus";
 import { SITE_NAME, SITE_TAGLINE } from "@/app/lib/branding";
 import type { WatchResult } from "@/app/lib/watch-types";
 import { AlertPopup } from "./AlertPopup";
@@ -45,6 +46,7 @@ export function DetectView(): React.JSX.Element {
           </div>
           <div style={{ fontSize: "14px", opacity: 0.8 }}>{SITE_TAGLINE}</div>
         </header>
+        <RuntimeStatus />
         <div className="grid w-full max-w-[1400px] grid-cols-1 gap-[14px] sm:grid-cols-2">
           <CameraCard
             cameraIndex={0}

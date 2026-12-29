@@ -25,6 +25,7 @@ export async function POST(req: NextRequest): Promise<Response> {
       throw new VideoAnalysisError("BAD_REQUEST", 400, "Missing video upload");
     }
 
+    if (video.size > 128 * 1024 * 1024) throw new VideoAnalysisError("BAD_REQUEST", 400, "Video exceeds the 128 MiB upload limit.");
     const buffer = Buffer.from(await video.arrayBuffer());
     const job = await videoAnalysisService.createJob({
       sourceFileName:
