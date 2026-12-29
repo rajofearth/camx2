@@ -25,6 +25,7 @@ export function AnalysisShell({
             label: "AI QUERY",
             exact: true,
           },
+          { href: buildHref("/analysis/multi"), label: "MULTI-RECORDING", exact: true },
         ]}
       />
       <main className="min-h-0 flex-1 overflow-hidden bg-op-base">
