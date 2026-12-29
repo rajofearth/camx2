@@ -1,0 +1,99 @@
+{
+  "method": "pairs",
+  "server_startup_s": 5.451821655000003,
+  "results": [
+    {
+      "case": "hover",
+      "event": "The helicopter is airborne and remains hovering above the ground, rather than lifting or landing.",
+      "actual_observation_times": [
+        5.0,
+        25.0,
+        40.0
+      ],
+      "preprocessing_s": 1.1820000054285629e-06,
+      "coarse": {
+        "states": [
+          "yes",
+          "yes",
+          "yes"
+        ],
+        "elapsed_s": 31.29170874099998,
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\n  \"states\": [\n    \"yes\",\n    \"yes\",\n    \"yes\"\n  ]\n}"
+              }
+            }
+          ],
+          "model": "saver-q4.gguf",
+          "system_fingerprint": "b13792-4ce0974e7",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 29,
+            "prompt_tokens": 433,
+            "total_tokens": 462,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 433,
+            "prompt_ms": 29123.595,
+            "prompt_per_token_ms": 67.26003464203234,
+            "prompt_per_second": 14.86767001120569,
+            "predicted_n": 29,
+            "predicted_ms": 873.007,
+            "predicted_per_token_ms": 31.17882142857143,
+            "predicted_per_second": 32.0730532515776
+          }
+        },
+        "prompt": "Event: The helicopter is airborne and remains hovering above the ground, rather than lifting or landing.\nObservations in order: O1=5.00s, O2=25.00s, O3=40.00s. For each, answer yes if visibly present, no if visibly absent, unclear if impossible to tell. Return one state per observation; do not guess an interval."
+      },
+      "verification": [],
+      "estimates": [
+        {
+          "estimate_s": [
+            0,
+            50.033058
+          ],
+          "start_bracket_s": [
+            0,
+            5.0
+          ],
+          "end_bracket_s": [
+            40.0,
+            50.033058
+          ],
+          "support_indices": [
+            0,
+            1,
+            2
+          ],
+          "accepted": true
+        }
+      ],
+      "truth": [
+        [
+          18.0,
+          37.75
+        ]
+      ],
+      "score": {
+        "iou": 0.3947390143532702,
+        "prediction": [
+          0,
+          50.033058
+        ],
+        "boundary_mae_s": 15.141528999999998
+      },
+      "warm_request_wall_s": 31.293614005999984,
+      "cold_if_first_wall_s": 36.74543566099999,
+      "peak_rss_kib": 1368040
+    }
+  ]
+}

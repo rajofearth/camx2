@@ -1,0 +1,328 @@
+{
+  "frames": 62,
+  "fps": 2,
+  "duration": 30.964267,
+  "noise": 89.72212219238281,
+  "threshold": 358.88848876953125,
+  "fraction_quantiles": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "spatial_activity": 0.0,
+  "camera_or_global_activity_reject": false,
+  "rows": [
+    {
+      "time_s": 0.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 0.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 1.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 1.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 2.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 2.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 3.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 3.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 4.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 4.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 5.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 5.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 6.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 6.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 7.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 7.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 8.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 8.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 9.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 9.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 10.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 10.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 11.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 11.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 12.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 12.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 13.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 13.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 14.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 14.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 15.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 15.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 16.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 16.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 17.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 17.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 18.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 18.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 19.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 19.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 20.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 20.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 21.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 21.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 22.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 22.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 23.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 23.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 24.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 24.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 25.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 25.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 26.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 26.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 27.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 27.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 28.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 28.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 29.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 29.5,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 30.0,
+      "change_fraction": 0.0,
+      "pair": null
+    },
+    {
+      "time_s": 30.5,
+      "change_fraction": 0.0,
+      "pair": null
+    }
+  ],
+  "preprocessing_wall_s": 8.88198976000001
+}

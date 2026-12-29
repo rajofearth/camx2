@@ -1,0 +1,9 @@
+{
+  "source": "https://commons.wikimedia.org/wiki/File:Robot_arm_R2_operation_of_the_autonomous_laboratory_for_the_accelerated_synthesis_of_novel_materials_(moving_crucibles).webm",
+  "attribution": "Szymanski et al., Nature, CC BY 4.0",
+  "interval": [
+    0,
+    40
+  ],
+  "annotation_before_model": "At 1 fps visual review, cuts between two static camera positions at approximately 2,5,9,12,15,19,23,27 seconds; actively moving articulated robot. This is an edited multi-view negative-control, not a fixed-view positive holdout. Expect refusal of global compact-object displacement interpretation. No semantic target assigned."
+}

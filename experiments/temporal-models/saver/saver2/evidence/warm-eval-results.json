@@ -1,0 +1,240 @@
+{
+  "startup_seconds": 4.3138913420000335,
+  "peak_rss_kib": 3108348,
+  "records": [
+    {
+      "key": "nasa_postflight",
+      "query": "the small helicopter has landed and remains stationary on the ground at the end of the clip",
+      "warm_s": 39.124885019999965,
+      "preprocessing_s": 10.544051615999933,
+      "gt": [
+        39.75,
+        50.033058
+      ],
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "\\boxed{[30.0, 50.0]}"
+            }
+          }
+        ],
+        "model": "saver2/saver2-q4.gguf",
+        "system_fingerprint": "b13792-4ce0974e7",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 425,
+          "total_tokens": 441,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 425,
+          "prompt_ms": 34537.954,
+          "prompt_per_token_ms": 81.26577411764706,
+          "prompt_per_second": 12.30530331935702,
+          "predicted_n": 16,
+          "predicted_ms": 4012.37,
+          "predicted_per_token_ms": 267.49133333333333,
+          "predicted_per_second": 3.738438877770495
+        }
+      },
+      "warm_e2e_s": 49.6689366359999,
+      "interval": [
+        30.0,
+        50.0
+      ],
+      "iou": 0.51165428662963
+    },
+    {
+      "key": "dogs_facing",
+      "query": "the two poodles pause their rough play and stand quietly facing each other",
+      "warm_s": 18.302075154000022,
+      "preprocessing_s": 6.757231036999883,
+      "gt": [
+        13,
+        23
+      ],
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "\\boxed{[16.0, 26.0]}"
+            }
+          }
+        ],
+        "model": "saver2/saver2-q4.gguf",
+        "system_fingerprint": "b13792-4ce0974e7",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 16,
+          "prompt_tokens": 313,
+          "total_tokens": 329,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 313,
+          "prompt_ms": 16969.043,
+          "prompt_per_token_ms": 54.214194888178916,
+          "prompt_per_second": 18.445353694960875,
+          "predicted_n": 16,
+          "predicted_ms": 740.675,
+          "predicted_per_token_ms": 49.37833333333333,
+          "predicted_per_second": 20.25179734701455
+        }
+      },
+      "warm_e2e_s": 25.059306190999905,
+      "interval": [
+        16.0,
+        26.0
+      ],
+      "iou": 0.5384615384615384
+    },
+    {
+      "key": "dogs_helicopter",
+      "query": "a helicopter hovers above the ground",
+      "warm_s": 16.031575846999885,
+      "preprocessing_s": 6.757231036999883,
+      "gt": null,
+      "response": {
+        "choices": [
+          {
+            "finish_reason": "stop",
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "\\boxed{[0.0, 25.0]}"
+            }
+          }
+        ],
+        "model": "saver2/saver2-q4.gguf",
+        "system_fingerprint": "b13792-4ce0974e7",
+        "object": "chat.completion",
+        "usage": {
+          "completion_tokens": 15,
+          "prompt_tokens": 306,
+          "total_tokens": 321,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 306,
+          "prompt_ms": 14508.44,
+          "prompt_per_token_ms": 47.41320261437909,
+          "prompt_per_second": 21.091171759334568,
+          "predicted_n": 15,
+          "predicted_ms": 1225.975,
+          "predicted_per_token_ms": 87.56964285714285,
+          "predicted_per_second": 11.419482452741695
+        }
+      },
+      "warm_e2e_s": 22.78880688399977,
+      "interval": [
+        0.0,
+        25.0
+      ],
+      "iou": null,
+      "correct_absence": false
+    }
+  ],
+  "fixtures": [
+    {
+      "name": "nasa",
+      "source_duration": 50.033058,
+      "file": "saver2/nasa-singlepass.mp4",
+      "source_grid_s": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0
+      ],
+      "probe": {
+        "frames": [
+          {
+            "pts_time": "0.000000",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "pts_time": "10.000000"
+          },
+          {
+            "pts_time": "20.000000"
+          },
+          {
+            "pts_time": "30.000000"
+          },
+          {
+            "pts_time": "40.000000"
+          }
+        ],
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "duration": "50.000000",
+            "nb_frames": "5"
+          }
+        ]
+      },
+      "preprocessing_s": 10.544051615999933,
+      "sha256": "b50afd060d0c1364177e1ea2bd5c445e57ed3f01c7aac7dfbb88b1be9e08ac90"
+    },
+    {
+      "name": "dogs",
+      "source_duration": 30.964267,
+      "file": "saver2/dogs-singlepass.mp4",
+      "source_grid_s": [
+        0.0,
+        10.0,
+        20.0,
+        30.0
+      ],
+      "probe": {
+        "frames": [
+          {
+            "pts_time": "0.000000",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "pts_time": "10.000000"
+          },
+          {
+            "pts_time": "20.000000"
+          },
+          {
+            "pts_time": "30.000000"
+          }
+        ],
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "duration": "40.000000",
+            "nb_frames": "4"
+          }
+        ]
+      },
+      "preprocessing_s": 6.757231036999883,
+      "sha256": "e50fb966dc859738afb739eef0d9b6b65ddca450af93123cf66bb64807303495"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "method": "frames",
+  "server_startup_s": 3.309649977000049,
+  "results": [
+    {
+      "case": "hover",
+      "event": "The helicopter is airborne and remains hovering above the ground, rather than lifting or landing.",
+      "actual_observation_times": [
+        5.0033058,
+        15.0099174,
+        25.016529,
+        35.0231406,
+        45.0297522
+      ],
+      "preprocessing_s": 5.088702768999951,
+      "coarse": {
+        "states": [
+          "no",
+          "no",
+          "no",
+          "no",
+          "no"
+        ],
+        "elapsed_s": 65.15626741300002,
+        "response": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "{\"states\": [\"no\", \"no\", \"no\", \"no\", \"no\"]}"
+              }
+            }
+          ],
+          "model": "saver-q4.gguf",
+          "system_fingerprint": "b13792-4ce0974e7",
+          "object": "chat.completion",
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 740,
+            "total_tokens": 779,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 740,
+            "prompt_ms": 55929.862,
+            "prompt_per_token_ms": 75.5808945945946,
+            "prompt_per_second": 13.23085689000985,
+            "predicted_n": 39,
+            "predicted_ms": 9020.013,
+            "predicted_per_token_ms": 237.36876315789476,
+            "predicted_per_second": 4.212854238680143
+          }
+        },
+        "prompt": "Find visible evidence of this event: The helicopter is airborne and remains hovering above the ground, rather than lifting or landing.\nClassify each chronologically ordered observation independently: O1=5.00s, O2=15.01s, O3=25.02s, O4=35.02s, O5=45.03s. A yes requires visible evidence supporting this particular event, not merely the named object. A no requires visible contradiction or a clearly absent event. Use unclear if too small, occluded, ambiguous, or a still image cannot establish the action. Do not infer events at unobserved times. Temporal context may distinguish changing phases. Return exactly one state per observation in the stated order. Use only yes, no, or unclear."
+      },
+      "verification": [],
+      "estimates": [],
+      "truth": [
+        [
+          18.0,
+          37.75
+        ]
+      ],
+      "score": {
+        "abstain": true,
+        "iou": 0
+      },
+      "warm_request_wall_s": 70.27032104399996,
+      "cold_if_first_wall_s": 73.579971021,
+      "peak_rss_kib": 1373876
+    }
+  ]
+}
