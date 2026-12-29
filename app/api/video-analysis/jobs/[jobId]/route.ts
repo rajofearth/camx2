@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import type { NextRequest } from "next/server";
 import { videoAnalysisService } from "@/lib/video-analysis/application";
 import {
@@ -11,6 +12,8 @@ export async function GET(
   _req: NextRequest,
   context: { params: Promise<{ jobId: string }> },
 ): Promise<Response> {
+  const rejected = guardLocalRequest(_req);
+  if (rejected) return rejected;
   try {
     const { jobId } = await context.params;
     const job = await videoAnalysisService.getJobStatus({ jobId });
@@ -32,6 +35,8 @@ export async function DELETE(
   _req: NextRequest,
   context: { params: Promise<{ jobId: string }> },
 ): Promise<Response> {
+  const rejected = guardLocalRequest(_req);
+  if (rejected) return rejected;
   try {
     const { jobId } = await context.params;
     const cleared = await videoAnalysisService.clearJob(jobId);

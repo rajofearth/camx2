@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import { NextResponse } from "next/server";
 
 import { createLmStudioClientForRequest } from "@/app/lib/lmstudio-client-factory";
@@ -67,6 +68,8 @@ function downloadedModelIdentifier(entry: Record<string, unknown>): string {
 }
 
 export async function POST(request: Request) {
+  const rejected = guardLocalRequest(request);
+  if (rejected) return rejected;
   let body: ModelsBody;
   try {
     body = (await request.json()) as ModelsBody;

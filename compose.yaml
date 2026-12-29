@@ -10,6 +10,7 @@ services:
       - "127.0.0.1:${CAMX2_PORT:-3000}:3000"
     environment:
       LMSTUDIO_BASE_URL: "${LMSTUDIO_BASE_URL:-http://host.docker.internal:1234}"
+      LM_API_TOKEN: "${LM_API_TOKEN:-}"
       CAMX2_EXECUTION_PROVIDER: cpu
       CAMX2_ENABLE_NETWORK_RELAY: "0"
     extra_hosts:

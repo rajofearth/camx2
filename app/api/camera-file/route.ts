@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import type { Stats } from "node:fs";
 import { createReadStream } from "node:fs";
 import { stat } from "node:fs/promises";
@@ -82,6 +83,8 @@ function createFileStream(
 }
 
 export async function GET(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   let filePath: string;
 
   try {

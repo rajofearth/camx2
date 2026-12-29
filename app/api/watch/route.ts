@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import type { NextRequest } from "next/server";
@@ -16,6 +17,8 @@ export const runtime = "nodejs";
 const DEBUG_DIR = path.join(process.env.CAMX2_DATA_DIR || path.join(process.cwd(),"tmp"), "watch-debug");
 
 export async function POST(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   const requestId = generateRequestId();
   const startTime = performance.now();
 

@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import type { NextRequest } from "next/server";
 import { parseJobRuntimeFromFormField } from "./_lib/lm-runtime-defaults";
 import {
@@ -24,6 +25,8 @@ function errorResponse(
 }
 
 export async function GET(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   const jobId = req.nextUrl.searchParams.get("jobId");
   const fingerprint = req.nextUrl.searchParams.get("fingerprint");
   if (fingerprint && !/^[a-f0-9]{64}$/.test(fingerprint)) return errorResponse(400,"BAD_REQUEST","Invalid video fingerprint.");
@@ -45,6 +48,8 @@ export async function GET(req: NextRequest): Promise<Response> {
 }
 
 export async function POST(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   try {
     const contentType = req.headers.get("content-type");
     if (!contentType || !contentType.includes("multipart/form-data")) {
@@ -95,6 +100,8 @@ export async function POST(req: NextRequest): Promise<Response> {
 }
 
 export async function DELETE(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   const jobId = req.nextUrl.searchParams.get("jobId");
   const fingerprint = req.nextUrl.searchParams.get("fingerprint");
   if (fingerprint && !/^[a-f0-9]{64}$/.test(fingerprint)) return errorResponse(400,"BAD_REQUEST","Invalid video fingerprint.");

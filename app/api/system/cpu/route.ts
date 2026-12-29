@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import { cpus } from "node:os";
 import { NextResponse } from "next/server";
 
@@ -13,7 +14,9 @@ function sleep(ms: number): Promise<void> {
  * Approximate total CPU usage (all cores) for the host running the Next.js server.
  * Uses two `os.cpus()` samples; Windows-compatible (unlike `loadavg()`).
  */
-export async function GET() {
+export async function GET(request: Request) {
+  const rejected = guardLocalRequest(request);
+  if (rejected) return rejected;
   const start = cpus();
   await sleep(280);
   const end = cpus();

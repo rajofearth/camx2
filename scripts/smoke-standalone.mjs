@@ -62,7 +62,52 @@ try {
     if(health.models[model]) {assert.equal(response.status,200);assert.equal(result.ok,true);}
     else assert.equal(response.status,503);
   }
-  console.log("standalone smoke passed; no camera/person data or LLM provider calls");
+  if (process.env.CAMX2_SMOKE_BROWSER === "1") {
+    const { chromium } = await import(process.env.CAMX2_PLAYWRIGHT_ENTRY || "playwright");
+    const browser=await chromium.launch({executablePath:process.env.CAMX2_CHROMIUM || "/usr/bin/chromium",headless:true,args:["--no-sandbox"]});
+    try {
+      const context=await browser.newContext({viewport:{width:1440,height:900}});
+      // Test app startup without touching actual camera hardware.
+      await context.addInitScript(() => {
+        window.cameraCalls=0;
+        if(navigator.mediaDevices) {
+          navigator.mediaDevices.getUserMedia=async()=>{window.cameraCalls++; throw new Error("Camera test guard");};
+          navigator.mediaDevices.enumerateDevices=async()=>[];
+        }
+      });
+      await context.route("**/*",route=>route.request().url().startsWith(url)||route.request().url().startsWith("data:")?route.continue():route.abort());
+      const page=await context.newPage();
+      const errors=[];page.on("pageerror",e=>errors.push(e.message));
+      const folder=process.env.CAMX2_SCREEN_DIR || path.join(root,"tmp","smoke-screens");
+      await mkdir(folder,{recursive:true});
+      for(const [route,name] of [["/","home"],["/monitor","monitor"],["/analysis","analysis"],["/analysis/query","query"]]) {
+        await page.goto(url+route,{waitUntil:"networkidle"});
+        await page.waitForTimeout(300);
+        assert.equal(await page.evaluate(()=>window.cameraCalls),0,route+" initiated camera access");
+        await page.screenshot({path:path.join(folder,name+".png"),fullPage:true});
+      }
+      await page.setViewportSize({width:390,height:844});await page.goto(url+"/",{waitUntil:"networkidle"});
+      await page.screenshot({path:path.join(folder,"home-mobile.png"),fullPage:true});
+      console.log("actual browser route renders; camera API calls=0",JSON.stringify({errors}));
+      assert.deepEqual(errors,[]);
+    } finally { await browser.close(); }
+  }
+  if (process.env.CAMX2_SMOKE_PROVIDER_UNAVAILABLE === "1") {
+    // The intentionally refused address is local port 1, never an external provider.
+    const body=new FormData();body.set("video",new Blob([await readFile(clip)],{type:"video/mp4"}),"test-pattern.mp4");
+    const uploaded=await fetchLocal("/api/video-analysis/jobs",{method:"POST",body});
+    assert.equal(uploaded.status,200);const started=await uploaded.json();assert.ok(started.jobId);
+    let job=started;
+    for(let i=0;i<60&&job.status!=="error"&&job.status!=="completed";i++) {
+      await new Promise(resolve=>setTimeout(resolve,500));
+      job=await (await fetchLocal("/api/video-analysis/jobs/"+started.jobId)).json();
+    }
+    console.log("recorded video with intentionally unavailable local provider",JSON.stringify({status:job.status,frames:job.progress?.totalFrames,completed:job.progress?.completedFrames,error:job.error}));
+    assert.equal(job.status,"error","unavailable provider must not fabricate completion");
+    const chat=await fetchLocal("/api/video-analysis/jobs/"+started.jobId+"/chat",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({question:"Describe the synthetic test pattern",messages:[]})});
+    assert.ok(chat.status>=400);console.log("chat unavailable without completed analysis",chat.status);
+  }
+  console.log("standalone smoke passed; no camera/person data or external LLM provider calls");
 } catch(error) {console.error(error);console.error(logs);process.exitCode=1;}
 finally {
   server.kill("SIGTERM");

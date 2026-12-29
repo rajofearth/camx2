@@ -166,9 +166,8 @@ class VideoAnalysisApplicationService {
   ): Promise<void> {
     const current = await this.loadById(jobId);
     if (!current) return;
-    const provider = this.providerFor(providerConfig);
-
     try {
+      const provider = this.providerFor(providerConfig);
       let job = await this.persist({
         ...current,
         status: "extracting",

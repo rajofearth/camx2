@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import { NextResponse } from "next/server";
 
 import { createLmStudioClientForRequest } from "@/app/lib/lmstudio-client-factory";
@@ -15,6 +16,8 @@ interface PingBody {
 }
 
 export async function POST(request: Request) {
+  const rejected = guardLocalRequest(request);
+  if (rejected) return rejected;
   let body: PingBody;
   try {
     body = (await request.json()) as PingBody;

@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import type { NextRequest } from "next/server";
 import type { Detection, DetectionModel } from "@/app/lib/types";
 import { BadRequestError, InferenceError } from "./_lib/errors";
@@ -40,6 +41,8 @@ function isDetectErrorLike(error: unknown): error is {
 }
 
 export async function POST(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   const requestId = generateRequestId();
   const startTime = performance.now();
 

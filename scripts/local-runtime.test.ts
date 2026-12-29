@@ -37,3 +37,12 @@ test("video cache cannot traverse outside the job root", () => {
   assert.throws(() => jobDir("not-a-fingerprint"));
   assert.ok(jobDir("a".repeat(64)).endsWith("a".repeat(64)));
 });
+
+test("local API guards origin and large request before parsing", async () => {
+  const { guardLocalRequest } = await import("../app/lib/local-api");
+  const url="http://localhost:3000/api/health";
+  assert.equal(guardLocalRequest(new Request(url,{headers:{host:"localhost:3000",origin:"http://localhost:3000"}})),null);
+  assert.equal(guardLocalRequest(new Request(url,{headers:{host:"evil.invalid",origin:"http://evil.invalid"}}))?.status,403);
+  assert.equal(guardLocalRequest(new Request(url,{headers:{host:"localhost:3000",origin:"https://evil.invalid"}}))?.status,403);
+  assert.equal(guardLocalRequest(new Request(url,{headers:{host:"localhost:3000","content-length":String(131*1024*1024)}}))?.status,413);
+});

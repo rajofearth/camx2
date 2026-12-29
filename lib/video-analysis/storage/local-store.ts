@@ -87,7 +87,9 @@ export class LocalVideoAnalysisStore implements VideoAnalysisStore {
 
   async saveJob(job: PersistedVideoAnalysisJob): Promise<void> {
     await fs.mkdir(jobDir(job.fingerprint), { recursive: true });
-    await writeJsonFile(fs, stateFilePath(job.fingerprint), job);
+    await writeJsonFile(fs, stateFilePath(job.fingerprint), {
+      ...job, providerConfig: { ...job.providerConfig, apiToken: "" },
+    });
   }
 
   async writeSourceVideo(

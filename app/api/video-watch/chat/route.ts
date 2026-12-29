@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import type { NextRequest } from "next/server";
 import type { VideoWatchChatMessage } from "@/app/lib/video-watch-types";
 import { answerQuestionAboutVideo } from "../_lib/service";
@@ -45,6 +46,8 @@ function parseMessages(
 }
 
 export async function POST(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   try {
     const body = (await req.json()) as {
       jobId?: unknown;

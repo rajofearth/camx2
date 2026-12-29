@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import { spawn } from "node:child_process";
 import { access } from "node:fs/promises";
 import ffmpegStatic from "ffmpeg-static";
@@ -136,6 +137,8 @@ function errorResponse(status: number, message: string): Response {
 }
 
 export async function GET(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   let descriptor: ServerCameraSourceDescriptor;
   let ffmpegPath: string;
 

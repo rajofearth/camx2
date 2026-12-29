@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import type { NextRequest } from "next/server";
 import { videoAnalysisService } from "@/lib/video-analysis/application";
 import {
@@ -9,6 +10,8 @@ import { parseProviderConfigFromFormData } from "@/lib/video-analysis/providers/
 export const runtime = "nodejs";
 
 export async function POST(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   try {
     const contentType = req.headers.get("content-type");
     if (!contentType || !contentType.includes("multipart/form-data")) {

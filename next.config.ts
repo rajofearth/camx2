@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
   output: "standalone",
-  serverExternalPackages: ["onnxruntime-node", "sharp", "@huggingface/transformers", "ffmpeg-static", "ffprobe-static", "vectra"],
+  serverExternalPackages: ["onnxruntime-node", "sharp", "ffmpeg-static", "ffprobe-static", "vectra"],
   images: {
     remotePatterns: [
       {
