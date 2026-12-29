@@ -1,0 +1,15 @@
+{
+ "video_sha256":"5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+ "label_method":"Independent of model: manually reviewed full 124-frame contact sheet at 5s cadence before inference; intervals are nearest midpoint of adjacent sampled frames, uncertainty about +/-2.5s. Queries target observed distinct visual scenes, not frame-perfect animal action annotation. Original archival footage has camera cuts.",
+ "source":"https://commons.wikimedia.org/wiki/File:Fuut_met_jongen-4961577.webm",
+ "queries":[
+  {"text":"a grebe bird standing over a nest containing a pale egg among reeds","intervals":[[0,27.5]]},
+  {"text":"a close-up of a grebe sitting on a reed nest with striped baby chicks riding on its back","intervals":[[162.5,187.5]]},
+  {"text":"a grebe swimming in water beside tall green reeds with a striped baby bird","intervals":[[202.5,352.5]]},
+  {"text":"a distant bird swimming in a pond in front of a large bank of yellow iris flowers","intervals":[[352.5,407.5]]},
+  {"text":"an adult grebe and a striped juvenile swimming side by side in golden evening light on open water","intervals":[[482.5,532.5]]},
+  {"text":"a large elephant standing on a grassy field","intervals":[]},
+  {"text":"an airplane flying above the pond","intervals":[]},
+  {"text":"a domestic dog running along the shore","intervals":[]}
+ ]
+}
