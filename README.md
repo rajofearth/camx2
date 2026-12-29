@@ -10,7 +10,15 @@ docker compose up --build -d
 ```
 Open **http://localhost:3000**. Stop with `docker compose down` (keeps local analysis cache). `docker compose logs -f camx2` shows the application log. Set `CAMX2_PORT` in a local .env if 3000 is occupied.
 
-The build checks the two original v2 model files (YOLO11n and RF-DETR Seg Nano) against their pinned source SHA-256, downloading them from the same public GitHub repository only when missing. If download is blocked, the UI starts with an explicit missing-model status; `CAMX2_FETCH_MODELS=0 docker compose build` skips downloads on purpose. Models are not redistributable by virtue of this source repository's MIT license; check the original model licenses before distribution. The container runs CPU by default, including Linux ARM64. No GPU acceleration or physical-device performance promises.
+The build checks the two original v2 model files (YOLO11n and RF-DETR Seg Nano) against their pinned source SHA-256, downloading them from the same public GitHub repository only when missing. If download is blocked, the UI starts with an explicit missing-model status; `CAMX2_FETCH_MODELS=0 docker compose build` skips downloads on purpose. Model weights have their own licenses. Existing source metadata is inconsistent (package.json MIT but committed LICENSE GPL-2.0 text); original notices are preserved, and no model redistribution rights are inferred. The container runs CPU by default, including Linux ARM64. No GPU acceleration or physical-device performance promises.
+
+### Optional YOLO26n general object detector
+
+The original YOLO11n and RF-DETR Seg Nano remain unchanged/default choices. The new YOLO26n candidate is opt-in:
+```bash
+CAMX2_FETCH_YOLO26=1 docker compose up --build -d
+```
+For non-Docker setup, `CAMX2_FETCH_YOLO26=1 node scripts/hydrate-models.mjs`. It checks the official [Ultralytics assets v8.4.0 release](https://github.com/ultralytics/assets/releases/tag/v8.4.0) artifact size and SHA-256. The health indicator identifies whether the optional model is verified; selecting it without a verified artifact returns an explicit error, never silently falls back. Select the previous model to revert. The model uses an exact fixed 640px input and NMS-free 300-row output with a separate letterbox decoder. Weights remain subject to [Ultralytics AGPL-3.0/Enterprise licensing](https://www.ultralytics.com/license); do not redistribute or assume compatibility with the repository's license. Cloud synthetic comparison is in docs/MODERN-MODELS-2026.md; no physical Windows ARM64 speed or accuracy guarantee.
 
 ### What works without a separate model server
 - UI, settings, local device discovery, explicitly selected camera/video sources, local ONNX detectors **when weights are present**.

@@ -4,6 +4,7 @@ services:
       context: .
       args:
         CAMX2_FETCH_MODELS: "${CAMX2_FETCH_MODELS:-1}"
+        CAMX2_FETCH_YOLO26: "${CAMX2_FETCH_YOLO26:-0}"
         NEXT_PUBLIC_LMSTUDIO_BASE_URL: "${LMSTUDIO_BASE_URL:-http://host.docker.internal:1234}"
     init: true
     ports:
