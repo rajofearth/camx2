@@ -12,6 +12,8 @@ execFileSync(process.execPath,["scripts/finalize-standalone.mjs"],{stdio:"inheri
 const scratch = await mkdtemp(path.join(tmpdir(),"camx2-standalone-"));
 const media = path.join(scratch,"media");
 await mkdir(media);
+const modelDirectory = process.env.CAMX2_SMOKE_NO_MODELS === "1" ? path.join(scratch,"no-models") : path.join(entry,"public/models");
+if(process.env.CAMX2_SMOKE_NO_MODELS === "1") await mkdir(modelDirectory);
 await cp(path.join(root,"public"),path.join(entry,"public"),{recursive:true,force:true});
 await cp(path.join(root,".next/static"),path.join(entry,".next/static"),{recursive:true,force:true});
 const clip = path.join(root,"public/demo/test-pattern.mp4");
@@ -26,7 +28,7 @@ await new Promise(resolve=>probe.close(resolve));
 const server = spawn(process.execPath,["server.js"],{
   cwd:entry,
   env:{...process.env,HOSTNAME:"127.0.0.1",PORT:String(port),
-    CAMX2_EXECUTION_PROVIDER:"cpu",CAMX2_MODEL_DIR:path.join(entry,"public/models"),
+    CAMX2_EXECUTION_PROVIDER:"cpu",CAMX2_MODEL_DIR:modelDirectory,
     CAMX2_DATA_DIR:path.join(scratch,"data"),CAMX2_MEDIA_ROOT:media,
     CAMX2_ENABLE_NETWORK_RELAY:"0",LMSTUDIO_BASE_URL:"http://127.0.0.1:1",NEXT_TELEMETRY_DISABLED:"1"},
   stdio:["ignore","pipe","pipe"]
