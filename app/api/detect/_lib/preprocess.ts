@@ -76,7 +76,7 @@ export async function preprocess(
   let resized: Buffer;
   let letterbox: ImageInfo["letterbox"];
   try {
-    if (modelType === "yolo26") {
+    if (modelType === "yolo26" || modelType === "yolo") {
       const ratio = Math.min(modelWidth / origWidth, modelHeight / origHeight);
       const scaledWidth = Math.max(1, Math.round(origWidth * ratio));
       const scaledHeight = Math.max(1, Math.round(origHeight * ratio));

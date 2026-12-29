@@ -15,7 +15,7 @@ test("YOLO26 letterbox geometry and RGB normalization for non-square synthetic i
  assert.deepEqual(p.tensor.dims,[1,3,640,640]);assert.deepEqual(p.image.letterbox,{left:0,top:160,scaledWidth:640,scaledHeight:320});
  const data=p.tensor.data as Float32Array;
  assert.ok(Math.abs(data[0]-114/255)<1e-6);assert.ok(Math.abs(data[320*640+320]-220/255)<1e-6);
- const legacy=await preprocess(image,"yolo");assert.equal(legacy.image.letterbox,undefined);
+ const yolo11=await preprocess(image,"yolo");assert.deepEqual(yolo11.image.letterbox,p.image.letterbox);assert.deepEqual(yolo11.tensor.data,p.tensor.data);
 });
 test("end-to-end decode uses xyxy and removes letterbox without second NMS",()=>{
  const arr=new Float32Array(1800);
