@@ -1,0 +1,45 @@
+{
+  "source": "https://science.nasa.gov/photojournal/perseverances-mastcam-z-video-of-ingenuitys-first-full-flight/",
+  "credit": "NASA/JPL-Caltech/ASU/MSSS",
+  "official_download": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia24/pia24521/PIA24521.mp4",
+  "original_sha256": "6b0a43cfc89cd37aaf46225b6dde9dfca18f81c7da7db30b0b99459672b843d0",
+  "original_duration_s": 50.148789,
+  "benchmark_duration_s": 50.033058,
+  "source_time": "Video playback seconds, not real flight time. Official physical flight 39.1 seconds; video playback differs.",
+  "transform": "Fixed 400x400 crop at x440 y300 from original 1280x720, scale to 800x800, silent H264, source frame order. All phases visually verified in crop; initial too-low crop discarded before inference. No object tracking.",
+  "annotation_basis": "Manual inspection of 1-second full-frame contact sheets before any model inference; boundaries uncertain about \u00b11s; phase intervals approximate. Object is very small in original. Use approximate onset/offset, not telemetry. Half-second detailed boundary frames reviewed prior to inference; onset between 15.0/15.5, return at 38.0, touchdown by 40.0.",
+  "events": [
+    {
+      "id": "grounded_preflight",
+      "start_s": 0,
+      "end_s": 15.5,
+      "description": "Small helicopter remains on rocky ground."
+    },
+    {
+      "id": "ascend",
+      "start_s": 15.5,
+      "end_s": 18.0,
+      "description": "Helicopter lifts and climbs above the ground."
+    },
+    {
+      "id": "hover",
+      "start_s": 18.0,
+      "end_s": 37.75,
+      "description": "Helicopter remains airborne near same elevation."
+    },
+    {
+      "id": "descend",
+      "start_s": 37.75,
+      "end_s": 39.75,
+      "description": "Helicopter descends and settles onto surface."
+    },
+    {
+      "id": "grounded_postflight",
+      "start_s": 39.75,
+      "end_s": 50.033058,
+      "description": "Helicopter on ground, no further liftoff visible."
+    }
+  ],
+  "target_query": "When does the helicopter hover above the ground after lifting off, before descending?",
+  "benchmark_sha256": "4261630f6329cd83f38053fb2bca36e0e3a184c64d060b7105c131c852e094c9"
+}

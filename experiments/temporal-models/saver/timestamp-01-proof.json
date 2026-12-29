@@ -1,0 +1,15 @@
+{
+  "expected_pair_midpoints_s": [
+    5.0,
+    25.0,
+    40.0
+  ],
+  "runtime_lazy_callback_text_timestamps_s": [
+    5.0,
+    25.0,
+    40.0
+  ],
+  "bitmap_count_before_stop": 5,
+  "matched": true,
+  "note": "Debug tokenization probe only; terminated after timestamp expansion, no inference metrics."
+}
