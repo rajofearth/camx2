@@ -14,7 +14,7 @@ function mergeable(
   left: VideoAnalysisFrameArtifact,
   right: VideoAnalysisFrameArtifact,
 ): boolean {
-  return tokenSimilarity(timelineSummary(left), timelineSummary(right)) >= 0.72;
+  return right.frameIndex === left.frameIndex + 1 && tokenSimilarity(timelineSummary(left), timelineSummary(right)) >= 0.72;
 }
 
 export function buildTimeline(

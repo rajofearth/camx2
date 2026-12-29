@@ -12,8 +12,7 @@ import type {
 export interface ProviderFrameInput {
   readonly imagePath: string;
   readonly timestampLabel: string;
-  readonly previousSummary: string | null;
-  readonly recentTimeline: readonly string[];
+  readonly retry?: boolean;
 }
 
 export interface VideoAnalysisProvider {

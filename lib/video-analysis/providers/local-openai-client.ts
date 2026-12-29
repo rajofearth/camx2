@@ -1,3 +1,4 @@
+import { InvalidFrameOutput } from "./frame-output";
 import type { VideoAnalysisProviderConfig } from "@/types/video-analysis";
 
 type Message = {role: "system" | "user" | "assistant"; content: string; images?: readonly string[]};
@@ -37,9 +38,13 @@ export class LocalOpenAiClient {
           : m.content})),
         temperature: options.temperature, max_tokens: options.maxTokens,
         ...(options.structured ? {response_format: {type:"json_schema", json_schema:{name:"frame_analysis",strict:true,schema:options.structured.jsonSchema}}} : {}),
-      }) as {choices?: {message?: {content?: string}}[]};
+      }) as {choices?: {message?: {content?: string}; finish_reason?: string}[]};
+      if (options.structured && response.choices?.[0]?.finish_reason === "length") throw new InvalidFrameOutput();
       const content = response.choices?.[0]?.message?.content;
-      if (typeof content !== "string" || !content.trim()) throw new Error("Local model returned no completion");
+      if (typeof content !== "string" || !content.trim()) {
+        if (options.structured) throw new InvalidFrameOutput();
+        throw new Error("Local model returned no completion");
+      }
       return {content};
     }
   })};

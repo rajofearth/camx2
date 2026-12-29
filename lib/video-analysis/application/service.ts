@@ -193,23 +193,23 @@ class VideoAnalysisApplicationService {
         updatedAt: new Date().toISOString(),
       });
 
-      const frames = await analyzeFrames({
+      const { frames, failedFrameIndices } = await analyzeFrames({
         fingerprint: job.fingerprint,
         manifest,
         provider,
         store: this.store,
         concurrency: 1,
-        onFrameComplete: async (completed, total) => {
+        onFrameComplete: async (completed, total, failedFrameIndices) => {
           const fresh = await this.loadById(jobId);
           if (!fresh) return;
           await this.persist({
             ...fresh,
             status: "analyzing",
-            progress: withProgressFrameCount(
+            progress: { ...withProgressFrameCount(
               createProgress("analyzing", total, completed),
               completed,
               total,
-            ),
+            ), failedFrameIndices },
             updatedAt: new Date().toISOString(),
           });
         },
@@ -218,17 +218,23 @@ class VideoAnalysisApplicationService {
       job = await this.persist({
         ...job,
         status: "summarizing",
-        progress: createProgress(
-          "summarizing",
-          manifest.frameCount,
-          manifest.frameCount,
-        ),
+        progress: {
+          ...createProgress("summarizing", manifest.frameCount, frames.length),
+          failedFrameIndices,
+        },
         updatedAt: new Date().toISOString(),
       });
 
+      if (!frames.length) throw new Error("No frame produced validated observations.");
       const timeline = buildTimeline(frames);
       await this.store.saveTimeline(job.fingerprint, timeline);
-      const summary = await provider.summarizeTimeline(timeline);
+      const generated = await provider.summarizeTimeline(timeline);
+      const coverageNote = failedFrameIndices.length
+        ? "Partial analysis: " + frames.length + "/" + manifest.frameCount + " sampled frames have validated observations; failed frame indices: " + failedFrameIndices.join(", ") + ". Missing samples are unknown, not evidence of absence."
+        : "";
+      const summary = coverageNote
+        ? { ...generated, timelineText: coverageNote + "\n\n" + generated.timelineText, summaryText: coverageNote + "\n\n" + generated.summaryText }
+        : generated;
       await this.store.saveSummary(job.fingerprint, summary);
       await ensureRetrievalArtifacts({
         fingerprint: job.fingerprint,
@@ -245,11 +251,10 @@ class VideoAnalysisApplicationService {
       await this.persist({
         ...job,
         status: "completed",
-        progress: createProgress(
-          "completed",
-          manifest.frameCount,
-          manifest.frameCount,
-        ),
+        progress: {
+          ...createProgress("completed", manifest.frameCount, frames.length),
+          failedFrameIndices,
+        },
         summary,
         updatedAt: new Date().toISOString(),
       });
@@ -332,12 +337,16 @@ class VideoAnalysisApplicationService {
         timeRange: input.timeRange,
       },
     });
-    return answerChatQuestion({
+    const answer = await answerChatQuestion({
       provider,
       question: input.question,
       messages: input.messages,
       queryContext,
     });
+    const failed = job.progress.failedFrameIndices ?? [];
+    return failed.length
+      ? { ...answer, answer: "Partial sampled coverage: " + job.progress.completedFrames + "/" + job.progress.totalFrames + " frames analyzed. Missing samples are unknown, not evidence of absence.\n\n" + answer.answer }
+      : answer;
   }
 
   async getArtifacts(jobId: string): Promise<{

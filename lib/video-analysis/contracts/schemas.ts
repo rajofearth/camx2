@@ -21,6 +21,7 @@ export const progressSchema = z.object({
   totalFrames: z.number().int().nonnegative(),
   completedFrames: z.number().int().nonnegative(),
   completionRatio: z.number().min(0).max(1),
+  failedFrameIndices: z.array(z.number().int().nonnegative()).optional(),
 });
 
 export const frameArtifactSchema = z.object({
@@ -108,4 +109,4 @@ export const frameAnalysisResponseSchema = z.object({
   visibleObjects: z.array(z.string().min(1)).max(12),
   events: z.array(z.string().min(1)).max(12),
   continuityNotes: z.array(z.string().min(1)).max(8),
-});
+}).strict();

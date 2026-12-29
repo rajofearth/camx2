@@ -1,3 +1,4 @@
+import { parseFrameOutput } from "./frame-output";
 import { promises as fs } from "node:fs";
 import { LocalOpenAiClient } from "./local-openai-client";
 import type {
@@ -12,7 +13,6 @@ import type {
 } from "@/types/video-analysis";
 import {
   chatMessageSchema,
-  frameAnalysisResponseSchema,
 } from "../contracts/schemas";
 import {
   buildQueryContextBlock,
@@ -75,7 +75,7 @@ export class LocalOpenAiVideoAnalysisProvider implements VideoAnalysisProvider {
         {
           role: "system",
           content: [
-            "You analyze one CCTV frame and use short recent context carefully.",
+            "You analyze one CCTV frame independently, using only what is visible in this image.",
             "Return strict JSON only.",
             "Be factual and concise.",
             "Do not invent details that are not visible in the image.",
@@ -85,18 +85,15 @@ export class LocalOpenAiVideoAnalysisProvider implements VideoAnalysisProvider {
           role: "user",
           content: [
             `Frame time: ${input.timestampLabel}.`,
-            input.previousSummary
-              ? `Previous frame summary: ${input.previousSummary}`
-              : "Previous frame summary: none.",
-            input.recentTimeline.length > 0
-              ? `Recent context:\n${input.recentTimeline.join("\n")}`
-              : "Recent context: none.",
+            "Previous frame summary: none.",
+            "Recent context: none.",
+            ...(input.retry ? ["The prior answer was invalid JSON. Return one short sentence and at most three short entries in each array."] : []),
             "",
             "Return JSON with:",
             "- sceneSummary: short paragraph about what is visible now",
             "- visibleObjects: distinct visible people, vehicles, or items",
             "- events: important actions or changes happening now",
-            "- continuityNotes: how this frame continues, changes, or ends recent activity",
+            "- continuityNotes: only directly visible clues, or an empty array if continuity is unknown",
           ].join("\n"),
           images: [image],
         },
@@ -127,12 +124,8 @@ export class LocalOpenAiVideoAnalysisProvider implements VideoAnalysisProvider {
       },
     );
 
-    const rawText = response?.content?.trim();
-    if (!rawText) {
-      throw new Error("Local model returned empty frame analysis response");
-    }
-
-    const parsed = frameAnalysisResponseSchema.parse(JSON.parse(rawText));
+    const rawText = response?.content?.trim() ?? "";
+    const parsed = parseFrameOutput(rawText);
     return {
       sceneSummary: normalizeWhitespace(parsed.sceneSummary),
       visibleObjects: dedupeStrings(parsed.visibleObjects, 12),

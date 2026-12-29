@@ -11,6 +11,8 @@ export interface VideoAnalysisProgress {
   readonly totalFrames: number;
   readonly completedFrames: number;
   readonly completionRatio: number;
+  /** Samples attempted but lacking validated model output. */
+  readonly failedFrameIndices?: readonly number[];
 }
 
 export interface VideoAnalysisProviderConfig {
