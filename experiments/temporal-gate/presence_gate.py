@@ -18,11 +18,11 @@ def headfit(rows,features):
     mean=x.mean(axis=0);std=np.maximum(x.std(axis=0),1e-6)
     m=LogisticRegression(solver='lbfgs',C=.1,class_weight='balanced',max_iter=500,random_state=0).fit((x-mean)/std,y)
     return mean,std,m
-def main():
+def main(expected_protocol_sha=PROTOCOL_SHA):
     a=argparse.ArgumentParser()
     for k in ("manifest","protocol","proposal_protocol","old","new","out"):a.add_argument(k,type=pathlib.Path)
     a=a.parse_args();cfg=json.loads(a.protocol.read_text())
-    if c.sha(a.protocol)!=PROTOCOL_SHA or c.sha(a.manifest)!=cfg['manifest_sha256'] or c.sha(a.proposal_protocol)!=cfg['proposal_protocol_sha256']:raise ValueError("sealed protocol")
+    if c.sha(a.protocol)!=expected_protocol_sha or c.sha(a.manifest)!=cfg['manifest_sha256'] or c.sha(a.proposal_protocol)!=cfg['proposal_protocol_sha256']:raise ValueError("sealed protocol")
     start=time.monotonic();rows,_=p.build(json.loads(a.manifest.read_text())['sources'],a.old,a.new);prep=time.monotonic()-start
     gs=sorted({r['group'] for r in rows});res={f'gate_{t}':[] for t in TH};res['ungated']=[];folds=[];start=time.monotonic()
     # Cache only heads trained with both groups excluded; symmetric inner/outer exclusion.

@@ -1,0 +1,10 @@
+{
+  "status": "frozen_before_presence_gate_fit",
+  "manifest_sha256": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "proposal_protocol_sha256": "d17b3d16c64f42026aa62a1ff92c6b68be0285a63421e4e05f65df354b02a91c",
+  "scope": "same 25 licensed development clips and 15 groups including shared HABIT lab; no independent holdout. Same nested OOF procedure, model and fixed thresholds as V9.",
+  "split": "nested group CV. For each outer held group, fit proposal model using only other groups; generate training query-level feature rows by inner group held-out proposal fits, never derived from proposal head trained on the corresponding query group. Then fit query presence head on inner OOF queries. Outer held queries scored once with outer-train proposal head and query presence head.",
+  "features": "fixed 13 query-level summary scalars: highest proposal score, 95th percentile, median, max-minus-median, proportion proposal score >=.5, raw CLIP score max/mean/std, best proposal raw mean cosine, its left and right boundary contrast, its log duration, its normalized duration; no label access or lexical identity. Standardize train only, logistic C=.1 balanced classes, deterministic.",
+  "thresholds": "Primary conservative gate score >=.8; also report predetermined .5 and .95 diagnostic thresholds without selecting/tuning. Gate only suppresses candidate spans, never asserts verified presence/absence. Underlying proposal threshold .5 and NMS unchanged. Compare original ungated model and gated output without changing ranking metrics.",
+  "metrics": "Positive candidate IoU hits, mean best event overlap, macro group overlap, negative candidates, positive queries passed and negatives passed, query gate scores, runtime. All source disjoint, no default promotion. If a conservative threshold suppresses most positives, report loss honestly."
+}

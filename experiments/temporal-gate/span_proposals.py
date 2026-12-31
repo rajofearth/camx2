@@ -78,11 +78,11 @@ def build(src,old,new):
             x=feature_rows(pts,vec,cache[t],props,dur)
             rows.append(dict(file=s['file'],group=s['group'],query=q,spans=spans,x=x,overlap=ious(spans,q['intervals'])))
     return rows,stats
-def main():
+def main(expected_protocol_sha=PROTOCOL_SHA):
     p=argparse.ArgumentParser()
     for k in ("manifest","protocol","old","new","out"):p.add_argument(k,type=pathlib.Path)
     a=p.parse_args();protocol=json.loads(a.protocol.read_text())
-    if c.sha(a.protocol)!=PROTOCOL_SHA or c.sha(a.manifest)!=protocol['manifest_sha256']:raise ValueError("sealed manifest changed")
+    if c.sha(a.protocol)!=expected_protocol_sha or c.sha(a.manifest)!=protocol['manifest_sha256']:raise ValueError("sealed manifest changed")
     src=json.loads(a.manifest.read_text())['sources']
     if len({s['source_sha256'] for s in src})!=len(src):raise ValueError("duplicate source")
     t=time.monotonic();rows,stats=build(src,a.old,a.new);prep=time.monotonic()-t;res={'raw_mean':[],'learned_quality':[]};folds=[];t=time.monotonic()
