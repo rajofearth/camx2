@@ -1,0 +1,562 @@
+{
+  "status": "candidate-only diverse-family pilot; no production change",
+  "label_sha": "ab66abfe090b5f5600df21e58551aba9ec562f20224faa03c2274582c3808219",
+  "train_groups": [
+    "pottery-Ganesh Mohan T",
+    "rail-bpluke01",
+    "fish-Earthwave Society",
+    "robot-MargoM"
+  ],
+  "held_groups": [
+    "eva-NASA",
+    "basketball-Beno\u00eet Prieur"
+  ],
+  "train_queries": 24,
+  "test_queries": 13,
+  "train_proposals": 8382,
+  "test_proposals": 15279,
+  "thresholds": {
+    "presence": 0.8,
+    "span": 0.5
+  },
+  "encode_wall_s": 43.762035330999936,
+  "encode_per_source": {
+    "pottery": {
+      "samples": 62,
+      "index_bytes": 60363,
+      "encode_wall_s": 4.818523454000001
+    },
+    "rail": {
+      "samples": 61,
+      "index_bytes": 59293,
+      "encode_wall_s": 4.291088644000013
+    },
+    "fish": {
+      "samples": 71,
+      "index_bytes": 69114,
+      "encode_wall_s": 5.004540741999961
+    },
+    "robot": {
+      "samples": 60,
+      "index_bytes": 58759,
+      "encode_wall_s": 4.1374083839999685
+    },
+    "eva": {
+      "samples": 284,
+      "index_bytes": 272948,
+      "encode_wall_s": 20.598901799999965
+    },
+    "basketball": {
+      "samples": 62,
+      "index_bytes": 60626,
+      "encode_wall_s": 4.415173549000087
+    }
+  },
+  "query_prep_s": 4.857231449999972,
+  "fit_s": 0.1323348780000515,
+  "heldout_score_s": 0.02063161000000946,
+  "peak_rss_kib": 394252,
+  "metrics": {
+    "raw": {
+      "positive_queries": 7,
+      "negative_queries": 6,
+      "always_rank_iou_ge_0_5": 0,
+      "gated_iou_ge_0_5": 0,
+      "gated_absent_candidates": 0,
+      "mean_top1_iou": 0.007692542383223693
+    },
+    "geometry": {
+      "positive_queries": 7,
+      "negative_queries": 6,
+      "always_rank_iou_ge_0_5": 1,
+      "gated_iou_ge_0_5": 0,
+      "gated_absent_candidates": 0,
+      "mean_top1_iou": 0.08144087705559906
+    }
+  },
+  "per_query": [
+    {
+      "file": "eva",
+      "group": "eva-NASA",
+      "query": "A white-suited astronaut moves along a triangular space station truss",
+      "expected": [
+        [
+          1.001,
+          56.5565
+        ]
+      ],
+      "raw": {
+        "top1": [
+          88.088,
+          88.5885
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.5503200226452136,
+        "candidate": false,
+        "raw_cosine": 0.2953403890132904,
+        "source_pts": [
+          88.088
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.0,
+          1.001
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9989462958243733,
+        "gate_probability": 0.6287955753472926,
+        "candidate": false,
+        "source_pts": [
+          0.0,
+          0.5005
+        ]
+      }
+    },
+    {
+      "file": "eva",
+      "group": "eva-NASA",
+      "query": "An astronaut's white boots and bent legs fill the foreground",
+      "expected": [
+        [
+          43.5435,
+          52.5525
+        ],
+        [
+          54.5545,
+          56.5565
+        ]
+      ],
+      "raw": {
+        "top1": [
+          86.086,
+          86.5865
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.31626353899741955,
+        "candidate": false,
+        "raw_cosine": 0.25753164291381836,
+        "source_pts": [
+          86.086
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.0,
+          1.001
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9936032888189243,
+        "gate_probability": 0.23079048730748702,
+        "candidate": false,
+        "source_pts": [
+          0.0,
+          0.5005
+        ]
+      }
+    },
+    {
+      "file": "eva",
+      "group": "eva-NASA",
+      "query": "A wide view shows space station structure against the blue Earth",
+      "expected": [
+        [
+          57.057,
+          84.5845
+        ]
+      ],
+      "raw": {
+        "top1": [
+          71.071,
+          71.5715
+        ],
+        "iou": 0.018181818181818268,
+        "gate_probability": 0.4583071324290664,
+        "candidate": false,
+        "raw_cosine": 0.2809964418411255,
+        "source_pts": [
+          71.071
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.0,
+          1.001
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9976276077796574,
+        "gate_probability": 0.4518649169817099,
+        "candidate": false,
+        "source_pts": [
+          0.0,
+          0.5005
+        ]
+      }
+    },
+    {
+      "file": "eva",
+      "group": "eva-NASA",
+      "query": "A white-suited astronaut moves around a large circular station opening",
+      "expected": [
+        [
+          85.5855,
+          137.137
+        ]
+      ],
+      "raw": {
+        "top1": [
+          18.018,
+          18.5185
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.463095727957096,
+        "candidate": false,
+        "raw_cosine": 0.28174540400505066,
+        "source_pts": [
+          18.018
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.0,
+          1.001
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9988107686971045,
+        "gate_probability": 0.4583249938831693,
+        "candidate": false,
+        "source_pts": [
+          0.0,
+          0.5005
+        ]
+      }
+    },
+    {
+      "file": "eva",
+      "group": "eva-NASA",
+      "query": "An astronaut climbs a ladder on the surface of the Moon",
+      "expected": [],
+      "raw": {
+        "top1": [
+          5.005,
+          5.5055
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.6198327301973268,
+        "candidate": false,
+        "raw_cosine": 0.30648818612098694,
+        "source_pts": [
+          5.005
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.0,
+          1.001
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9996467104128798,
+        "gate_probability": 0.7675897299212352,
+        "candidate": false,
+        "source_pts": [
+          0.0,
+          0.5005
+        ]
+      }
+    },
+    {
+      "file": "eva",
+      "group": "eva-NASA",
+      "query": "A spacecraft launches from a ground launchpad",
+      "expected": [],
+      "raw": {
+        "top1": [
+          44.044,
+          44.5445
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.4860665105046418,
+        "candidate": false,
+        "raw_cosine": 0.285325825214386,
+        "source_pts": [
+          44.044
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.0,
+          1.001
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9993951973359245,
+        "gate_probability": 0.5154414628253805,
+        "candidate": false,
+        "source_pts": [
+          0.0,
+          0.5005
+        ]
+      }
+    },
+    {
+      "file": "eva",
+      "group": "eva-NASA",
+      "query": "An astronaut carries a flag across a sandy terrestrial landscape",
+      "expected": [],
+      "raw": {
+        "top1": [
+          62.5625,
+          63.063
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.45493105536473727,
+        "candidate": false,
+        "raw_cosine": 0.280467689037323,
+        "source_pts": [
+          62.5625
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.0,
+          1.001
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9979317376513736,
+        "gate_probability": 0.43194263715151804,
+        "candidate": false,
+        "source_pts": [
+          0.0,
+          0.5005
+        ]
+      }
+    },
+    {
+      "file": "basketball",
+      "group": "basketball-Beno\u00eet Prieur",
+      "query": "Basketball players in red and white gather near the left hoop",
+      "expected": [
+        [
+          1.502,
+          15.549
+        ]
+      ],
+      "raw": {
+        "top1": [
+          9.042,
+          9.543000000000001
+        ],
+        "iou": 0.03566597850074758,
+        "gate_probability": 0.42818140873757243,
+        "candidate": false,
+        "raw_cosine": 0.2762511074542999,
+        "source_pts": [
+          9.042
+        ]
+      },
+      "geometry": {
+        "top1": [
+          6.039000000000001,
+          14.047
+        ],
+        "iou": 0.5700861393891934,
+        "span_probability": 0.8284062034672783,
+        "gate_probability": 0.4393825158847364,
+        "candidate": false,
+        "source_pts": [
+          6.039000000000001,
+          6.54,
+          7.04,
+          7.541,
+          8.041,
+          8.542,
+          9.042,
+          9.543000000000001,
+          10.043000000000001,
+          10.544,
+          11.044,
+          11.545,
+          12.045,
+          12.546000000000001,
+          13.046000000000001,
+          13.547
+        ]
+      }
+    },
+    {
+      "file": "basketball",
+      "group": "basketball-Beno\u00eet Prieur",
+      "query": "The camera pans across the court toward the opposite hoop",
+      "expected": [
+        [
+          15.048,
+          19.052
+        ]
+      ],
+      "raw": {
+        "top1": [
+          9.042,
+          9.543000000000001
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.41747907647445615,
+        "candidate": false,
+        "raw_cosine": 0.27454689145088196,
+        "source_pts": [
+          9.042
+        ]
+      },
+      "geometry": {
+        "top1": [
+          12.546000000000001,
+          13.547
+        ],
+        "iou": 0.0,
+        "span_probability": 0.7968020986487235,
+        "gate_probability": 0.3476726296656893,
+        "candidate": false,
+        "source_pts": [
+          12.546000000000001,
+          13.046000000000001
+        ]
+      }
+    },
+    {
+      "file": "basketball",
+      "group": "basketball-Beno\u00eet Prieur",
+      "query": "Players cluster near the right hoop after the camera pans",
+      "expected": [
+        [
+          19.052,
+          30.564
+        ]
+      ],
+      "raw": {
+        "top1": [
+          9.042,
+          9.543000000000001
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.5366440599983409,
+        "candidate": false,
+        "raw_cosine": 0.29319828748703003,
+        "source_pts": [
+          9.042
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.501,
+          1.502
+        ],
+        "iou": 0.0,
+        "span_probability": 0.9591679489528864,
+        "gate_probability": 0.5595490751251389,
+        "candidate": false,
+        "source_pts": [
+          0.501,
+          1.0010000000000001
+        ]
+      }
+    },
+    {
+      "file": "basketball",
+      "group": "basketball-Beno\u00eet Prieur",
+      "query": "The basketball court is completely empty of players",
+      "expected": [],
+      "raw": {
+        "top1": [
+          20.052999999999997,
+          20.554
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.4528608548034934,
+        "candidate": false,
+        "raw_cosine": 0.280143141746521,
+        "source_pts": [
+          20.052999999999997
+        ]
+      },
+      "geometry": {
+        "top1": [
+          0.501,
+          1.502
+        ],
+        "iou": 0.0,
+        "span_probability": 0.8370872941651849,
+        "gate_probability": 0.41630993617837425,
+        "candidate": false,
+        "source_pts": [
+          0.501,
+          1.0010000000000001
+        ]
+      }
+    },
+    {
+      "file": "basketball",
+      "group": "basketball-Beno\u00eet Prieur",
+      "query": "A player climbs a ladder to adjust the hoop",
+      "expected": [],
+      "raw": {
+        "top1": [
+          7.541,
+          8.041
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.33491428535198037,
+        "candidate": false,
+        "raw_cosine": 0.2608329653739929,
+        "source_pts": [
+          7.541
+        ]
+      },
+      "geometry": {
+        "top1": [
+          7.541,
+          8.542
+        ],
+        "iou": 0.0,
+        "span_probability": 0.5133556415353437,
+        "gate_probability": 0.18643253490110195,
+        "candidate": false,
+        "source_pts": [
+          7.541,
+          8.041
+        ]
+      }
+    },
+    {
+      "file": "basketball",
+      "group": "basketball-Beno\u00eet Prieur",
+      "query": "A soccer player kicks a ball into a goal",
+      "expected": [],
+      "raw": {
+        "top1": [
+          2.536,
+          3.036
+        ],
+        "iou": 0.0,
+        "gate_probability": 0.2236453786032073,
+        "candidate": false,
+        "raw_cosine": 0.2391296923160553,
+        "source_pts": [
+          2.536
+        ]
+      },
+      "geometry": {
+        "top1": [
+          12.546000000000001,
+          13.547
+        ],
+        "iou": 0.0,
+        "span_probability": 0.0756438920077498,
+        "gate_probability": 0.05397298155888936,
+        "candidate": false,
+        "source_pts": [
+          12.546000000000001,
+          13.046000000000001
+        ]
+      }
+    }
+  ],
+  "note": "Single-source per domain, 4 train 2 held; manual labels approx \u00b11s, sampled scene absence not exhaustive. No V15/V16 challenge use. Tiny learned geometry heads, no foundation fine-tune. Frozen raw CLIP + V9b architecture, only training data changed; no threshold shopping."
+}
