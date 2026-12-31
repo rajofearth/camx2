@@ -1,0 +1,57 @@
+{
+  "video_4838": {
+    "scene": "person at round glass table with lamp and static potted plant; handles small objects, book, socket and lamp switch",
+    "review": "all displayed 1Hz-ish actual PTS frames 0 to 34.08s, visually sampled; no audio inspected",
+    "absent": [
+      "person removes the lampshade from the table lamp",
+      "person moves the potted plant onto the glass table",
+      "person waters the potted plant from the drinking glass",
+      "person ties a shoelace",
+      "person pours a drink into a cup"
+    ]
+  },
+  "video_10690": {
+    "scene": "seated person at round table with hot drink ingredients, kettle, mug, jar and bread bun; laptop stays in background",
+    "review": "all displayed sampled visual PTS 0 to 34.94s; no audio",
+    "absent": [
+      "person cuts the bread bun into two halves",
+      "person types on the laptop keyboard",
+      "person fills the kettle under a sink tap",
+      "person drops the mug onto the floor",
+      "person peels a banana"
+    ]
+  },
+  "video_3835": {
+    "scene": "bedside table and bed, hand manipulating lamp and small objects; pillow and bed stay still",
+    "review": "all displayed sampled visual PTS 0 to 30.74s; no audio",
+    "absent": [
+      "person removes the pillow from the bed",
+      "person pulls the white bedding off the bed",
+      "person eats a banana",
+      "person cuts an orange into slices",
+      "person places the bedside lamp on the bed"
+    ]
+  },
+  "video_6633": {
+    "scene": "door opening and closing with pink sandal, bottle and patterned suitcase at threshold; bags hang near door",
+    "review": "all displayed sampled visual PTS 0 to 29.86s; no audio",
+    "absent": [
+      "person opens the suitcase zipper and takes clothes out",
+      "person lifts the patterned suitcase onto the cabinet",
+      "person puts the pink sandal on a foot",
+      "person fills the bottle under a sink tap",
+      "person sweeps the tiled floor with a broom"
+    ]
+  },
+  "video_6589": {
+    "scene": "counter with book, kettle, mug, plugs and hairdryer; hands handle objects, operate hairdryer",
+    "review": "all displayed sampled visual PTS 0 to 34.00s; no audio",
+    "absent": [
+      "person dries their wet hair with the hairdryer",
+      "person pours hot water from the kettle into the mug",
+      "person puts the mug in a sink",
+      "person tears a page out of the book",
+      "person waters the potted plant"
+    ]
+  }
+}

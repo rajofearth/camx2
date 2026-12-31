@@ -1,0 +1,358 @@
+{
+  "status": "development_only_cross_dataset_known_window_pair_ranking",
+  "requested_sources": 1,
+  "actual_sources": 1,
+  "train_pairs": 5,
+  "reviewed_absence_pairs": 5,
+  "train_action_types": 5,
+  "training_family": "Perception Test only; actor/session metadata absent",
+  "evaluation_family_groups": [
+    "commons-fiver-rabbit",
+    "commons-hummingbird-feeding",
+    "commons-schertzer-bicycle-drivetrain",
+    "habit-shared-lab-conservative",
+    "nvidia-human1m-sample-shared-vendor"
+  ],
+  "ridge_lambda": 2.0,
+  "residual_weight": 0.5,
+  "prep_seconds": 1.4587012600004527,
+  "fit_seconds": 0.1564438009991136,
+  "peak_rss_kib": 283188,
+  "protocol_sha256": "d2d61c8557c1d5769ac67526b0328457a2503a225ab65e29fbf3e902b38ba918",
+  "external": {
+    "raw": {
+      "pairs": 10,
+      "ranking_correct": 7,
+      "mean_margin": 0.0162369504570961
+    },
+    "adapted": {
+      "pairs": 10,
+      "ranking_correct": 5,
+      "mean_margin": 0.01156604364514351
+    }
+  },
+  "training_schema": [
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 6,
+      "interval": [
+        10.118055,
+        15.177082
+      ],
+      "pts": [
+        10.118156,
+        11.71576,
+        13.313363,
+        14.910967
+      ],
+      "positive": "Unplugging something from something involving wire, socket",
+      "temporal_contrast": "Hitting something against/with something involving pen, table",
+      "contrast_publisher_interval": [
+        3.328307,
+        4.526498
+      ],
+      "reviewed_absent": "person removes the lampshade from the table lamp",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 8,
+      "interval": [
+        16.841236,
+        21.567432
+      ],
+      "pts": [
+        17.041105,
+        18.638709,
+        19.703778,
+        21.301381
+      ],
+      "positive": "Browsing through something involving book",
+      "temporal_contrast": "Opening something involving book",
+      "contrast_publisher_interval": [
+        32.084884,
+        34.31485
+      ],
+      "reviewed_absent": "person moves the potted plant onto the glass table",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 5,
+      "interval": [
+        5.558273,
+        8.620316
+      ],
+      "pts": [
+        5.85788,
+        6.922949,
+        7.455483,
+        8.520553
+      ],
+      "positive": "Lifting something and placing it back down involving knife",
+      "temporal_contrast": "Hitting something against/with something involving pen, table",
+      "contrast_publisher_interval": [
+        3.328307,
+        4.526498
+      ],
+      "reviewed_absent": "person waters the potted plant from the drinking glass",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 15,
+      "interval": [
+        32.084884,
+        34.31485
+      ],
+      "pts": [
+        32.484606,
+        33.017141,
+        33.549675,
+        34.08221
+      ],
+      "positive": "Opening something involving book",
+      "temporal_contrast": "Browsing through something involving book",
+      "contrast_publisher_interval": [
+        16.841236,
+        21.567432
+      ],
+      "reviewed_absent": "person ties a shoelace",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 11,
+      "interval": [
+        27.591669,
+        29.022841
+      ],
+      "pts": [
+        27.691796,
+        28.22433,
+        28.756865
+      ],
+      "positive": "Turning something on involving lamp, lamp switch",
+      "temporal_contrast": "Turning something off involving lamp, lamp switch",
+      "contrast_publisher_interval": [
+        30.254315,
+        31.552355
+      ],
+      "reviewed_absent": "person pours a drink into a cup",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    }
+  ],
+  "external_rows": [
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "positive": "Human places organizing basket into cardboard box",
+      "negative": "Robot lifts a printed circuit board",
+      "pts": [
+        19.2,
+        20.1,
+        21.0,
+        21.9
+      ],
+      "raw": [
+        0.2568233013153076,
+        0.2766408324241638
+      ],
+      "adapted": [
+        0.16022580862045288,
+        0.17293080687522888
+      ]
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "positive": "Robot lifts green printed circuit board and carries it toward the human",
+      "negative": "Human hands a beverage can to the robot",
+      "pts": [
+        11.1,
+        13.2,
+        15.6,
+        17.7
+      ],
+      "raw": [
+        0.24418585002422333,
+        0.2457038015127182
+      ],
+      "adapted": [
+        0.16450855135917664,
+        0.10777906328439713
+      ]
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "positive": "Close-up of bicycle front chainring and rotating pedal",
+      "negative": "Cyclist riding bicycle outdoors",
+      "pts": [
+        60.5,
+        70.5,
+        80.25,
+        90.25
+      ],
+      "raw": [
+        0.31063953042030334,
+        0.2650647759437561
+      ],
+      "adapted": [
+        0.1819373071193695,
+        0.13634084165096283
+      ]
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "positive": "Wide side view of bicycle rear wheel and rotating pedals",
+      "negative": "Cyclist riding bicycle outdoors",
+      "pts": [
+        0.0,
+        8.0,
+        16.25,
+        24.25
+      ],
+      "raw": [
+        0.2895803153514862,
+        0.2444087117910385
+      ],
+      "adapted": [
+        0.17190009355545044,
+        0.12658032774925232
+      ]
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "positive": "Rabbit lifts a piece of food from the bowl",
+      "negative": "A second rabbit enters the enclosure",
+      "pts": [
+        43.12,
+        43.4,
+        43.96,
+        44.24
+      ],
+      "raw": [
+        0.3040602207183838,
+        0.26981160044670105
+      ],
+      "adapted": [
+        0.16759249567985535,
+        0.17502310872077942
+      ]
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "positive": "Rabbit putting its muzzle into a food bowl",
+      "negative": "A second rabbit enters the enclosure",
+      "pts": [
+        38.64,
+        40.32,
+        41.72,
+        43.4
+      ],
+      "raw": [
+        0.2982829809188843,
+        0.26893186569213867
+      ],
+      "adapted": [
+        0.1841888725757599,
+        0.1752917468547821
+      ]
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "positive": "Hummingbird hovering in front of red feeder, beak away from feeder",
+      "negative": "Butterfly landing on red feeder",
+      "pts": [
+        0.0,
+        9.066,
+        18.4,
+        27.466
+      ],
+      "raw": [
+        0.31963109970092773,
+        0.28705519437789917
+      ],
+      "adapted": [
+        0.1660807728767395,
+        0.1666732132434845
+      ]
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "positive": "Hummingbird flying upward and away from feeder",
+      "negative": "Butterfly landing on red feeder",
+      "pts": [
+        52.0,
+        54.933,
+        58.133,
+        61.066
+      ],
+      "raw": [
+        0.3062114119529724,
+        0.28964918851852417
+      ],
+      "adapted": [
+        0.1811850517988205,
+        0.16756312549114227
+      ]
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "positive": "Handling black glasses pouch in both hands",
+      "negative": "Tightening a screw in the desk organizer",
+      "pts": [
+        22.133333,
+        23.466667,
+        24.533333,
+        25.866667
+      ],
+      "raw": [
+        0.230362206697464,
+        0.25250664353370667
+      ],
+      "adapted": [
+        0.13293395936489105,
+        0.16150252521038055
+      ]
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "positive": "Standing beside the motorcycle holding the handlebar",
+      "negative": "Inflating the tire with an air hose",
+      "pts": [
+        34.133333,
+        38.4,
+        42.666667,
+        46.933333
+      ],
+      "raw": [
+        0.2533586621284485,
+        0.2509934604167938
+      ],
+      "adapted": [
+        0.15929760038852692,
+        0.16450531780719757
+      ]
+    }
+  ],
+  "note": "No claim of whole-video absence, localization, or model promotion. External dev pairs reused from prior research, untouched challenge not read."
+}
