@@ -1,0 +1,1157 @@
+{
+  "status": "internal development comparison only, source camera/day held from head fit; not external accuracy",
+  "freeze_sha256": "6ae4cc85b6e4b2d3ee9dc50fb23eb13bfeb6ea7a356674c961004e65ed07a2db",
+  "train_clips": 18,
+  "dev_clips": 5,
+  "train_rows": 39792,
+  "train_positives": 2642,
+  "metrics": {
+    "raw": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16
+    },
+    "center": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16,
+      "iou50_hits": 0,
+      "positive_candidates": 16,
+      "provider_empty_candidate_count": 15,
+      "provider_empty_queries": 15
+    },
+    "temporal": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16,
+      "iou50_hits": 0,
+      "positive_candidates": 16,
+      "provider_empty_candidate_count": 15,
+      "provider_empty_queries": 15
+    }
+  },
+  "per_query": [
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.school.G330",
+      "query": "person_talks_to_person",
+      "expected": [
+        [
+          0.066667,
+          17.1
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 8.633333,
+        "point_hit": true
+      },
+      "center": {
+        "top_pts": 8.633333,
+        "point_hit": true,
+        "top_probability": 0.7835609491728786,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.7
+        ],
+        "iou": 0.056658164991313695
+      },
+      "temporal": {
+        "top_pts": 28.133333,
+        "point_hit": false,
+        "top_probability": 0.8807123052876236,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.7
+        ],
+        "iou": 0.056658164991313695
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "person_closes_vehicle_door",
+      "expected": [
+        [
+          13.933333,
+          16.1
+        ],
+        [
+          17.933333,
+          19.5
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.8255906393849283,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.007219014883076308
+      },
+      "temporal": {
+        "top_pts": 29.633333,
+        "point_hit": false,
+        "top_probability": 0.9060408997004358,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.007219014883076308
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "person_exits_vehicle",
+      "expected": [
+        [
+          8.433333,
+          14.266667
+        ],
+        [
+          10.866667,
+          18.1
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.8192139346877076,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.024100398714360333
+      },
+      "temporal": {
+        "top_pts": 29.133333,
+        "point_hit": false,
+        "top_probability": 0.9035991978362291,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.024100398714360333
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "person_opens_vehicle_door",
+      "expected": [
+        [
+          8.433333,
+          12.766667
+        ],
+        [
+          10.866667,
+          12.766667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.82725822919782,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.014438029766152605
+      },
+      "temporal": {
+        "top_pts": 29.633333,
+        "point_hit": false,
+        "top_probability": 0.9064328542122021,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.014438029766152605
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_drops_off_person",
+      "expected": [
+        [
+          0.066667,
+          23.166667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.8273202563002002,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.07696579298944534
+      },
+      "temporal": {
+        "top_pts": 29.133333,
+        "point_hit": false,
+        "top_probability": 0.9037056211043659,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.07696579298944534
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_starts",
+      "expected": [
+        [
+          22.266667,
+          24.933333
+        ],
+        [
+          43.366667,
+          46.3
+        ],
+        [
+          243.7,
+          245.766667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.8228939336155527,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.009773432919788244
+      },
+      "temporal": {
+        "top_pts": 29.633333,
+        "point_hit": false,
+        "top_probability": 0.9044989733812465,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.009773432919788244
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_stops",
+      "expected": [
+        [
+          39.7,
+          43.266667
+        ],
+        [
+          241.633333,
+          243.6
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.8263321169062876,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.011883608397588124
+      },
+      "temporal": {
+        "top_pts": 29.133333,
+        "point_hit": false,
+        "top_probability": 0.9029327737577522,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.011883608397588124
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_turns_left",
+      "expected": [
+        [
+          25.733333,
+          30.033333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.8257909335346095,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.014326965794572077
+      },
+      "temporal": {
+        "top_pts": 29.633333,
+        "point_hit": true,
+        "top_probability": 0.9041264335149193,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.014326965794572077
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_turns_right",
+      "expected": [
+        [
+          44.4,
+          49.166667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 32.133333,
+        "point_hit": false,
+        "top_probability": 0.8263150613147999,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.015881831410026852
+      },
+      "temporal": {
+        "top_pts": 29.633333,
+        "point_hit": false,
+        "top_probability": 0.9020829531972802,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.015881831410026852
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "hand_interacts_with_person",
+      "expected": [
+        [
+          154.066667,
+          156.0
+        ],
+        [
+          152.466667,
+          154.4
+        ],
+        [
+          129.833333,
+          131.1
+        ],
+        [
+          129.833333,
+          131.6
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 48.133333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 48.133333,
+        "point_hit": false,
+        "top_probability": 0.785299652618519,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.00644158040942267
+      },
+      "temporal": {
+        "top_pts": 110.166667,
+        "point_hit": false,
+        "top_probability": 0.8172359285173376,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.00644158040942267
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_embraces_person",
+      "expected": [
+        [
+          220.933333,
+          244.633333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 254.2,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 254.2,
+        "point_hit": false,
+        "top_probability": 0.7752176827723898,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.07896490449566465
+      },
+      "temporal": {
+        "top_pts": 110.166667,
+        "point_hit": false,
+        "top_probability": 0.8057842122583124,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.07896490449566465
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_enters_scene_through_structure",
+      "expected": [
+        [
+          102.666667,
+          104.7
+        ],
+        [
+          159.666667,
+          161.4
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 170.7,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 170.7,
+        "point_hit": false,
+        "top_probability": 0.8175937975616755,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.006774765660459211
+      },
+      "temporal": {
+        "top_pts": 110.166667,
+        "point_hit": false,
+        "top_probability": 0.8401303974851114,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.006774765660459211
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_exits_scene_through_structure",
+      "expected": [
+        [
+          110.566667,
+          112.366667
+        ],
+        [
+          174.366667,
+          176.466667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 47.633333,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 47.633333,
+        "point_hit": false,
+        "top_probability": 0.8099027822070789,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.006996890271767739
+      },
+      "temporal": {
+        "top_pts": 110.166667,
+        "point_hit": false,
+        "top_probability": 0.8307927331208738,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.006996890271767739
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_opens_facility_door",
+      "expected": [
+        [
+          101.6,
+          102.966667
+        ],
+        [
+          110.566667,
+          112.366667
+        ],
+        [
+          174.366667,
+          176.333333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 254.2,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 254.2,
+        "point_hit": false,
+        "top_probability": 0.8250817722008553,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.006552641049150683
+      },
+      "temporal": {
+        "top_pts": 110.166667,
+        "point_hit": false,
+        "top_probability": 0.850002294080217,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.006552641049150683
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_puts_down_object",
+      "expected": [
+        [
+          166.3,
+          167.266667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 80.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 80.666667,
+        "point_hit": false,
+        "top_probability": 0.7893974053108597,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0032207918706375857
+      },
+      "temporal": {
+        "top_pts": 110.166667,
+        "point_hit": false,
+        "top_probability": 0.8227812525854303,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0032207918706375857
+      }
+    },
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.bus.G506",
+      "query": "person_talks_to_person",
+      "expected": [
+        [
+          13.733333,
+          33.966667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 299.2,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 299.2,
+        "point_hit": false,
+        "top_probability": 0.7816119281027561,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.06741448468096563
+      },
+      "temporal": {
+        "top_pts": 81.666667,
+        "point_hit": false,
+        "top_probability": 0.8592111523239854,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.06741448468096563
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "hand_interacts_with_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7893853123735056,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9181839088180356,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_closes_vehicle_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.8140927910403416,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9200466881357564,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_embraces_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7710708343618692,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9099111662370396,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_enters_scene_through_structure",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.8116750456293932,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9201220879296674,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_exits_scene_through_structure",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.8088108715982072,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9206722371913731,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_exits_vehicle",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.166667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.166667,
+        "point_hit": false,
+        "top_probability": 0.7927413983757916,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9191558443113523,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_opens_facility_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.8200908614287721,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9175539178963625,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_opens_vehicle_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.8129721499501271,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9194766612198171,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_puts_down_object",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7940694097537687,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9195497067718852,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_talks_to_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7740393820038662,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9094190188380071,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_drops_off_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.8019661113206193,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9215906196567947,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_starts",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7890386299655475,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9137940113912065,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_stops",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7934583662273694,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9167504636545829,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_turns_left",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7860843101075584,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9117968848472067,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_turns_right",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "center": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "top_probability": 0.7896164560445219,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      },
+      "temporal": {
+        "top_pts": 154.2,
+        "point_hit": false,
+        "top_probability": 0.9153216313272318,
+        "candidate": true,
+        "segment": [
+          0.0666667,
+          300.2
+        ],
+        "iou": 0.0
+      }
+    }
+  ],
+  "note": "0.5 probability threshold frozen; no threshold shopping; provider-empty contrasts are not manually certified true absence. Same facility and actor pool may overlap; official sealed partition untouched."
+}
