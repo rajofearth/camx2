@@ -1,0 +1,24 @@
+{
+  "status": "research_only_not_verified",
+  "query": "a helicopter hovering above a desert",
+  "variant": "v2",
+  "wall_ms": 426.5159330000188,
+  "recordings": [
+    {
+      "recording": "drink.webm.npz",
+      "sha256": "6bf917363f61bc16119f3537bc11985cd588d506d8f2db35c0f30b4dec220e38",
+      "status": "insufficient_evidence",
+      "samples_in_scope": 15,
+      "candidates": [],
+      "sample_citations": []
+    },
+    {
+      "recording": "drill.webm.npz",
+      "sha256": "2e353d6c1e9bac464a1c44d991bf70768d8f88d4a86dc03987f5bdf35f08bc1b",
+      "status": "insufficient_evidence",
+      "samples_in_scope": 15,
+      "candidates": [],
+      "sample_citations": []
+    }
+  ]
+}

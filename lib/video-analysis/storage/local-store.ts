@@ -63,6 +63,17 @@ export class LocalVideoAnalysisStore implements VideoAnalysisStore {
     await fs.mkdir(VIDEO_ANALYSIS_ROOT, { recursive: true });
   }
 
+  async listJobs(): Promise<readonly PersistedVideoAnalysisJob[]> {
+    await this.ensureRoot();
+    const entries = (await fs.readdir(VIDEO_ANALYSIS_ROOT)).filter(entry=>/^[a-f0-9]{64}$/.test(entry));
+    const jobs: PersistedVideoAnalysisJob[] = [];
+    for (const fingerprint of entries) {
+      const job = await this.loadJobByFingerprint(fingerprint).catch(()=>null);
+      if (job) jobs.push(job);
+    }
+    return jobs;
+  }
+
   async loadJobByFingerprint(
     fingerprint: string,
   ): Promise<PersistedVideoAnalysisJob | null> {

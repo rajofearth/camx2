@@ -29,6 +29,7 @@ export interface VideoFrameManifest {
 
 export interface VideoAnalysisStore {
   ensureRoot(): Promise<void>;
+  listJobs(): Promise<readonly PersistedVideoAnalysisJob[]>;
   loadJobByFingerprint(
     fingerprint: string,
   ): Promise<PersistedVideoAnalysisJob | null>;

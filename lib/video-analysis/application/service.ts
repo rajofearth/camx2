@@ -1,4 +1,8 @@
+import { retrieveMultiEvidence } from "../retrieval/multi-evidence";
+import { resolveTimeRange } from "../retrieval/time-range";
 import { randomUUID } from "node:crypto";
+import { readFile, realpath, stat } from "node:fs/promises";
+import path from "node:path";
 import type {
   VideoAnalysisChatMessage,
   VideoAnalysisFrameArtifact,
@@ -22,7 +26,7 @@ import {
   resolveVideoQueryContext,
 } from "../retrieval/query-service";
 import { LocalVideoAnalysisStore } from "../storage/local-store";
-import { sourceVideoPath } from "../storage/paths";
+import { sourceVideoPath, frameImagePath, framesDirPath, VIDEO_ANALYSIS_ROOT } from "../storage/paths";
 import type { VideoAnalysisStore } from "../storage/types";
 import { sha256 } from "../utils/hash";
 import { VideoAnalysisWorker } from "../worker/executor";
@@ -347,6 +351,52 @@ class VideoAnalysisApplicationService {
     return failed.length
       ? { ...answer, answer: "Partial sampled coverage: " + job.progress.completedFrames + "/" + job.progress.totalFrames + " frames analyzed. Missing samples are unknown, not evidence of absence.\n\n" + answer.answer }
       : answer;
+  }
+
+  async answerSelectedRecordings(input: {
+    readonly jobIds: readonly string[];
+    readonly question: string;
+    readonly timeRange?: { readonly start: string; readonly end: string };
+  }) {
+    const range = resolveTimeRange(input.timeRange, input.question);
+    const all = [];
+    for (const jobId of [...new Set(input.jobIds)]) {
+      const job = await this.loadById(jobId);
+      if (!job) throw new VideoAnalysisError("NOT_FOUND", 404, "A selected recording was not found");
+      if (job.status !== "completed") throw new VideoAnalysisError("BAD_REQUEST", 400, "All selected recordings must finish analysis first");
+      const [frames, manifest] = await Promise.all([
+        this.store.readFrameArtifacts(job.fingerprint), this.store.readManifest(job.fingerprint),
+      ]);
+      all.push({job,frames,manifest});
+    }
+    return retrieveMultiEvidence({recordings:all,question:input.question,range});
+  }
+
+  async getRecordingSampleImage(jobId: string, frameIndex: number): Promise<ArrayBuffer> {
+    const job = await this.loadById(jobId);
+    if (!job || job.status !== "completed") throw new VideoAnalysisError("NOT_FOUND",404,"Recording not found");
+    const manifest = await this.store.readManifest(job.fingerprint);
+    if (!manifest?.frames.some(f=>f.frameIndex===frameIndex)) throw new VideoAnalysisError("NOT_FOUND",404,"Sample not found");
+    const expected = frameImagePath(job.fingerprint,frameIndex+1);
+    try {
+      const [root,directory,file] = await Promise.all([realpath(VIDEO_ANALYSIS_ROOT),realpath(framesDirPath(job.fingerprint)),realpath(expected)]);
+      if (path.relative(root,directory)!==path.join(job.fingerprint,"frames") || path.dirname(file)!==directory || path.basename(file)!==path.basename(expected)) throw new Error("Invalid file");
+      const info=await stat(file);
+      if (!info.isFile() || info.size>2*1024*1024) throw new Error("Invalid sample size");
+      const bytes=await readFile(file);
+      if (!bytes.subarray(0,8).equals(Buffer.from([137,80,78,71,13,10,26,10]))) throw new Error("Not a PNG");
+      return Uint8Array.from(bytes).buffer;
+    } catch {
+      throw new VideoAnalysisError("NOT_FOUND",404,"Sample image unavailable");
+    }
+  }
+
+  async listCompletedRecordings() {
+    const jobs = await this.store.listJobs();
+    return jobs.filter(job=>job.status==="completed").map(job=>({
+      jobId:job.jobId,sourceFileName:job.sourceFileName,updatedAt:job.updatedAt,
+      completedFrames:job.progress.completedFrames,totalFrames:job.progress.totalFrames,
+    })).sort((a,b)=>b.updatedAt.localeCompare(a.updatedAt));
   }
 
   async getArtifacts(jobId: string): Promise<{

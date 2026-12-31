@@ -26,11 +26,14 @@ import type {
 } from "@/types/video-analysis";
 import { SiteNav } from "./SiteNav";
 
+type RecordingChoice = { jobId:string; sourceFileName:string; updatedAt:string; completedFrames:number; totalFrames:number };
+type Citation = { id:string; jobId:string; recordingName:string; frameIndex:number; timestampLabel:string; timestampMs:number; observation:string };
 type ChatMessage = {
   id: string;
   role: "user" | "assistant";
   content: string;
   isThinking?: boolean;
+  citations?: Citation[];
 };
 
 const ATTACHMENT_ITEMS = [
@@ -104,6 +107,10 @@ function getInputPlaceholder(input: {
 
 export function VideoChatExperience(): React.JSX.Element {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [recordings,setRecordings] = useState<RecordingChoice[]>([]);
+  const [additionalIds,setAdditionalIds] = useState<string[]>([]);
+  const [showRecordings,setShowRecordings] = useState(false);
+  const [evidenceOnly,setEvidenceOnly] = useState(false);
   const [inputValue, setInputValue] = useState("");
   const [isInputFocused, setIsInputFocused] = useState(false);
   const [isReplyProcessing, setIsReplyProcessing] = useState(false);
@@ -127,8 +134,12 @@ export function VideoChatExperience(): React.JSX.Element {
   const chatEndRef = useRef<HTMLDivElement>(null);
 
   const hasMessages = messages.length > 0;
-  const isVideoReady = job?.status === "completed";
-  const phaseLabel = getPhaseLabel(job, uploadPhase);
+  const primaryId = job?.status === "completed" ? job.jobId : null;
+  const selectedIds = [...new Set([...(primaryId ? [primaryId] : []),...additionalIds])];
+  const readyForComparison = selectedIds.length > 0;
+  const isVideoReady = !!primaryId || readyForComparison;
+  const useEvidence = evidenceOnly || additionalIds.length>0 || !primaryId;
+  const phaseLabel = selectedIds.length && !job ? `${selectedIds.length} recording${selectedIds.length===1?"":"s"} ready` : getPhaseLabel(job, uploadPhase);
   const hasVideo = !!selectedVideo;
   const isAnalyzing =
     uploadPhase === "checking_cache" ||
@@ -146,7 +157,7 @@ export function VideoChatExperience(): React.JSX.Element {
         (totalFrames - analyzedFrames)
       : null;
   const etaLabel = formatEtaLabel(etaSeconds);
-  const inputPlaceholder = getInputPlaceholder({
+  const inputPlaceholder = useEvidence && selectedIds.length ? "Ask about the selected recordings..." : getInputPlaceholder({
     hasVideo,
     isVideoReady: !!isVideoReady,
     uploadPhase,
@@ -218,6 +229,18 @@ export function VideoChatExperience(): React.JSX.Element {
       window.clearInterval(interval);
     };
   }, [clientFingerprint, job]);
+
+  useEffect(()=>{
+    let cancelled = false;
+    fetch("/api/video-analysis/recordings",{cache:"no-store"}).then(r=>r.json()).then(data=>{
+      if (!cancelled && data.ok && Array.isArray(data.recordings)) {
+        setRecordings(data.recordings);
+        const valid = new Set(data.recordings.map((recording:RecordingChoice)=>recording.jobId));
+        setAdditionalIds(ids=>ids.filter(id=>valid.has(id)));
+      }
+    }).catch(()=>{});
+    return ()=>{cancelled=true;};
+  },[job?.status,job?.jobId,showRecordings]);
 
   const openVideoPicker = () => {
     hiddenFileInputRef.current?.click();
@@ -331,7 +354,7 @@ export function VideoChatExperience(): React.JSX.Element {
   };
 
   const handleSend = async () => {
-    if (!inputValue.trim() || !isVideoReady || !job || isReplyProcessing) {
+    if (!inputValue.trim() || !isVideoReady || isReplyProcessing) {
       return;
     }
 
@@ -363,11 +386,16 @@ export function VideoChatExperience(): React.JSX.Element {
           content: userMessage.content,
         },
       ];
-      const response = await askVideoAnalysisQuestion({
-        jobId: job.jobId,
-        question,
-        messages: conversation,
-      });
+      const response = useEvidence
+        ? await fetch("/api/video-analysis/recordings/chat",{
+            method:"POST",headers:{"content-type":"application/json"},
+            body:JSON.stringify({jobIds:selectedIds,question}),
+          }).then(r=>r.json())
+        : await askVideoAnalysisQuestion({
+            jobId:primaryId!,
+            question,
+            messages:conversation,
+          });
 
       setMessages((current) =>
         current.map((message) =>
@@ -375,6 +403,7 @@ export function VideoChatExperience(): React.JSX.Element {
             ? {
                 ...message,
                 isThinking: false,
+                citations: response.ok === true && Array.isArray(response.citations) ? response.citations : undefined,
                 content:
                   response.ok === true
                     ? response.answer
@@ -493,6 +522,9 @@ export function VideoChatExperience(): React.JSX.Element {
                     ) : (
                       <div className="text-base whitespace-pre-wrap text-neutral-400">
                         {message.content}
+                        {message.citations?.length ? <div className="mt-3 flex flex-wrap gap-2">
+                          {message.citations.map(citation=><a key={citation.id} className="rounded-md border border-white/10 bg-white/[0.04] px-2 py-1 text-xs text-neutral-300 hover:border-blue-400/50" title={"Open sampled frame: "+citation.observation} href={`/api/video-analysis/recordings/${encodeURIComponent(citation.jobId)}/sample/${citation.frameIndex}`} target="_blank" rel="noopener noreferrer">{citation.recordingName} · {citation.timestampLabel}</a>)}
+                        </div> : null}
                       </div>
                     )}
                   </div>
@@ -529,6 +561,23 @@ export function VideoChatExperience(): React.JSX.Element {
             <div className="absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-blue-500/70 to-transparent" />
 
             <div className="flex flex-col px-0">
+              <div className="border-b border-white/5 px-5 py-2 text-xs text-neutral-400">
+                <button type="button" className="rounded-md px-2 py-1 text-neutral-200 hover:bg-white/5" onClick={()=>setShowRecordings(v=>!v)} aria-expanded={showRecordings}>
+                  Compare recordings ({selectedIds.length} selected)
+                </button>
+                <label className="ml-3 inline-flex items-center gap-1.5">
+                  <input type="checkbox" checked={evidenceOnly || additionalIds.length>0} disabled={additionalIds.length>0} onChange={event=>setEvidenceOnly(event.target.checked)}/>
+                  Evidence only
+                </label>
+                {showRecordings && <div className="mt-2 max-h-48 space-y-2 overflow-y-auto rounded-md border border-white/10 p-2">
+                  <p>Choose previously analyzed recordings. Answers show unverified sampled observations, not verified events.</p>
+                  {recordings.length===0 && <p>No completed recordings yet. Attach a video first.</p>}
+                  {recordings.map(r=><label key={r.jobId} className="flex items-center gap-2">
+                    <input type="checkbox" checked={r.jobId===primaryId || additionalIds.includes(r.jobId)} disabled={r.jobId===primaryId || (!additionalIds.includes(r.jobId) && additionalIds.length>=7)} onChange={e=>setAdditionalIds(ids=>e.target.checked?[...ids,r.jobId]:ids.filter(id=>id!==r.jobId))}/>
+                    <span className="truncate">{r.sourceFileName}</span><span className="ml-auto shrink-0 text-neutral-500">{r.completedFrames}/{r.totalFrames} samples</span>
+                  </label>)}
+                </div>}
+              </div>
               <div className="mb-1 flex min-h-6 items-end gap-3 rounded-2xl border-b border-[#121212] bg-black/80 px-5 py-4">
                 <textarea
                   ref={textareaRef}
