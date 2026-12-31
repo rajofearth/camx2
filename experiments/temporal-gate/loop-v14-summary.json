@@ -1,0 +1,1448 @@
+{
+  "status": "development_only_looped_latent_trial",
+  "manifest_sha256": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "seed": 14,
+  "width": 16,
+  "slots": 2,
+  "epochs": 40,
+  "lr": 0.004,
+  "parameters": {
+    "single": 2341,
+    "tied4": 2341,
+    "untied4": 3925
+  },
+  "preparation_s": 9.846122696999373,
+  "cv_wall_s": 312.5022424260005,
+  "peak_rss_kib": 261068,
+  "summary": {
+    "single_1": {
+      "ungated": {
+        "positive_queries": 116,
+        "top1_hits": 2,
+        "top3_hits": 9,
+        "merged_positive_hits": 15,
+        "mean_best_event_iou": 0.08290796809267045,
+        "macro_group_mean_iou": 0.08422999320187212,
+        "negative_queries": 75,
+        "negative_candidates": 16
+      },
+      "0.5": {
+        "positive_queries": 116,
+        "top1_hits": 2,
+        "top3_hits": 9,
+        "merged_positive_hits": 15,
+        "mean_best_event_iou": 0.08290796809267045,
+        "macro_group_mean_iou": 0.08422999320187212,
+        "negative_queries": 75,
+        "negative_candidates": 16
+      },
+      "0.8": {
+        "positive_queries": 116,
+        "top1_hits": 2,
+        "top3_hits": 9,
+        "merged_positive_hits": 15,
+        "mean_best_event_iou": 0.0808297550103052,
+        "macro_group_mean_iou": 0.08161167279836025,
+        "negative_queries": 75,
+        "negative_candidates": 10
+      },
+      "0.95": {
+        "positive_queries": 116,
+        "top1_hits": 2,
+        "top3_hits": 9,
+        "merged_positive_hits": 10,
+        "mean_best_event_iou": 0.057199600922439864,
+        "macro_group_mean_iou": 0.048268328848330475,
+        "negative_queries": 75,
+        "negative_candidates": 3
+      }
+    },
+    "tied4_1": {
+      "ungated": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 6,
+        "merged_positive_hits": 21,
+        "mean_best_event_iou": 0.10860826611755542,
+        "macro_group_mean_iou": 0.11422417280123719,
+        "negative_queries": 75,
+        "negative_candidates": 23
+      },
+      "0.5": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 6,
+        "merged_positive_hits": 21,
+        "mean_best_event_iou": 0.10526745291635874,
+        "macro_group_mean_iou": 0.11236879305696913,
+        "negative_queries": 75,
+        "negative_candidates": 18
+      },
+      "0.8": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 6,
+        "merged_positive_hits": 19,
+        "mean_best_event_iou": 0.09616252966726319,
+        "macro_group_mean_iou": 0.10022656055665437,
+        "negative_queries": 75,
+        "negative_candidates": 8
+      },
+      "0.95": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 6,
+        "merged_positive_hits": 7,
+        "mean_best_event_iou": 0.028984716797915713,
+        "macro_group_mean_iou": 0.019285812773798438,
+        "negative_queries": 75,
+        "negative_candidates": 3
+      }
+    },
+    "tied4_2": {
+      "ungated": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 7,
+        "merged_positive_hits": 23,
+        "mean_best_event_iou": 0.10767359480420688,
+        "macro_group_mean_iou": 0.11226526195101444,
+        "negative_queries": 75,
+        "negative_candidates": 20
+      },
+      "0.5": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 7,
+        "merged_positive_hits": 23,
+        "mean_best_event_iou": 0.10505579375708649,
+        "macro_group_mean_iou": 0.11103069404977987,
+        "negative_queries": 75,
+        "negative_candidates": 19
+      },
+      "0.8": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 7,
+        "merged_positive_hits": 23,
+        "mean_best_event_iou": 0.10469932492882127,
+        "macro_group_mean_iou": 0.11093806065359124,
+        "negative_queries": 75,
+        "negative_candidates": 10
+      },
+      "0.95": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 7,
+        "merged_positive_hits": 10,
+        "mean_best_event_iou": 0.05391916036084053,
+        "macro_group_mean_iou": 0.037230112111662626,
+        "negative_queries": 75,
+        "negative_candidates": 5
+      }
+    },
+    "tied4_4": {
+      "ungated": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 9,
+        "merged_positive_hits": 22,
+        "mean_best_event_iou": 0.10787878770471174,
+        "macro_group_mean_iou": 0.109168280510459,
+        "negative_queries": 75,
+        "negative_candidates": 18
+      },
+      "0.5": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 9,
+        "merged_positive_hits": 22,
+        "mean_best_event_iou": 0.10777731221684882,
+        "macro_group_mean_iou": 0.10873757343975193,
+        "negative_queries": 75,
+        "negative_candidates": 16
+      },
+      "0.8": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 9,
+        "merged_positive_hits": 22,
+        "mean_best_event_iou": 0.10742084338858363,
+        "macro_group_mean_iou": 0.10864494004356327,
+        "negative_queries": 75,
+        "negative_candidates": 12
+      },
+      "0.95": {
+        "positive_queries": 116,
+        "top1_hits": 1,
+        "top3_hits": 9,
+        "merged_positive_hits": 13,
+        "mean_best_event_iou": 0.07551798464411198,
+        "macro_group_mean_iou": 0.05902778322316368,
+        "negative_queries": 75,
+        "negative_candidates": 6
+      }
+    },
+    "untied4_1": {
+      "ungated": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 7,
+        "merged_positive_hits": 19,
+        "mean_best_event_iou": 0.11009510662976418,
+        "macro_group_mean_iou": 0.1080081868083639,
+        "negative_queries": 75,
+        "negative_candidates": 21
+      },
+      "0.5": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 7,
+        "merged_positive_hits": 19,
+        "mean_best_event_iou": 0.10895329748736288,
+        "macro_group_mean_iou": 0.10754518304180487,
+        "negative_queries": 75,
+        "negative_candidates": 19
+      },
+      "0.8": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 7,
+        "merged_positive_hits": 16,
+        "mean_best_event_iou": 0.09479435119879849,
+        "macro_group_mean_iou": 0.08861555071001721,
+        "negative_queries": 75,
+        "negative_candidates": 9
+      },
+      "0.95": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 7,
+        "merged_positive_hits": 6,
+        "mean_best_event_iou": 0.025707190747043897,
+        "macro_group_mean_iou": 0.019545030199479518,
+        "negative_queries": 75,
+        "negative_candidates": 3
+      }
+    },
+    "untied4_2": {
+      "ungated": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 9,
+        "merged_positive_hits": 24,
+        "mean_best_event_iou": 0.12240728004098293,
+        "macro_group_mean_iou": 0.13448124270696693,
+        "negative_queries": 75,
+        "negative_candidates": 21
+      },
+      "0.5": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 9,
+        "merged_positive_hits": 24,
+        "mean_best_event_iou": 0.12240728004098293,
+        "macro_group_mean_iou": 0.13448124270696693,
+        "negative_queries": 75,
+        "negative_candidates": 17
+      },
+      "0.8": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 9,
+        "merged_positive_hits": 23,
+        "mean_best_event_iou": 0.11664510222488082,
+        "macro_group_mean_iou": 0.12473512899963678,
+        "negative_queries": 75,
+        "negative_candidates": 10
+      },
+      "0.95": {
+        "positive_queries": 116,
+        "top1_hits": 3,
+        "top3_hits": 9,
+        "merged_positive_hits": 7,
+        "mean_best_event_iou": 0.03601062726802278,
+        "macro_group_mean_iou": 0.021718724831010325,
+        "negative_queries": 75,
+        "negative_candidates": 4
+      }
+    },
+    "untied4_4": {
+      "ungated": {
+        "positive_queries": 116,
+        "top1_hits": 4,
+        "top3_hits": 8,
+        "merged_positive_hits": 21,
+        "mean_best_event_iou": 0.11138186292072443,
+        "macro_group_mean_iou": 0.12533252680357387,
+        "negative_queries": 75,
+        "negative_candidates": 16
+      },
+      "0.5": {
+        "positive_queries": 116,
+        "top1_hits": 4,
+        "top3_hits": 8,
+        "merged_positive_hits": 21,
+        "mean_best_event_iou": 0.11138186292072443,
+        "macro_group_mean_iou": 0.12533252680357387,
+        "negative_queries": 75,
+        "negative_candidates": 16
+      },
+      "0.8": {
+        "positive_queries": 116,
+        "top1_hits": 4,
+        "top3_hits": 8,
+        "merged_positive_hits": 21,
+        "mean_best_event_iou": 0.11138186292072443,
+        "macro_group_mean_iou": 0.12533252680357387,
+        "negative_queries": 75,
+        "negative_candidates": 12
+      },
+      "0.95": {
+        "positive_queries": 116,
+        "top1_hits": 4,
+        "top3_hits": 8,
+        "merged_positive_hits": 5,
+        "mean_best_event_iou": 0.02129718038410602,
+        "macro_group_mean_iou": 0.035087234107298734,
+        "negative_queries": 75,
+        "negative_candidates": 4
+      }
+    }
+  },
+  "gate_passes": {
+    "single_1": {
+      "ungated": {
+        "positive_queries_pass": 116,
+        "negative_queries_pass": 75
+      },
+      "0.5": {
+        "positive_queries_pass": 78,
+        "negative_queries_pass": 17
+      },
+      "0.8": {
+        "positive_queries_pass": 66,
+        "negative_queries_pass": 10
+      },
+      "0.95": {
+        "positive_queries_pass": 38,
+        "negative_queries_pass": 3
+      }
+    },
+    "tied4_1": {
+      "ungated": {
+        "positive_queries_pass": 116,
+        "negative_queries_pass": 75
+      },
+      "0.5": {
+        "positive_queries_pass": 84,
+        "negative_queries_pass": 19
+      },
+      "0.8": {
+        "positive_queries_pass": 64,
+        "negative_queries_pass": 8
+      },
+      "0.95": {
+        "positive_queries_pass": 15,
+        "negative_queries_pass": 3
+      }
+    },
+    "tied4_2": {
+      "ungated": {
+        "positive_queries_pass": 116,
+        "negative_queries_pass": 75
+      },
+      "0.5": {
+        "positive_queries_pass": 80,
+        "negative_queries_pass": 19
+      },
+      "0.8": {
+        "positive_queries_pass": 69,
+        "negative_queries_pass": 10
+      },
+      "0.95": {
+        "positive_queries_pass": 32,
+        "negative_queries_pass": 5
+      }
+    },
+    "tied4_4": {
+      "ungated": {
+        "positive_queries_pass": 116,
+        "negative_queries_pass": 75
+      },
+      "0.5": {
+        "positive_queries_pass": 76,
+        "negative_queries_pass": 17
+      },
+      "0.8": {
+        "positive_queries_pass": 69,
+        "negative_queries_pass": 12
+      },
+      "0.95": {
+        "positive_queries_pass": 45,
+        "negative_queries_pass": 6
+      }
+    },
+    "untied4_1": {
+      "ungated": {
+        "positive_queries_pass": 116,
+        "negative_queries_pass": 75
+      },
+      "0.5": {
+        "positive_queries_pass": 81,
+        "negative_queries_pass": 19
+      },
+      "0.8": {
+        "positive_queries_pass": 64,
+        "negative_queries_pass": 9
+      },
+      "0.95": {
+        "positive_queries_pass": 12,
+        "negative_queries_pass": 3
+      }
+    },
+    "untied4_2": {
+      "ungated": {
+        "positive_queries_pass": 116,
+        "negative_queries_pass": 75
+      },
+      "0.5": {
+        "positive_queries_pass": 80,
+        "negative_queries_pass": 17
+      },
+      "0.8": {
+        "positive_queries_pass": 67,
+        "negative_queries_pass": 10
+      },
+      "0.95": {
+        "positive_queries_pass": 19,
+        "negative_queries_pass": 4
+      }
+    },
+    "untied4_4": {
+      "ungated": {
+        "positive_queries_pass": 116,
+        "negative_queries_pass": 75
+      },
+      "0.5": {
+        "positive_queries_pass": 75,
+        "negative_queries_pass": 17
+      },
+      "0.8": {
+        "positive_queries_pass": 70,
+        "negative_queries_pass": 12
+      },
+      "0.95": {
+        "positive_queries_pass": 11,
+        "negative_queries_pass": 4
+      }
+    }
+  },
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "train_queries": 185,
+      "held_queries": 6,
+      "variants": {
+        "single": {
+          "fit_s": 1.5353922290014452,
+          "trace": [
+            2.0938742117563445,
+            1.9017707400746486,
+            1.6656807572497363,
+            1.5236929975982636,
+            1.4028545585013497
+          ],
+          "inference": {
+            "encode_s": 0.00018537599862611387,
+            "loop_s": [
+              0.0009092680011235643
+            ],
+            "query_count": 6,
+            "pts_slices": 930
+          }
+        },
+        "tied4": {
+          "fit_s": 5.940466444999402,
+          "trace": [
+            2.0939600815023294,
+            1.888550271559896,
+            1.6634736584077419,
+            1.5097286715143208,
+            1.4020392301440867
+          ],
+          "inference": {
+            "encode_s": 0.00016179100020963233,
+            "loop_s": [
+              0.0006223630007298198,
+              0.003234710999095114,
+              0.0013787050011160318,
+              0.0007381489995168522
+            ],
+            "query_count": 6,
+            "pts_slices": 930
+          }
+        },
+        "untied4": {
+          "fit_s": 6.100067251998553,
+          "trace": [
+            2.0939600815023294,
+            1.878557221311417,
+            1.6463624715781147,
+            1.5010075541298469,
+            1.3922309517931648
+          ],
+          "inference": {
+            "encode_s": 0.00020911100000375882,
+            "loop_s": [
+              0.001038789998347056,
+              0.0006466970007750206,
+              0.0008438960012426833,
+              0.0012366989994916366
+            ],
+            "query_count": 6,
+            "pts_slices": 930
+          }
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "train_queries": 185,
+      "held_queries": 6,
+      "variants": {
+        "single": {
+          "fit_s": 1.9027515600009792,
+          "trace": [
+            2.0914649519472066,
+            1.8872055324219739,
+            1.6534763031689095,
+            1.5162045344083732,
+            1.4026631748200775
+          ],
+          "inference": {
+            "encode_s": 0.0001366950000374345,
+            "loop_s": [
+              0.0006622769997193245
+            ],
+            "query_count": 6,
+            "pts_slices": 690
+          }
+        },
+        "tied4": {
+          "fit_s": 5.976578110999981,
+          "trace": [
+            2.0957029473072613,
+            1.8787201005298275,
+            1.6473585812723521,
+            1.5150390486210936,
+            1.4382078378618588
+          ],
+          "inference": {
+            "encode_s": 0.00012326000069151632,
+            "loop_s": [
+              0.0005585130002145888,
+              0.00048295099986717105,
+              0.0005008150001231115,
+              0.0004643560005206382
+            ],
+            "query_count": 6,
+            "pts_slices": 690
+          }
+        },
+        "untied4": {
+          "fit_s": 8.567423297999994,
+          "trace": [
+            2.0957029473072613,
+            1.8670489152478265,
+            1.6352652232799691,
+            1.5035292856390357,
+            1.4242626353446486
+          ],
+          "inference": {
+            "encode_s": 0.00040218100002675783,
+            "loop_s": [
+              0.000870162999490276,
+              0.001253347998499521,
+              0.0006084550004743505,
+              0.0005879660002392484
+            ],
+            "query_count": 6,
+            "pts_slices": 690
+          }
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "train_queries": 185,
+      "held_queries": 6,
+      "variants": {
+        "single": {
+          "fit_s": 1.62932772899876,
+          "trace": [
+            2.096146635534267,
+            1.9051012109009438,
+            1.6706124360470778,
+            1.544127979549979,
+            1.4280604401693588
+          ],
+          "inference": {
+            "encode_s": 0.00015716400048404466,
+            "loop_s": [
+              0.0007771800010232255
+            ],
+            "query_count": 6,
+            "pts_slices": 1086
+          }
+        },
+        "tied4": {
+          "fit_s": 5.9183105989995966,
+          "trace": [
+            2.098033238376299,
+            1.884350989831277,
+            1.6563147910635867,
+            1.5467142678829178,
+            1.4446583350447417
+          ],
+          "inference": {
+            "encode_s": 0.0006013100010022754,
+            "loop_s": [
+              0.0028263740005058935,
+              0.003265200999521767,
+              0.002448160001222277,
+              0.0027305460007482907
+            ],
+            "query_count": 6,
+            "pts_slices": 1086
+          }
+        },
+        "untied4": {
+          "fit_s": 18.007761701001073,
+          "trace": [
+            2.098033238376299,
+            1.8752443200474909,
+            1.6503591433694118,
+            1.5358068619073524,
+            1.4399676046703125
+          ],
+          "inference": {
+            "encode_s": 0.0002625500001158798,
+            "loop_s": [
+              0.0009689689995866502,
+              0.002636872999573825,
+              0.0008360609990631929,
+              0.0029705960005230736
+            ],
+            "query_count": 6,
+            "pts_slices": 1086
+          }
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "train_queries": 160,
+      "held_queries": 31,
+      "variants": {
+        "single": {
+          "fit_s": 2.8236961199982034,
+          "trace": [
+            2.089614445559702,
+            1.8887341643220021,
+            1.6331462041371845,
+            1.4770777839938987,
+            1.3505194274791323
+          ],
+          "inference": {
+            "encode_s": 0.005979262999971979,
+            "loop_s": [
+              0.013025520000155666
+            ],
+            "query_count": 31,
+            "pts_slices": 2947
+          }
+        },
+        "tied4": {
+          "fit_s": 10.060598825999477,
+          "trace": [
+            2.091801392681029,
+            1.8700632022742665,
+            1.6211956406253396,
+            1.4679519414924922,
+            1.375566362102169
+          ],
+          "inference": {
+            "encode_s": 0.0023783800006640377,
+            "loop_s": [
+              0.0055416779996448895,
+              0.007888198000728153,
+              0.01016052099839726,
+              0.005582013000093866
+            ],
+            "query_count": 31,
+            "pts_slices": 2947
+          }
+        },
+        "untied4": {
+          "fit_s": 15.453232163999928,
+          "trace": [
+            2.091801392681029,
+            1.8592736927507034,
+            1.598272561638427,
+            1.4654759176270138,
+            1.3497292217117227
+          ],
+          "inference": {
+            "encode_s": 0.0011036399992008228,
+            "loop_s": [
+              0.00392225299947313,
+              0.005839872001160984,
+              0.004678605000663083,
+              0.011786136999944574
+            ],
+            "query_count": 31,
+            "pts_slices": 2947
+          }
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "train_queries": 175,
+      "held_queries": 16,
+      "variants": {
+        "single": {
+          "fit_s": 2.8985796140004823,
+          "trace": [
+            2.09141998127432,
+            1.8951830248462624,
+            1.6497648337314428,
+            1.5004744327282222,
+            1.3586861146761953
+          ],
+          "inference": {
+            "encode_s": 0.0003320600008009933,
+            "loop_s": [
+              0.001606489000550937
+            ],
+            "query_count": 16,
+            "pts_slices": 1394
+          }
+        },
+        "tied4": {
+          "fit_s": 8.587636746999124,
+          "trace": [
+            2.0930029543477695,
+            1.8788369398082088,
+            1.6421190423808987,
+            1.479579606166642,
+            1.372922918116501
+          ],
+          "inference": {
+            "encode_s": 0.0018571079999674112,
+            "loop_s": [
+              0.004282004998458433,
+              0.0022127020001789788,
+              0.0036536440002237214,
+              0.004368316000181949
+            ],
+            "query_count": 16,
+            "pts_slices": 1394
+          }
+        },
+        "untied4": {
+          "fit_s": 7.405772924001212,
+          "trace": [
+            2.0930029543477695,
+            1.867720475419893,
+            1.6241923262582336,
+            1.4796591339608798,
+            1.36876868389569
+          ],
+          "inference": {
+            "encode_s": 0.00031499899887421634,
+            "loop_s": [
+              0.0015182150000327965,
+              0.0015133260003494797,
+              0.0014440760005527409,
+              0.001398791999235982
+            ],
+            "query_count": 16,
+            "pts_slices": 1394
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "train_queries": 182,
+      "held_queries": 9,
+      "variants": {
+        "single": {
+          "fit_s": 2.323209374000726,
+          "trace": [
+            2.0893587013438633,
+            1.9037389445986206,
+            1.682617661965005,
+            1.5497963362857616,
+            1.4232236511695022
+          ],
+          "inference": {
+            "encode_s": 0.00015191400052572135,
+            "loop_s": [
+              0.0006989339999563526
+            ],
+            "query_count": 9,
+            "pts_slices": 540
+          }
+        },
+        "tied4": {
+          "fit_s": 8.945524321999983,
+          "trace": [
+            2.0902155601476244,
+            1.8916309152604638,
+            1.6792081259936393,
+            1.550748140438404,
+            1.4468629785057399
+          ],
+          "inference": {
+            "encode_s": 0.00024845299958542455,
+            "loop_s": [
+              0.001002932000119472,
+              0.0007817700006853556,
+              0.001108228998418781,
+              0.0009130449998338008
+            ],
+            "query_count": 9,
+            "pts_slices": 540
+          }
+        },
+        "untied4": {
+          "fit_s": 9.837146720001329,
+          "trace": [
+            2.0902155601476244,
+            1.8800772433340196,
+            1.665026413234763,
+            1.5416318552524473,
+            1.4425846136429663
+          ],
+          "inference": {
+            "encode_s": 0.0001444000008632429,
+            "loop_s": [
+              0.0006386919994838536,
+              0.0006667449997621588,
+              0.0006802200005040504,
+              0.000662866999846301
+            ],
+            "query_count": 9,
+            "pts_slices": 540
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "train_queries": 183,
+      "held_queries": 8,
+      "variants": {
+        "single": {
+          "fit_s": 3.1557560340006603,
+          "trace": [
+            2.0896328337804713,
+            1.8931619441723901,
+            1.6784061044415486,
+            1.5707444157773938,
+            1.4651371034772658
+          ],
+          "inference": {
+            "encode_s": 0.0001329789993178565,
+            "loop_s": [
+              0.0008588139990024501
+            ],
+            "query_count": 8,
+            "pts_slices": 464
+          }
+        },
+        "tied4": {
+          "fit_s": 6.50664087199948,
+          "trace": [
+            2.088442812913468,
+            1.8739253801886782,
+            1.662541217579934,
+            1.5528097492445287,
+            1.4612369349019363
+          ],
+          "inference": {
+            "encode_s": 0.00016537800001970027,
+            "loop_s": [
+              0.0007079019997036085,
+              0.0005652959989674855,
+              0.0005503169995790813,
+              0.0005549859997699969
+            ],
+            "query_count": 8,
+            "pts_slices": 464
+          }
+        },
+        "untied4": {
+          "fit_s": 9.532306627001162,
+          "trace": [
+            2.088442812913468,
+            1.8608329151352292,
+            1.6546962352069805,
+            1.5411194211490749,
+            1.4465834252023508
+          ],
+          "inference": {
+            "encode_s": 0.0001318360009463504,
+            "loop_s": [
+              0.0007347819991991855,
+              0.0005370129983930383,
+              0.0006692599999951199,
+              0.0005385959993873257
+            ],
+            "query_count": 8,
+            "pts_slices": 464
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "train_queries": 184,
+      "held_queries": 7,
+      "variants": {
+        "single": {
+          "fit_s": 3.525230413000827,
+          "trace": [
+            2.0886182767166677,
+            1.905391519404919,
+            1.6848031685764313,
+            1.5418579749698917,
+            1.3993847381273878
+          ],
+          "inference": {
+            "encode_s": 0.0001092530001187697,
+            "loop_s": [
+              0.0008485950002068421
+            ],
+            "query_count": 7,
+            "pts_slices": 441
+          }
+        },
+        "tied4": {
+          "fit_s": 7.480149581999285,
+          "trace": [
+            2.089974747623721,
+            1.8903899932625865,
+            1.6755039837902421,
+            1.5458497274793404,
+            1.4061659116885976
+          ],
+          "inference": {
+            "encode_s": 0.0001339410009677522,
+            "loop_s": [
+              0.0009349149986519478,
+              0.000543254000149318,
+              0.0005585430008068215,
+              0.0005306799994286848
+            ],
+            "query_count": 7,
+            "pts_slices": 441
+          }
+        },
+        "untied4": {
+          "fit_s": 9.335100801999943,
+          "trace": [
+            2.089974747623721,
+            1.87895334574905,
+            1.6609234324029196,
+            1.535622958872843,
+            1.4293863216829665
+          ],
+          "inference": {
+            "encode_s": 0.00013308900088304654,
+            "loop_s": [
+              0.0005969539997749962,
+              0.0005713459995604353,
+              0.0005903319997742074,
+              0.0006485809990408598
+            ],
+            "query_count": 7,
+            "pts_slices": 441
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-clothing-folding",
+      "train_queries": 185,
+      "held_queries": 6,
+      "variants": {
+        "single": {
+          "fit_s": 1.8849691790001089,
+          "trace": [
+            2.0890047504266156,
+            1.8980853550191634,
+            1.6711155618307831,
+            1.5401670864567896,
+            1.4288761008465523
+          ],
+          "inference": {
+            "encode_s": 0.00011657699906209018,
+            "loop_s": [
+              0.0007038339990685927
+            ],
+            "query_count": 6,
+            "pts_slices": 390
+          }
+        },
+        "tied4": {
+          "fit_s": 6.212447026999143,
+          "trace": [
+            2.089674977449756,
+            1.8802427223753018,
+            1.6543599396022244,
+            1.5239145130042822,
+            1.4471239253781247
+          ],
+          "inference": {
+            "encode_s": 0.00044402900130080525,
+            "loop_s": [
+              0.0007543980009359075,
+              0.00059568200049398,
+              0.0005092209994472796,
+              0.0005573700000240933
+            ],
+            "query_count": 6,
+            "pts_slices": 390
+          }
+        },
+        "untied4": {
+          "fit_s": 5.813032813999598,
+          "trace": [
+            2.089674977449756,
+            1.868133045565255,
+            1.637863135493897,
+            1.5121937431743797,
+            1.4359417438526694
+          ],
+          "inference": {
+            "encode_s": 0.00013583300096797757,
+            "loop_s": [
+              0.0005844719999004155,
+              0.0006435409995901864,
+              0.0004848549997404916,
+              0.0005539640005736146
+            ],
+            "query_count": 6,
+            "pts_slices": 390
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-juggle-tear",
+      "train_queries": 184,
+      "held_queries": 7,
+      "variants": {
+        "single": {
+          "fit_s": 1.682757540998864,
+          "trace": [
+            2.088806353977916,
+            1.9090647390602011,
+            1.691820767478739,
+            1.5596551510602839,
+            1.4372446231527711
+          ],
+          "inference": {
+            "encode_s": 0.00011987400102952961,
+            "loop_s": [
+              0.0006030259992257925
+            ],
+            "query_count": 7,
+            "pts_slices": 399
+          }
+        },
+        "tied4": {
+          "fit_s": 6.000170147999597,
+          "trace": [
+            2.089916483663064,
+            1.8943772334006193,
+            1.6795398415479101,
+            1.5569876165736056,
+            1.452266439695788
+          ],
+          "inference": {
+            "encode_s": 0.00011833100143121555,
+            "loop_s": [
+              0.000547621999430703,
+              0.0005615079990093363,
+              0.0004840540004806826,
+              0.0005166450009710388
+            ],
+            "query_count": 7,
+            "pts_slices": 399
+          }
+        },
+        "untied4": {
+          "fit_s": 6.175840027999584,
+          "trace": [
+            2.089916483663064,
+            1.8827259582069296,
+            1.6635446489952417,
+            1.5471828042282947,
+            1.456508891569781
+          ],
+          "inference": {
+            "encode_s": 0.00011609700050030369,
+            "loop_s": [
+              0.0005882379991817288,
+              0.0006741090001014527,
+              0.0004842039998038672,
+              0.0005146610001247609
+            ],
+            "query_count": 7,
+            "pts_slices": 399
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "train_queries": 184,
+      "held_queries": 7,
+      "variants": {
+        "single": {
+          "fit_s": 2.098046744000385,
+          "trace": [
+            2.0903613271809514,
+            1.9072665585385091,
+            1.6780798547524818,
+            1.5459391663143713,
+            1.424317204833544
+          ],
+          "inference": {
+            "encode_s": 0.00012814899855584372,
+            "loop_s": [
+              0.0011107840000477154
+            ],
+            "query_count": 7,
+            "pts_slices": 427
+          }
+        },
+        "tied4": {
+          "fit_s": 6.767738611000823,
+          "trace": [
+            2.092498402991752,
+            1.8910930012841543,
+            1.6747864621956547,
+            1.572314265579704,
+            1.4573375150434271
+          ],
+          "inference": {
+            "encode_s": 0.0001630039987503551,
+            "loop_s": [
+              0.0008309009990625782,
+              0.0005688519995601382,
+              0.0005867250001756474,
+              0.0005013770005461993
+            ],
+            "query_count": 7,
+            "pts_slices": 427
+          }
+        },
+        "untied4": {
+          "fit_s": 6.674763040000471,
+          "trace": [
+            2.092498402991752,
+            1.8800718785592456,
+            1.6594819889500583,
+            1.5573371278074837,
+            1.4524989104322457
+          ],
+          "inference": {
+            "encode_s": 0.0005201510011829669,
+            "loop_s": [
+              0.0010397610003565205,
+              0.0005030790016462561,
+              0.00038959700032137334,
+              0.0015645130006305408
+            ],
+            "query_count": 7,
+            "pts_slices": 427
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "train_queries": 186,
+      "held_queries": 5,
+      "variants": {
+        "single": {
+          "fit_s": 2.1025567870001396,
+          "trace": [
+            2.0873821579247145,
+            1.8979269665216234,
+            1.6757098791693044,
+            1.5320179497056912,
+            1.4061905859730237
+          ],
+          "inference": {
+            "encode_s": 0.0008296189989778213,
+            "loop_s": [
+              0.0011952509994443972
+            ],
+            "query_count": 5,
+            "pts_slices": 305
+          }
+        },
+        "tied4": {
+          "fit_s": 9.541614305999246,
+          "trace": [
+            2.089438976689436,
+            1.8814481958957365,
+            1.6759794844062232,
+            1.5363382117616633,
+            1.4418981860233933
+          ],
+          "inference": {
+            "encode_s": 0.0004651989984267857,
+            "loop_s": [
+              0.0007356730002356926,
+              0.0005772670010628644,
+              0.0004422759993758518,
+              0.000753846999941743
+            ],
+            "query_count": 5,
+            "pts_slices": 305
+          }
+        },
+        "untied4": {
+          "fit_s": 20.64694060599868,
+          "trace": [
+            2.089438976689436,
+            1.869114633105792,
+            1.6654441962038948,
+            1.5394330466000332,
+            1.4387522091809601
+          ],
+          "inference": {
+            "encode_s": 0.028768771000613924,
+            "loop_s": [
+              0.3097160029992665,
+              0.004003183999884641,
+              0.0038077489989518654,
+              0.0027003519990103086
+            ],
+            "query_count": 5,
+            "pts_slices": 305
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "train_queries": 183,
+      "held_queries": 8,
+      "variants": {
+        "single": {
+          "fit_s": 5.255527452000024,
+          "trace": [
+            2.0910848151209547,
+            1.9050965948216012,
+            1.6799796029772835,
+            1.548106155251499,
+            1.436315124742832
+          ],
+          "inference": {
+            "encode_s": 0.0001557710002089152,
+            "loop_s": [
+              0.0009013630005938467
+            ],
+            "query_count": 8,
+            "pts_slices": 528
+          }
+        },
+        "tied4": {
+          "fit_s": 20.14042144099949,
+          "trace": [
+            2.0906680079206343,
+            1.8833556279387773,
+            1.6686708447103396,
+            1.5535455618561633,
+            1.464323595407203
+          ],
+          "inference": {
+            "encode_s": 0.001027788999635959,
+            "loop_s": [
+              0.0066362500001559965,
+              0.000749249000364216,
+              0.0034285609999642475,
+              0.0006585899991478072
+            ],
+            "query_count": 8,
+            "pts_slices": 528
+          }
+        },
+        "untied4": {
+          "fit_s": 19.805063064000933,
+          "trace": [
+            2.0906680079206343,
+            1.86879382842451,
+            1.6544876206183874,
+            1.542515874055349,
+            1.4689761587440757
+          ],
+          "inference": {
+            "encode_s": 0.00021552199905272573,
+            "loop_s": [
+              0.0008547760007786565,
+              0.0008069060004345374,
+              0.0008438550012215273,
+              0.0008228759998019086
+            ],
+            "query_count": 8,
+            "pts_slices": 528
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "train_queries": 139,
+      "held_queries": 52,
+      "variants": {
+        "single": {
+          "fit_s": 1.6112495880006463,
+          "trace": [
+            2.090615552538366,
+            1.9104808404643843,
+            1.684938441117754,
+            1.5446568094867206,
+            1.4097063057456145
+          ],
+          "inference": {
+            "encode_s": 0.0006136259999038884,
+            "loop_s": [
+              0.0030972019994806033
+            ],
+            "query_count": 52,
+            "pts_slices": 3321
+          }
+        },
+        "tied4": {
+          "fit_s": 5.25979905800159,
+          "trace": [
+            2.091662788110683,
+            1.8933998474279268,
+            1.6746364047755842,
+            1.5347584983349891,
+            1.4243137261675358
+          ],
+          "inference": {
+            "encode_s": 0.0006399150006473064,
+            "loop_s": [
+              0.0031105569996725535,
+              0.003514942998663173,
+              0.0033912420003616717,
+              0.003326139998534927
+            ],
+            "query_count": 52,
+            "pts_slices": 3321
+          }
+        },
+        "untied4": {
+          "fit_s": 4.780047029998968,
+          "trace": [
+            2.091662788110683,
+            1.8818386775080551,
+            1.65903144989574,
+            1.5281416333038969,
+            1.423329241940638
+          ],
+          "inference": {
+            "encode_s": 0.0006688789999316214,
+            "loop_s": [
+              0.002964405000966508,
+              0.0032649259992467705,
+              0.0033455359989602584,
+              0.003302004999568453
+            ],
+            "query_count": 52,
+            "pts_slices": 3321
+          }
+        }
+      }
+    },
+    {
+      "group": "perception-writing-paper",
+      "train_queries": 174,
+      "held_queries": 17,
+      "variants": {
+        "single": {
+          "fit_s": 1.6217159789994184,
+          "trace": [
+            2.0908612445713226,
+            1.9038143437942099,
+            1.6674866696900796,
+            1.5311576543732413,
+            1.418536287560325
+          ],
+          "inference": {
+            "encode_s": 0.00030447900098806713,
+            "loop_s": [
+              0.0013640770011988934
+            ],
+            "query_count": 17,
+            "pts_slices": 1108
+          }
+        },
+        "tied4": {
+          "fit_s": 5.432992242000182,
+          "trace": [
+            2.0917063706911074,
+            1.8832211276306026,
+            1.6542981869553741,
+            1.519593962200796,
+            1.4315398075848007
+          ],
+          "inference": {
+            "encode_s": 0.0002775780012598261,
+            "loop_s": [
+              0.001431532999049523,
+              0.0012773349990311544,
+              0.0012222519999340875,
+              0.0012089979991287692
+            ],
+            "query_count": 17,
+            "pts_slices": 1108
+          }
+        },
+        "untied4": {
+          "fit_s": 6.828877170000851,
+          "trace": [
+            2.0917063706911074,
+            1.870978734062999,
+            1.638491449455422,
+            1.508983736738363,
+            1.4268930769367607
+          ],
+          "inference": {
+            "encode_s": 0.00025556699984008446,
+            "loop_s": [
+              0.0013304839994816575,
+              0.0012016130003758008,
+              0.001211210999827017,
+              0.0011833700009447057
+            ],
+            "query_count": 17,
+            "pts_slices": 1108
+          }
+        }
+      }
+    }
+  ]
+}
