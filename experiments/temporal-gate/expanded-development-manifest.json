@@ -1,0 +1,1859 @@
+{
+  "status": "expanded_development_only_no_independent_test",
+  "base_manifest_sha256": "75c2727bd77da56b62843a85c62c5ed90ee667979e24c4bd063f6cd57d2c8068",
+  "probe_sha256": "09001ccbbb2c11affe07048d6f69ef19a469aa7bfda70a6319d56b6baca2b90a",
+  "reviews_sha256": "49e31989d82e0cbf37bc4775aa5d65ff4fc72d6dfc06b628055509f78572e13a",
+  "sources": [
+    {
+      "file": "video_10993.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "9ccfbf39dade7e6108b610e37eb7d478a3b5ad5463d169dfd3ad69dbbfd1921b",
+      "indexed_sha256": "6e6f7337f71e3038dc75300bc0dcb6b3253f2e0d0d4a81be6344d44831360847",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Clapping hands",
+          "intervals": [
+            [
+              0.371515,
+              1.89135
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              18.541983,
+              31.038401
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              17.292341,
+              18.238016
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.533058,
+              4.390633
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              7.464077,
+              14.995702
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.52573,
+              6.619724
+            ],
+            [
+              15.941377,
+              16.887052
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 998,
+        "sample_frames": 34,
+        "duration_s": 33.707106,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.000506999999998925,
+        "annotation_endpoint_median_error_s": 0.00018349999999989208,
+        "repeated_labels": 1
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification.",
+      "sampling_coverage": {
+        "intervals": 7,
+        "zero_samples": 1,
+        "less_than_two_samples": 3
+      }
+    },
+    {
+      "file": "video_2564.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "43aa9f4c7eec12c0599c915fc3e6fe29b8825bc1c9d09ebe5ad96d4082b55950",
+      "indexed_sha256": "bdd2f36f7545451ca867d182ebff8ec31fe2886c7a53f2828e017ba6de926bce",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              29.182726,
+              30.117642
+            ]
+          ]
+        },
+        {
+          "text": "Cutting something with something",
+          "intervals": [
+            [
+              6.243901,
+              14.090515
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              0.267119,
+              5.776443
+            ],
+            [
+              6.177122,
+              14.023736
+            ],
+            [
+              14.557973,
+              21.83696
+            ],
+            [
+              26.478148,
+              29.149336
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              28.548319,
+              31.720354
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.10017,
+              0.901526
+            ],
+            [
+              25.643402,
+              26.444759
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              15.659838,
+              23.506452
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              1.135255,
+              5.208816
+            ],
+            [
+              26.511538,
+              28.514929
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 951,
+        "sample_frames": 32,
+        "duration_s": 31.753982,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.00023799999999951638,
+        "annotation_endpoint_median_error_s": 0.00013999999999825263,
+        "repeated_labels": 3
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification.",
+      "sampling_coverage": {
+        "intervals": 12,
+        "zero_samples": 1,
+        "less_than_two_samples": 3
+      }
+    },
+    {
+      "file": "video_874.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "208eb2914766296d4af10361c3683381d330480b9edb5fbff20238740af18a0e",
+      "indexed_sha256": "886ebf346c66df12138b071c3d101be43f3f71470f361111af33b6535eb9ab12",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              21.413584,
+              26.817643
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              8.477618,
+              10.50414
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              19.319511,
+              26.412339
+            ],
+            [
+              32.89721,
+              35.025058
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.675507,
+              2.634479
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              10.402814,
+              19.116859
+            ],
+            [
+              29.789876,
+              32.627007
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.465602,
+              7.126603
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              27.459375,
+              29.317021
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 1038,
+        "sample_frames": 35,
+        "duration_s": 35.059277,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.0004429999999970846,
+        "annotation_endpoint_median_error_s": 0.00025750000000179796,
+        "repeated_labels": 2
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification.",
+      "sampling_coverage": {
+        "intervals": 9,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      }
+    },
+    {
+      "file": "video_3501.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "8de619c6bc3ae7b7f676b3d33fba85b954a69a544c4245bf3b3282ec380a4d16",
+      "indexed_sha256": "1921b4583d80409fb875838f63138593cafe6571d2678f19e76853dfb5a8aabf",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              17.861399,
+              20.127397
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              33.856681,
+              34.923033
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              29.124743,
+              34.923033
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.266588,
+              4.032144
+            ],
+            [
+              21.060455,
+              22.493366
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              7.764377,
+              17.794752
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.66588,
+              7.297848
+            ],
+            [
+              21.726925,
+              31.324095
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 1049,
+        "sample_frames": 34,
+        "duration_s": 34.95618,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.00017699999999365446,
+        "annotation_endpoint_median_error_s": 0.00010400000000032605,
+        "repeated_labels": 2
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification.",
+      "sampling_coverage": {
+        "intervals": 8,
+        "zero_samples": 0,
+        "less_than_two_samples": 2
+      }
+    },
+    {
+      "file": "video_11430.mp4",
+      "publisher_split": "train",
+      "group": "perception-paper-fold-clap",
+      "source_sha256": "636ef43203138faa372675f24d229cf8b0d88b6f680edaee40891bbfdc73e2e9",
+      "indexed_sha256": "9ff302072eddb3b94c282dbe6d2049c1ed03396a45ec718ad044056643d9bf0d",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Clapping hands",
+          "intervals": [
+            [
+              0.833333,
+              1.5
+            ],
+            [
+              1.9,
+              2.6
+            ],
+            [
+              2.933333,
+              3.633333
+            ],
+            [
+              4.0,
+              4.633333
+            ],
+            [
+              5.033333,
+              5.666667
+            ],
+            [
+              6.0,
+              6.766667
+            ]
+          ]
+        },
+        {
+          "text": "Folding something",
+          "intervals": [
+            [
+              18.8,
+              32.066667
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              8.533333,
+              10.0
+            ],
+            [
+              10.033333,
+              11.066667
+            ],
+            [
+              11.1,
+              12.033333
+            ],
+            [
+              12.066667,
+              12.9
+            ]
+          ]
+        },
+        {
+          "text": "Unfolding something",
+          "intervals": [
+            [
+              14.266667,
+              18.766667
+            ]
+          ]
+        },
+        {
+          "text": "Pouring liquid from a kettle into a mug",
+          "intervals": []
+        },
+        {
+          "text": "Typing on a laptop",
+          "intervals": []
+        },
+        {
+          "text": "Juggling an orange",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 963,
+        "sample_frames": 33,
+        "duration_s": 32.1,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.0,
+        "annotation_endpoint_median_error_s": 0.0,
+        "repeated_labels": 2
+      },
+      "negative_review": "Reviewed entire duration at 1 Hz: seated person gray jacket, plain pale wall, clapping then folding/unfolding paper. No kettle/mug, laptop or orange visible. Distinct script and background, not verified actor identity. Obvious sampled negatives, not dense absence proof.",
+      "sampling_coverage": {
+        "intervals": 12,
+        "zero_samples": 2,
+        "less_than_two_samples": 9
+      }
+    },
+    {
+      "file": "video_5461.mp4",
+      "publisher_split": "train",
+      "group": "perception-appliance-toggle",
+      "source_sha256": "38f0bed02f12a6da33d6d7ff5320d6c3c5b25c921c152d001b90ad80715f4e1d",
+      "indexed_sha256": "b63104a9748bb49059d0a8b1c6ab01d99d9cf154ca80f15d4759f1fcf560433f",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              14.885612,
+              15.860065
+            ],
+            [
+              16.229685,
+              17.069731
+            ],
+            [
+              17.372148,
+              18.14499
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              26.814263,
+              28.359947
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              5.342691,
+              12.46628
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              21.337164,
+              22.479626
+            ],
+            [
+              23.084459,
+              23.622089
+            ],
+            [
+              24.529338,
+              25.335782
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              18.649017,
+              21.26996
+            ],
+            [
+              22.580432,
+              23.28607
+            ],
+            [
+              23.857302,
+              24.56294
+            ]
+          ]
+        },
+        {
+          "text": "Unplugging something from something",
+          "intervals": [
+            [
+              12.600687,
+              13.575141
+            ]
+          ]
+        },
+        {
+          "text": "Pouring liquid from a kettle into a mug",
+          "intervals": []
+        },
+        {
+          "text": "Typing on a laptop",
+          "intervals": []
+        },
+        {
+          "text": "Juggling an orange",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 945,
+        "sample_frames": 32,
+        "duration_s": 31.754032,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.00026800000000193336,
+        "annotation_endpoint_median_error_s": 0.00020149999999929946,
+        "repeated_labels": 3
+      },
+      "negative_review": "Reviewed entire duration at 1 Hz: blue chair, tiled floor, seated person white shirt, objects and electrical appliance/cord. No kettle/mug, laptop or orange visible. Distinct script/background, not verified actor identity. Obvious sampled negatives, not dense absence proof.",
+      "sampling_coverage": {
+        "intervals": 12,
+        "zero_samples": 2,
+        "less_than_two_samples": 9
+      }
+    },
+    {
+      "file": "video_8969.mp4",
+      "publisher_split": "train",
+      "group": "perception-writing-paper",
+      "source_sha256": "c9b2bca565acdebfe793645bdef3e93f87388b097102c2eebe98c4e2fe085212",
+      "indexed_sha256": "f7f938d4f15daa157ef1650f1632e2cd802690418e13797954ea7bd548cc2f14",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              23.320994,
+              24.52036
+            ],
+            [
+              25.553146,
+              26.719196
+            ],
+            [
+              27.885246,
+              29.01798
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              15.158646,
+              21.48863
+            ]
+          ]
+        },
+        {
+          "text": "Working on a computer",
+          "intervals": [
+            [
+              33.082496,
+              33.715495
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              0.0,
+              4.830777
+            ],
+            [
+              4.864093,
+              9.195135
+            ],
+            [
+              9.228451,
+              14.858805
+            ]
+          ]
+        },
+        {
+          "text": "Pouring liquid from a kettle into a mug",
+          "intervals": []
+        },
+        {
+          "text": "Juggling an orange",
+          "intervals": []
+        },
+        {
+          "text": "Using a hair dryer",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 1013,
+        "sample_frames": 33,
+        "duration_s": 33.748667,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.00014299999999423108,
+        "annotation_endpoint_median_error_s": 9.449999999944225e-05,
+        "repeated_labels": 2
+      },
+      "negative_review": "Reviewed entire duration at 1 Hz: wooden table, blue mat, writing and showing paper, placing objects. No kettle/mug, orange or hair dryer visible. The final publisher working-on-computer segment is subsecond and not independently semantically confirmed; retain publisher positive timestamp for diagnostic only. Distinct script/background, not verified actor identity. Obvious sampled negatives, not dense absence proof.",
+      "sampling_coverage": {
+        "intervals": 8,
+        "zero_samples": 1,
+        "less_than_two_samples": 4
+      }
+    },
+    {
+      "file": "video_6677.mp4",
+      "publisher_split": "train",
+      "group": "perception-juggle-tear",
+      "source_sha256": "7d53481254d8be8dd700c229f6794a6828a854a9964d46477dd8afa1b48cc508",
+      "indexed_sha256": "cd41109acd0af945e50213b843400835a44146c13a1d5fcd9309f588df53668e",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              16.7167,
+              17.7177
+            ],
+            [
+              17.784433,
+              18.284933
+            ],
+            [
+              18.351667,
+              18.952267
+            ],
+            [
+              18.985633,
+              19.652967
+            ]
+          ]
+        },
+        {
+          "text": "Juggling something",
+          "intervals": [
+            [
+              2.335667,
+              6.539867
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              20.954267,
+              21.6216
+            ],
+            [
+              22.2222,
+              23.2232
+            ],
+            [
+              23.790433,
+              24.9249
+            ],
+            [
+              25.5255,
+              26.393033
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              6.9069,
+              16.082733
+            ]
+          ]
+        },
+        {
+          "text": "Pouring liquid from a kettle into a mug",
+          "intervals": []
+        },
+        {
+          "text": "Typing on a laptop",
+          "intervals": []
+        },
+        {
+          "text": "Using a hair dryer",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 907,
+        "sample_frames": 31,
+        "duration_s": 30.263597,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 2.6999999999333113e-05,
+        "annotation_endpoint_median_error_s": 1.9000000001767603e-05,
+        "repeated_labels": 2
+      },
+      "negative_review": "Reviewed entire duration at 1 Hz: light tabletop, orange, paper pieces, cup; person black sleeves juggles orange, tears paper, manipulates cup. No kettle, laptop, hair dryer visible. Distinct script/background, not verified actor identity. Obvious sampled negatives, not dense absence proof.",
+      "sampling_coverage": {
+        "intervals": 10,
+        "zero_samples": 1,
+        "less_than_two_samples": 8
+      }
+    },
+    {
+      "file": "rabbit.webm",
+      "publisher_split": "train",
+      "group": "commons-fiver-rabbit",
+      "source_sha256": "3d6cae743f001fb501491ded18bfd8729161bf654fc3d5e30174765dc04fb4e2",
+      "indexed_sha256": "32e385f82b5da669da2d49cbc74ebc0d2fca670110ef0ea880945a6bd83cf3b7",
+      "attribution": "Fiver, der Hellseher; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Eating_black_and_white_rabbit.webm",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Eating_black_and_white_rabbit.webm",
+      "duration_s": 86.603,
+      "original_bytes": 9260097,
+      "queries": [
+        {
+          "text": "Rabbit putting its muzzle into a food bowl",
+          "intervals": [
+            [
+              0,
+              1.5
+            ],
+            [
+              38.5,
+              43.5
+            ]
+          ]
+        },
+        {
+          "text": "Rabbit crouching next to the bread roll, muzzle away from the bowl",
+          "intervals": [
+            [
+              2.5,
+              38
+            ],
+            [
+              44.5,
+              86.5
+            ]
+          ]
+        },
+        {
+          "text": "Rabbit lifts a piece of food from the bowl",
+          "intervals": [
+            [
+              43,
+              44.5
+            ]
+          ]
+        },
+        {
+          "text": "A second rabbit enters the enclosure",
+          "intervals": []
+        },
+        {
+          "text": "Rabbit drinking from a water bottle",
+          "intervals": []
+        },
+        {
+          "text": "Dog running through the enclosure",
+          "intervals": []
+        }
+      ],
+      "negative_review": "Actual 1 Hz source timestamp contact sheets across full clip. Bowl interaction at 0\u20131 and 39\u201343; visible food piece at ~44. Broad muzzle-away ranges based on framing; \u00b11s uncertainty. No second rabbit, bottle or dog visible in sampled frames.",
+      "annotation_status": "manual_approximate_1s_before_scoring"
+    },
+    {
+      "file": "derailleur.ogv",
+      "publisher_split": "train",
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "source_sha256": "db4627569f66f149140a9c272eed43c3f33fb70b227f75c36d18ba3fe15612ce",
+      "indexed_sha256": "f4cd7555ee3afe6cbdbab1e4f25ffc189600b134a3d30342d2d7e6f1c4f730e3",
+      "attribution": "Fanny Schertzer (Inisheer), CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Derailleur.ogv",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Derailleur.ogv",
+      "duration_s": 90.416667,
+      "original_bytes": 15558618,
+      "queries": [
+        {
+          "text": "Wide side view of bicycle rear wheel and rotating pedals",
+          "intervals": [
+            [
+              0,
+              24.5
+            ]
+          ]
+        },
+        {
+          "text": "Close-up of moving bicycle rear derailleur and chain",
+          "intervals": [
+            [
+              24.5,
+              60.5
+            ]
+          ]
+        },
+        {
+          "text": "Close-up of bicycle front chainring and rotating pedal",
+          "intervals": [
+            [
+              60.5,
+              90.4
+            ]
+          ]
+        },
+        {
+          "text": "Cyclist riding bicycle outdoors",
+          "intervals": []
+        },
+        {
+          "text": "Motorcycle engine running",
+          "intervals": []
+        },
+        {
+          "text": "Mechanic removes the rear wheel",
+          "intervals": []
+        }
+      ],
+      "negative_review": "Actual 1 Hz source timestamp contact sheets, three visible framing changes; phase boundaries \u00b10.5\u20131s. No outdoor riding, motorcycle engine or wheel removal; not continuous dense proof.",
+      "annotation_status": "manual_approximate_1s_before_scoring"
+    },
+    {
+      "file": "hummingbird.webm",
+      "publisher_split": "train",
+      "group": "commons-hummingbird-feeding",
+      "source_sha256": "3b0808b817b9e74d46ba3b3342200e605e56978daf974104b66adc935e7bff45",
+      "indexed_sha256": "97de194c19e1a706e1a37137999ed0ed34bfa1e105920b30bcf2855218cea193",
+      "attribution": "HopefullyUsefulContribution; CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Rufous_hummingbird_feeding_in_slow_motion.webm",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Rufous_hummingbird_feeding_in_slow_motion.webm",
+      "duration_s": 61.299,
+      "original_bytes": 30775243,
+      "queries": [
+        {
+          "text": "Hummingbird hovering in front of red feeder, beak away from feeder",
+          "intervals": [
+            [
+              0,
+              27.5
+            ]
+          ]
+        },
+        {
+          "text": "Hummingbird dips its beak into the feeder",
+          "intervals": [
+            [
+              29,
+              51.5
+            ]
+          ]
+        },
+        {
+          "text": "Hummingbird flying upward and away from feeder",
+          "intervals": [
+            [
+              52,
+              61.2
+            ]
+          ]
+        },
+        {
+          "text": "A second bird joins the hummingbird",
+          "intervals": []
+        },
+        {
+          "text": "Butterfly landing on red feeder",
+          "intervals": []
+        },
+        {
+          "text": "A bird perching on a tree branch",
+          "intervals": []
+        }
+      ],
+      "negative_review": "Full 1 Hz actual PTS contact sheets, slow-motion playback; approach, beak dip, upward departure boundaries \u00b11s. No second bird, butterfly, tree branch perching in sampled frames. Not real-time physical timestamps.",
+      "annotation_status": "manual_approximate_1s_before_scoring"
+    },
+    {
+      "source_sha256": "aa37cdfb584d0c489051e3d1dcb45318cc9514cc7640685575099f3c765635db",
+      "indexed_sha256": "a6505d41ea7f2d0167e35703c47632899e63255f2aeb0ffbde3de3ba67a05073",
+      "file": "video_10243.mp4",
+      "group": "perception-box-packing-failed-close",
+      "publisher_split": "train",
+      "duration_s": 30.804659,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              19.223408,
+              20.057758
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.635325,
+              3.170527
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.104999,
+              6.774916
+            ],
+            [
+              7.47577,
+              10.24581
+            ],
+            [
+              11.280403,
+              14.083817
+            ],
+            [
+              14.851418,
+              18.455807
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              0.0,
+              1.568577
+            ]
+          ]
+        },
+        {
+          "text": "Trying to close something but something prevents that",
+          "intervals": [
+            [
+              20.15788,
+              29.2356
+            ]
+          ]
+        },
+        {
+          "text": "Cutting cardboard with scissors",
+          "intervals": []
+        },
+        {
+          "text": "Taking the teddy bear out of the box",
+          "intervals": []
+        },
+        {
+          "text": "Wrapping the carton with tape",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Box opens, black objects and plush toy placed inside, attempted closing obstructed; visible progression in 1Hz sheet.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 116,
+        "intervals": 8,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    },
+    {
+      "source_sha256": "e437ad0d87959685acdeefed89b6aa68ac11c898907ce5b01d546d6d83abf36b",
+      "indexed_sha256": "6450a7d6d68fbb933fb91f16fb924c2f7e18f5e5842d5d3e0de6667e357ce976",
+      "file": "video_4091.mp4",
+      "group": "perception-table-object-arrangement",
+      "publisher_split": "train",
+      "duration_s": 35.001668,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              12.2122,
+              13.246567
+            ],
+            [
+              16.7167,
+              17.984633
+            ],
+            [
+              24.6246,
+              25.058367
+            ]
+          ]
+        },
+        {
+          "text": "Indicating a region with the hand",
+          "intervals": [
+            [
+              0.567233,
+              2.736067
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              18.985633,
+              20.587233
+            ]
+          ]
+        },
+        {
+          "text": "Pushing something",
+          "intervals": [
+            [
+              19.753067,
+              20.6206
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              4.5045,
+              5.372033
+            ],
+            [
+              5.972633,
+              6.840167
+            ],
+            [
+              7.874533,
+              8.7087
+            ],
+            [
+              9.8098,
+              10.477133
+            ],
+            [
+              12.245567,
+              13.3133
+            ],
+            [
+              13.346667,
+              14.748067
+            ],
+            [
+              16.683333,
+              17.951267
+            ],
+            [
+              18.018,
+              18.752067
+            ],
+            [
+              24.090733,
+              25.058367
+            ],
+            [
+              25.091733,
+              26.259567
+            ],
+            [
+              26.993633,
+              27.460767
+            ],
+            [
+              27.6276,
+              28.395033
+            ],
+            [
+              28.895533,
+              29.763067
+            ]
+          ]
+        },
+        {
+          "text": "Drinking from a glass",
+          "intervals": []
+        },
+        {
+          "text": "Pouring water into a glass",
+          "intervals": []
+        },
+        {
+          "text": "Writing on paper with a pen",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Pointing to bare table then placing glasses, small items, paper/markers and white objects. Multiple separate placing actions.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 132,
+        "intervals": 19,
+        "zero": 0,
+        "less_than_two": 2
+      }
+    },
+    {
+      "source_sha256": "8f9974fabea1ed0cd5dab14fa7d150af095d439fb65181d46a08fefa8d605086",
+      "indexed_sha256": "cf8b68bb423514950d2337dc1814247d9c897eb503bef8bb944cb035d59f8707",
+      "file": "video_5689.mp4",
+      "group": "perception-test-script-hot-drink",
+      "publisher_split": "train",
+      "duration_s": 35.033968,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              11.189534,
+              14.386544
+            ],
+            [
+              15.918445,
+              16.684395
+            ],
+            [
+              25.775892,
+              29.039506
+            ]
+          ]
+        },
+        {
+          "text": "Launching something",
+          "intervals": [
+            [
+              22.778695,
+              23.444739
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              6.460624,
+              7.992525
+            ],
+            [
+              18.316202,
+              20.014614
+            ],
+            [
+              20.680657,
+              21.713025
+            ],
+            [
+              30.604709,
+              31.437263
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.325546,
+              10.190469
+            ]
+          ]
+        },
+        {
+          "text": "Drinking from the bottle",
+          "intervals": []
+        },
+        {
+          "text": "Plugging the kettle into an electrical outlet",
+          "intervals": []
+        },
+        {
+          "text": "Pouring from the kettle into the mug",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Table with kettle, mug, bottles, cord; moves mug, puts item inside mug, drops cord, handles bottles and spoon. Grouped conservatively with kettle/hot-drink props.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 132,
+        "intervals": 9,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    },
+    {
+      "source_sha256": "f82f528e31bb0210a6f39af427e7c4bb3887d6451aa611b4608cb9431b7f2876",
+      "indexed_sha256": "875e54a9295a0918061eacc1c7c477f200420c8000269e07ebc6781d716c08c3",
+      "file": "video_7351.mp4",
+      "group": "perception-break-egg-and-mix",
+      "publisher_split": "train",
+      "duration_s": 33.362218,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              4.232699,
+              6.499026
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              20.796883,
+              30.162146
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              6.499026,
+              9.931845
+            ],
+            [
+              10.498427,
+              14.297857
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              14.797782,
+              19.997003
+            ]
+          ]
+        },
+        {
+          "text": "Cutting an orange with a knife",
+          "intervals": []
+        },
+        {
+          "text": "Placing the bowl into an oven",
+          "intervals": []
+        },
+        {
+          "text": "Tying shoelaces",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Cracks egg into bowl, pours another item, shifts colored letter pieces, stirs egg with fork. Different workflow from hot-drink clips.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 126,
+        "intervals": 5,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    },
+    {
+      "source_sha256": "d83f9915d5d385a912cd3d729ded7780ed19b8b24a5db443ee81473462511686",
+      "indexed_sha256": "6159ed76122f1d42d56422c0fb04ec67ff268f705b9bcae3912050e8fa262e09",
+      "file": "video_7882.mp4",
+      "group": "perception-shoelace-tying",
+      "publisher_split": "train",
+      "duration_s": 32.691341,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Pulling something",
+          "intervals": [
+            [
+              21.570678,
+              23.814833
+            ]
+          ]
+        },
+        {
+          "text": "Tying something",
+          "intervals": [
+            [
+              5.191701,
+              13.69939
+            ],
+            [
+              14.503267,
+              20.699812
+            ]
+          ]
+        },
+        {
+          "text": "Picking up the plate of food",
+          "intervals": []
+        },
+        {
+          "text": "Putting shoes inside a box",
+          "intervals": []
+        },
+        {
+          "text": "Removing a shoe from the foot",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Low-view source of feet tying shoelaces, pulls laces, stands and exits. The generic Other label is excluded. Source has two useful distinct publisher action queries.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 122,
+        "intervals": 3,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    },
+    {
+      "source_sha256": "911df16aa3dab568478748f067b67bfe999ab6c353f1f194e07277c6a928cf81",
+      "indexed_sha256": "265b55df9640b556a4fdf5d6371efa4c252eef7c7384b7e9a6532063a169b34d",
+      "file": "video_9924.mp4",
+      "group": "perception-test-script-hot-drink",
+      "publisher_split": "train",
+      "duration_s": 33.885291,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              16.625676,
+              19.229698
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              19.263083,
+              24.604665
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to open something",
+          "intervals": [
+            [
+              1.902939,
+              4.77404
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              4.807424,
+              10.482856
+            ]
+          ]
+        },
+        {
+          "text": "Cutting leaves with shears",
+          "intervals": []
+        },
+        {
+          "text": "Pouring water into the plant pot",
+          "intervals": []
+        },
+        {
+          "text": "Stirring the glass with a spoon",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Clear bottle and glass; first cap appears to stay on while imitating pour; subsequently cap removed and tilt/pour. Actual drinking is outside image frame, so both drink variants excluded for visual-only ground truth. Grouped with drink-related sources.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 127,
+        "intervals": 4,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    },
+    {
+      "source_sha256": "ed7f90e21e541b2a69c84f69116c27d5968d8a1f0a9e0a1b0372526c52ba61f5",
+      "indexed_sha256": "fdf2e842e60e0b14f0b4b5762cf298b4bb8af1accb1ac8caf9b01005dee88bc7",
+      "file": "video_8514.mp4",
+      "group": "perception-clothing-folding",
+      "publisher_split": "train",
+      "duration_s": 34.922022,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Folding something",
+          "intervals": [
+            [
+              2.285542,
+              17.544893
+            ],
+            [
+              18.822108,
+              27.863442
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              28.065107,
+              32.031194
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              17.948224,
+              18.788497
+            ]
+          ]
+        },
+        {
+          "text": "Cutting a shirt with scissors",
+          "intervals": []
+        },
+        {
+          "text": "Putting the folded shirts into a bag",
+          "intervals": []
+        },
+        {
+          "text": "Writing in the notebook",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Folds two turquoise garments, then lifts black garment. Distinct clothing script from prior paper folding.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 130,
+        "intervals": 4,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    },
+    {
+      "source_sha256": "1915c9d4fc9d4fdaf762d9109d92e7e88e956da866c006fbd68092bc28fd4c49",
+      "indexed_sha256": "045d794357e473c332f1ec56b741b3101d2f892791d831ebc290c0bb7bceea77",
+      "file": "video_6418.mp4",
+      "group": "perception-writing-paper",
+      "publisher_split": "train",
+      "duration_s": 35.023994,
+      "attribution": "DeepMind Perception Test, https://github.com/google-deepmind/perception_test, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "publisher",
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              26.126777,
+              28.592825
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              15.362812,
+              15.796036
+            ],
+            [
+              29.525924,
+              29.825849
+            ],
+            [
+              30.225749,
+              30.492348
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.199448,
+              4.532196
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              22.46103,
+              23.06088
+            ],
+            [
+              24.227254,
+              25.060378
+            ],
+            [
+              28.62615,
+              29.292649
+            ],
+            [
+              31.625397,
+              32.391872
+            ],
+            [
+              33.524921,
+              34.224745
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              26.993226,
+              28.259575
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              16.095961,
+              21.494606
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              4.565521,
+              15.329487
+            ]
+          ]
+        },
+        {
+          "text": "Cutting paper with scissors",
+          "intervals": []
+        },
+        {
+          "text": "Pouring from the orange bottle into the cup",
+          "intervals": []
+        },
+        {
+          "text": "Writing on a computer screen",
+          "intervals": []
+        }
+      ],
+      "visual_review": "Opens item, writes or marks paper, lifts paper to camera, sets paper down and places small pieces. Grouped with earlier writing script.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 132,
+        "intervals": 13,
+        "zero": 0,
+        "less_than_two": 2
+      }
+    },
+    {
+      "source_sha256": "02dd52113d24070c4e1c3a7fd5b22f27632efe49086666bd57c1fd4b4c1bb75e",
+      "indexed_sha256": "02dd52113d24070c4e1c3a7fd5b22f27632efe49086666bd57c1fd4b4c1bb75e",
+      "file": "stereo_desk_wrist.mp4",
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "publisher_split": "train",
+      "duration_s": 35.466667,
+      "attribution": "NVIDIA PhysicalAI-Human-1M-100K, https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K, pinned ccac06e17db1d704f6083313f4589452ba46af32, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "visual_review",
+      "queries": [
+        {
+          "text": "Handling black glasses pouch in both hands",
+          "intervals": [
+            [
+              22.0,
+              26.0
+            ]
+          ]
+        },
+        {
+          "text": "Handling small keyring near wooden organizer",
+          "intervals": [
+            [
+              30.0,
+              34.0
+            ]
+          ]
+        },
+        {
+          "text": "Handling small white earbud case with both hands",
+          "intervals": [
+            [
+              10.0,
+              18.0
+            ]
+          ]
+        },
+        {
+          "text": "Placing black accessory on wooden desk organizer",
+          "intervals": [
+            [
+              1.0,
+              4.0
+            ]
+          ]
+        },
+        {
+          "text": "Placing black pouch onto wooden organizer",
+          "intervals": [
+            [
+              26.0,
+              29.0
+            ]
+          ]
+        },
+        {
+          "text": "Placing white case on wooden organizer",
+          "intervals": [
+            [
+              18.0,
+              21.0
+            ]
+          ]
+        },
+        {
+          "text": "Opening a cardboard shipping carton",
+          "intervals": []
+        },
+        {
+          "text": "Tightening a screw in the desk organizer",
+          "intervals": []
+        },
+        {
+          "text": "Typing on a computer keyboard",
+          "intervals": []
+        }
+      ],
+      "visual_review": "One-Hz visual review; head-mounted fisheye. No T2 dictionary in this sample. Approximate conservative visible event cores, boundary resolution about one second; not publisher labels.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 133,
+        "intervals": 6,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    },
+    {
+      "source_sha256": "694793f4a1f4426cb2be68a92ac720de11eb2cd81f3e3d422c0280a4719cc989",
+      "indexed_sha256": "694793f4a1f4426cb2be68a92ac720de11eb2cd81f3e3d422c0280a4719cc989",
+      "file": "stereo_repair.mp4",
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "publisher_split": "train",
+      "duration_s": 59.966667,
+      "attribution": "NVIDIA PhysicalAI-Human-1M-100K, https://huggingface.co/datasets/nvidia/PhysicalAI-Human-1M-100K, pinned ccac06e17db1d704f6083313f4589452ba46af32, CC BY 4.0",
+      "license": "CC BY 4.0",
+      "annotation_origin": "visual_review",
+      "queries": [
+        {
+          "text": "Crouched with hands working beside the motorcycle front wheel",
+          "intervals": [
+            [
+              0.0,
+              31.0
+            ]
+          ]
+        },
+        {
+          "text": "Returning hands to motorcycle front wheel",
+          "intervals": [
+            [
+              57.0,
+              59.0
+            ]
+          ]
+        },
+        {
+          "text": "Standing beside the motorcycle holding the handlebar",
+          "intervals": [
+            [
+              34.0,
+              47.0
+            ]
+          ]
+        },
+        {
+          "text": "Turning away from motorcycle and walking toward the workbench",
+          "intervals": [
+            [
+              48.0,
+              53.0
+            ]
+          ]
+        },
+        {
+          "text": "Inflating the tire with an air hose",
+          "intervals": []
+        },
+        {
+          "text": "Removing the motorcycle seat",
+          "intervals": []
+        },
+        {
+          "text": "Wiping motorcycle wheel with a cleaning cloth",
+          "intervals": []
+        }
+      ],
+      "visual_review": "One-Hz visual review; head-mounted fisheye. No T2 dictionary. Conservative visible event cores, boundary resolution about one second, no claims about fine tool identity beyond visible evidence. Shared vendor grouped together conservatively, although collector and scene IDs differ.",
+      "negative_review": "Assistant visual review, complete sampled source duration at nominal 1 Hz and publisher timestamps. Not human ground truth for manual events or exhaustive native-frame absence. New negatives are sampled absence diagnostics and candidate-only.",
+      "coverage": {
+        "samples": 225,
+        "intervals": 4,
+        "zero": 0,
+        "less_than_two": 0
+      }
+    }
+  ]
+}

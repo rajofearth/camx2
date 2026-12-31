@@ -1,0 +1,514 @@
+{
+  "summary": {
+    "clip": {
+      "positive_queries": 97,
+      "top1_hits": 14,
+      "top3_hits": 27,
+      "merged_positive_hits": 12,
+      "mean_best_event_iou": 0.05247860595883428,
+      "macro_group_mean_iou": 0.09921093582127338,
+      "negative_queries": 63,
+      "negative_candidates": 44
+    },
+    "forward_pointwise": {
+      "positive_queries": 97,
+      "top1_hits": 10,
+      "top3_hits": 26,
+      "merged_positive_hits": 21,
+      "mean_best_event_iou": 0.11694040899780407,
+      "macro_group_mean_iou": 0.11457415793041,
+      "negative_queries": 63,
+      "negative_candidates": 26
+    },
+    "forward_preference": {
+      "positive_queries": 97,
+      "top1_hits": 11,
+      "top3_hits": 24,
+      "merged_positive_hits": 17,
+      "mean_best_event_iou": 0.1005965447032297,
+      "macro_group_mean_iou": 0.08213772374862889,
+      "negative_queries": 63,
+      "negative_candidates": 30
+    },
+    "reverse_pointwise": {
+      "positive_queries": 97,
+      "top1_hits": 13,
+      "top3_hits": 25,
+      "merged_positive_hits": 23,
+      "mean_best_event_iou": 0.12018535139590338,
+      "macro_group_mean_iou": 0.09733147440312981,
+      "negative_queries": 63,
+      "negative_candidates": 31
+    },
+    "reverse_preference": {
+      "positive_queries": 97,
+      "top1_hits": 13,
+      "top3_hits": 31,
+      "merged_positive_hits": 23,
+      "mean_best_event_iou": 0.11641619659518818,
+      "macro_group_mean_iou": 0.09215221072574727,
+      "negative_queries": 63,
+      "negative_candidates": 28
+    }
+  },
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "train_query_count": 154,
+      "held_query_count": 6,
+      "fits": {
+        "clip": {
+          "pairs": 1083,
+          "objective": 0.6859040624776247,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1083,
+          "objective": 0.33769840420670666,
+          "iterations": 135
+        },
+        "forward_preference": {
+          "pairs": 1083,
+          "objective": 0.45933475130426815,
+          "iterations": 144
+        },
+        "reverse_pointwise": {
+          "pairs": 1083,
+          "objective": 0.3276466284983982,
+          "iterations": 141
+        },
+        "reverse_preference": {
+          "pairs": 1083,
+          "objective": 0.4345845379902565,
+          "iterations": 145
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "train_query_count": 154,
+      "held_query_count": 6,
+      "fits": {
+        "clip": {
+          "pairs": 1128,
+          "objective": 0.6854834102684498,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1128,
+          "objective": 0.3291632014912956,
+          "iterations": 129
+        },
+        "forward_preference": {
+          "pairs": 1128,
+          "objective": 0.4474668932020439,
+          "iterations": 146
+        },
+        "reverse_pointwise": {
+          "pairs": 1128,
+          "objective": 0.32076023341827836,
+          "iterations": 144
+        },
+        "reverse_preference": {
+          "pairs": 1128,
+          "objective": 0.4309048547910391,
+          "iterations": 143
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "train_query_count": 154,
+      "held_query_count": 6,
+      "fits": {
+        "clip": {
+          "pairs": 1080,
+          "objective": 0.6866225786870269,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1080,
+          "objective": 0.33366721353478185,
+          "iterations": 130
+        },
+        "forward_preference": {
+          "pairs": 1080,
+          "objective": 0.4582951014480706,
+          "iterations": 144
+        },
+        "reverse_pointwise": {
+          "pairs": 1080,
+          "objective": 0.32413846033488286,
+          "iterations": 141
+        },
+        "reverse_preference": {
+          "pairs": 1080,
+          "objective": 0.4364348182306844,
+          "iterations": 138
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "train_query_count": 144,
+      "held_query_count": 16,
+      "fits": {
+        "clip": {
+          "pairs": 1092,
+          "objective": 0.6817468169365193,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1092,
+          "objective": 0.32686086326003017,
+          "iterations": 139
+        },
+        "forward_preference": {
+          "pairs": 1092,
+          "objective": 0.4509011490687729,
+          "iterations": 148
+        },
+        "reverse_pointwise": {
+          "pairs": 1092,
+          "objective": 0.32093771694582457,
+          "iterations": 149
+        },
+        "reverse_preference": {
+          "pairs": 1092,
+          "objective": 0.4316135094229839,
+          "iterations": 148
+        }
+      }
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "train_query_count": 151,
+      "held_query_count": 9,
+      "fits": {
+        "clip": {
+          "pairs": 1176,
+          "objective": 0.6823992750958103,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1176,
+          "objective": 0.32795880633796637,
+          "iterations": 135
+        },
+        "forward_preference": {
+          "pairs": 1176,
+          "objective": 0.4515835916666161,
+          "iterations": 140
+        },
+        "reverse_pointwise": {
+          "pairs": 1176,
+          "objective": 0.3211265284836423,
+          "iterations": 140
+        },
+        "reverse_preference": {
+          "pairs": 1176,
+          "objective": 0.433865585878597,
+          "iterations": 141
+        }
+      }
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "train_query_count": 152,
+      "held_query_count": 8,
+      "fits": {
+        "clip": {
+          "pairs": 1179,
+          "objective": 0.680556762871297,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1179,
+          "objective": 0.3274164431339194,
+          "iterations": 138
+        },
+        "forward_preference": {
+          "pairs": 1179,
+          "objective": 0.44709275763038114,
+          "iterations": 144
+        },
+        "reverse_pointwise": {
+          "pairs": 1179,
+          "objective": 0.31881441832232527,
+          "iterations": 142
+        },
+        "reverse_preference": {
+          "pairs": 1179,
+          "objective": 0.42802647070077493,
+          "iterations": 142
+        }
+      }
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "train_query_count": 153,
+      "held_query_count": 7,
+      "fits": {
+        "clip": {
+          "pairs": 1179,
+          "objective": 0.682988253708336,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1179,
+          "objective": 0.33272843160510823,
+          "iterations": 133
+        },
+        "forward_preference": {
+          "pairs": 1179,
+          "objective": 0.45502945006910406,
+          "iterations": 149
+        },
+        "reverse_pointwise": {
+          "pairs": 1179,
+          "objective": 0.3247148488918122,
+          "iterations": 135
+        },
+        "reverse_preference": {
+          "pairs": 1179,
+          "objective": 0.4376438869990494,
+          "iterations": 145
+        }
+      }
+    },
+    {
+      "group": "perception-clothing-folding",
+      "train_query_count": 154,
+      "held_query_count": 6,
+      "fits": {
+        "clip": {
+          "pairs": 1170,
+          "objective": 0.6810879149227207,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1170,
+          "objective": 0.3357181543026624,
+          "iterations": 132
+        },
+        "forward_preference": {
+          "pairs": 1170,
+          "objective": 0.45868703710205383,
+          "iterations": 146
+        },
+        "reverse_pointwise": {
+          "pairs": 1170,
+          "objective": 0.3266611540602264,
+          "iterations": 138
+        },
+        "reverse_preference": {
+          "pairs": 1170,
+          "objective": 0.4344939658204825,
+          "iterations": 143
+        }
+      }
+    },
+    {
+      "group": "perception-juggle-tear",
+      "train_query_count": 153,
+      "held_query_count": 7,
+      "fits": {
+        "clip": {
+          "pairs": 1182,
+          "objective": 0.6824355982244298,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1182,
+          "objective": 0.3307554420083092,
+          "iterations": 132
+        },
+        "forward_preference": {
+          "pairs": 1182,
+          "objective": 0.4511509702506158,
+          "iterations": 142
+        },
+        "reverse_pointwise": {
+          "pairs": 1182,
+          "objective": 0.322795352864137,
+          "iterations": 144
+        },
+        "reverse_preference": {
+          "pairs": 1182,
+          "objective": 0.43287114449224917,
+          "iterations": 145
+        }
+      }
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "train_query_count": 153,
+      "held_query_count": 7,
+      "fits": {
+        "clip": {
+          "pairs": 1170,
+          "objective": 0.682927069934707,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1170,
+          "objective": 0.33405612563129194,
+          "iterations": 134
+        },
+        "forward_preference": {
+          "pairs": 1170,
+          "objective": 0.4582755067665193,
+          "iterations": 148
+        },
+        "reverse_pointwise": {
+          "pairs": 1170,
+          "objective": 0.3268267205714873,
+          "iterations": 134
+        },
+        "reverse_preference": {
+          "pairs": 1170,
+          "objective": 0.43898404003888075,
+          "iterations": 144
+        }
+      }
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "train_query_count": 155,
+      "held_query_count": 5,
+      "fits": {
+        "clip": {
+          "pairs": 1194,
+          "objective": 0.6817697025194003,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1194,
+          "objective": 0.3314729342270155,
+          "iterations": 128
+        },
+        "forward_preference": {
+          "pairs": 1194,
+          "objective": 0.4519451989142208,
+          "iterations": 145
+        },
+        "reverse_pointwise": {
+          "pairs": 1194,
+          "objective": 0.3237131543294772,
+          "iterations": 131
+        },
+        "reverse_preference": {
+          "pairs": 1194,
+          "objective": 0.4306120768994093,
+          "iterations": 144
+        }
+      }
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "train_query_count": 152,
+      "held_query_count": 8,
+      "fits": {
+        "clip": {
+          "pairs": 1167,
+          "objective": 0.6807903189803485,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1167,
+          "objective": 0.3340546306173717,
+          "iterations": 135
+        },
+        "forward_preference": {
+          "pairs": 1167,
+          "objective": 0.4584293172769234,
+          "iterations": 145
+        },
+        "reverse_pointwise": {
+          "pairs": 1167,
+          "objective": 0.3269978537777961,
+          "iterations": 137
+        },
+        "reverse_preference": {
+          "pairs": 1167,
+          "objective": 0.4392673022524607,
+          "iterations": 143
+        }
+      }
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "train_query_count": 108,
+      "held_query_count": 52,
+      "fits": {
+        "clip": {
+          "pairs": 918,
+          "objective": 0.6774041207956092,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 918,
+          "objective": 0.28039327770769995,
+          "iterations": 138
+        },
+        "forward_preference": {
+          "pairs": 918,
+          "objective": 0.3569103712380099,
+          "iterations": 136
+        },
+        "reverse_pointwise": {
+          "pairs": 918,
+          "objective": 0.2680295737989019,
+          "iterations": 135
+        },
+        "reverse_preference": {
+          "pairs": 918,
+          "objective": 0.32678948396628754,
+          "iterations": 142
+        }
+      }
+    },
+    {
+      "group": "perception-writing-paper",
+      "train_query_count": 143,
+      "held_query_count": 17,
+      "fits": {
+        "clip": {
+          "pairs": 1116,
+          "objective": 0.6853525652333243,
+          "iterations": 3
+        },
+        "forward_pointwise": {
+          "pairs": 1116,
+          "objective": 0.33019100510888555,
+          "iterations": 135
+        },
+        "forward_preference": {
+          "pairs": 1116,
+          "objective": 0.4494307461169873,
+          "iterations": 146
+        },
+        "reverse_pointwise": {
+          "pairs": 1116,
+          "objective": 0.3182175543045852,
+          "iterations": 137
+        },
+        "reverse_preference": {
+          "pairs": 1116,
+          "objective": 0.4262539347912386,
+          "iterations": 142
+        }
+      }
+    }
+  ],
+  "status": "development_only_not_independent_gate",
+  "manifest_sha256": "de8f9e0b2ec6a0f4c0b3cf66b9ba4087e69d9a3704a080422b6eae2b8bef1c8c",
+  "protocol_sha256": "c6806fd80bd0a2a935cb1130287fb37cca7c9b819fc643a306d8343bfbd8b98f",
+  "source_count": 21,
+  "group_count": 14,
+  "query_count": 160,
+  "pair_count": 1218,
+  "label_window_count": 3242,
+  "preparation_s": 8.634039837000273,
+  "cv_s": 54.24812371200005
+}

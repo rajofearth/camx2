@@ -1,0 +1,65 @@
+{
+  "status": "metadata_probe_only_no_media_extracted",
+  "archive_url": "https://hl2data.z5.web.core.windows.net/holoassist-data-release/video_compress.tar",
+  "archive_size": 155285145600,
+  "validator": "\"0x8DC8C9DE268AE31\"",
+  "range_bytes": 9220,
+  "split_sha256": "e10674e7ac32957386d5e88afa60acf3335251b92ba2f8cfb97a736dc85e1621",
+  "split_counts": {
+    "train": 1466,
+    "val": 207,
+    "test": 438
+  },
+  "members": [
+    {
+      "path": "R0027-12-GoPro/Export_py/Video",
+      "member_size": 0,
+      "member_data_offset": 1536,
+      "header_offset": 0,
+      "split": "val",
+      "is_file": false
+    },
+    {
+      "path": "R0027-12-GoPro/Export_py/Video/Pose_sync.txt",
+      "member_size": 3355904,
+      "member_data_offset": 3072,
+      "header_offset": 1536,
+      "split": "val",
+      "is_file": true
+    },
+    {
+      "path": "R0027-12-GoPro/Export_py/Video/VideoMp4Timing.txt",
+      "member_size": 38,
+      "member_data_offset": 3360768,
+      "header_offset": 3359232,
+      "split": "val",
+      "is_file": true
+    },
+    {
+      "path": "R004-7July-GoPro/Export_py/Video",
+      "member_size": 0,
+      "member_data_offset": 3362816,
+      "header_offset": 3361280,
+      "split": "test",
+      "is_file": false
+    },
+    {
+      "path": "R004-7July-GoPro/Export_py/Video/Pose_sync.txt",
+      "member_size": 3276094,
+      "member_data_offset": 3364352,
+      "header_offset": 3362816,
+      "split": "test",
+      "is_file": true
+    },
+    {
+      "path": "R004-7July-GoPro/Export_py/Video/VideoMp4Timing.txt",
+      "member_size": 38,
+      "member_data_offset": 6642176,
+      "header_offset": 6640640,
+      "split": "test",
+      "is_file": true
+    }
+  ],
+  "license": "CDLA-Permissive-2.0",
+  "terms": "https://cdla.dev/permissive-2-0/"
+}
