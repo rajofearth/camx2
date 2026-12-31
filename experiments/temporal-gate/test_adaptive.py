@@ -14,4 +14,13 @@ class AdaptiveTests(unittest.TestCase):
         self.assertEqual(a.motion(a.thumbnail(x),a.thumbnail(y)),1.)
     def test_nonmonotonic_rejected(self):
         with self.assertRaises(ValueError):a.select_block([(1.,0.,1),(.9,0.,2)],0)
+class UniformBudgetTests(unittest.TestCase):
+    def test_same_count_per_block(self):
+        from adaptive_evaluate import uniform_equal_budget
+        d=np.arange(0.,4.,.25);a=np.array([0.,.25,1.,2.,2.75,3.25,3.5])
+        r=uniform_equal_budget(d,a)
+        self.assertEqual(len(r),len(a))
+        self.assertEqual(sum(r<2),sum(a<2))
+        self.assertTrue(all(v in d for v in r))
+
 if __name__=='__main__':unittest.main()

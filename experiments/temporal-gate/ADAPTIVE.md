@@ -24,3 +24,32 @@ python -m unittest discover -p 'test_*.py'
 ```
 
 Standalone adaptive runtime: `adaptive_sampling.py --mode adaptive` with separate output/report. Compare per-source actual PTS set against paired selection; floating point embedding arithmetic may differ with batch composition. Do not infer speedup from paired dense pass. Original main/v2 worktrees untouched.
+
+## Completed measured result (11 source videos, 8 groups)
+
+The exact independent standalone adaptive embeddings (not paired dense subset reuse) were used for semantic CV. All 1,008 selected PTS match paired scan exactly. Quantized float16 embedding differences: cosine min .9464 and median .9870, max component difference .12344; pairing is **not** valid semantic score reuse. 23 unit/regression tests passed. Full per-query candidate spans, scores and per-source measured ingest details in adjacent JSON (minified for distribution; no media/vectors).
+
+| Sampling grid | Embeddings | Zero observations in interval | Fewer than two observations |
+|---|---:|---:|---:|
+| Fixed 1Hz | 504 | 8/89 | 39/89 |
+| Fixed 4Hz | 1889 | 0/89 | 0/89 |
+| Motion adaptive | 1008 | 2/89 | 14/89 |
+| Equal per-block budget uniform on dense PTS (coverage only) | 1008 | 0/89 | 13/89 |
+
+Motion adaptive uses 46.64% fewer embeddings than fixed4 but is inferior to uniform coverage at equal per-block budget. Uniform comparator retains adaptive **count allocation**, distributes those same counts evenly on the dense source grid; no embeddings scored for uniform. This isolates within-block motion choice, not a standalone optimal uniform cadence. The result rejects the motion heuristic as preferred default.
+
+Group-held-out CV, fixed seed and hyperparameters, 53 positive query cases (89 event intervals), 33 manually sampled obvious negative cases. Each row reports positive hits at event IoU≥.30 / negative queries with candidate / mean best event IoU. Note source-diverse but still small development corpus, not independent test; Perception actor IDs remain unknown and Commons manual labels not consensus.
+
+| Head | Fixed 1Hz | Fixed 4Hz | Actual standalone adaptive |
+|---|---:|---:|---:|
+| V4 ordered | 4 / 5 / .03368 | 7 / 7 / .06241 | 5 / 8 / .04983 |
+| Center | 3 / 5 / .02761 | 4 / 5 / .05236 | 5 / 7 / .04987 |
+| Shuffled | 4 / 4 / .05003 | 6 / 6 / .05875 | 9 / 7 / .05290 |
+| V2 | 4 / 6 / .03337 | 5 / 9 / .04430 | 6 / 6 / .05149 |
+| Cosine | 7 / 6 / .06861 | 7 / 9 / .06531 | 7 / 7 / .05943 |
+
+Ordered on fixed4 improves development hit count vs same 1Hz head, but has more negative candidates and still loses to cosine on fixed4 macro-group IoU (.14048 vs .18812). Adaptive shuffled beats adaptive ordered hit count, and highest macro-group IoU is still fixed1 cosine (.20199). Nothing close to predeclared .50 test gate. No semantic or model promotion; candidate-only results, abstention still necessary. CV fit wall seconds 4.264/14.413/10.458 by grid respectively (text loading excluded).
+
+Actual standalone adaptive wall 478.17s total across 501.66s source; six of eleven clips below clip duration, five above. Shared cloud contended, separate pass fixed1 305.06s, paired dense 538.52s (paired pass includes motion selection and dense embeddings); do not interpret as controlled speed comparison. Actual standalone adaptive peak process RSS max 213020KiB (~208MiB), maximum selected gap 1.351s, indices 974646 bytes vs fixed4 1814117 bytes. Source-time coverage gain is not semantic accuracy.
+
+Next action: retain fixed4 time-range/short-video candidate sampling opt-in for observability. For long-video budget use evenly distributed coverage plus explicit user time-range and motion candidates, not motion-only prioritization. Obtain more diverse licensed labeled video rather than tune thresholds; train video-specific spatiotemporal representation instead of frozen single-frame CLIP residual alone. Prefer source/session-disjoint action classification and segment retrieval with matched negatives, calibrated presence and temporal intervals, and actual source PTS. Keep independent reserved test untouched until development protocol frozen. 
