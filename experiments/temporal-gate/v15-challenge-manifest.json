@@ -1,0 +1,229 @@
+{
+  "status": "new_challenge_groups_never_train_sealed_before_first_score",
+  "sources": [
+    {
+      "file": "aurora.mov",
+      "source_title": "Aurora-20240511-n2-rgb.webm",
+      "license": "CC BY-SA 4.0",
+      "author": "SimgDe",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Aurora-20240511-n2-rgb.webm/Aurora-20240511-n2-rgb.webm.360p.mpeg4.mov",
+      "bytes": 4127212,
+      "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "indexed_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "duration_s": 41.1,
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 540,
+          "height": 360
+        }
+      ],
+      "split": "new_challenge_heldout_never_train",
+      "note": "verified video-only source",
+      "group": "commons-simgde-aurora-timelapse-20240511",
+      "review": "Actual 1s contact sheet; color and cloud states approximate visual cores, not astronomical time or continuous human GT. Timelapse timeline refers only to clip PTS.",
+      "publisher_split": "challenge_heldout",
+      "queries": [
+        {
+          "text": "Brilliant vertical magenta curtains rising toward central dark sky",
+          "intervals": [
+            [
+              0,
+              0.75
+            ],
+            [
+              10,
+              15.5
+            ],
+            [
+              25.5,
+              29.5
+            ]
+          ]
+        },
+        {
+          "text": "Dense visible cloud texture across central sky",
+          "intervals": [
+            [
+              1,
+              9.5
+            ]
+          ]
+        },
+        {
+          "text": "Purple glow along horizon beneath dark sky",
+          "intervals": [
+            [
+              35,
+              41.05
+            ]
+          ]
+        },
+        {
+          "text": "Bright circular moon disk visible above the roof",
+          "intervals": []
+        },
+        {
+          "text": "Forked white lightning bolt crossing the sky",
+          "intervals": []
+        },
+        {
+          "text": "Firework burst of separate sparks above the houses",
+          "intervals": []
+        }
+      ],
+      "negative_review": "Visual 1Hz sampled whole clip; no exhaustive proof of absence."
+    },
+    {
+      "file": "lynx.mov",
+      "source_title": "Canada lynx trail camera.webm",
+      "license": "Public domain",
+      "author": "Alaska Region U.S. Fish & Wildlife Service",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f8/Canada_lynx_trail_camera.webm/Canada_lynx_trail_camera.webm.360p.mpeg4.mov",
+      "bytes": 3819551,
+      "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "indexed_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "duration_s": 30.096733,
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 640,
+          "height": 360
+        }
+      ],
+      "split": "new_challenge_heldout_never_train",
+      "note": "verified video-only source",
+      "group": "usfws-alaska-canada-lynx-trail-camera",
+      "review": "Actual 1s frame sheet; two separate approaches clearly visible, approximate cores, empty scene treated as visible scene state. Boundaries approx ±1s.",
+      "publisher_split": "challenge_heldout",
+      "queries": [
+        {
+          "text": "Lynx walking toward the camera through the snow",
+          "intervals": [
+            [
+              0,
+              2.8
+            ],
+            [
+              14.2,
+              20
+            ]
+          ]
+        },
+        {
+          "text": "Lynx crossing close to the lower left edge of the image",
+          "intervals": [
+            [
+              3.4,
+              5.8
+            ],
+            [
+              21.4,
+              23.3
+            ]
+          ]
+        },
+        {
+          "text": "Snowy creek bank visible with no lynx in the image",
+          "intervals": [
+            [
+              6.1,
+              13.8
+            ],
+            [
+              23.8,
+              30.05
+            ]
+          ]
+        },
+        {
+          "text": "Lynx jumps over the creek",
+          "intervals": []
+        },
+        {
+          "text": "Two lynxes visible together in the same frame",
+          "intervals": []
+        },
+        {
+          "text": "Lynx holds a captured animal in its mouth",
+          "intervals": []
+        }
+      ],
+      "negative_review": "Visual 1Hz sampled whole clip; no exhaustive proof of absence."
+    },
+    {
+      "file": "tailor-silent.mov",
+      "source_title": "Tailor 2.webm",
+      "license": "CC BY-SA 4.0",
+      "author": "daSupremo",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8e/Tailor_2.webm/Tailor_2.webm.360p.mpeg4.mov",
+      "bytes": 7732499,
+      "source_sha256": "34d371b1b5e61dad69e9559412762502587ac4d6b1223a32bf0007a83f0650a7",
+      "indexed_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+      "duration_s": 54.5,
+      "streams": [
+        {
+          "codec_type": "video",
+          "width": 202,
+          "height": 360
+        }
+      ],
+      "split": "new_challenge_heldout_never_train",
+      "note": "Publisher derivative metadata advertised mp4v only but unexpectedly included audio stream. Source video-only remux; no audio inspected or used.",
+      "group": "commons-dasupremo-tailor-measuring-ghana",
+      "review": "Full actual 1s sheet plus native portrait 2s review; measurement and stationery approximate visible states, no claim of sewing or cutting. Source is public self-produced visual content; audio removed without listening.",
+      "publisher_split": "challenge_heldout",
+      "queries": [
+        {
+          "text": "Long metal ruler lying across light patterned cloth",
+          "intervals": [
+            [
+              1.5,
+              11.5
+            ],
+            [
+              13,
+              44.5
+            ]
+          ]
+        },
+        {
+          "text": "Tailor holding a hand flat on white cloth next to a long ruler",
+          "intervals": [
+            [
+              13.5,
+              40.5
+            ]
+          ]
+        },
+        {
+          "text": "Red marking pencil held beside the white cloth",
+          "intervals": [
+            [
+              12,
+              40.5
+            ],
+            [
+              46.5,
+              48.5
+            ]
+          ]
+        },
+        {
+          "text": "Sewing machine needle stitching the cloth",
+          "intervals": []
+        },
+        {
+          "text": "Measuring tape wrapped around a person’s body",
+          "intervals": []
+        },
+        {
+          "text": "Cutting blue fabric with scissors",
+          "intervals": []
+        }
+      ],
+      "negative_review": "Visual 1Hz sampled whole clip; no exhaustive proof of absence."
+    }
+  ],
+  "review_scope": "Approximate visual cores, 1Hz sampled whole-source absent, not independent production test quality gate; no threshold/depth tuning on these sources."
+}

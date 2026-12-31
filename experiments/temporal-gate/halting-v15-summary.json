@@ -1,0 +1,2444 @@
+{
+  "status": "development_only_train_only_adaptive_halting",
+  "manifest_sha256": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "depths": [
+    1,
+    2,
+    4
+  ],
+  "presence_gate": 0.8,
+  "stop_threshold": 0.5,
+  "loop_cost": 0.03,
+  "prep_s": 9.100538840000809,
+  "cv_wall_s": 370.50247772200055,
+  "peak_rss_kib": 258604,
+  "summary": {
+    "fixed1": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 6,
+      "merged_positive_hits": 19,
+      "mean_best_event_iou": 0.09616252966726319,
+      "macro_group_mean_iou": 0.10022656055665435,
+      "negative_queries": 75,
+      "negative_candidates": 8,
+      "presence_positive_pass": 64,
+      "presence_negative_pass": 8,
+      "loops": {
+        "1": 191
+      },
+      "mean_loops": 1.0,
+      "mean_utility": 0.37837696335078524
+    },
+    "fixed2": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 7,
+      "merged_positive_hits": 23,
+      "mean_best_event_iou": 0.10469932492882127,
+      "macro_group_mean_iou": 0.11093806065359123,
+      "negative_queries": 75,
+      "negative_candidates": 10,
+      "presence_positive_pass": 69,
+      "presence_negative_pass": 10,
+      "loops": {
+        "2": 191
+      },
+      "mean_loops": 2.0,
+      "mean_utility": 0.34837696335078516
+    },
+    "fixed4": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 9,
+      "merged_positive_hits": 22,
+      "mean_best_event_iou": 0.10742084338858363,
+      "macro_group_mean_iou": 0.10864494004356326,
+      "negative_queries": 75,
+      "negative_candidates": 12,
+      "presence_positive_pass": 69,
+      "presence_negative_pass": 12,
+      "loops": {
+        "4": 191
+      },
+      "mean_loops": 4.0,
+      "mean_utility": 0.26219895287958106
+    },
+    "adaptive": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 8,
+      "merged_positive_hits": 20,
+      "mean_best_event_iou": 0.10211854559042899,
+      "macro_group_mean_iou": 0.10862157602504557,
+      "negative_queries": 75,
+      "negative_candidates": 10,
+      "presence_positive_pass": 64,
+      "presence_negative_pass": 10,
+      "loops": {
+        "4": 46,
+        "1": 135,
+        "2": 10
+      },
+      "mean_loops": 1.774869109947644,
+      "mean_utility": 0.3394240837696335
+    }
+  },
+  "timing_summary": {
+    "fixed1": {
+      "total_s": 1.0657685509941075,
+      "median_s": 0.001675027999226586,
+      "p95_s": 0.025705390499751957,
+      "total_incremental_s": 0.7096395119879162,
+      "total_encode_s": 0.3558772999967914
+    },
+    "fixed2": {
+      "total_s": 0.8556868449886679,
+      "median_s": 0.0015369499997177627,
+      "p95_s": 0.021625273000609013,
+      "total_incremental_s": 0.6358624979948218,
+      "total_encode_s": 0.21968229199774214
+    },
+    "fixed4": {
+      "total_s": 0.982506623988229,
+      "median_s": 0.001688983998974436,
+      "p95_s": 0.025378279499818746,
+      "total_incremental_s": 0.7641379169963329,
+      "total_encode_s": 0.21818084999540588
+    },
+    "adaptive": {
+      "total_s": 1.7027606120009295,
+      "median_s": 0.002368262999880244,
+      "p95_s": 0.04603470800066134,
+      "total_incremental_s": 1.3815273639938823,
+      "total_encode_s": 0.32108110999615747
+    }
+  },
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "inner_s": 6.520638505000534,
+      "outer_s": 5.951938109999901,
+      "train_queries": 185,
+      "held_queries": 6,
+      "policy": {
+        "1": {
+          "examples": 185,
+          "continue_count": 8,
+          "mean": [
+            0.6402960419654846,
+            0.09631159901618958,
+            0.5687519311904907,
+            0.5605000853538513,
+            0.015335611067712307,
+            1.58230721950531,
+            0.49775630235671997,
+            0.5796733498573303,
+            0.47605177760124207,
+            0.5777588486671448,
+            4.298324108123779,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.3660675883293152,
+            0.07074271142482758,
+            0.16299232840538025,
+            0.16359494626522064,
+            0.01228733453899622,
+            1.1175205707550049,
+            0.22355838119983673,
+            0.22451993823051453,
+            0.20717404782772064,
+            0.20538368821144104,
+            0.2731839418411255,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.3592929244041443,
+            -0.3042132556438446,
+            0.14712317287921906,
+            0.1465512216091156,
+            -0.09082835167646408,
+            0.302925705909729,
+            0.21973228454589844,
+            0.2128305286169052,
+            0.11617565155029297,
+            0.1261288970708847,
+            -0.3200954496860504,
+            0.0,
+            0.0
+          ],
+          "intercept": -0.9513983130455017
+        },
+        "2": {
+          "examples": 185,
+          "continue_count": 5,
+          "mean": [
+            0.6362185478210449,
+            0.0758628323674202,
+            0.5596597790718079,
+            0.5526742339134216,
+            0.012780182994902134,
+            1.52313232421875,
+            0.5020317435264587,
+            0.5702699422836304,
+            0.48260682821273804,
+            0.5659706592559814,
+            4.298324108123779,
+            -0.004077399615198374,
+            -0.009092041291296482
+          ],
+          "std": [
+            0.39443841576576233,
+            0.06585835665464401,
+            0.1844012290239334,
+            0.1845163106918335,
+            0.010587263852357864,
+            1.1383508443832397,
+            0.25217515230178833,
+            0.25491929054260254,
+            0.22908097505569458,
+            0.2289888709783554,
+            0.2731839418411255,
+            0.05277634784579277,
+            0.036284707486629486
+          ],
+          "coef": [
+            0.4169718027114868,
+            -0.6363386511802673,
+            0.13716621696949005,
+            0.14025050401687622,
+            0.07830972969532013,
+            0.28913259506225586,
+            0.14998260140419006,
+            0.15908387303352356,
+            0.08354692161083221,
+            0.03121541067957878,
+            -0.15581226348876953,
+            0.044840257614851,
+            0.25690558552742004
+          ],
+          "intercept": -1.1095175743103027
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "target_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 79,
+          "target_queries": 106
+        },
+        {
+          "teacher_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "train_queries": 106,
+          "target_queries": 79
+        }
+      ]
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "inner_s": 7.486873767000361,
+      "outer_s": 7.344241582000905,
+      "train_queries": 185,
+      "held_queries": 6,
+      "policy": {
+        "1": {
+          "examples": 185,
+          "continue_count": 9,
+          "mean": [
+            0.6149722933769226,
+            0.08722826093435287,
+            0.5635431408882141,
+            0.5550071001052856,
+            0.015156904235482216,
+            1.4873144626617432,
+            0.4895150661468506,
+            0.5847923755645752,
+            0.4734834134578705,
+            0.5922321081161499,
+            4.3079400062561035,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.3867209255695343,
+            0.07078766822814941,
+            0.18223567306995392,
+            0.1844901740550995,
+            0.015600056387484074,
+            1.1434499025344849,
+            0.2599566876888275,
+            0.2513086795806885,
+            0.24547001719474792,
+            0.231197327375412,
+            0.2934836745262146,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.49756911396980286,
+            -0.2971523702144623,
+            0.11592022329568863,
+            0.10605519264936447,
+            0.31931111216545105,
+            0.5566425919532776,
+            -0.051165949553251266,
+            0.059469759464263916,
+            0.05472429096698761,
+            0.18563252687454224,
+            -0.8335111141204834,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.0647103786468506
+        },
+        "2": {
+          "examples": 185,
+          "continue_count": 7,
+          "mean": [
+            0.6132422685623169,
+            0.06933160871267319,
+            0.5591081976890564,
+            0.5512223243713379,
+            0.014135614968836308,
+            1.4647108316421509,
+            0.4942202866077423,
+            0.5767247080802917,
+            0.4857094883918762,
+            0.5867540240287781,
+            4.3079400062561035,
+            -0.001729885465465486,
+            -0.0044350470416247845
+          ],
+          "std": [
+            0.40968844294548035,
+            0.0653826966881752,
+            0.19632789492607117,
+            0.19869405031204224,
+            0.016020897775888443,
+            1.1562120914459229,
+            0.281063437461853,
+            0.27082377672195435,
+            0.2621907591819763,
+            0.24532048404216766,
+            0.2934836745262146,
+            0.05395817384123802,
+            0.03588739037513733
+          ],
+          "coef": [
+            0.35541224479675293,
+            -0.11837689578533173,
+            0.1370876580476761,
+            0.12615863978862762,
+            0.25337591767311096,
+            0.42448097467422485,
+            0.09789295494556427,
+            0.1793617308139801,
+            0.04875091090798378,
+            0.12061849981546402,
+            -0.27366992831230164,
+            0.2582261264324188,
+            0.3233241140842438
+          ],
+          "intercept": -0.9863749742507935
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "train_queries": 106,
+          "target_queries": 79
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "target_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 79,
+          "target_queries": 106
+        }
+      ]
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "inner_s": 7.010059213000204,
+      "outer_s": 6.312258940999527,
+      "train_queries": 185,
+      "held_queries": 6,
+      "policy": {
+        "1": {
+          "examples": 185,
+          "continue_count": 4,
+          "mean": [
+            0.5014334917068481,
+            0.09996379911899567,
+            0.5165237188339233,
+            0.5084812641143799,
+            0.015093349851667881,
+            1.2372437715530396,
+            0.41515564918518066,
+            0.5211879014968872,
+            0.40716126561164856,
+            0.5263596773147583,
+            4.29332971572876,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.3873424232006073,
+            0.06866210699081421,
+            0.17354536056518555,
+            0.1735430657863617,
+            0.012734533287584782,
+            1.1843938827514648,
+            0.2235144078731537,
+            0.2338320016860962,
+            0.2061653584241867,
+            0.21635861694812775,
+            0.25752517580986023,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.4003291428089142,
+            -0.16822363436222076,
+            0.13839904963970184,
+            0.16031593084335327,
+            -0.20916062593460083,
+            0.3166404068470001,
+            0.22345316410064697,
+            0.25410544872283936,
+            0.16044297814369202,
+            0.27834680676460266,
+            -0.5634607076644897,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.5623574256896973
+        },
+        "2": {
+          "examples": 185,
+          "continue_count": 2,
+          "mean": [
+            0.4948504567146301,
+            0.0795639306306839,
+            0.5002574324607849,
+            0.4928954243659973,
+            0.013397335074841976,
+            1.1731699705123901,
+            0.40744155645370483,
+            0.49837636947631836,
+            0.3999025821685791,
+            0.5009534955024719,
+            4.29332971572876,
+            -0.0065832193940877914,
+            -0.016266217455267906
+          ],
+          "std": [
+            0.4128068685531616,
+            0.06253772974014282,
+            0.18991489708423615,
+            0.1897432655096054,
+            0.012353113852441311,
+            1.1846153736114502,
+            0.24205198884010315,
+            0.2535797953605652,
+            0.22187340259552002,
+            0.23045417666435242,
+            0.25752517580986023,
+            0.06179533153772354,
+            0.039570797234773636
+          ],
+          "coef": [
+            0.49139314889907837,
+            0.31841811537742615,
+            -0.0623280331492424,
+            -0.01832502894103527,
+            -1.221273422241211,
+            0.5098949074745178,
+            -0.010569567792117596,
+            0.15019921958446503,
+            -0.08338737487792969,
+            0.20215854048728943,
+            -0.4136154353618622,
+            0.3608180582523346,
+            0.3491652309894562
+          ],
+          "intercept": -1.862444281578064
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "train_queries": 127,
+          "target_queries": 58
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 58,
+          "target_queries": 127
+        }
+      ]
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "inner_s": 7.052898008998454,
+      "outer_s": 5.1259863340001175,
+      "train_queries": 160,
+      "held_queries": 31,
+      "policy": {
+        "1": {
+          "examples": 160,
+          "continue_count": 5,
+          "mean": [
+            0.5683131217956543,
+            0.08713357150554657,
+            0.5429995059967041,
+            0.5352007150650024,
+            0.014564859680831432,
+            1.4174261093139648,
+            0.45355042815208435,
+            0.5559748411178589,
+            0.4420565962791443,
+            0.5563228130340576,
+            4.280169486999512,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.397743284702301,
+            0.06801809370517731,
+            0.17230015993118286,
+            0.17323006689548492,
+            0.012555807828903198,
+            1.1725913286209106,
+            0.23376810550689697,
+            0.23426328599452972,
+            0.21559536457061768,
+            0.21687071025371552,
+            0.29280754923820496,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.611587405204773,
+            -0.19687922298908234,
+            0.02416948601603508,
+            0.05629241466522217,
+            -0.15194375813007355,
+            0.5358054637908936,
+            -0.022192873060703278,
+            -0.026033563539385796,
+            4.3636395275825635e-05,
+            0.18024931848049164,
+            -0.8048140406608582,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.0394668579101562
+        },
+        "2": {
+          "examples": 160,
+          "continue_count": 2,
+          "mean": [
+            0.5687545537948608,
+            0.06304662674665451,
+            0.5318855047225952,
+            0.5251551866531372,
+            0.012273034080862999,
+            1.4024393558502197,
+            0.4526680111885071,
+            0.5384107828140259,
+            0.4427109360694885,
+            0.5376562476158142,
+            4.280169486999512,
+            0.0004412796697579324,
+            -0.011113978922367096
+          ],
+          "std": [
+            0.4268796145915985,
+            0.056778643280267715,
+            0.1892973929643631,
+            0.19002863764762878,
+            0.011604869738221169,
+            1.1752862930297852,
+            0.2527015805244446,
+            0.257550984621048,
+            0.23186351358890533,
+            0.2341662049293518,
+            0.29280754923820496,
+            0.06492577493190765,
+            0.03362039104104042
+          ],
+          "coef": [
+            0.5630124807357788,
+            -0.4424287974834442,
+            -0.08093880861997604,
+            -0.0635664314031601,
+            -0.6915546655654907,
+            0.46136394143104553,
+            0.09769462794065475,
+            0.03409731015563011,
+            0.07247185707092285,
+            0.07091861963272095,
+            -0.7938399314880371,
+            0.02920561470091343,
+            0.2897779643535614
+          ],
+          "intercept": -1.5391757488250732
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "train_queries": 102,
+          "target_queries": 58
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 58,
+          "target_queries": 102
+        }
+      ]
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "inner_s": 6.521484989998498,
+      "outer_s": 5.07425642599992,
+      "train_queries": 175,
+      "held_queries": 16,
+      "policy": {
+        "1": {
+          "examples": 175,
+          "continue_count": 5,
+          "mean": [
+            0.5379485487937927,
+            0.07878202944993973,
+            0.5153055191040039,
+            0.5086482167243958,
+            0.012559738010168076,
+            1.3460361957550049,
+            0.424034982919693,
+            0.5130128860473633,
+            0.4177390933036804,
+            0.5180943012237549,
+            4.310634613037109,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.41204118728637695,
+            0.07042122632265091,
+            0.17320065200328827,
+            0.17351959645748138,
+            0.009561753831803799,
+            1.1723958253860474,
+            0.23576216399669647,
+            0.24250969290733337,
+            0.21783903241157532,
+            0.2236548662185669,
+            0.30019688606262207,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.4581863582134247,
+            0.9325646758079529,
+            0.09062960743904114,
+            0.07641866058111191,
+            0.5475477576255798,
+            0.22038531303405762,
+            0.14083418250083923,
+            0.16181527078151703,
+            -0.03797357529401779,
+            0.16457593441009521,
+            0.20764216780662537,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.1513993740081787
+        },
+        "2": {
+          "examples": 175,
+          "continue_count": 4,
+          "mean": [
+            0.5443611741065979,
+            0.056684549897909164,
+            0.5161247849464417,
+            0.5099992752075195,
+            0.01144689042121172,
+            1.3433170318603516,
+            0.4370793402194977,
+            0.512311577796936,
+            0.4317466914653778,
+            0.5158328413963318,
+            4.310634613037109,
+            0.006412748713046312,
+            0.0008192325476557016
+          ],
+          "std": [
+            0.4374328553676605,
+            0.0590173602104187,
+            0.18942396342754364,
+            0.18967173993587494,
+            0.009265033528208733,
+            1.1847684383392334,
+            0.25843456387519836,
+            0.2667253017425537,
+            0.23379305005073547,
+            0.2406347244977951,
+            0.30019688606262207,
+            0.06641414761543274,
+            0.03438543155789375
+          ],
+          "coef": [
+            0.4315231740474701,
+            0.8472834229469299,
+            0.12101878970861435,
+            0.1237969920039177,
+            0.24769675731658936,
+            0.147029310464859,
+            0.22198720276355743,
+            0.18981042504310608,
+            0.13404953479766846,
+            0.08920326083898544,
+            0.10585684329271317,
+            0.5040928721427917,
+            -0.4534952938556671
+          ],
+          "intercept": -1.3294404745101929
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "train_queries": 116,
+          "target_queries": 59
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "train_queries": 59,
+          "target_queries": 116
+        }
+      ]
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "inner_s": 6.66045082600067,
+      "outer_s": 6.389564589000656,
+      "train_queries": 182,
+      "held_queries": 9,
+      "policy": {
+        "1": {
+          "examples": 182,
+          "continue_count": 4,
+          "mean": [
+            0.523623526096344,
+            0.09586944431066513,
+            0.5142020583152771,
+            0.5060189366340637,
+            0.015069686807692051,
+            1.2812368869781494,
+            0.41546663641929626,
+            0.5170889496803284,
+            0.4043431878089905,
+            0.5167544484138489,
+            4.332374095916748,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.3918832540512085,
+            0.0713091492652893,
+            0.17467519640922546,
+            0.17540301382541656,
+            0.013405160047113895,
+            1.1842141151428223,
+            0.23623715341091156,
+            0.24263812601566315,
+            0.21628405153751373,
+            0.22119508683681488,
+            0.302625447511673,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.43619203567504883,
+            0.5916271805763245,
+            0.08503676950931549,
+            0.11103224754333496,
+            -0.687350869178772,
+            0.5612735748291016,
+            0.014694595709443092,
+            0.16873621940612793,
+            -0.02541220746934414,
+            0.32154467701911926,
+            0.5055855512619019,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.4746490716934204
+        },
+        "2": {
+          "examples": 182,
+          "continue_count": 4,
+          "mean": [
+            0.49385347962379456,
+            0.07459045201539993,
+            0.4940008223056793,
+            0.48674020171165466,
+            0.013395476154983044,
+            1.1763815879821777,
+            0.39991503953933716,
+            0.4840177893638611,
+            0.39693430066108704,
+            0.4883100092411041,
+            4.332374095916748,
+            -0.029769865795969963,
+            -0.020201174542307854
+          ],
+          "std": [
+            0.4187741279602051,
+            0.06274036318063736,
+            0.19092081487178802,
+            0.19133341312408447,
+            0.012759448029100895,
+            1.1825207471847534,
+            0.25936585664749146,
+            0.26709744334220886,
+            0.23673415184020996,
+            0.24163448810577393,
+            0.302625447511673,
+            0.07797747105360031,
+            0.04366473853588104
+          ],
+          "coef": [
+            0.3592677712440491,
+            0.7486525774002075,
+            0.13843649625778198,
+            0.15364699065685272,
+            -0.36839815974235535,
+            0.5249008536338806,
+            0.00024424176081083715,
+            0.2294706106185913,
+            -0.08503244072198868,
+            0.21083346009254456,
+            0.6806480288505554,
+            0.4802759289741516,
+            0.2424614280462265
+          ],
+          "intercept": -1.6723556518554688
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "train_queries": 116,
+          "target_queries": 66
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "train_queries": 66,
+          "target_queries": 116
+        }
+      ]
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "inner_s": 10.6655315529988,
+      "outer_s": 5.814817975999176,
+      "train_queries": 183,
+      "held_queries": 8,
+      "policy": {
+        "1": {
+          "examples": 183,
+          "continue_count": 6,
+          "mean": [
+            0.5124449729919434,
+            0.0974852666258812,
+            0.5122154355049133,
+            0.502918541431427,
+            0.017007334157824516,
+            1.2553956508636475,
+            0.4133789539337158,
+            0.5181261897087097,
+            0.40255963802337646,
+            0.5199260115623474,
+            4.3326215744018555,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.39033302664756775,
+            0.07198594510555267,
+            0.17673562467098236,
+            0.17686542868614197,
+            0.016562247648835182,
+            1.186409831047058,
+            0.2400922030210495,
+            0.24725431203842163,
+            0.22241048514842987,
+            0.2298973947763443,
+            0.3010907769203186,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.3402649164199829,
+            -0.06188969686627388,
+            0.22235140204429626,
+            0.24106073379516602,
+            -0.2092738300561905,
+            0.29235613346099854,
+            0.23244602978229523,
+            0.26880037784576416,
+            0.2258155643939972,
+            0.34086471796035767,
+            0.12883782386779785,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.535238265991211
+        },
+        "2": {
+          "examples": 183,
+          "continue_count": 4,
+          "mean": [
+            0.47928503155708313,
+            0.07503505051136017,
+            0.48627039790153503,
+            0.47808837890625,
+            0.015057763084769249,
+            1.1485308408737183,
+            0.39139848947525024,
+            0.478037029504776,
+            0.3885733485221863,
+            0.48514699935913086,
+            4.3326215744018555,
+            -0.03315991163253784,
+            -0.025944866240024567
+          ],
+          "std": [
+            0.41777485609054565,
+            0.06293042749166489,
+            0.1923447847366333,
+            0.1927144080400467,
+            0.015778161585330963,
+            1.1825839281082153,
+            0.2627892792224884,
+            0.27199527621269226,
+            0.24139221012592316,
+            0.24977366626262665,
+            0.3010907769203186,
+            0.08090422302484512,
+            0.04880734160542488
+          ],
+          "coef": [
+            0.2487732470035553,
+            0.12701687216758728,
+            0.18911638855934143,
+            0.2247762531042099,
+            -0.8181849718093872,
+            0.2663104236125946,
+            0.1410655677318573,
+            0.26372748613357544,
+            0.1780480444431305,
+            0.28776055574417114,
+            0.3552229702472687,
+            0.3051876127719879,
+            0.30109167098999023
+          ],
+          "intercept": -2.071648597717285
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "train_queries": 117,
+          "target_queries": 66
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "train_queries": 66,
+          "target_queries": 117
+        }
+      ]
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "inner_s": 8.011289830999885,
+      "outer_s": 8.036495242000456,
+      "train_queries": 184,
+      "held_queries": 7,
+      "policy": {
+        "1": {
+          "examples": 184,
+          "continue_count": 5,
+          "mean": [
+            0.5836584568023682,
+            0.1061260923743248,
+            0.5497466921806335,
+            0.5409387350082397,
+            0.01656537689268589,
+            1.4615776538848877,
+            0.4611896574497223,
+            0.5475606322288513,
+            0.4474354684352875,
+            0.549715518951416,
+            4.328136444091797,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.36996644735336304,
+            0.07506906241178513,
+            0.16148105263710022,
+            0.1620013564825058,
+            0.011704837903380394,
+            1.1486246585845947,
+            0.21921615302562714,
+            0.2227361500263214,
+            0.20065827667713165,
+            0.20402014255523682,
+            0.3030240833759308,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.09432363510131836,
+            0.2662620544433594,
+            0.43887951970100403,
+            0.4427866041660309,
+            -0.16592226922512054,
+            0.1060006320476532,
+            0.47242283821105957,
+            0.29297420382499695,
+            0.42882949113845825,
+            0.3217082917690277,
+            0.313188761472702,
+            0.0,
+            0.0
+          ],
+          "intercept": -2.0203607082366943
+        },
+        "2": {
+          "examples": 184,
+          "continue_count": 4,
+          "mean": [
+            0.5701637268066406,
+            0.08469951897859573,
+            0.5354536175727844,
+            0.5275477170944214,
+            0.014381399378180504,
+            1.357862114906311,
+            0.4577014744281769,
+            0.5300794839859009,
+            0.4470638930797577,
+            0.5313025116920471,
+            4.328136444091797,
+            -0.013494941405951977,
+            -0.0142929432913661
+          ],
+          "std": [
+            0.40047168731689453,
+            0.07117624580860138,
+            0.18278545141220093,
+            0.18285226821899414,
+            0.01072081457823515,
+            1.1718803644180298,
+            0.24738241732120514,
+            0.2536070644855499,
+            0.22435937821865082,
+            0.22862635552883148,
+            0.3030240833759308,
+            0.06452267616987228,
+            0.03987512364983559
+          ],
+          "coef": [
+            -0.01649070717394352,
+            0.6707985997200012,
+            0.4629140794277191,
+            0.4672865569591522,
+            -0.024719053879380226,
+            0.21184495091438293,
+            0.4669366478919983,
+            0.3043854534626007,
+            0.45557376742362976,
+            0.2886860966682434,
+            0.11570591479539871,
+            -0.07667393237352371,
+            0.21115262806415558
+          ],
+          "intercept": -2.087082624435425
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 79,
+          "target_queries": 105
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "train_queries": 105,
+          "target_queries": 79
+        }
+      ]
+    },
+    {
+      "group": "perception-clothing-folding",
+      "inner_s": 8.266917379998631,
+      "outer_s": 8.75081367599887,
+      "train_queries": 185,
+      "held_queries": 6,
+      "policy": {
+        "1": {
+          "examples": 185,
+          "continue_count": 9,
+          "mean": [
+            0.6054711937904358,
+            0.11074699461460114,
+            0.554751455783844,
+            0.5457448363304138,
+            0.016709428280591965,
+            1.4466540813446045,
+            0.470119446516037,
+            0.5686889886856079,
+            0.45681658387184143,
+            0.5655450224876404,
+            4.326223850250244,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.35795098543167114,
+            0.08035615086555481,
+            0.15049070119857788,
+            0.15230593085289001,
+            0.011524472385644913,
+            1.1509548425674438,
+            0.22071221470832825,
+            0.21113429963588715,
+            0.2041357159614563,
+            0.1962878704071045,
+            0.3029612600803375,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.3263954818248749,
+            0.49359720945358276,
+            0.22222034633159637,
+            0.21532894670963287,
+            0.2143944650888443,
+            -0.08751916140317917,
+            0.2995282709598541,
+            0.2845412492752075,
+            0.304657518863678,
+            0.28700608015060425,
+            -0.011783529072999954,
+            0.0,
+            0.0
+          ],
+          "intercept": -0.9015229344367981
+        },
+        "2": {
+          "examples": 185,
+          "continue_count": 9,
+          "mean": [
+            0.5935935378074646,
+            0.09009236842393875,
+            0.5391229391098022,
+            0.5312155485153198,
+            0.014706125482916832,
+            1.3961354494094849,
+            0.4630770981311798,
+            0.5460572242736816,
+            0.45256537199020386,
+            0.5451227426528931,
+            4.326223850250244,
+            -0.011877798475325108,
+            -0.015628276392817497
+          ],
+          "std": [
+            0.388777494430542,
+            0.07439644634723663,
+            0.16924570500850677,
+            0.1703988015651703,
+            0.01097402535378933,
+            1.1615805625915527,
+            0.24339333176612854,
+            0.23902873694896698,
+            0.22137053310871124,
+            0.2161102145910263,
+            0.3029612600803375,
+            0.07150917500257492,
+            0.03996352106332779
+          ],
+          "coef": [
+            0.13075241446495056,
+            0.6653755307197571,
+            0.22014102339744568,
+            0.22835488617420197,
+            -0.34350720047950745,
+            0.49528297781944275,
+            0.12187381833791733,
+            0.18466061353683472,
+            -0.004232991021126509,
+            0.1261736899614334,
+            -0.30528709292411804,
+            0.5205185413360596,
+            0.32331275939941406
+          ],
+          "intercept": -1.2663657665252686
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 80,
+          "target_queries": 105
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "train_queries": 105,
+          "target_queries": 80
+        }
+      ]
+    },
+    {
+      "group": "perception-juggle-tear",
+      "inner_s": 8.615569664001669,
+      "outer_s": 8.362329775000035,
+      "train_queries": 184,
+      "held_queries": 7,
+      "policy": {
+        "1": {
+          "examples": 184,
+          "continue_count": 6,
+          "mean": [
+            0.5590747594833374,
+            0.09319551289081573,
+            0.5437129139900208,
+            0.53386390209198,
+            0.01755600981414318,
+            1.3478038311004639,
+            0.45040780305862427,
+            0.5508636236190796,
+            0.44587239623069763,
+            0.5672904253005981,
+            4.331888675689697,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.3915541172027588,
+            0.06675310432910919,
+            0.18875978887081146,
+            0.19033972918987274,
+            0.016711875796318054,
+            1.1647617816925049,
+            0.259138286113739,
+            0.2552042007446289,
+            0.24350443482398987,
+            0.23525814712047577,
+            0.30028828978538513,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.20048218965530396,
+            -0.08669519424438477,
+            0.27126017212867737,
+            0.265888512134552,
+            0.12807005643844604,
+            0.18038272857666016,
+            0.3555053770542145,
+            0.3073069453239441,
+            0.4425642490386963,
+            0.48709526658058167,
+            0.21733270585536957,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.8118886947631836
+        },
+        "2": {
+          "examples": 184,
+          "continue_count": 5,
+          "mean": [
+            0.5468756556510925,
+            0.0751161128282547,
+            0.529859185218811,
+            0.5208492875099182,
+            0.01631508767604828,
+            1.293107271194458,
+            0.4452968239784241,
+            0.5314112305641174,
+            0.4467490613460541,
+            0.5489112734794617,
+            4.331888675689697,
+            -0.012198924086987972,
+            -0.013853855431079865
+          ],
+          "std": [
+            0.41555577516555786,
+            0.06497479975223541,
+            0.20440861582756042,
+            0.20616281032562256,
+            0.017065858468413353,
+            1.1715922355651855,
+            0.2822171449661255,
+            0.27645865082740784,
+            0.26518696546554565,
+            0.254662424325943,
+            0.30028828978538513,
+            0.06312281638383865,
+            0.0413559228181839
+          ],
+          "coef": [
+            0.3339448571205139,
+            0.4663430452346802,
+            0.3253836929798126,
+            0.3392097055912018,
+            0.22223003208637238,
+            0.32744455337524414,
+            0.18736761808395386,
+            0.32751142978668213,
+            0.2065250277519226,
+            0.32659977674484253,
+            -0.3213364779949188,
+            -0.48957231640815735,
+            0.05093839019536972
+          ],
+          "intercept": -1.4992430210113525
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "train_queries": 105,
+          "target_queries": 79
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 79,
+          "target_queries": 105
+        }
+      ]
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "inner_s": 7.21727053199902,
+      "outer_s": 7.20019634199889,
+      "train_queries": 184,
+      "held_queries": 7,
+      "policy": {
+        "1": {
+          "examples": 184,
+          "continue_count": 10,
+          "mean": [
+            0.4586261808872223,
+            0.10151443630456924,
+            0.48114195466041565,
+            0.4725860059261322,
+            0.015564581379294395,
+            1.1035237312316895,
+            0.3747837543487549,
+            0.4798465669155121,
+            0.3702618479728699,
+            0.4858347773551941,
+            4.329348564147949,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.3831106424331665,
+            0.07248961180448532,
+            0.17872731387615204,
+            0.17784014344215393,
+            0.014832504093647003,
+            1.163333773612976,
+            0.22700968384742737,
+            0.24457521736621857,
+            0.21048760414123535,
+            0.2260831892490387,
+            0.30228278040885925,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.33623388409614563,
+            0.047433942556381226,
+            0.280303955078125,
+            0.3133292496204376,
+            -0.2555500566959381,
+            0.40323400497436523,
+            0.3079100251197815,
+            0.38014769554138184,
+            0.08881531655788422,
+            0.13082048296928406,
+            0.13202989101409912,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.7251904010772705
+        },
+        "2": {
+          "examples": 184,
+          "continue_count": 10,
+          "mean": [
+            0.4476075768470764,
+            0.07841461896896362,
+            0.46393895149230957,
+            0.4571833908557892,
+            0.01234060525894165,
+            1.0354231595993042,
+            0.3703882694244385,
+            0.45424309372901917,
+            0.36561915278434753,
+            0.4595789313316345,
+            4.329348564147949,
+            -0.011018430814146996,
+            -0.017203034833073616
+          ],
+          "std": [
+            0.4109019637107849,
+            0.0652892217040062,
+            0.19634364545345306,
+            0.19542847573757172,
+            0.012747712433338165,
+            1.1707849502563477,
+            0.25122854113578796,
+            0.2673271596431732,
+            0.22763504087924957,
+            0.24246838688850403,
+            0.30228278040885925,
+            0.06780287623405457,
+            0.04623408243060112
+          ],
+          "coef": [
+            0.42262473702430725,
+            0.15931199491024017,
+            0.2612706422805786,
+            0.29396939277648926,
+            -0.3389086425304413,
+            0.18862859904766083,
+            0.2837428152561188,
+            0.3334226906299591,
+            0.21857325732707977,
+            0.1713256984949112,
+            -0.013628167100250721,
+            0.1344720870256424,
+            -0.40377217531204224
+          ],
+          "intercept": -1.5634498596191406
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "train_queries": 127,
+          "target_queries": 57
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 57,
+          "target_queries": 127
+        }
+      ]
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "inner_s": 6.762984467000933,
+      "outer_s": 12.920632896000825,
+      "train_queries": 186,
+      "held_queries": 5,
+      "policy": {
+        "1": {
+          "examples": 186,
+          "continue_count": 5,
+          "mean": [
+            0.5731996297836304,
+            0.08909571170806885,
+            0.5472704768180847,
+            0.537822425365448,
+            0.017134010791778564,
+            1.3767478466033936,
+            0.4548344016075134,
+            0.5532070398330688,
+            0.44627001881599426,
+            0.5618088245391846,
+            4.32717752456665,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.39439329504966736,
+            0.06764253973960876,
+            0.19325950741767883,
+            0.19435174763202667,
+            0.015797531232237816,
+            1.162230134010315,
+            0.2600739002227783,
+            0.2576853930950165,
+            0.24174202978610992,
+            0.23768776655197144,
+            0.3013758063316345,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.1494157463312149,
+            -0.4715283513069153,
+            0.346238911151886,
+            0.34274551272392273,
+            -0.032202936708927155,
+            0.046051789075136185,
+            0.565405547618866,
+            0.3634067475795746,
+            0.5698115229606628,
+            0.35732126235961914,
+            0.04609054699540138,
+            0.0,
+            0.0
+          ],
+          "intercept": -2.5496816635131836
+        },
+        "2": {
+          "examples": 186,
+          "continue_count": 3,
+          "mean": [
+            0.5645255446434021,
+            0.07020989060401917,
+            0.5363677740097046,
+            0.5281999111175537,
+            0.014863629825413227,
+            1.30995774269104,
+            0.4543221592903137,
+            0.5353221893310547,
+            0.45185744762420654,
+            0.547431230545044,
+            4.32717752456665,
+            -0.008674176409840584,
+            -0.01090293563902378
+          ],
+          "std": [
+            0.41907820105552673,
+            0.06597299873828888,
+            0.20997700095176697,
+            0.2115115374326706,
+            0.014991485513746738,
+            1.1743829250335693,
+            0.2854214608669281,
+            0.2790328562259674,
+            0.2660661041736603,
+            0.2569485306739807,
+            0.3013758063316345,
+            0.07288406044244766,
+            0.044096242636442184
+          ],
+          "coef": [
+            0.36653026938438416,
+            0.4298231303691864,
+            0.33890292048454285,
+            0.3698219656944275,
+            -0.11559154093265533,
+            0.27565139532089233,
+            0.18032410740852356,
+            0.31287771463394165,
+            0.1715720295906067,
+            0.30134153366088867,
+            -0.8282815217971802,
+            -0.39468497037887573,
+            -0.519019365310669
+          ],
+          "intercept": -1.667757511138916
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "train_queries": 105,
+          "target_queries": 81
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 81,
+          "target_queries": 105
+        }
+      ]
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "inner_s": 24.563091679001445,
+      "outer_s": 20.39144480699906,
+      "train_queries": 183,
+      "held_queries": 8,
+      "policy": {
+        "1": {
+          "examples": 183,
+          "continue_count": 8,
+          "mean": [
+            0.5596725344657898,
+            0.08618253469467163,
+            0.5493274331092834,
+            0.5407750606536865,
+            0.015517529100179672,
+            1.420516848564148,
+            0.46903613209724426,
+            0.5631633400917053,
+            0.46173951029777527,
+            0.5739527344703674,
+            4.327065467834473,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.4003206491470337,
+            0.06911193579435349,
+            0.19091130793094635,
+            0.19192050397396088,
+            0.015074762515723705,
+            1.1554443836212158,
+            0.25657689571380615,
+            0.2532432973384857,
+            0.2452932894229889,
+            0.24312591552734375,
+            0.30455493927001953,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.49387872219085693,
+            -0.14175623655319214,
+            0.06692350655794144,
+            0.08490197360515594,
+            -0.18874172866344452,
+            0.40760117769241333,
+            0.16043385863304138,
+            0.06285180896520615,
+            0.2566342055797577,
+            0.16688650846481323,
+            -0.32611626386642456,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.0641511678695679
+        },
+        "2": {
+          "examples": 183,
+          "continue_count": 5,
+          "mean": [
+            0.556268036365509,
+            0.06414896994829178,
+            0.5415366888046265,
+            0.5343199372291565,
+            0.01293578278273344,
+            1.3609962463378906,
+            0.47484180331230164,
+            0.5496907234191895,
+            0.4672357141971588,
+            0.5566505789756775,
+            4.327065467834473,
+            -0.0034046091604977846,
+            -0.007790905423462391
+          ],
+          "std": [
+            0.4274166226387024,
+            0.06311836838722229,
+            0.20767520368099213,
+            0.20928078889846802,
+            0.013444262556731701,
+            1.1819881200790405,
+            0.28255191445350647,
+            0.275660902261734,
+            0.2691659927368164,
+            0.2623414695262909,
+            0.30455493927001953,
+            0.0731278732419014,
+            0.046342797577381134
+          ],
+          "coef": [
+            0.41684308648109436,
+            -0.23143473267555237,
+            0.0571390800178051,
+            0.07957421243190765,
+            -0.6196726560592651,
+            0.341673344373703,
+            0.2295929491519928,
+            0.15208105742931366,
+            0.22947491705417633,
+            0.1288900077342987,
+            -0.1560540497303009,
+            0.3145006000995636,
+            -0.1298525333404541
+          ],
+          "intercept": -1.3418471813201904
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "train_queries": 102,
+          "target_queries": 81
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "train_queries": 81,
+          "target_queries": 102
+        }
+      ]
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "inner_s": 9.025875690000248,
+      "outer_s": 11.141139233999638,
+      "train_queries": 139,
+      "held_queries": 52,
+      "policy": {
+        "1": {
+          "examples": 139,
+          "continue_count": 4,
+          "mean": [
+            0.5204257369041443,
+            0.0975298136472702,
+            0.5233230590820312,
+            0.5153965353965759,
+            0.014787044376134872,
+            1.257468819618225,
+            0.42603448033332825,
+            0.5253667235374451,
+            0.4182223677635193,
+            0.5290641188621521,
+            4.378124713897705,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.3899397552013397,
+            0.07673700898885727,
+            0.1727905124425888,
+            0.17375636100769043,
+            0.011000506579875946,
+            1.1845438480377197,
+            0.2425116002559662,
+            0.23870615661144257,
+            0.2252029925584793,
+            0.22154206037521362,
+            0.33304622769355774,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.30614471435546875,
+            -0.21044223010540009,
+            0.26935717463493347,
+            0.2608950138092041,
+            0.6861481070518494,
+            0.283159464597702,
+            0.3471238613128662,
+            0.23694367706775665,
+            0.3718675971031189,
+            0.1330677717924118,
+            0.19872300326824188,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.647188425064087
+        },
+        "2": {
+          "examples": 139,
+          "continue_count": 3,
+          "mean": [
+            0.5197237133979797,
+            0.07202156633138657,
+            0.5175986289978027,
+            0.5103510618209839,
+            0.013307958841323853,
+            1.2470015287399292,
+            0.43541577458381653,
+            0.5166707038879395,
+            0.4303147792816162,
+            0.5216088891029358,
+            4.378124713897705,
+            -0.0007020860794000328,
+            -0.005724427290260792
+          ],
+          "std": [
+            0.4214136004447937,
+            0.06830137968063354,
+            0.1932947188615799,
+            0.19443479180335999,
+            0.01004768442362547,
+            1.188889503479004,
+            0.271409273147583,
+            0.2685861587524414,
+            0.24851170182228088,
+            0.24404041469097137,
+            0.33304622769355774,
+            0.07036697864532471,
+            0.04016783833503723
+          ],
+          "coef": [
+            0.21947696805000305,
+            -0.3799751400947571,
+            0.27166780829429626,
+            0.27679693698883057,
+            -0.41113540530204773,
+            0.12936437129974365,
+            0.3352273106575012,
+            0.2427002340555191,
+            0.3641602396965027,
+            0.27364975214004517,
+            -0.2814824879169464,
+            -0.26999759674072266,
+            0.0858202874660492
+          ],
+          "intercept": -1.9363176822662354
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "train_queries": 80,
+          "target_queries": 59
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "train_queries": 59,
+          "target_queries": 80
+        }
+      ]
+    },
+    {
+      "group": "perception-writing-paper",
+      "inner_s": 65.24283606300014,
+      "outer_s": 57.27278029699846,
+      "train_queries": 174,
+      "held_queries": 17,
+      "policy": {
+        "1": {
+          "examples": 174,
+          "continue_count": 11,
+          "mean": [
+            0.4589264988899231,
+            0.09492937475442886,
+            0.47760361433029175,
+            0.4696183502674103,
+            0.014179517515003681,
+            1.1063929796218872,
+            0.3756628930568695,
+            0.4709632694721222,
+            0.3711662292480469,
+            0.4817369878292084,
+            4.334610939025879,
+            0.0,
+            0.0
+          ],
+          "std": [
+            0.39164218306541443,
+            0.07081686705350876,
+            0.1813926100730896,
+            0.18030177056789398,
+            0.014035350643098354,
+            1.1712335348129272,
+            0.23560293018817902,
+            0.2528366446495056,
+            0.21755707263946533,
+            0.23463352024555206,
+            0.3104587495326996,
+            9.999999974752427e-07,
+            9.999999974752427e-07
+          ],
+          "coef": [
+            0.2214777022600174,
+            0.1316523253917694,
+            0.31487172842025757,
+            0.34642425179481506,
+            -0.22894571721553802,
+            0.36192062497138977,
+            0.3381096124649048,
+            0.3777962327003479,
+            0.2084638923406601,
+            0.15554627776145935,
+            0.24611033499240875,
+            0.0,
+            0.0
+          ],
+          "intercept": -1.80919349193573
+        },
+        "2": {
+          "examples": 174,
+          "continue_count": 11,
+          "mean": [
+            0.448457270860672,
+            0.07139114290475845,
+            0.4631328880786896,
+            0.4570493698120117,
+            0.011184639297425747,
+            1.0343652963638306,
+            0.374319463968277,
+            0.4498356878757477,
+            0.3706797957420349,
+            0.4607159495353699,
+            4.334610939025879,
+            -0.010469181463122368,
+            -0.014470663852989674
+          ],
+          "std": [
+            0.4194665849208832,
+            0.06391946971416473,
+            0.1977657675743103,
+            0.19727152585983276,
+            0.011925594881176949,
+            1.1683989763259888,
+            0.26184478402137756,
+            0.27687862515449524,
+            0.23700524866580963,
+            0.25424376130104065,
+            0.3104587495326996,
+            0.061531756073236465,
+            0.03929084539413452
+          ],
+          "coef": [
+            0.29217493534088135,
+            0.2548437714576721,
+            0.3177134692668915,
+            0.3418347239494324,
+            -0.2681734263896942,
+            0.23177428543567657,
+            0.32928940653800964,
+            0.3468991219997406,
+            0.3101721405982971,
+            0.16695578396320343,
+            0.11064557731151581,
+            -0.03509518504142761,
+            -0.34869077801704407
+          ],
+          "intercept": -1.6733899116516113
+        }
+      },
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "train_queries": 117,
+          "target_queries": 57
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "train_queries": 57,
+          "target_queries": 117
+        }
+      ]
+    }
+  ]
+}
