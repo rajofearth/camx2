@@ -1,0 +1,222 @@
+{
+  "video_4838": {
+    "scene": "person at round glass table with lamp and static potted plant; handles small objects, book, socket and lamp switch",
+    "review": "all displayed 1Hz-ish actual PTS frames 0 to 34.08s, visually sampled; no audio inspected",
+    "absent": [
+      "person removes the lampshade from the table lamp",
+      "person moves the potted plant onto the glass table",
+      "person waters the potted plant from the drinking glass",
+      "person ties a shoelace",
+      "person pours a drink into a cup"
+    ]
+  },
+  "video_10690": {
+    "scene": "seated person at round table with hot drink ingredients, kettle, mug, jar and bread bun; laptop stays in background",
+    "review": "all displayed sampled visual PTS 0 to 34.94s; no audio",
+    "absent": [
+      "person cuts the bread bun into two halves",
+      "person types on the laptop keyboard",
+      "person fills the kettle under a sink tap",
+      "person drops the mug onto the floor",
+      "person peels a banana"
+    ]
+  },
+  "video_3835": {
+    "scene": "bedside table and bed, hand manipulating lamp and small objects; pillow and bed stay still",
+    "review": "all displayed sampled visual PTS 0 to 30.74s; no audio",
+    "absent": [
+      "person removes the pillow from the bed",
+      "person pulls the white bedding off the bed",
+      "person eats a banana",
+      "person cuts an orange into slices",
+      "person places the bedside lamp on the bed"
+    ]
+  },
+  "video_6633": {
+    "scene": "door opening and closing with pink sandal, bottle and patterned suitcase at threshold; bags hang near door",
+    "review": "all displayed sampled visual PTS 0 to 29.86s; no audio",
+    "absent": [
+      "person opens the suitcase zipper and takes clothes out",
+      "person lifts the patterned suitcase onto the cabinet",
+      "person puts the pink sandal on a foot",
+      "person fills the bottle under a sink tap",
+      "person sweeps the tiled floor with a broom"
+    ]
+  },
+  "video_6589": {
+    "scene": "counter with book, kettle, mug, plugs and hairdryer; hands handle objects, operate hairdryer",
+    "review": "all displayed sampled visual PTS 0 to 34.00s; no audio",
+    "absent": [
+      "person dries their wet hair with the hairdryer",
+      "person pours hot water from the kettle into the mug",
+      "person puts the mug in a sink",
+      "person tears a page out of the book",
+      "person waters the potted plant"
+    ]
+  },
+  "video_5736": {
+    "scene": "person preparing food at tabletop, chopping/combining ingredients on plates, green bottle and small oven in background",
+    "review": "all displayed sampled visual PTS 0 to 34.68s; no audio",
+    "absent": [
+      "person puts the plate into the oven behind the table",
+      "person washes a plate under a running sink tap",
+      "person drinks from the green bottle",
+      "person peels a banana",
+      "person blends vegetables in an electric blender"
+    ]
+  },
+  "video_9274": {
+    "scene": "person over counter mixing ingredients in amber bowl, handling red packet and egg, seasoning containers",
+    "review": "all displayed sampled visual PTS 0 to 34.02s; no audio",
+    "absent": [
+      "person puts the amber bowl inside a microwave",
+      "person rolls out dough with a rolling pin",
+      "person rinses an egg under a running sink tap",
+      "person eats from the amber bowl with a spoon",
+      "person chops an onion with a kitchen knife"
+    ]
+  },
+  "video_979": {
+    "scene": "white tabletop, stationary laptop, metal cup, paper, loose black letters; hands write and rearrange letters",
+    "review": "all displayed sampled visual PTS 0 to 32.00s; no audio; screen content not read",
+    "absent": [
+      "person closes the laptop lid",
+      "person types on the laptop keyboard",
+      "person drinks from the metal travel cup",
+      "person cuts the white paper with scissors",
+      "person stacks the loose letter pieces into a tower"
+    ]
+  },
+  "video_9584": {
+    "scene": "person sitting on tiled floor with green container, clear bottle, scissors and small objects; handles bottle/container",
+    "review": "all displayed sampled visual PTS 0 to 34.13s; no audio",
+    "absent": [
+      "person cuts their hair with the scissors",
+      "person kicks the green cup across the room",
+      "person pours water onto the floor",
+      "person ties their shoelaces",
+      "person tears paper into pieces"
+    ]
+  },
+  "video_10246": {
+    "scene": "person handles black wallet, removes/replaces cards and slips wallet into clothing; card details not inspected",
+    "review": "all displayed sampled visual PTS 0 to 32.43s; no audio",
+    "absent": [
+      "person swipes a card through a card payment reader",
+      "person cuts a card in half with scissors",
+      "person puts the wallet into a backpack",
+      "person writes on a piece of paper with a pen",
+      "person hands cash to another person"
+    ]
+  },
+  "video_8888": {
+    "scene": "tabletop shot of blue plate, yellow oil bottle, hands mix or pour ingredients",
+    "review": "all displayed sampled visual PTS 0 to 34.01s; no audio",
+    "absent": [
+      "person puts the blue plate into an oven",
+      "person pours oil into a frying pan",
+      "person drinks from the oil bottle",
+      "person chops a cucumber on a cutting board",
+      "person washes the blue plate under a running tap"
+    ]
+  },
+  "video_1830": {
+    "scene": "red kitchen counter with plate and food items; person works with small items laid out on red surface",
+    "review": "all displayed sampled PTS 0\u201334.13s; no audio",
+    "absent": [
+      "person rolls out dough on the red counter using a rolling pin",
+      "person wipes the red countertop with a sponge",
+      "person drinks from the white mug",
+      "person puts the plate in a microwave",
+      "person blends the ingredients in an electric blender"
+    ]
+  },
+  "video_6169": {
+    "scene": "person draws geometric shapes on white paper and places colored plastic shapes on table",
+    "review": "all displayed sampled visual PTS 0\u201333.04s; no audio",
+    "absent": [
+      "person tears the sheet of white paper into two pieces",
+      "person cuts a triangle out of the paper with scissors",
+      "person packs the colored shape pieces into a cardboard box",
+      "person wipes the table with a cloth",
+      "person lights a candle"
+    ]
+  },
+  "video_5439": {
+    "scene": "window shutters foreground, person handling lamp, book, pen and wall connection in dim room",
+    "review": "all displayed sampled visual PTS 0\u201334.03s; scene dark at intervals; no audio",
+    "absent": [
+      "person opens the window shutters",
+      "person removes the lampshade from the table lamp",
+      "person puts the table lamp on the floor",
+      "person tears a page out of the book",
+      "person draws on the window shutters with a pen"
+    ]
+  },
+  "video_5121": {
+    "scene": "kitchen tabletop with eggs, white dish, red-lid container, kettle and pans; person cracks egg and stirs",
+    "review": "all displayed sampled visual PTS 0\u201334.11s; no audio",
+    "absent": [
+      "person pours boiling water from the kettle into a drinking cup",
+      "person fries the egg in a frying pan on a stove",
+      "person chops an onion with a knife",
+      "person wipes the tabletop clean with a cloth",
+      "person drinks from the clear glass"
+    ]
+  },
+  "video_11388": {
+    "scene": "decorative table lamp glowing, nearby power socket and cable; hand handles small objects and switches light",
+    "review": "all displayed sampled visual PTS 0\u201330.02s; no audio",
+    "absent": [
+      "person removes the decorative shade from the lamp",
+      "person pours water into the blue container",
+      "person removes the wall socket plate from the wall",
+      "person lifts the lamp onto a different table",
+      "person cuts the power cable with scissors"
+    ]
+  },
+  "video_301": {
+    "scene": "floor setup with pink chair, plant, green bottle, white cup, lamp; standing person handles items and turns lamp on/off",
+    "review": "all displayed sampled PTS 0\u201334.01s; no audio",
+    "absent": [
+      "person sits down on the pink chair",
+      "person removes the lampshade",
+      "person carries the pink chair out of the room",
+      "person places the lamp on a high shelf",
+      "person writes on the floor with a marker"
+    ]
+  },
+  "video_3318": {
+    "scene": "person at orange-colored table with fruit, mugs and containers; laptop in background; manipulates tabletop objects",
+    "review": "all displayed sampled visual PTS 0\u201331.42s; no audio",
+    "absent": [
+      "person types on the laptop keyboard",
+      "person throws an orange across the room",
+      "person puts the bowl into a microwave",
+      "person washes a mug under a running sink tap",
+      "person cuts white paper with scissors"
+    ]
+  },
+  "video_9865": {
+    "scene": "wooden desk near window, book, lamp, cable, perfume bottle and assorted objects brought onto table; hand moves items",
+    "review": "all displayed sampled visual PTS 0\u201334.00s; no audio",
+    "absent": [
+      "person drinks from the green bottle",
+      "person sprays perfume into the air",
+      "person opens the blue book and reads it",
+      "person plugs the charging cable into a wall socket",
+      "person switches on the table lamp"
+    ]
+  },
+  "video_1454": {
+    "scene": "white lamp on blue plastic storage bin; hand switches lamp, places book/box and small carton",
+    "review": "all displayed sampled visual PTS 0\u201329.86s; no audio",
+    "absent": [
+      "person lifts the blue plastic storage bin lid",
+      "person removes the lampshade from the lamp",
+      "person tears a page out of the book",
+      "person drinks from the small carton",
+      "person moves the lamp onto the floor"
+    ]
+  }
+}
