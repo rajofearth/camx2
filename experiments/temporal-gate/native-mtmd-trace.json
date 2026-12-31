@@ -1,0 +1,25 @@
+{
+  "status": "native_ingestion_debug_only_not_quality_test",
+  "returncode": 0,
+  "wall_s": 54.63981761499963,
+  "diagnostics": [
+    "0.06.702.847 I mtmd_model_loader: model name:   LFM3 VL 2B",
+    "0.06.702.856 I mtmd_model_loader: description:",
+    "0.06.702.858 I mtmd_model_loader: GGUF version: 3",
+    "0.06.702.859 I mtmd_model_loader: alignment:    32",
+    "0.06.702.859 I mtmd_model_loader: n_tensors:    139",
+    "0.06.702.860 I mtmd_model_loader: n_kv:         38",
+    "0.06.702.864 I mtmd_model_loader: has vision encoder",
+    "0.07.770.319 I mtmd_backends: using CPU backend",
+    "0.08.279.389 I mtmd_context:        CPU compute buffer size =   289.43 MiB",
+    "0.08.285.935 I mtmd_cli_context: chat template example:",
+    "0.10.696.699 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 7)",
+    "0.19.029.776 I mtmd batch encoding done in 8333 ms",
+    "0.26.076.693 I encoding mtmd batch, n_chunks = 1 (done = 3, total = 7)",
+    "0.30.571.990 I mtmd batch encoding done in 4495 ms",
+    "0.38.235.730 I encoding mtmd batch, n_chunks = 1 (done = 5, total = 7)",
+    "0.42.420.232 I mtmd batch encoding done in 4185 ms",
+    "0.54.379.404 I llama_perf_context_print: prompt eval time =   42886.15 ms /   374 tokens (  114.67 ms per token,     8.72 tokens per second)",
+    "0.54.379.444 I llama_perf_context_print:        eval time =    1744.57 ms /     7 runs   (  249.22 ms per token,     4.01 tokens per second)"
+  ]
+}

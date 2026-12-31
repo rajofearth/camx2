@@ -1,0 +1,19 @@
+# LFM3-VL native video CPU research smoke
+**Not CamX2 model accuracy, not an independent benchmark, not default integration.** Publisher https://huggingface.co/LiquidAI/LFM3-VL-2B and https://huggingface.co/LiquidAI/LFM3-VL-2B-GGUF; exact GGUF revision 1add221a5ea6c047fcf1eaaf2d247939d7cf8849. This external model was run for research only under the [LFM Open License v1.0](https://www.liquid.ai/lfm-license), which conditions commercial use on revenue and retains attribution/redistribution terms. No base or derived weights, no generated reasoning, no footage distributed.
+
+Verified actual 1,049,615,648-byte QAD-Q4_0 LM SHA256 621c455376cb96a20891697deb9975c6fb47dd5ea98ed3ad1f3b7e8f24f0b1e6, 203,031,872-byte Q8_0 mmproj SHA256 c5c5b58d544a18da919172d2d0368090ea1a4a351b6feb7f8a326a264a5918ab, official llama.cpp b13855 Ubuntu x86_64 CPU archive 24,920,734 bytes SHA256 5a4e12854444fdb50b095c83c4a7030526df5c60830e7c16e92a1289637bdf29. Total 1,277,568,254 bytes, no paid resources. llama.cpp version 1.2.0-dev build 13855 commit 269807115. Two CPU threads only, 8192 context, max64 generated tokens, reasoning disabled, official native --video path. Runtime native sampling at fixed 2 FPS, not V10's four exact frames, hence not a matched-frame accuracy comparison.
+
+## Successful native-video smoke (tiny, selected before model scoring)
+First pair of each of the first two distinct previously used held-out-development groups in sealed V10 protocol. Native video subclip spans V10's first/last selected source PTS, not a four-frame slideshow. All original frames in window preserved and silent, resized to width<=384. Matroska timing preserved (first attempt MP4 output dropped final frame; rejected before inference). Verified 28/28 and 145/145 actual source frame PTS mappings, max 0.498 ms quantization from Matroska container, no audio. Original labels sampled from publisher training data, not independent test.
+
+| Source | exact source window | Query | literal native result | cold E2E |
+|---|---|---|---|---:|
+| HABIT 000000 |19.2–21.9s| Human places organizing basket into cardboard box | Yes |43.181s|
+| same |same| Robot lifts a printed circuit board | No |49.426s|
+| Perception video_7351 |14.931342–19.730703s| Shuffling objects | Yes |118.158s|
+| same |same| Cutting an orange with a knife | No |71.492s|
+
+Four correct literal answers, all exit 0; two small selected pairs, no generalization claim. Each call initializes the model afresh. Native video input verified separately on the same HABIT clip with official llama-mtmd-cli debug path, no new quality test: LFM3 VL 2B GGUF vision encoder recognized, CPU backend, 289.43 MiB vision compute buffer; three native image/temporal slice encoding batches 8.333s, 4.495s, 4.185s (seven total multimodal chunks, including text; do not mislabel as seven actual source frames). Prompt eval 42.886s/374 tokens, decode 1.745s/7 tokens, 54.640s wall. Diagnostic lines in native-mtmd-trace.json. Another repeat through llama-cli returned Yes 78.583s but runtime logger suppressed, also not new validation. No laptop/NPU test, no memory measurement for full model; vision compute buffer alone not total RAM.
+
+## Reproduce
+lfm3_native_smoke.py takes the sealed verifier-pairs.json from V10, path to official llama-cli, verified local GGUF and mmproj, old/expanded silent video's roots, scratch directory, result JSON. Native runtime uses FFmpeg from PATH. The debug trace used llama-mtmd-cli with the same real native-pair-0.mkv, model and projector, two threads, context8192, max8 tokens, temperature .1, CPU-only, log verbosity4, and question "Does the human put a basket into a cardboard box? Answer yes or no." Code records literal final answer and diagnostics only. Model-generated reasoning and contents not retained. This model can be considered as a costly candidate teacher only if verified and licensed; no model output has been used for student training yet.
