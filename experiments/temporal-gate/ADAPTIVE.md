@@ -9,14 +9,15 @@ Private source acquisition: eight Perception publisher-train video members re-fe
 Official file pages rechecked, source URL/hash, silent remux hash, credit/license and exact label provenance frozen in manifest before new model scores. Full-duration actual 1Hz source PTS contact sheets manually reviewed, approx ±1s boundaries; three positive queries and three visual sampled negatives each. These are not consensus benchmark ground truth or dense absence proof. All 11 sources/eight groups are development-only, Perception actor/session groups provisional (unavailable publisher metadata), Commons groups independent by original creator. Both reserved independent test candidates remain fully untouched. No footage/audio, thumbnails, vectors or model weights in Git.
 
 ## Evaluation
-Sealed `adaptive-development-manifest.json` SHA256 75c2727bd77da56b62843a85c62c5ed90ee667979e24c4bd063f6cd57d2c8068. Track source-time coverage, frames selected, index bytes, CPU wall/peak RSS. Offline paired dense pass reuses dense vectors for selection subset (not adaptive runtime); separately run actual adaptive-only embedding path before reporting its speed. Three modes fixed1, fixed4 and adaptive on same sources, group-held-out CV on same groups/threshold procedure and ordered/center/shuffle/V2/cosine. No independent test, no selection for production.
+Sealed `adaptive-development-manifest.json` SHA256 75c2727bd77da56b62843a85c62c5ed90ee667979e24c4bd063f6cd57d2c8068. Track source-time coverage, frames selected, index bytes, CPU wall/peak RSS. Offline paired dense pass reuses dense vectors only for selection coverage (not adaptive runtime or semantic evaluation). Standalone adaptive on video_11430 produced exact selected PTS, but quantized CLIP max element difference .1053772 compared with paired vectors, due to batch composition. Thus independently encode actual adaptive batches for all semantic scoring. The evaluator requires exact selected PTS parity between paired and actual. Three modes fixed1, fixed4 and adaptive on same sources, group-held-out CV on same groups/threshold procedure and ordered/center/shuffle/V2/cosine. No independent test, no selection for production.
 
 Reproduce using the private lab root and pinned model/deps from previous README. Restore exact verified silent hashes, no soundtrack. From this directory:
 ```sh
-mkdir -p "$CAMX2_GATE_ROOT"/indices/{fixed1,fixed4,adaptive} "$CAMX2_GATE_ROOT"/metrics
+mkdir -p "$CAMX2_GATE_ROOT"/indices/{fixed1,fixed4,adaptive,actual-adaptive} "$CAMX2_GATE_ROOT"/metrics
 for name in video_10993.mp4 video_2564.mp4 video_874.mp4 video_3501.mp4 video_11430.mp4 video_5461.mp4 video_8969.mp4 video_6677.mp4 rabbit.webm derailleur.ogv hummingbird.webm; do
  python adaptive_sampling.py "$CAMX2_GATE_ROOT/silent/$name" "$CAMX2_GATE_ROOT/indices/fixed1/$name.npz" "$CAMX2_GATE_ROOT/metrics/$name.fixed1.json" --mode fixed1
  python adaptive_batch.py "$CAMX2_GATE_ROOT/silent/$name" "$CAMX2_GATE_ROOT/indices/fixed4/$name.npz" "$CAMX2_GATE_ROOT/indices/adaptive/$name.npz" "$CAMX2_GATE_ROOT/metrics/$name.paired.json"
+ python adaptive_sampling.py "$CAMX2_GATE_ROOT/silent/$name" "$CAMX2_GATE_ROOT/indices/actual-adaptive/$name.npz" "$CAMX2_GATE_ROOT/metrics/$name.standalone-adaptive.json" --mode adaptive
 done
 python adaptive_evaluate.py adaptive-development-manifest.json "$CAMX2_GATE_ROOT/indices" "$CAMX2_GATE_ROOT/adaptive-evaluation.json"
 python -m unittest discover -p 'test_*.py'
