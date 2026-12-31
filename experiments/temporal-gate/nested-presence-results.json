@@ -1,0 +1,158 @@
+{
+  "status": "development_only_nested_query_gate",
+  "manifest_sha256": "de8f9e0b2ec6a0f4c0b3cf66b9ba4087e69d9a3704a080422b6eae2b8bef1c8c",
+  "protocol_sha256": "27b0b3b35bbefccecba0a72fc0fd955c4213919bfa6d35ac8e1ba71ca18c6a08",
+  "proposal_protocol_sha256": "beede491f340da9215c531c87034aaadff4de4f94fb82fc3038e71e181104e65",
+  "source_group_count": 14,
+  "query_count": 160,
+  "nested_pair_heads": 91,
+  "preparation_s": 32.08781304100012,
+  "cv_wall_s": 75.97370789399974,
+  "peak_rss_kib": 262448,
+  "summary": {
+    "gate_0.5": {
+      "positive_queries": 97,
+      "top1_hits": 18,
+      "top3_hits": 34,
+      "merged_positive_hits": 37,
+      "mean_best_event_iou": 0.23344572621695037,
+      "macro_group_mean_iou": 0.22304483716935802,
+      "negative_queries": 63,
+      "negative_candidates": 28
+    },
+    "gate_0.8": {
+      "positive_queries": 97,
+      "top1_hits": 18,
+      "top3_hits": 34,
+      "merged_positive_hits": 0,
+      "mean_best_event_iou": 0.0,
+      "macro_group_mean_iou": 0.0,
+      "negative_queries": 63,
+      "negative_candidates": 0
+    },
+    "gate_0.95": {
+      "positive_queries": 97,
+      "top1_hits": 18,
+      "top3_hits": 34,
+      "merged_positive_hits": 0,
+      "mean_best_event_iou": 0.0,
+      "macro_group_mean_iou": 0.0,
+      "negative_queries": 63,
+      "negative_candidates": 0
+    },
+    "ungated": {
+      "positive_queries": 97,
+      "top1_hits": 18,
+      "top3_hits": 34,
+      "merged_positive_hits": 57,
+      "mean_best_event_iou": 0.34585343932855983,
+      "macro_group_mean_iou": 0.4208832918355667,
+      "negative_queries": 63,
+      "negative_candidates": 63
+    }
+  },
+  "gate_passes": {
+    "gate_0.5": {
+      "positive_queries_pass": 67,
+      "negative_queries_pass": 28
+    },
+    "gate_0.8": {
+      "positive_queries_pass": 0,
+      "negative_queries_pass": 0
+    },
+    "gate_0.95": {
+      "positive_queries_pass": 0,
+      "negative_queries_pass": 0
+    },
+    "ungated": {
+      "positive_queries_pass": 97,
+      "negative_queries_pass": 63
+    }
+  },
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "outer_train_queries": 154,
+      "inner_oof_queries": 154,
+      "held_queries": 6
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "outer_train_queries": 154,
+      "inner_oof_queries": 154,
+      "held_queries": 6
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "outer_train_queries": 154,
+      "inner_oof_queries": 154,
+      "held_queries": 6
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "outer_train_queries": 144,
+      "inner_oof_queries": 144,
+      "held_queries": 16
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "outer_train_queries": 151,
+      "inner_oof_queries": 151,
+      "held_queries": 9
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "outer_train_queries": 152,
+      "inner_oof_queries": 152,
+      "held_queries": 8
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "outer_train_queries": 153,
+      "inner_oof_queries": 153,
+      "held_queries": 7
+    },
+    {
+      "group": "perception-clothing-folding",
+      "outer_train_queries": 154,
+      "inner_oof_queries": 154,
+      "held_queries": 6
+    },
+    {
+      "group": "perception-juggle-tear",
+      "outer_train_queries": 153,
+      "inner_oof_queries": 153,
+      "held_queries": 7
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "outer_train_queries": 153,
+      "inner_oof_queries": 153,
+      "held_queries": 7
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "outer_train_queries": 155,
+      "inner_oof_queries": 155,
+      "held_queries": 5
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "outer_train_queries": 152,
+      "inner_oof_queries": 152,
+      "held_queries": 8
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "outer_train_queries": 108,
+      "inner_oof_queries": 108,
+      "held_queries": 52
+    },
+    {
+      "group": "perception-writing-paper",
+      "outer_train_queries": 143,
+      "inner_oof_queries": 143,
+      "held_queries": 17
+    }
+  ]
+}

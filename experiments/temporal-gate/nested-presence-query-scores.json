@@ -1,0 +1,1875 @@
+[
+  {
+    "file": "rabbit.webm",
+    "group": "commons-fiver-rabbit",
+    "query": "Rabbit putting its muzzle into a food bowl",
+    "presence_score": 0.48763278126716614,
+    "expected": [
+      [
+        0,
+        1.5
+      ],
+      [
+        38.5,
+        43.5
+      ]
+    ]
+  },
+  {
+    "file": "rabbit.webm",
+    "group": "commons-fiver-rabbit",
+    "query": "Rabbit crouching next to the bread roll, muzzle away from the bowl",
+    "presence_score": 0.5040808916091919,
+    "expected": [
+      [
+        2.5,
+        38
+      ],
+      [
+        44.5,
+        86.5
+      ]
+    ]
+  },
+  {
+    "file": "rabbit.webm",
+    "group": "commons-fiver-rabbit",
+    "query": "Rabbit lifts a piece of food from the bowl",
+    "presence_score": 0.45730823278427124,
+    "expected": [
+      [
+        43,
+        44.5
+      ]
+    ]
+  },
+  {
+    "file": "rabbit.webm",
+    "group": "commons-fiver-rabbit",
+    "query": "A second rabbit enters the enclosure",
+    "presence_score": 0.6725673079490662,
+    "expected": []
+  },
+  {
+    "file": "rabbit.webm",
+    "group": "commons-fiver-rabbit",
+    "query": "Rabbit drinking from a water bottle",
+    "presence_score": 0.4816974997520447,
+    "expected": []
+  },
+  {
+    "file": "rabbit.webm",
+    "group": "commons-fiver-rabbit",
+    "query": "Dog running through the enclosure",
+    "presence_score": 0.6223747134208679,
+    "expected": []
+  },
+  {
+    "file": "hummingbird.webm",
+    "group": "commons-hummingbird-feeding",
+    "query": "Hummingbird hovering in front of red feeder, beak away from feeder",
+    "presence_score": 0.285466730594635,
+    "expected": [
+      [
+        0,
+        27.5
+      ]
+    ]
+  },
+  {
+    "file": "hummingbird.webm",
+    "group": "commons-hummingbird-feeding",
+    "query": "Hummingbird dips its beak into the feeder",
+    "presence_score": 0.1785663217306137,
+    "expected": [
+      [
+        29,
+        51.5
+      ]
+    ]
+  },
+  {
+    "file": "hummingbird.webm",
+    "group": "commons-hummingbird-feeding",
+    "query": "Hummingbird flying upward and away from feeder",
+    "presence_score": 0.23744964599609375,
+    "expected": [
+      [
+        52,
+        61.2
+      ]
+    ]
+  },
+  {
+    "file": "hummingbird.webm",
+    "group": "commons-hummingbird-feeding",
+    "query": "A second bird joins the hummingbird",
+    "presence_score": 0.6030786633491516,
+    "expected": []
+  },
+  {
+    "file": "hummingbird.webm",
+    "group": "commons-hummingbird-feeding",
+    "query": "Butterfly landing on red feeder",
+    "presence_score": 0.5625180602073669,
+    "expected": []
+  },
+  {
+    "file": "hummingbird.webm",
+    "group": "commons-hummingbird-feeding",
+    "query": "A bird perching on a tree branch",
+    "presence_score": 0.7757436633110046,
+    "expected": []
+  },
+  {
+    "file": "derailleur.ogv",
+    "group": "commons-schertzer-bicycle-drivetrain",
+    "query": "Wide side view of bicycle rear wheel and rotating pedals",
+    "presence_score": 0.28249847888946533,
+    "expected": [
+      [
+        0,
+        24.5
+      ]
+    ]
+  },
+  {
+    "file": "derailleur.ogv",
+    "group": "commons-schertzer-bicycle-drivetrain",
+    "query": "Close-up of moving bicycle rear derailleur and chain",
+    "presence_score": 0.19779329001903534,
+    "expected": [
+      [
+        24.5,
+        60.5
+      ]
+    ]
+  },
+  {
+    "file": "derailleur.ogv",
+    "group": "commons-schertzer-bicycle-drivetrain",
+    "query": "Close-up of bicycle front chainring and rotating pedal",
+    "presence_score": 0.29781779646873474,
+    "expected": [
+      [
+        60.5,
+        90.4
+      ]
+    ]
+  },
+  {
+    "file": "derailleur.ogv",
+    "group": "commons-schertzer-bicycle-drivetrain",
+    "query": "Cyclist riding bicycle outdoors",
+    "presence_score": 0.14242681860923767,
+    "expected": []
+  },
+  {
+    "file": "derailleur.ogv",
+    "group": "commons-schertzer-bicycle-drivetrain",
+    "query": "Motorcycle engine running",
+    "presence_score": 0.364208847284317,
+    "expected": []
+  },
+  {
+    "file": "derailleur.ogv",
+    "group": "commons-schertzer-bicycle-drivetrain",
+    "query": "Mechanic removes the rear wheel",
+    "presence_score": 0.39427831768989563,
+    "expected": []
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Handling black glasses pouch in both hands",
+    "presence_score": 0.6053589582443237,
+    "expected": [
+      [
+        22.0,
+        26.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Handling small keyring near wooden organizer",
+    "presence_score": 0.5559647083282471,
+    "expected": [
+      [
+        30.0,
+        34.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Handling small white earbud case with both hands",
+    "presence_score": 0.5684926509857178,
+    "expected": [
+      [
+        10.0,
+        18.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Placing black accessory on wooden desk organizer",
+    "presence_score": 0.5605199933052063,
+    "expected": [
+      [
+        1.0,
+        4.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Placing black pouch onto wooden organizer",
+    "presence_score": 0.5509920716285706,
+    "expected": [
+      [
+        26.0,
+        29.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Placing white case on wooden organizer",
+    "presence_score": 0.575229823589325,
+    "expected": [
+      [
+        18.0,
+        21.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Opening a cardboard shipping carton",
+    "presence_score": 0.5542330145835876,
+    "expected": []
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Tightening a screw in the desk organizer",
+    "presence_score": 0.6052497029304504,
+    "expected": []
+  },
+  {
+    "file": "stereo_desk_wrist.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Typing on a computer keyboard",
+    "presence_score": 0.5784514546394348,
+    "expected": []
+  },
+  {
+    "file": "stereo_repair.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Crouched with hands working beside the motorcycle front wheel",
+    "presence_score": 0.4133327603340149,
+    "expected": [
+      [
+        0.0,
+        31.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_repair.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Returning hands to motorcycle front wheel",
+    "presence_score": 0.4781416058540344,
+    "expected": [
+      [
+        57.0,
+        59.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_repair.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Standing beside the motorcycle holding the handlebar",
+    "presence_score": 0.551173746585846,
+    "expected": [
+      [
+        34.0,
+        47.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_repair.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Turning away from motorcycle and walking toward the workbench",
+    "presence_score": 0.7135332822799683,
+    "expected": [
+      [
+        48.0,
+        53.0
+      ]
+    ]
+  },
+  {
+    "file": "stereo_repair.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Inflating the tire with an air hose",
+    "presence_score": 0.6410812735557556,
+    "expected": []
+  },
+  {
+    "file": "stereo_repair.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Removing the motorcycle seat",
+    "presence_score": 0.4937663972377777,
+    "expected": []
+  },
+  {
+    "file": "stereo_repair.mp4",
+    "group": "nvidia-human1m-sample-shared-vendor",
+    "query": "Wiping motorcycle wheel with a cleaning cloth",
+    "presence_score": 0.5347642302513123,
+    "expected": []
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Dropping something on top of something",
+    "presence_score": 0.5595546960830688,
+    "expected": [
+      [
+        14.885612,
+        15.860065
+      ],
+      [
+        16.229685,
+        17.069731
+      ],
+      [
+        17.372148,
+        18.14499
+      ]
+    ]
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Putting something on top of something",
+    "presence_score": 0.507373571395874,
+    "expected": [
+      [
+        26.814263,
+        28.359947
+      ]
+    ]
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Shuffling objects",
+    "presence_score": 0.2928382158279419,
+    "expected": [
+      [
+        5.342691,
+        12.46628
+      ]
+    ]
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Turning something off",
+    "presence_score": 0.5866616368293762,
+    "expected": [
+      [
+        21.337164,
+        22.479626
+      ],
+      [
+        23.084459,
+        23.622089
+      ],
+      [
+        24.529338,
+        25.335782
+      ]
+    ]
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Turning something on",
+    "presence_score": 0.39963504672050476,
+    "expected": [
+      [
+        18.649017,
+        21.26996
+      ],
+      [
+        22.580432,
+        23.28607
+      ],
+      [
+        23.857302,
+        24.56294
+      ]
+    ]
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Unplugging something from something",
+    "presence_score": 0.5909168720245361,
+    "expected": [
+      [
+        12.600687,
+        13.575141
+      ]
+    ]
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Pouring liquid from a kettle into a mug",
+    "presence_score": 0.27119019627571106,
+    "expected": []
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Typing on a laptop",
+    "presence_score": 0.5506209135055542,
+    "expected": []
+  },
+  {
+    "file": "video_5461.mp4",
+    "group": "perception-appliance-toggle",
+    "query": "Juggling an orange",
+    "presence_score": 0.3902532756328583,
+    "expected": []
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Moving object(s) around",
+    "presence_score": 0.29224181175231934,
+    "expected": [
+      [
+        19.223408,
+        20.057758
+      ]
+    ]
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Opening something",
+    "presence_score": 0.3124869167804718,
+    "expected": [
+      [
+        1.635325,
+        3.170527
+      ]
+    ]
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Putting something into something",
+    "presence_score": 0.44182807207107544,
+    "expected": [
+      [
+        4.104999,
+        6.774916
+      ],
+      [
+        7.47577,
+        10.24581
+      ],
+      [
+        11.280403,
+        14.083817
+      ],
+      [
+        14.851418,
+        18.455807
+      ]
+    ]
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Putting something on top of something",
+    "presence_score": 0.3981517255306244,
+    "expected": [
+      [
+        0.0,
+        1.568577
+      ]
+    ]
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Trying to close something but something prevents that",
+    "presence_score": 0.4956933259963989,
+    "expected": [
+      [
+        20.15788,
+        29.2356
+      ]
+    ]
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Cutting cardboard with scissors",
+    "presence_score": 0.16402991116046906,
+    "expected": []
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Taking the teddy bear out of the box",
+    "presence_score": 0.16871331632137299,
+    "expected": []
+  },
+  {
+    "file": "video_10243.mp4",
+    "group": "perception-box-packing-failed-close",
+    "query": "Wrapping the carton with tape",
+    "presence_score": 0.13983716070652008,
+    "expected": []
+  },
+  {
+    "file": "video_7351.mp4",
+    "group": "perception-break-egg-and-mix",
+    "query": "Breaking something",
+    "presence_score": 0.6354833245277405,
+    "expected": [
+      [
+        4.232699,
+        6.499026
+      ]
+    ]
+  },
+  {
+    "file": "video_7351.mp4",
+    "group": "perception-break-egg-and-mix",
+    "query": "Mixing something with something",
+    "presence_score": 0.4765506684780121,
+    "expected": [
+      [
+        20.796883,
+        30.162146
+      ]
+    ]
+  },
+  {
+    "file": "video_7351.mp4",
+    "group": "perception-break-egg-and-mix",
+    "query": "Putting something into something",
+    "presence_score": 0.5429129600524902,
+    "expected": [
+      [
+        6.499026,
+        9.931845
+      ],
+      [
+        10.498427,
+        14.297857
+      ]
+    ]
+  },
+  {
+    "file": "video_7351.mp4",
+    "group": "perception-break-egg-and-mix",
+    "query": "Shuffling objects",
+    "presence_score": 0.4355739951133728,
+    "expected": [
+      [
+        14.797782,
+        19.997003
+      ]
+    ]
+  },
+  {
+    "file": "video_7351.mp4",
+    "group": "perception-break-egg-and-mix",
+    "query": "Cutting an orange with a knife",
+    "presence_score": 0.2144465297460556,
+    "expected": []
+  },
+  {
+    "file": "video_7351.mp4",
+    "group": "perception-break-egg-and-mix",
+    "query": "Placing the bowl into an oven",
+    "presence_score": 0.36004555225372314,
+    "expected": []
+  },
+  {
+    "file": "video_7351.mp4",
+    "group": "perception-break-egg-and-mix",
+    "query": "Tying shoelaces",
+    "presence_score": 0.4558235704898834,
+    "expected": []
+  },
+  {
+    "file": "video_8514.mp4",
+    "group": "perception-clothing-folding",
+    "query": "Folding something",
+    "presence_score": 0.6597056984901428,
+    "expected": [
+      [
+        2.285542,
+        17.544893
+      ],
+      [
+        18.822108,
+        27.863442
+      ]
+    ]
+  },
+  {
+    "file": "video_8514.mp4",
+    "group": "perception-clothing-folding",
+    "query": "Lifting something and placing it back down",
+    "presence_score": 0.6588148474693298,
+    "expected": [
+      [
+        28.065107,
+        32.031194
+      ]
+    ]
+  },
+  {
+    "file": "video_8514.mp4",
+    "group": "perception-clothing-folding",
+    "query": "Moving object(s) around",
+    "presence_score": 0.6621160507202148,
+    "expected": [
+      [
+        17.948224,
+        18.788497
+      ]
+    ]
+  },
+  {
+    "file": "video_8514.mp4",
+    "group": "perception-clothing-folding",
+    "query": "Cutting a shirt with scissors",
+    "presence_score": 0.27886125445365906,
+    "expected": []
+  },
+  {
+    "file": "video_8514.mp4",
+    "group": "perception-clothing-folding",
+    "query": "Putting the folded shirts into a bag",
+    "presence_score": 0.3634619116783142,
+    "expected": []
+  },
+  {
+    "file": "video_8514.mp4",
+    "group": "perception-clothing-folding",
+    "query": "Writing in the notebook",
+    "presence_score": 0.6856216788291931,
+    "expected": []
+  },
+  {
+    "file": "video_6677.mp4",
+    "group": "perception-juggle-tear",
+    "query": "Hitting something against/with something",
+    "presence_score": 0.6853212714195251,
+    "expected": [
+      [
+        16.7167,
+        17.7177
+      ],
+      [
+        17.784433,
+        18.284933
+      ],
+      [
+        18.351667,
+        18.952267
+      ],
+      [
+        18.985633,
+        19.652967
+      ]
+    ]
+  },
+  {
+    "file": "video_6677.mp4",
+    "group": "perception-juggle-tear",
+    "query": "Juggling something",
+    "presence_score": 0.6642132997512817,
+    "expected": [
+      [
+        2.335667,
+        6.539867
+      ]
+    ]
+  },
+  {
+    "file": "video_6677.mp4",
+    "group": "perception-juggle-tear",
+    "query": "Putting something into something",
+    "presence_score": 0.6935358047485352,
+    "expected": [
+      [
+        20.954267,
+        21.6216
+      ],
+      [
+        22.2222,
+        23.2232
+      ],
+      [
+        23.790433,
+        24.9249
+      ],
+      [
+        25.5255,
+        26.393033
+      ]
+    ]
+  },
+  {
+    "file": "video_6677.mp4",
+    "group": "perception-juggle-tear",
+    "query": "Tearing something into pieces",
+    "presence_score": 0.658726692199707,
+    "expected": [
+      [
+        6.9069,
+        16.082733
+      ]
+    ]
+  },
+  {
+    "file": "video_6677.mp4",
+    "group": "perception-juggle-tear",
+    "query": "Pouring liquid from a kettle into a mug",
+    "presence_score": 0.361128568649292,
+    "expected": []
+  },
+  {
+    "file": "video_6677.mp4",
+    "group": "perception-juggle-tear",
+    "query": "Typing on a laptop",
+    "presence_score": 0.6281446218490601,
+    "expected": []
+  },
+  {
+    "file": "video_6677.mp4",
+    "group": "perception-juggle-tear",
+    "query": "Using a hair dryer",
+    "presence_score": 0.6834414005279541,
+    "expected": []
+  },
+  {
+    "file": "video_11430.mp4",
+    "group": "perception-paper-fold-clap",
+    "query": "Clapping hands",
+    "presence_score": 0.28778305649757385,
+    "expected": [
+      [
+        0.833333,
+        1.5
+      ],
+      [
+        1.9,
+        2.6
+      ],
+      [
+        2.933333,
+        3.633333
+      ],
+      [
+        4.0,
+        4.633333
+      ],
+      [
+        5.033333,
+        5.666667
+      ],
+      [
+        6.0,
+        6.766667
+      ]
+    ]
+  },
+  {
+    "file": "video_11430.mp4",
+    "group": "perception-paper-fold-clap",
+    "query": "Folding something",
+    "presence_score": 0.34245535731315613,
+    "expected": [
+      [
+        18.8,
+        32.066667
+      ]
+    ]
+  },
+  {
+    "file": "video_11430.mp4",
+    "group": "perception-paper-fold-clap",
+    "query": "Hitting something against/with something",
+    "presence_score": 0.4200524091720581,
+    "expected": [
+      [
+        8.533333,
+        10.0
+      ],
+      [
+        10.033333,
+        11.066667
+      ],
+      [
+        11.1,
+        12.033333
+      ],
+      [
+        12.066667,
+        12.9
+      ]
+    ]
+  },
+  {
+    "file": "video_11430.mp4",
+    "group": "perception-paper-fold-clap",
+    "query": "Unfolding something",
+    "presence_score": 0.29613518714904785,
+    "expected": [
+      [
+        14.266667,
+        18.766667
+      ]
+    ]
+  },
+  {
+    "file": "video_11430.mp4",
+    "group": "perception-paper-fold-clap",
+    "query": "Pouring liquid from a kettle into a mug",
+    "presence_score": 0.1455676108598709,
+    "expected": []
+  },
+  {
+    "file": "video_11430.mp4",
+    "group": "perception-paper-fold-clap",
+    "query": "Typing on a laptop",
+    "presence_score": 0.6220728754997253,
+    "expected": []
+  },
+  {
+    "file": "video_11430.mp4",
+    "group": "perception-paper-fold-clap",
+    "query": "Juggling an orange",
+    "presence_score": 0.39767909049987793,
+    "expected": []
+  },
+  {
+    "file": "video_7882.mp4",
+    "group": "perception-shoelace-tying",
+    "query": "Pulling something",
+    "presence_score": 0.7475826144218445,
+    "expected": [
+      [
+        21.570678,
+        23.814833
+      ]
+    ]
+  },
+  {
+    "file": "video_7882.mp4",
+    "group": "perception-shoelace-tying",
+    "query": "Tying something",
+    "presence_score": 0.7995136380195618,
+    "expected": [
+      [
+        5.191701,
+        13.69939
+      ],
+      [
+        14.503267,
+        20.699812
+      ]
+    ]
+  },
+  {
+    "file": "video_7882.mp4",
+    "group": "perception-shoelace-tying",
+    "query": "Picking up the plate of food",
+    "presence_score": 0.41313302516937256,
+    "expected": []
+  },
+  {
+    "file": "video_7882.mp4",
+    "group": "perception-shoelace-tying",
+    "query": "Putting shoes inside a box",
+    "presence_score": 0.6925215721130371,
+    "expected": []
+  },
+  {
+    "file": "video_7882.mp4",
+    "group": "perception-shoelace-tying",
+    "query": "Removing a shoe from the foot",
+    "presence_score": 0.4198492467403412,
+    "expected": []
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Holding something in a state",
+    "presence_score": 0.43884021043777466,
+    "expected": [
+      [
+        12.2122,
+        13.246567
+      ],
+      [
+        16.7167,
+        17.984633
+      ],
+      [
+        24.6246,
+        25.058367
+      ]
+    ]
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Indicating a region with the hand",
+    "presence_score": 0.39772412180900574,
+    "expected": [
+      [
+        0.567233,
+        2.736067
+      ]
+    ]
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Moving object(s) around",
+    "presence_score": 0.33563002943992615,
+    "expected": [
+      [
+        18.985633,
+        20.587233
+      ]
+    ]
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Pushing something",
+    "presence_score": 0.4595286250114441,
+    "expected": [
+      [
+        19.753067,
+        20.6206
+      ]
+    ]
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Putting something on top of something",
+    "presence_score": 0.5880249738693237,
+    "expected": [
+      [
+        4.5045,
+        5.372033
+      ],
+      [
+        5.972633,
+        6.840167
+      ],
+      [
+        7.874533,
+        8.7087
+      ],
+      [
+        9.8098,
+        10.477133
+      ],
+      [
+        12.245567,
+        13.3133
+      ],
+      [
+        13.346667,
+        14.748067
+      ],
+      [
+        16.683333,
+        17.951267
+      ],
+      [
+        18.018,
+        18.752067
+      ],
+      [
+        24.090733,
+        25.058367
+      ],
+      [
+        25.091733,
+        26.259567
+      ],
+      [
+        26.993633,
+        27.460767
+      ],
+      [
+        27.6276,
+        28.395033
+      ],
+      [
+        28.895533,
+        29.763067
+      ]
+    ]
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Drinking from a glass",
+    "presence_score": 0.2504581809043884,
+    "expected": []
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Pouring water into a glass",
+    "presence_score": 0.1635977327823639,
+    "expected": []
+  },
+  {
+    "file": "video_4091.mp4",
+    "group": "perception-table-object-arrangement",
+    "query": "Writing on paper with a pen",
+    "presence_score": 0.32516318559646606,
+    "expected": []
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Clapping hands",
+    "presence_score": 0.5284971594810486,
+    "expected": [
+      [
+        0.371515,
+        1.89135
+      ]
+    ]
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Mixing something with something",
+    "presence_score": 0.6130111813545227,
+    "expected": [
+      [
+        18.541983,
+        31.038401
+      ]
+    ]
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Moving object(s) around",
+    "presence_score": 0.6045176982879639,
+    "expected": [
+      [
+        17.292341,
+        18.238016
+      ]
+    ]
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Opening something",
+    "presence_score": 0.5882107019424438,
+    "expected": [
+      [
+        2.533058,
+        4.390633
+      ]
+    ]
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pouring something from something into something",
+    "presence_score": 0.6360875964164734,
+    "expected": [
+      [
+        7.464077,
+        14.995702
+      ]
+    ]
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Putting something into something",
+    "presence_score": 0.6246664524078369,
+    "expected": [
+      [
+        4.52573,
+        6.619724
+      ],
+      [
+        15.941377,
+        16.887052
+      ]
+    ]
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A car driving through the kitchen",
+    "presence_score": 0.5435737371444702,
+    "expected": []
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "An aircraft flying across the scene",
+    "presence_score": 0.679602861404419,
+    "expected": []
+  },
+  {
+    "file": "video_10993.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A dog running across the kitchen counter",
+    "presence_score": 0.39682644605636597,
+    "expected": []
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Covering something with something",
+    "presence_score": 0.6478379964828491,
+    "expected": [
+      [
+        29.182726,
+        30.117642
+      ]
+    ]
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Cutting something with something",
+    "presence_score": 0.4526577293872833,
+    "expected": [
+      [
+        6.243901,
+        14.090515
+      ]
+    ]
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Holding something in a state",
+    "presence_score": 0.6363101601600647,
+    "expected": [
+      [
+        0.267119,
+        5.776443
+      ],
+      [
+        6.177122,
+        14.023736
+      ],
+      [
+        14.557973,
+        21.83696
+      ],
+      [
+        26.478148,
+        29.149336
+      ]
+    ]
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Mixing something with something",
+    "presence_score": 0.6333492398262024,
+    "expected": [
+      [
+        28.548319,
+        31.720354
+      ]
+    ]
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Opening something",
+    "presence_score": 0.5454635620117188,
+    "expected": [
+      [
+        0.10017,
+        0.901526
+      ],
+      [
+        25.643402,
+        26.444759
+      ]
+    ]
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pouring something from something into something",
+    "presence_score": 0.6010067462921143,
+    "expected": [
+      [
+        15.659838,
+        23.506452
+      ]
+    ]
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Putting something into something",
+    "presence_score": 0.6130435466766357,
+    "expected": [
+      [
+        1.135255,
+        5.208816
+      ],
+      [
+        26.511538,
+        28.514929
+      ]
+    ]
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A car driving through the kitchen",
+    "presence_score": 0.565639853477478,
+    "expected": []
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "An aircraft flying across the scene",
+    "presence_score": 0.6919341683387756,
+    "expected": []
+  },
+  {
+    "file": "video_2564.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A dog running across the kitchen counter",
+    "presence_score": 0.635343611240387,
+    "expected": []
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Hitting something against/with something",
+    "presence_score": 0.6441144943237305,
+    "expected": [
+      [
+        21.413584,
+        26.817643
+      ]
+    ]
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Lifting something and placing it back down",
+    "presence_score": 0.5995801091194153,
+    "expected": [
+      [
+        8.477618,
+        10.50414
+      ]
+    ]
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Mixing something with something",
+    "presence_score": 0.6165112257003784,
+    "expected": [
+      [
+        19.319511,
+        26.412339
+      ],
+      [
+        32.89721,
+        35.025058
+      ]
+    ]
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Opening something",
+    "presence_score": 0.6024394631385803,
+    "expected": [
+      [
+        0.675507,
+        2.634479
+      ]
+    ]
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pouring something from something into something",
+    "presence_score": 0.5806836485862732,
+    "expected": [
+      [
+        10.402814,
+        19.116859
+      ],
+      [
+        29.789876,
+        32.627007
+      ]
+    ]
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Putting something into something",
+    "presence_score": 0.6296927332878113,
+    "expected": [
+      [
+        2.465602,
+        7.126603
+      ]
+    ]
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Tearing something into pieces",
+    "presence_score": 0.6503716707229614,
+    "expected": [
+      [
+        27.459375,
+        29.317021
+      ]
+    ]
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A car driving through the kitchen",
+    "presence_score": 0.5424022078514099,
+    "expected": []
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "An aircraft flying across the scene",
+    "presence_score": 0.6614883542060852,
+    "expected": []
+  },
+  {
+    "file": "video_874.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A dog running across the kitchen counter",
+    "presence_score": 0.4464702308177948,
+    "expected": []
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Hitting something against/with something",
+    "presence_score": 0.5733964443206787,
+    "expected": [
+      [
+        17.861399,
+        20.127397
+      ]
+    ]
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Holding something in a state",
+    "presence_score": 0.5904334783554077,
+    "expected": [
+      [
+        33.856681,
+        34.923033
+      ]
+    ]
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Mixing something with something",
+    "presence_score": 0.670105516910553,
+    "expected": [
+      [
+        29.124743,
+        34.923033
+      ]
+    ]
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Opening something",
+    "presence_score": 0.6330952048301697,
+    "expected": [
+      [
+        0.266588,
+        4.032144
+      ],
+      [
+        21.060455,
+        22.493366
+      ]
+    ]
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pouring something from something into something",
+    "presence_score": 0.573659360408783,
+    "expected": [
+      [
+        7.764377,
+        17.794752
+      ]
+    ]
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Putting something into something",
+    "presence_score": 0.6275593042373657,
+    "expected": [
+      [
+        2.66588,
+        7.297848
+      ],
+      [
+        21.726925,
+        31.324095
+      ]
+    ]
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A car driving through the kitchen",
+    "presence_score": 0.6033958196640015,
+    "expected": []
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "An aircraft flying across the scene",
+    "presence_score": 0.553172767162323,
+    "expected": []
+  },
+  {
+    "file": "video_3501.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "A dog running across the kitchen counter",
+    "presence_score": 0.46644091606140137,
+    "expected": []
+  },
+  {
+    "file": "video_5689.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Dropping something on top of something",
+    "presence_score": 0.6078813076019287,
+    "expected": [
+      [
+        11.189534,
+        14.386544
+      ],
+      [
+        15.918445,
+        16.684395
+      ],
+      [
+        25.775892,
+        29.039506
+      ]
+    ]
+  },
+  {
+    "file": "video_5689.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Launching something",
+    "presence_score": 0.6598358750343323,
+    "expected": [
+      [
+        22.778695,
+        23.444739
+      ]
+    ]
+  },
+  {
+    "file": "video_5689.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Moving object(s) around",
+    "presence_score": 0.5646145939826965,
+    "expected": [
+      [
+        6.460624,
+        7.992525
+      ],
+      [
+        18.316202,
+        20.014614
+      ],
+      [
+        20.680657,
+        21.713025
+      ],
+      [
+        30.604709,
+        31.437263
+      ]
+    ]
+  },
+  {
+    "file": "video_5689.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Putting something into something",
+    "presence_score": 0.6198647618293762,
+    "expected": [
+      [
+        8.325546,
+        10.190469
+      ]
+    ]
+  },
+  {
+    "file": "video_5689.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Drinking from the bottle",
+    "presence_score": 0.3744993209838867,
+    "expected": []
+  },
+  {
+    "file": "video_5689.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Plugging the kettle into an electrical outlet",
+    "presence_score": 0.3821081817150116,
+    "expected": []
+  },
+  {
+    "file": "video_5689.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pouring from the kettle into the mug",
+    "presence_score": 0.45571810007095337,
+    "expected": []
+  },
+  {
+    "file": "video_9924.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Opening something",
+    "presence_score": 0.6202746033668518,
+    "expected": [
+      [
+        16.625676,
+        19.229698
+      ]
+    ]
+  },
+  {
+    "file": "video_9924.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pouring something from something into something",
+    "presence_score": 0.6021021604537964,
+    "expected": [
+      [
+        19.263083,
+        24.604665
+      ]
+    ]
+  },
+  {
+    "file": "video_9924.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pretending to open something",
+    "presence_score": 0.6638772487640381,
+    "expected": [
+      [
+        1.902939,
+        4.77404
+      ]
+    ]
+  },
+  {
+    "file": "video_9924.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pretending to pour from something into something",
+    "presence_score": 0.6741924285888672,
+    "expected": [
+      [
+        4.807424,
+        10.482856
+      ]
+    ]
+  },
+  {
+    "file": "video_9924.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Cutting leaves with shears",
+    "presence_score": 0.45443981885910034,
+    "expected": []
+  },
+  {
+    "file": "video_9924.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Pouring water into the plant pot",
+    "presence_score": 0.34920719265937805,
+    "expected": []
+  },
+  {
+    "file": "video_9924.mp4",
+    "group": "perception-test-script-hot-drink",
+    "query": "Stirring the glass with a spoon",
+    "presence_score": 0.4243379533290863,
+    "expected": []
+  },
+  {
+    "file": "video_8969.mp4",
+    "group": "perception-writing-paper",
+    "query": "Putting something on top of something",
+    "presence_score": 0.64073646068573,
+    "expected": [
+      [
+        23.320994,
+        24.52036
+      ],
+      [
+        25.553146,
+        26.719196
+      ],
+      [
+        27.885246,
+        29.01798
+      ]
+    ]
+  },
+  {
+    "file": "video_8969.mp4",
+    "group": "perception-writing-paper",
+    "query": "Showing something to the camera",
+    "presence_score": 0.569099485874176,
+    "expected": [
+      [
+        15.158646,
+        21.48863
+      ]
+    ]
+  },
+  {
+    "file": "video_8969.mp4",
+    "group": "perception-writing-paper",
+    "query": "Working on a computer",
+    "presence_score": 0.6497271656990051,
+    "expected": [
+      [
+        33.082496,
+        33.715495
+      ]
+    ]
+  },
+  {
+    "file": "video_8969.mp4",
+    "group": "perception-writing-paper",
+    "query": "Writing or drawing something on a piece of paper",
+    "presence_score": 0.4811694324016571,
+    "expected": [
+      [
+        0.0,
+        4.830777
+      ],
+      [
+        4.864093,
+        9.195135
+      ],
+      [
+        9.228451,
+        14.858805
+      ]
+    ]
+  },
+  {
+    "file": "video_8969.mp4",
+    "group": "perception-writing-paper",
+    "query": "Pouring liquid from a kettle into a mug",
+    "presence_score": 0.4610828757286072,
+    "expected": []
+  },
+  {
+    "file": "video_8969.mp4",
+    "group": "perception-writing-paper",
+    "query": "Juggling an orange",
+    "presence_score": 0.5514451861381531,
+    "expected": []
+  },
+  {
+    "file": "video_8969.mp4",
+    "group": "perception-writing-paper",
+    "query": "Using a hair dryer",
+    "presence_score": 0.5062511563301086,
+    "expected": []
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Holding something in a state",
+    "presence_score": 0.6073768734931946,
+    "expected": [
+      [
+        26.126777,
+        28.592825
+      ]
+    ]
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Moving object(s) around",
+    "presence_score": 0.5014654397964478,
+    "expected": [
+      [
+        15.362812,
+        15.796036
+      ],
+      [
+        29.525924,
+        29.825849
+      ],
+      [
+        30.225749,
+        30.492348
+      ]
+    ]
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Opening something",
+    "presence_score": 0.5107042789459229,
+    "expected": [
+      [
+        2.199448,
+        4.532196
+      ]
+    ]
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Putting something on top of something",
+    "presence_score": 0.5733879804611206,
+    "expected": [
+      [
+        22.46103,
+        23.06088
+      ],
+      [
+        24.227254,
+        25.060378
+      ],
+      [
+        28.62615,
+        29.292649
+      ],
+      [
+        31.625397,
+        32.391872
+      ],
+      [
+        33.524921,
+        34.224745
+      ]
+    ]
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Rotating something",
+    "presence_score": 0.5721254348754883,
+    "expected": [
+      [
+        26.993226,
+        28.259575
+      ]
+    ]
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Showing something to the camera",
+    "presence_score": 0.578956127166748,
+    "expected": [
+      [
+        16.095961,
+        21.494606
+      ]
+    ]
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Writing or drawing something on a piece of paper",
+    "presence_score": 0.3561658263206482,
+    "expected": [
+      [
+        4.565521,
+        15.329487
+      ]
+    ]
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Cutting paper with scissors",
+    "presence_score": 0.3994658887386322,
+    "expected": []
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Pouring from the orange bottle into the cup",
+    "presence_score": 0.344076007604599,
+    "expected": []
+  },
+  {
+    "file": "video_6418.mp4",
+    "group": "perception-writing-paper",
+    "query": "Writing on a computer screen",
+    "presence_score": 0.5744692087173462,
+    "expected": []
+  }
+]
