@@ -1,0 +1,980 @@
+{
+  "status": "development_only_crossfit_teacher_distilled_unified_encoder",
+  "manifest_sha256": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "features": 71,
+  "width": 24,
+  "params": 5405,
+  "epochs": 100,
+  "teacher_pair_models": 30,
+  "teacher_geometry_model": "V9b quality span rank",
+  "teacher_negative_model": "V11 joint foreground saliency presence",
+  "hard_label_weight_frame": 0.75,
+  "hard_label_weight_presence": 0.8,
+  "negative_fg_saliency_zero": true,
+  "negative_boundary_mask": true,
+  "preparation_s": 81.26768332100073,
+  "cv_wall_s": 560.2155516769999,
+  "peak_rss_kib": 298156,
+  "summary": {
+    "ungated": {
+      "positive_queries": 116,
+      "top1_hits": 0,
+      "top3_hits": 2,
+      "merged_positive_hits": 13,
+      "mean_best_event_iou": 0.06391453570046025,
+      "macro_group_mean_iou": 0.05532380632299667,
+      "negative_queries": 75,
+      "negative_candidates": 18
+    },
+    "gate_0.5": {
+      "positive_queries": 116,
+      "top1_hits": 0,
+      "top3_hits": 2,
+      "merged_positive_hits": 13,
+      "mean_best_event_iou": 0.06391453570046025,
+      "macro_group_mean_iou": 0.05532380632299667,
+      "negative_queries": 75,
+      "negative_candidates": 14
+    },
+    "gate_0.8": {
+      "positive_queries": 116,
+      "top1_hits": 0,
+      "top3_hits": 2,
+      "merged_positive_hits": 13,
+      "mean_best_event_iou": 0.058980676187267204,
+      "macro_group_mean_iou": 0.04690131190620595,
+      "negative_queries": 75,
+      "negative_candidates": 8
+    },
+    "gate_0.95": {
+      "positive_queries": 116,
+      "top1_hits": 0,
+      "top3_hits": 2,
+      "merged_positive_hits": 12,
+      "mean_best_event_iou": 0.049621123349277055,
+      "macro_group_mean_iou": 0.03209527872704073,
+      "negative_queries": 75,
+      "negative_candidates": 0
+    }
+  },
+  "gate_passes": {
+    "ungated": {
+      "positive_queries_pass": 116,
+      "negative_queries_pass": 75
+    },
+    "gate_0.5": {
+      "positive_queries_pass": 76,
+      "negative_queries_pass": 16
+    },
+    "gate_0.8": {
+      "positive_queries_pass": 62,
+      "negative_queries_pass": 8
+    },
+    "gate_0.95": {
+      "positive_queries_pass": 42,
+      "negative_queries_pass": 0
+    }
+  },
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "train_queries": 185,
+      "held_queries": 6,
+      "teacher_wall_s": 5.774645309998959,
+      "student_wall_s": 22.027650604999508,
+      "train_loss_trace": [
+        2.0856852531433105,
+        1.651347279548645,
+        1.3973158597946167,
+        1.248755693435669,
+        1.1235260963439941
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "student_target_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 79,
+          "target_queries": 106
+        },
+        {
+          "teacher_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "teacher_queries": 106,
+          "target_queries": 79
+        }
+      ]
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "train_queries": 185,
+      "held_queries": 6,
+      "teacher_wall_s": 17.065052763000494,
+      "student_wall_s": 15.461801227000251,
+      "train_loss_trace": [
+        2.0877490043640137,
+        1.6299574375152588,
+        1.388863444328308,
+        1.2263630628585815,
+        1.1028268337249756
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "teacher_queries": 106,
+          "target_queries": 79
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "student_target_groups": [
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 79,
+          "target_queries": 106
+        }
+      ]
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "train_queries": 185,
+      "held_queries": 6,
+      "teacher_wall_s": 4.662085535999722,
+      "student_wall_s": 13.7777502429999,
+      "train_loss_trace": [
+        2.0892558097839355,
+        1.6434729099273682,
+        1.39786696434021,
+        1.234797716140747,
+        1.1124870777130127
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "teacher_queries": 127,
+          "target_queries": 58
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 58,
+          "target_queries": 127
+        }
+      ]
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "train_queries": 160,
+      "held_queries": 31,
+      "teacher_wall_s": 3.819585601999279,
+      "student_wall_s": 12.72531258500021,
+      "train_loss_trace": [
+        2.088573932647705,
+        1.6085118055343628,
+        1.3473161458969116,
+        1.2000404596328735,
+        1.0863265991210938
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "teacher_queries": 102,
+          "target_queries": 58
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap",
+            "perception-table-object-arrangement"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 58,
+          "target_queries": 102
+        }
+      ]
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "train_queries": 175,
+      "held_queries": 16,
+      "teacher_wall_s": 23.468204755999977,
+      "student_wall_s": 39.70406302200172,
+      "train_loss_trace": [
+        2.0877575874328613,
+        1.6049721240997314,
+        1.3207556009292603,
+        1.1542280912399292,
+        1.042438268661499
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 116,
+          "target_queries": 59
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "teacher_queries": 59,
+          "target_queries": 116
+        }
+      ]
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "train_queries": 182,
+      "held_queries": 9,
+      "teacher_wall_s": 7.969972512999448,
+      "student_wall_s": 21.998433459000807,
+      "train_loss_trace": [
+        2.0893125534057617,
+        1.6420788764953613,
+        1.3747403621673584,
+        1.2012546062469482,
+        1.0848954916000366
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 116,
+          "target_queries": 66
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "teacher_queries": 66,
+          "target_queries": 116
+        }
+      ]
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "train_queries": 183,
+      "held_queries": 8,
+      "teacher_wall_s": 41.919630506999965,
+      "student_wall_s": 33.23900539600072,
+      "train_loss_trace": [
+        2.0884156227111816,
+        1.6487329006195068,
+        1.3850882053375244,
+        1.2026804685592651,
+        1.0811904668807983
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 117,
+          "target_queries": 66
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "teacher_queries": 66,
+          "target_queries": 117
+        }
+      ]
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "train_queries": 184,
+      "held_queries": 7,
+      "teacher_wall_s": 7.458714595999481,
+      "student_wall_s": 21.57168774300044,
+      "train_loss_trace": [
+        2.0874550342559814,
+        1.6558547019958496,
+        1.3971710205078125,
+        1.233892798423767,
+        1.1122007369995117
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 79,
+          "target_queries": 105
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "teacher_queries": 105,
+          "target_queries": 79
+        }
+      ]
+    },
+    {
+      "group": "perception-clothing-folding",
+      "train_queries": 185,
+      "held_queries": 6,
+      "teacher_wall_s": 12.228704155000742,
+      "student_wall_s": 67.77367098799914,
+      "train_loss_trace": [
+        2.086573600769043,
+        1.6564513444900513,
+        1.4078736305236816,
+        1.2431217432022095,
+        1.119262456893921
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 80,
+          "target_queries": 105
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "teacher_queries": 105,
+          "target_queries": 80
+        }
+      ]
+    },
+    {
+      "group": "perception-juggle-tear",
+      "train_queries": 184,
+      "held_queries": 7,
+      "teacher_wall_s": 11.645319399998698,
+      "student_wall_s": 38.27285850299995,
+      "train_loss_trace": [
+        2.089075803756714,
+        1.67029869556427,
+        1.3953591585159302,
+        1.2351288795471191,
+        1.116943120956421
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "teacher_queries": 105,
+          "target_queries": 79
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 79,
+          "target_queries": 105
+        }
+      ]
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "train_queries": 184,
+      "held_queries": 7,
+      "teacher_wall_s": 12.42785759599974,
+      "student_wall_s": 23.359851115999845,
+      "train_loss_trace": [
+        2.089402914047241,
+        1.6499731540679932,
+        1.3877854347229004,
+        1.2099757194519043,
+        1.080544352531433
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "teacher_queries": 127,
+          "target_queries": 57
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 57,
+          "target_queries": 127
+        }
+      ]
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "train_queries": 186,
+      "held_queries": 5,
+      "teacher_wall_s": 5.119731040000261,
+      "student_wall_s": 14.860188749000372,
+      "train_loss_trace": [
+        2.087242603302002,
+        1.6680604219436646,
+        1.4177348613739014,
+        1.2461315393447876,
+        1.1209508180618286
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "teacher_queries": 105,
+          "target_queries": 81
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-table-object-arrangement",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 81,
+          "target_queries": 105
+        }
+      ]
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "train_queries": 183,
+      "held_queries": 8,
+      "teacher_wall_s": 8.10066600800019,
+      "student_wall_s": 20.925704303001112,
+      "train_loss_trace": [
+        2.0865654945373535,
+        1.663360357284546,
+        1.401099443435669,
+        1.2319198846817017,
+        1.1076732873916626
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "teacher_queries": 102,
+          "target_queries": 81
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-paper-fold-clap"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 81,
+          "target_queries": 102
+        }
+      ]
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "train_queries": 139,
+      "held_queries": 52,
+      "teacher_wall_s": 4.9271874749993,
+      "student_wall_s": 15.717421979999926,
+      "train_loss_trace": [
+        2.08791446685791,
+        1.6577022075653076,
+        1.3777313232421875,
+        1.1995699405670166,
+        1.0736274719238281
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "teacher_queries": 80,
+          "target_queries": 59
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "perception-appliance-toggle",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement",
+            "perception-writing-paper"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying"
+          ],
+          "teacher_queries": 59,
+          "target_queries": 80
+        }
+      ]
+    },
+    {
+      "group": "perception-writing-paper",
+      "train_queries": 174,
+      "held_queries": 17,
+      "teacher_wall_s": 8.083673650000492,
+      "student_wall_s": 24.115069724999557,
+      "train_loss_trace": [
+        2.0893023014068604,
+        1.645218849182129,
+        1.376239538192749,
+        1.2006371021270752,
+        1.0703680515289307
+      ],
+      "inner": [
+        {
+          "teacher_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "student_target_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "teacher_queries": 117,
+          "target_queries": 57
+        },
+        {
+          "teacher_groups": [
+            "commons-fiver-rabbit",
+            "commons-schertzer-bicycle-drivetrain",
+            "nvidia-human1m-sample-shared-vendor",
+            "perception-box-packing-failed-close",
+            "perception-clothing-folding",
+            "perception-juggle-tear",
+            "perception-table-object-arrangement"
+          ],
+          "student_target_groups": [
+            "commons-hummingbird-feeding",
+            "habit-shared-lab-conservative",
+            "perception-appliance-toggle",
+            "perception-break-egg-and-mix",
+            "perception-paper-fold-clap",
+            "perception-shoelace-tying",
+            "perception-test-script-hot-drink"
+          ],
+          "teacher_queries": 57,
+          "target_queries": 117
+        }
+      ]
+    }
+  ]
+}
