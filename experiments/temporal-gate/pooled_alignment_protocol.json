@@ -1,0 +1,12 @@
+{
+ "status":"frozen_before_pooled_alignment_scoring",
+ "parent_video_protocol_sha256":"ade374c7a41dfef69b266cc42b6c6485631658d4d301ba14b112c117aaac4ceb",
+ "manifest_sha256":"75c2727bd77da56b62843a85c62c5ed90ee667979e24c4bd063f6cd57d2c8068",
+ "model_sha256":"6125b36e2485eeb5cc1fd6206cf5e5d70235593fbc84610d1dce97fe3aa9c2ac",
+ "scope":"all 11 previously consumed development sources and exact 254 windows; no independent test",
+ "representation":"Official MoViNet final external state_head_pool_buffer shape [1,1,1,1,480], frame_count exactly number of observed poses/frames; pool state sum divided by count and L2 normalized, forward vs separate reverse order. Require exact source PTS, window spans and forward/reverse logits parity with previous trial. All weights frozen.",
+ "head":"fixed independent random orthonormal projections 480->32 and 512->32 (NumPy default_rng seeds 20261231,20261232; QR float32), L2 normalize projected vision/text. 1024 outer-product features, learned regularized logistic bilinear score (C=.1 class_weight balanced, standardize with train-fold weighted mean/std floor 1e-6, equal total sample weight per query, threshold .5). Forward and reverse trained independently. Fusion appends previous exact same-window CLIP raw cosine and forward K600 bridge raw score, +2 features; train fold only.",
+ "split":"same group-held-out development folds, source hashes disjoint. No hyperparameter tuning, no selecting threshold based on held group. Test all methods.",
+ "evaluation":"same metrics/window labels and merge as parent, learned probability ranking for trained heads. Top1/top3 IoU>=.30, merged positive hits/mean event IoU/macro group IoU/negative candidates. Compare previous matched CLIP, bridge, CLIP+bridge. Higher training accuracy not evidence of semantic generalization.",
+ "checkpoint":"If fitted, final descriptive model trained on all consumed sources only, explicit experimental status, no default use; publish only compact head/provenance, not pretrained weights, per-window video embeddings, source footage or private data."
+}

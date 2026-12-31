@@ -1,0 +1,103 @@
+{
+  "status": "experimental_development_head_not_production_verified",
+  "query": "Folding something",
+  "results": [
+    {
+      "index": "video_11430.mp4.npz",
+      "source_sha256": "9ff302072eddb3b94c282dbe6d2049c1ed03396a45ec718ad044056643d9bf0d",
+      "complete_windows_considered": 9,
+      "status": "unverified_candidates",
+      "candidates": [
+        {
+          "window": [
+            27.8666665,
+            30.0
+          ],
+          "sample_pts": [
+            28.0,
+            28.266667,
+            28.533333,
+            28.8,
+            29.066667,
+            29.333333,
+            29.6,
+            29.866667
+          ],
+          "uncalibrated_development_score": 0.9580342596341699,
+          "status": "candidate_requires_visual_verification"
+        },
+        {
+          "window": [
+            23.8666665,
+            26.0
+          ],
+          "sample_pts": [
+            24.0,
+            24.266667,
+            24.533333,
+            24.8,
+            25.066667,
+            25.333333,
+            25.6,
+            25.866667
+          ],
+          "uncalibrated_development_score": 0.949383878138529,
+          "status": "candidate_requires_visual_verification"
+        },
+        {
+          "window": [
+            26.0,
+            27.8666665
+          ],
+          "sample_pts": [
+            26.133333,
+            26.4,
+            26.666667,
+            26.933333,
+            27.2,
+            27.466667,
+            27.733333
+          ],
+          "uncalibrated_development_score": 0.9378963792985395,
+          "status": "candidate_requires_visual_verification"
+        },
+        {
+          "window": [
+            22.0,
+            23.8666665
+          ],
+          "sample_pts": [
+            22.133333,
+            22.4,
+            22.666667,
+            22.933333,
+            23.2,
+            23.466667,
+            23.733333
+          ],
+          "uncalibrated_development_score": 0.9195002256239361,
+          "status": "candidate_requires_visual_verification"
+        },
+        {
+          "window": [
+            19.8666665,
+            22.0
+          ],
+          "sample_pts": [
+            20.0,
+            20.266667,
+            20.533333,
+            20.8,
+            21.066667,
+            21.333333,
+            21.6,
+            21.866667
+          ],
+          "uncalibrated_development_score": 0.8724279464348771,
+          "status": "candidate_requires_visual_verification"
+        }
+      ],
+      "note": "Do not infer verified event identity or absence."
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "status": "development_source_group_cv_only",
+  "model_sha256": "6125b36e2485eeb5cc1fd6206cf5e5d70235593fbc84610d1dce97fe3aa9c2ac",
+  "manifest_sha256": "75c2727bd77da56b62843a85c62c5ed90ee667979e24c4bd063f6cd57d2c8068",
+  "protocol_sha256": "4bfd8306bbd595b9cee1b73f26c7d323c48f01330fb1df9f133b87ce1a5f5398",
+  "group_count": 8,
+  "query_cases": 86,
+  "label_window_count": 1861,
+  "preparation_s": 5.528624587000195,
+  "cv_s": 7.378617487999691,
+  "final_fit_s": 0.6836107539998011,
+  "parameters": {
+    "pooled_forward": 1025,
+    "pooled_reverse": 1025,
+    "pooled_fusion": 1027
+  },
+  "summary": {
+    "pooled_forward": {
+      "positive_queries": 53,
+      "top1_hits": 5,
+      "top3_hits": 10,
+      "merged_positive_hits": 15,
+      "mean_best_event_iou": 0.14252251376211186,
+      "macro_group_mean_iou": 0.14478033177777355,
+      "negative_queries": 33,
+      "negative_candidates": 16
+    },
+    "pooled_reverse": {
+      "positive_queries": 53,
+      "top1_hits": 4,
+      "top3_hits": 7,
+      "merged_positive_hits": 10,
+      "mean_best_event_iou": 0.11598617422795966,
+      "macro_group_mean_iou": 0.11456953703623812,
+      "negative_queries": 33,
+      "negative_candidates": 16
+    },
+    "pooled_fusion": {
+      "positive_queries": 53,
+      "top1_hits": 5,
+      "top3_hits": 8,
+      "merged_positive_hits": 15,
+      "mean_best_event_iou": 0.1539188451919711,
+      "macro_group_mean_iou": 0.16816097017024906,
+      "negative_queries": 33,
+      "negative_candidates": 16
+    }
+  },
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.009333333333333303,
+          "macro_group_mean_iou": 0.009333333333333303,
+          "negative_queries": 3,
+          "negative_candidates": 2
+        },
+        "pooled_reverse": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.011042253521126807,
+          "macro_group_mean_iou": 0.011042253521126807,
+          "negative_queries": 3,
+          "negative_candidates": 3
+        },
+        "pooled_fusion": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.019999999999999945,
+          "macro_group_mean_iou": 0.019999999999999945,
+          "negative_queries": 3,
+          "negative_candidates": 2
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.119894287602007,
+          "macro_group_mean_iou": 0.119894287602007,
+          "negative_queries": 3,
+          "negative_candidates": 2
+        },
+        "pooled_reverse": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.05351380471380474,
+          "macro_group_mean_iou": 0.05351380471380474,
+          "negative_queries": 3,
+          "negative_candidates": 1
+        },
+        "pooled_fusion": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.13990135441000986,
+          "macro_group_mean_iou": 0.13990135441000986,
+          "negative_queries": 3,
+          "negative_candidates": 2
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 2,
+          "mean_best_event_iou": 0.4716957760436021,
+          "macro_group_mean_iou": 0.4716957760436021,
+          "negative_queries": 3,
+          "negative_candidates": 3
+        },
+        "pooled_reverse": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 2,
+          "mean_best_event_iou": 0.4363126521511615,
+          "macro_group_mean_iou": 0.4363126521511615,
+          "negative_queries": 3,
+          "negative_candidates": 3
+        },
+        "pooled_fusion": {
+          "positive_queries": 3,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 2,
+          "mean_best_event_iou": 0.6418552940292069,
+          "macro_group_mean_iou": 0.6418552940292069,
+          "negative_queries": 3,
+          "negative_candidates": 3
+        }
+      }
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 6,
+          "top1_hits": 1,
+          "top3_hits": 2,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.05207920837650915,
+          "macro_group_mean_iou": 0.05207920837650915,
+          "negative_queries": 3,
+          "negative_candidates": 1
+        },
+        "pooled_reverse": {
+          "positive_queries": 6,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.09874500904779415,
+          "macro_group_mean_iou": 0.09874500904779415,
+          "negative_queries": 3,
+          "negative_candidates": 3
+        },
+        "pooled_fusion": {
+          "positive_queries": 6,
+          "top1_hits": 1,
+          "top3_hits": 1,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.044383870720405484,
+          "macro_group_mean_iou": 0.044383870720405484,
+          "negative_queries": 3,
+          "negative_candidates": 1
+        }
+      }
+    },
+    {
+      "group": "perception-juggle-tear",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.0669091623616079,
+          "macro_group_mean_iou": 0.0669091623616079,
+          "negative_queries": 3,
+          "negative_candidates": 0
+        },
+        "pooled_reverse": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.03618417037865808,
+          "macro_group_mean_iou": 0.03618417037865808,
+          "negative_queries": 3,
+          "negative_candidates": 0
+        },
+        "pooled_fusion": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.0669091623616079,
+          "macro_group_mean_iou": 0.0669091623616079,
+          "negative_queries": 3,
+          "negative_candidates": 0
+        }
+      }
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.09089994217134593,
+          "macro_group_mean_iou": 0.09089994217134593,
+          "negative_queries": 3,
+          "negative_candidates": 0
+        },
+        "pooled_reverse": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 0,
+          "mean_best_event_iou": 0.047205656650690854,
+          "macro_group_mean_iou": 0.047205656650690854,
+          "negative_queries": 3,
+          "negative_candidates": 0
+        },
+        "pooled_fusion": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 0,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.09089994217134593,
+          "macro_group_mean_iou": 0.09089994217134593,
+          "negative_queries": 3,
+          "negative_candidates": 0
+        }
+      }
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 26,
+          "top1_hits": 4,
+          "top3_hits": 7,
+          "merged_positive_hits": 9,
+          "mean_best_event_iou": 0.2035277815129949,
+          "macro_group_mean_iou": 0.2035277815129949,
+          "negative_queries": 12,
+          "negative_candidates": 7
+        },
+        "pooled_reverse": {
+          "positive_queries": 26,
+          "top1_hits": 3,
+          "top3_hits": 5,
+          "merged_positive_hits": 6,
+          "mean_best_event_iou": 0.1720145420466473,
+          "macro_group_mean_iou": 0.1720145420466473,
+          "negative_queries": 12,
+          "negative_candidates": 6
+        },
+        "pooled_fusion": {
+          "positive_queries": 26,
+          "top1_hits": 4,
+          "top3_hits": 6,
+          "merged_positive_hits": 10,
+          "mean_best_event_iou": 0.22251088561054821,
+          "macro_group_mean_iou": 0.22251088561054821,
+          "negative_queries": 12,
+          "negative_candidates": 7
+        }
+      }
+    },
+    {
+      "group": "perception-writing-paper",
+      "summary": {
+        "pooled_forward": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 1,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.14390316282078816,
+          "macro_group_mean_iou": 0.14390316282078816,
+          "negative_queries": 3,
+          "negative_candidates": 1
+        },
+        "pooled_reverse": {
+          "positive_queries": 4,
+          "top1_hits": 1,
+          "top3_hits": 2,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.0615382077800215,
+          "macro_group_mean_iou": 0.0615382077800215,
+          "negative_queries": 3,
+          "negative_candidates": 0
+        },
+        "pooled_fusion": {
+          "positive_queries": 4,
+          "top1_hits": 0,
+          "top3_hits": 1,
+          "merged_positive_hits": 1,
+          "mean_best_event_iou": 0.11882725205886821,
+          "macro_group_mean_iou": 0.11882725205886821,
+          "negative_queries": 3,
+          "negative_candidates": 1
+        }
+      }
+    }
+  ],
+  "comparisons": {
+    "clip": {
+      "positive_queries": 53,
+      "top1_hits": 7,
+      "top3_hits": 15,
+      "merged_positive_hits": 7,
+      "mean_best_event_iou": 0.05786512032619309,
+      "macro_group_mean_iou": 0.13020449318066135,
+      "negative_queries": 33,
+      "negative_candidates": 18
+    },
+    "movinet": {
+      "positive_queries": 53,
+      "top1_hits": 5,
+      "top3_hits": 9,
+      "merged_positive_hits": 11,
+      "mean_best_event_iou": 0.12351895536823106,
+      "macro_group_mean_iou": 0.08087262151950102,
+      "negative_queries": 33,
+      "negative_candidates": 15
+    },
+    "reverse": {
+      "positive_queries": 53,
+      "top1_hits": 6,
+      "top3_hits": 13,
+      "merged_positive_hits": 11,
+      "mean_best_event_iou": 0.1354072230294579,
+      "macro_group_mean_iou": 0.1008315427852721,
+      "negative_queries": 33,
+      "negative_candidates": 12
+    },
+    "fusion": {
+      "positive_queries": 53,
+      "top1_hits": 8,
+      "top3_hits": 11,
+      "merged_positive_hits": 13,
+      "mean_best_event_iou": 0.12737698426958088,
+      "macro_group_mean_iou": 0.17528528377376631,
+      "negative_queries": 33,
+      "negative_candidates": 14
+    }
+  },
+  "note": "All prior scores are exactly matched frozen development windows. Final heads are train-all descriptive checkpoint, not independent test and not used by app."
+}
