@@ -1,0 +1,178 @@
+{
+  "status": "sealed_challenge_pair_semantics_no_train",
+  "source_manifest_sha256": "e768e7686c17e03f719d45551fd4714cb5b1f379464725568dbbd70cbc4d6ea2",
+  "selection": "longest positive annotated interval, four equally spaced available actual indexed PTS, paired in manifest order to sampled whole-source absent queries; no model scoring during selection",
+  "rows": [
+    {
+      "file": "aurora.mov",
+      "group": "commons-simgde-aurora-timelapse-20240511",
+      "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Brilliant vertical magenta curtains rising toward central dark sky",
+      "negative": "Bright circular moon disk visible above the roof",
+      "interval": [
+        10,
+        15.5
+      ],
+      "pts": [
+        10.2,
+        12.0,
+        13.5,
+        15.3
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "aurora.mov",
+      "group": "commons-simgde-aurora-timelapse-20240511",
+      "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Dense visible cloud texture across central sky",
+      "negative": "Forked white lightning bolt crossing the sky",
+      "interval": [
+        1,
+        9.5
+      ],
+      "pts": [
+        1.2,
+        3.9,
+        6.6,
+        9.3
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "aurora.mov",
+      "group": "commons-simgde-aurora-timelapse-20240511",
+      "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Purple glow along horizon beneath dark sky",
+      "negative": "Firework burst of separate sparks above the houses",
+      "interval": [
+        35,
+        41.05
+      ],
+      "pts": [
+        35.1,
+        36.9,
+        39.0,
+        40.8
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "lynx.mov",
+      "group": "usfws-alaska-canada-lynx-trail-camera",
+      "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Lynx walking toward the camera through the snow",
+      "negative": "Lynx jumps over the creek",
+      "interval": [
+        14.2,
+        20
+      ],
+      "pts": [
+        14.4144,
+        16.282933,
+        17.884533,
+        19.753067
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "lynx.mov",
+      "group": "usfws-alaska-canada-lynx-trail-camera",
+      "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Lynx crossing close to the lower left edge of the image",
+      "negative": "Two lynxes visible together in the same frame",
+      "interval": [
+        3.4,
+        5.8
+      ],
+      "pts": [
+        3.470133,
+        4.270933,
+        4.8048,
+        5.6056
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "lynx.mov",
+      "group": "usfws-alaska-canada-lynx-trail-camera",
+      "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Snowy creek bank visible with no lynx in the image",
+      "negative": "Lynx holds a captured animal in its mouth",
+      "interval": [
+        6.1,
+        13.8
+      ],
+      "pts": [
+        6.139467,
+        8.541867,
+        11.2112,
+        13.6136
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "tailor-silent.mov",
+      "group": "commons-dasupremo-tailor-measuring-ghana",
+      "source_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Long metal ruler lying across light patterned cloth",
+      "negative": "Sewing machine needle stitching the cloth",
+      "interval": [
+        13,
+        44.5
+      ],
+      "pts": [
+        13.066667,
+        23.466667,
+        33.866667,
+        44.266667
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "tailor-silent.mov",
+      "group": "commons-dasupremo-tailor-measuring-ghana",
+      "source_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Tailor holding a hand flat on white cloth next to a long ruler",
+      "negative": "Measuring tape wrapped around a person’s body",
+      "interval": [
+        13.5,
+        40.5
+      ],
+      "pts": [
+        13.6,
+        22.4,
+        31.466667,
+        40.266667
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    },
+    {
+      "file": "tailor-silent.mov",
+      "group": "commons-dasupremo-tailor-measuring-ghana",
+      "source_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Red marking pencil held beside the white cloth",
+      "negative": "Cutting blue fabric with scissors",
+      "interval": [
+        12,
+        40.5
+      ],
+      "pts": [
+        12.0,
+        21.333333,
+        30.933333,
+        40.266667
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299"
+    }
+  ]
+}

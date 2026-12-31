@@ -1,0 +1,516 @@
+{
+  "status": "development_only_supervised_representation_adapter_not_finetuned_foundation",
+  "protocol_sha256": "d2d61c8557c1d5769ac67526b0328457a2503a225ab65e29fbf3e902b38ba918",
+  "train_groups": 10,
+  "held_groups": 5,
+  "train_pairs": 20,
+  "held_pairs": 10,
+  "fixed_ridge_lambda": 1.0,
+  "heldout": {
+    "clip": {
+      "pairs": 10,
+      "pair_consistency": 7,
+      "positive_correct": 6,
+      "negative_correct": 9,
+      "uncalibrated_pair_consistency": 7
+    },
+    "lfm": {
+      "pairs": 10,
+      "pair_consistency": 7,
+      "positive_correct": 6,
+      "negative_correct": 9,
+      "uncalibrated_pair_consistency": 7
+    },
+    "fusion": {
+      "pairs": 10,
+      "pair_consistency": 7,
+      "positive_correct": 6,
+      "negative_correct": 10
+    },
+    "clip_raw": {
+      "pairs": 10,
+      "pair_consistency": 5,
+      "note": "raw cosine rank only; frozen V10 includes separately fitted calibration"
+    }
+  },
+  "feature_dims": {
+    "clip": 1024,
+    "lfm": 4096
+  },
+  "prep_s": 4.902541887999178,
+  "fit_s": 0.2301798830012558,
+  "peak_rss_kib": 249772,
+  "rows": [
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "source_sha256": "5fc2ff4b058564a4abff19c2cd1a62b31e8d841256086dc6c200f683abee533e",
+      "split": "heldout_development",
+      "positive": "Human places organizing basket into cardboard box",
+      "negative": "Robot lifts a printed circuit board",
+      "interval": [
+        19.0,
+        22.0
+      ],
+      "pts": [
+        19.2,
+        20.1,
+        21.0,
+        21.9
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.021373391485783214,
+          0.004990010056927627
+        ],
+        "lfm": [
+          0.036187372477768036,
+          0.031140800835651097
+        ],
+        "clip_raw": [
+          0.2568233609199524,
+          0.2766408920288086
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.2516377402117818,
+          0.1528187814987593
+        ],
+        "lfm": [
+          0.23377522827538297,
+          0.18057014739489846
+        ],
+        "fusion": [
+          0.24270648424358238,
+          0.1666944644468289
+        ]
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "source_sha256": "3c37095e0269b6e42a027607c5c6711321d859a8ae6730b57c3d19a21b11770d",
+      "split": "heldout_development",
+      "positive": "Robot lifts green printed circuit board and carries it toward the human",
+      "negative": "Human hands a beverage can to the robot",
+      "interval": [
+        11.0,
+        18.0
+      ],
+      "pts": [
+        11.1,
+        13.2,
+        15.6,
+        17.7
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.04234375389754256,
+          0.047739367441461206
+        ],
+        "lfm": [
+          0.043432182925512444,
+          0.04673000785718687
+        ],
+        "clip_raw": [
+          0.2441859096288681,
+          0.24570384621620178
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.42732558831534434,
+          0.478095773760825
+        ],
+        "lfm": [
+          0.3273904182247581,
+          0.37580631776402973
+        ],
+        "fusion": [
+          0.3773580032700512,
+          0.4269510457624274
+        ]
+      }
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "file": "video_7351.mp4",
+      "source_sha256": "875e54a9295a0918061eacc1c7c477f200420c8000269e07ebc6781d716c08c3",
+      "split": "heldout_development",
+      "positive": "Shuffling objects",
+      "negative": "Cutting an orange with a knife",
+      "interval": [
+        14.797782,
+        19.997003
+      ],
+      "pts": [
+        14.931342,
+        16.531129,
+        18.130916,
+        19.730703
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.05030423625721242,
+          -0.002149158124722398
+        ],
+        "lfm": [
+          0.06310933088596324,
+          -0.003077668041531286
+        ],
+        "clip_raw": [
+          0.27042651176452637,
+          0.28474509716033936
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.5024556771976112,
+          0.12088926120471652
+        ],
+        "lfm": [
+          0.6338241794655374,
+          0.023690625939940466
+        ],
+        "fusion": [
+          0.5681399283315742,
+          0.07228994357232849
+        ]
+      }
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "file": "video_7351.mp4",
+      "source_sha256": "875e54a9295a0918061eacc1c7c477f200420c8000269e07ebc6781d716c08c3",
+      "split": "heldout_development",
+      "positive": "Putting something into something",
+      "negative": "Placing the bowl into an oven",
+      "interval": [
+        10.498427,
+        14.297857
+      ],
+      "pts": [
+        10.665245,
+        11.731769,
+        13.064925,
+        14.131449
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.05742072301524817,
+          0.04758159299148168
+        ],
+        "lfm": [
+          0.08030070216907133,
+          0.055153241851648396
+        ],
+        "clip_raw": [
+          0.24165014922618866,
+          0.25210386514663696
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.5696282839628194,
+          0.4765995214637721
+        ],
+        "lfm": [
+          0.8398428153851586,
+          0.5089228041328019
+        ],
+        "fusion": [
+          0.704735549673989,
+          0.49276116279828697
+        ]
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "source_sha256": "f4cd7555ee3afe6cbdbab1e4f25ffc189600b134a3d30342d2d7e6f1c4f730e3",
+      "split": "heldout_development",
+      "positive": "Close-up of bicycle front chainring and rotating pedal",
+      "negative": "Cyclist riding bicycle outdoors",
+      "interval": [
+        60.5,
+        90.4
+      ],
+      "pts": [
+        60.5,
+        70.5,
+        80.25,
+        90.25
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.04739332870695316,
+          0.05727697678587624
+        ],
+        "lfm": [
+          0.04134415263988761,
+          0.04718076284458156
+        ],
+        "clip_raw": [
+          0.31063956022262573,
+          0.2650648057460785
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.47481467087148,
+          0.568288247255287
+        ],
+        "lfm": [
+          0.29846128443676617,
+          0.3826477976293292
+        ],
+        "fusion": [
+          0.3866379776541231,
+          0.4754680224423081
+        ]
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "source_sha256": "f4cd7555ee3afe6cbdbab1e4f25ffc189600b134a3d30342d2d7e6f1c4f730e3",
+      "split": "heldout_development",
+      "positive": "Wide side view of bicycle rear wheel and rotating pedals",
+      "negative": "Cyclist riding bicycle outdoors",
+      "interval": [
+        0,
+        24.5
+      ],
+      "pts": [
+        0.0,
+        8.0,
+        16.25,
+        24.25
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.02434526885330006,
+          0.03557734288283565
+        ],
+        "lfm": [
+          0.030404503181492362,
+          0.04113079934227612
+        ],
+        "clip_raw": [
+          0.28958025574684143,
+          0.24440866708755493
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.2735014365804756,
+          0.36586998455215364
+        ],
+        "lfm": [
+          0.173652140607893,
+          0.2955890741458364
+        ],
+        "fusion": [
+          0.22357678859418428,
+          0.330729529348995
+        ]
+      }
+    },
+    {
+      "group": "perception-juggle-tear",
+      "file": "video_6677.mp4",
+      "source_sha256": "cd41109acd0af945e50213b843400835a44146c13a1d5fcd9309f588df53668e",
+      "split": "heldout_development",
+      "positive": "Tearing something into pieces",
+      "negative": "Using a hair dryer",
+      "interval": [
+        6.9069,
+        16.082733
+      ],
+      "pts": [
+        6.940274,
+        9.876543,
+        13.079746,
+        16.016016
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.06810617776649369,
+          0.019689003349397157
+        ],
+        "lfm": [
+          0.08843602271550156,
+          0.03175440655380153
+        ],
+        "clip_raw": [
+          0.2328919917345047,
+          0.21137377619743347
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.6651901745837531,
+          0.2397731472923928
+        ],
+        "lfm": [
+          0.8985829519843245,
+          0.1864980274798829
+        ],
+        "fusion": [
+          0.7818865632840388,
+          0.21313558738613786
+        ]
+      }
+    },
+    {
+      "group": "perception-juggle-tear",
+      "file": "video_6677.mp4",
+      "source_sha256": "cd41109acd0af945e50213b843400835a44146c13a1d5fcd9309f588df53668e",
+      "split": "heldout_development",
+      "positive": "Juggling something",
+      "negative": "Using a hair dryer",
+      "interval": [
+        2.335667,
+        6.539867
+      ],
+      "pts": [
+        2.402402,
+        3.73707,
+        5.071738,
+        6.406406
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.07549197139829103,
+          0.022905806423977944
+        ],
+        "lfm": [
+          0.09229500581401207,
+          0.030821670776979795
+        ],
+        "clip_raw": [
+          0.2561250627040863,
+          0.21892789006233215
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.7245728456084901,
+          0.2627650231749284
+        ],
+        "lfm": [
+          0.9191150044867072,
+          0.17754566147934597
+        ],
+        "fusion": [
+          0.8218439250475986,
+          0.22015534232713718
+        ]
+      }
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "file": "video_5461.mp4",
+      "source_sha256": "b63104a9748bb49059d0a8b1c6ab01d99d9cf154ca80f15d4759f1fcf560433f",
+      "split": "heldout_development",
+      "positive": "Unplugging something from something",
+      "negative": "Juggling an orange",
+      "interval": [
+        12.600687,
+        13.575141
+      ],
+      "pts": [
+        12.634409,
+        12.903226,
+        13.172043,
+        13.44086
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.11563449003648775,
+          0.04799538196573907
+        ],
+        "lfm": [
+          0.0979331349839066,
+          0.04415168134692748
+        ],
+        "clip_raw": [
+          0.2174050211906433,
+          0.22623439133167267
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.9236606896541538,
+          0.48052450951903786
+        ],
+        "lfm": [
+          0.9423451452212476,
+          0.3376861741748338
+        ],
+        "fusion": [
+          0.9330029174377007,
+          0.4091053418469358
+        ]
+      }
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "file": "video_5461.mp4",
+      "source_sha256": "b63104a9748bb49059d0a8b1c6ab01d99d9cf154ca80f15d4759f1fcf560433f",
+      "split": "heldout_development",
+      "positive": "Turning something on",
+      "negative": "Pouring liquid from a kettle into a mug",
+      "interval": [
+        18.649017,
+        21.26996
+      ],
+      "pts": [
+        18.817204,
+        19.623656,
+        20.430108,
+        21.236559
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.09846860989236322,
+          -0.01349122863001679
+        ],
+        "lfm": [
+          0.08848919148256651,
+          0.014241358072518598
+        ],
+        "clip_raw": [
+          0.23277321457862854,
+          0.22439013421535492
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.8630252369856103,
+          0.08202313914254426
+        ],
+        "lfm": [
+          0.898894926204831,
+          0.06900540684594043
+        ],
+        "fusion": [
+          0.8809600815952207,
+          0.07551427299424235
+        ]
+      }
+    }
+  ],
+  "publication_note": "Learned adapter/calibration parameters and projected vectors omitted; train locally under respective licenses."
+}
