@@ -27,6 +27,8 @@ src=[data(s) for s in state];fit=[s for s in src if s['role'].startswith('fit')]
 fit_labels=sorted({q for s in fit for q in s['groups']});dev_labels=sorted({q for s in dev for q in s['groups']})
 def build(s,q):
  pts=s['pts'];gt=s['groups'].get(q,[]);v=textvec(q);global_score=s['g']@v;ro=s['r']@v;ro=np.where(s['mask'],ro,-1.);best=ro.max(1);best=np.where(s['mask'].any(1),best,0.);mean=(np.where(s['mask'],ro,0).sum(1)/np.maximum(1,s['mask'].sum(1)))
+ det_mask=s['mask']&(s['classes']>=0);mot_mask=s['mask']&(s['classes']<0)
+ det_score=np.where(det_mask,ro,-1.).max(1);mot_score=np.where(mot_mask,ro,-1.).max(1)
  scene=temporal(global_score);motion=s['motion'];local=np.column_stack([scene,temporal(best),mean,s['mask'].sum(1),s['mask'].any(1),s['conf'].max(1),motion,temporal(motion[:,0])[:,[1,2,4,5,6]]])
  pos=np.zeros(len(pts),bool);uncertain=np.zeros(len(pts),bool)
  for lo,hi,a,b in gt:pos|=(pts>=lo)&(pts<=hi);uncertain|=(pts>=a-2)&(pts<=b+2)
@@ -40,7 +42,7 @@ def build(s,q):
  hard&=~uncertain
  neg=~uncertain & ~hard;empty=not bool(s['groups'])
  weight=np.zeros(len(pts));weight[pos]=1/max(1,pos.sum());weight[hard]=.75/max(1,hard.sum());weight[neg]=(1. if empty else .25)/max(1,neg.sum())
- return dict(id=s['id'],q=q,pts=pts,expected=[r[:2] for r in gt if r[1]>r[0]],raw=global_score,region=best,scene=scene,local=local,y=pos.astype(int),w=weight,hard=int(hard.sum()),empty=empty)
+ return dict(id=s['id'],q=q,pts=pts,expected=[r[:2] for r in gt if r[1]>r[0]],raw=global_score,region=np.where(s['mask'].any(1),best,-1.),detector=det_score,motion_roi=mot_score,scene=scene,local=local,y=pos.astype(int),w=weight,hard=int(hard.sum()),empty=empty)
 fitrows=[build(s,q) for s in fit for q in (sorted(s['groups']) if s['groups'] else fit_labels)]
 devrows=[build(s,q) for s in dev for q in (sorted(s['groups']) if s['groups'] else dev_labels)]
 # If a sub-frame positive has no sampled evidence, omit from frame supervision, but keep as positive query for evaluation.
@@ -75,13 +77,13 @@ for k in ['scene','local']:
 out=[]
 for r in devrows:
  gt=r['expected'];pts=r['pts'];row=dict(clip=r['id'],query=r['q'],expected=gt,provider_empty_contrast=r['empty'])
- for k in ['raw','region']:
-  t=float(pts[np.argmax(r[k])]);row[k]=dict(top_pts=t,point_hit=any(a<=t<=b for a,b in gt))
+ for k in ['raw','region','detector','motion_roi']:
+  score=r[k];valid=bool(np.max(score)>-1.);t=float(pts[np.argmax(score)]) if valid else None;row[k]=dict(top_pts=t,point_hit=valid and any(a<=t<=b for a,b in gt))
  for k,(h,g,_) in models.items():
   p=h(r[k]);top=float(pts[p.argmax()]);span=bestseg(pts,p);gate=g(p);row[k]=dict(top_pts=top,point_hit=any(a<=top<=b for a,b in gt),segment=span,gate_probability=gate,candidate=span is not None and gate>=.8,iou=max([iou(span,b) for b in gt] or [0]))
  out.append(row)
 p=[r for r in out if r['expected']];n=[r for r in out if r['provider_empty_contrast']];metrics={}
-for k in ['raw','region','scene','local']:
+for k in ['raw','region','detector','motion_roi','scene','local']:
  metrics[k]=dict(positive_top1_point_hits=sum(r[k]['point_hit'] for r in p),positive_queries=len(p))
  if k in models:metrics[k].update(ungated_iou50=sum(r[k]['iou']>=.5 for r in p),gated_iou50=sum(r[k]['iou']>=.5 and r[k]['candidate'] for r in p),positive_candidates=sum(r[k]['candidate'] for r in p),provider_empty_candidates=sum(r[k]['candidate'] for r in n),provider_empty_queries=len(n),oof_gate_rows=models[k][2])
 result=dict(status='iterative inner development comparison only; no official holdout or external challenge',plan_sha256=hashlib.sha256((R/'region-plan.json').read_bytes()).hexdigest(),fit_clips=len(fit),dev_clips=len(dev),fit_queries=len(fitrows),fit_positives=sum(int(r['y'].sum()) for r in fitrows),hard_directional_contrast_rows=sum(r['hard'] for r in fitrows),metrics=metrics,per_query=out,thresholds={'saliency':.5,'presence':.8},note='Matched same source and PTS across scene and ROI. OOF calibration by clip with provider-empty weak negatives, directional contrasting annotated actions where present. Same facility/actor pool; prior dev used for iterative comparison, not unbiased final accuracy. No identity and no production weights.')
