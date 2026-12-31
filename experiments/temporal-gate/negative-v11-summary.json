@@ -1,0 +1,270 @@
+{
+  "status": "development_only_original_negative_aware_joint_network",
+  "manifest_sha256": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "seed": 11,
+  "width": 32,
+  "epochs": 100,
+  "lr": 0.004,
+  "features": 60,
+  "params": 2149,
+  "summary": {
+    "ungated": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 5,
+      "merged_positive_hits": 19,
+      "mean_best_event_iou": 0.08291219519124983,
+      "macro_group_mean_iou": 0.07721853422395393,
+      "negative_queries": 75,
+      "negative_candidates": 30
+    },
+    "gate_0.5": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 5,
+      "merged_positive_hits": 13,
+      "mean_best_event_iou": 0.06138631889767286,
+      "macro_group_mean_iou": 0.05687804153895852,
+      "negative_queries": 75,
+      "negative_candidates": 11
+    },
+    "gate_0.8": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 5,
+      "merged_positive_hits": 11,
+      "mean_best_event_iou": 0.04898543701764806,
+      "macro_group_mean_iou": 0.04843033960325292,
+      "negative_queries": 75,
+      "negative_candidates": 5
+    },
+    "gate_0.95": {
+      "positive_queries": 116,
+      "top1_hits": 1,
+      "top3_hits": 5,
+      "merged_positive_hits": 10,
+      "mean_best_event_iou": 0.03984390352785502,
+      "macro_group_mean_iou": 0.03879287360880441,
+      "negative_queries": 75,
+      "negative_candidates": 2
+    }
+  },
+  "gate_passes": {
+    "ungated": {
+      "positive_queries_pass": 116,
+      "negative_queries_pass": 75
+    },
+    "gate_0.5": {
+      "positive_queries_pass": 79,
+      "negative_queries_pass": 13
+    },
+    "gate_0.8": {
+      "positive_queries_pass": 62,
+      "negative_queries_pass": 5
+    },
+    "gate_0.95": {
+      "positive_queries_pass": 46,
+      "negative_queries_pass": 2
+    }
+  },
+  "preparation_s": 10.47143005199996,
+  "cv_wall_s": 59.06134247299997,
+  "peak_rss_kib": 266336,
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "train_queries": 185,
+      "held_queries": 6,
+      "train_loss_trace": [
+        2.1585967540740967,
+        1.6088383197784424,
+        1.3642040491104126,
+        1.2038888931274414,
+        1.0811697244644165
+      ],
+      "wall_s": 4.89076596599989
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "train_queries": 185,
+      "held_queries": 6,
+      "train_loss_trace": [
+        2.173153877258301,
+        1.6027486324310303,
+        1.3766313791275024,
+        1.216055989265442,
+        1.0969728231430054
+      ],
+      "wall_s": 4.192195399999946
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "train_queries": 185,
+      "held_queries": 6,
+      "train_loss_trace": [
+        2.155442953109741,
+        1.6217707395553589,
+        1.3770689964294434,
+        1.2038236856460571,
+        1.0739260911941528
+      ],
+      "wall_s": 3.6085048940003617
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "train_queries": 160,
+      "held_queries": 31,
+      "train_loss_trace": [
+        2.1622159481048584,
+        1.5939385890960693,
+        1.3373017311096191,
+        1.1648411750793457,
+        1.0403333902359009
+      ],
+      "wall_s": 2.727053137999974
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "train_queries": 175,
+      "held_queries": 16,
+      "train_loss_trace": [
+        2.1707763671875,
+        1.597636342048645,
+        1.3380259275436401,
+        1.168410301208496,
+        1.0492016077041626
+      ],
+      "wall_s": 3.3992458239999905
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "train_queries": 182,
+      "held_queries": 9,
+      "train_loss_trace": [
+        2.1686015129089355,
+        1.6104077100753784,
+        1.364951491355896,
+        1.1970837116241455,
+        1.063795804977417
+      ],
+      "wall_s": 4.196690347000185
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "train_queries": 183,
+      "held_queries": 8,
+      "train_loss_trace": [
+        2.1660563945770264,
+        1.612274169921875,
+        1.3672772645950317,
+        1.1938968896865845,
+        1.0666019916534424
+      ],
+      "wall_s": 3.987526574000185
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "train_queries": 184,
+      "held_queries": 7,
+      "train_loss_trace": [
+        2.1647751331329346,
+        1.6091150045394897,
+        1.3654570579528809,
+        1.2001558542251587,
+        1.0715062618255615
+      ],
+      "wall_s": 3.5674359590002496
+    },
+    {
+      "group": "perception-clothing-folding",
+      "train_queries": 185,
+      "held_queries": 6,
+      "train_loss_trace": [
+        2.1644411087036133,
+        1.6118605136871338,
+        1.3805232048034668,
+        1.2187743186950684,
+        1.0896375179290771
+      ],
+      "wall_s": 4.6331946119998975
+    },
+    {
+      "group": "perception-juggle-tear",
+      "train_queries": 184,
+      "held_queries": 7,
+      "train_loss_trace": [
+        2.160092830657959,
+        1.6219521760940552,
+        1.377693772315979,
+        1.205426573753357,
+        1.0712616443634033
+      ],
+      "wall_s": 4.7451175400001375
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "train_queries": 184,
+      "held_queries": 7,
+      "train_loss_trace": [
+        2.1638882160186768,
+        1.5916354656219482,
+        1.338779091835022,
+        1.1739003658294678,
+        1.049176573753357
+      ],
+      "wall_s": 6.110218318000079
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "train_queries": 186,
+      "held_queries": 5,
+      "train_loss_trace": [
+        2.1759159564971924,
+        1.630789875984192,
+        1.3971173763275146,
+        1.2266952991485596,
+        1.0922584533691406
+      ],
+      "wall_s": 3.4549947400000747
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "train_queries": 183,
+      "held_queries": 8,
+      "train_loss_trace": [
+        2.15739369392395,
+        1.6106836795806885,
+        1.376753330230713,
+        1.2070744037628174,
+        1.0716863870620728
+      ],
+      "wall_s": 3.6356303490001665
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "train_queries": 139,
+      "held_queries": 52,
+      "train_loss_trace": [
+        2.169109344482422,
+        1.616694688796997,
+        1.3570798635482788,
+        1.1827788352966309,
+        1.0510321855545044
+      ],
+      "wall_s": 2.597531219999837
+    },
+    {
+      "group": "perception-writing-paper",
+      "train_queries": 174,
+      "held_queries": 17,
+      "train_loss_trace": [
+        2.1660962104797363,
+        1.5975043773651123,
+        1.3416367769241333,
+        1.1821348667144775,
+        1.0650689601898193
+      ],
+      "wall_s": 3.2987063390000912
+    }
+  ]
+}
