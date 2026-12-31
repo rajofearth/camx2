@@ -1,0 +1,52 @@
+{
+  "revision": "421841a75577b697c314e952e585aecbb1b99e17",
+  "status": "frozen training-only smoke, no held camera or event reused",
+  "sources": [
+    {
+      "key": "drops-123-r13/2018-03-05/13/2018-03-05.13-10-01.13-15-01.bus.G331.r13.avi",
+      "size": 59172274,
+      "etag": "8021da155d58d787563654a23a58160f-8",
+      "clip": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "blob": "f62bf6d8c967d3ba736273886a8f246d6756b911",
+      "date": "2018-03-05",
+      "building": "bus",
+      "camera": "G331",
+      "split": "train-ingestion-only"
+    },
+    {
+      "key": "drops-123-r13/2018-03-07/10/2018-03-07.10-55-00.10-59-59.admin.G329.r13.avi",
+      "size": 147017612,
+      "etag": "dd1b27eecd054f73ff935640a4d39ebb-18",
+      "clip": "2018-03-07.10-55-00.10-59-59.admin.G329",
+      "blob": "203f3c101245c6612bcdba882c7bb7cf40998136",
+      "date": "2018-03-07",
+      "building": "admin",
+      "camera": "G329",
+      "split": "train-ingestion-only"
+    },
+    {
+      "key": "drops-123-r13/2018-03-09/10/2018-03-09.10-20-01.10-25-01.hospital.G301.r13.avi",
+      "size": 98547628,
+      "etag": "72c0448d0f9539065f1fc4201a30bd47-12",
+      "clip": "2018-03-09.10-20-01.10-25-01.hospital.G301",
+      "blob": "8fbe67b3e1c9f435e435e72614c469e8a0f5a571",
+      "date": "2018-03-09",
+      "building": "hospital",
+      "camera": "G301",
+      "split": "train-ingestion-only"
+    },
+    {
+      "key": "drops-123-r13/2018-03-11/11/2018-03-11.11-25-00.11-30-00.school.G419.r13.avi",
+      "size": 95260946,
+      "etag": "ce553e71e88456d33146ed7ab3e8f1e8-12",
+      "clip": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "blob": "c53c9020ffd6e173abae0852dbb65754bc108cbf",
+      "date": "2018-03-11",
+      "building": "school",
+      "camera": "G419",
+      "split": "train-ingestion-only"
+    }
+  ],
+  "all_eligible_in_partial_inventory": 137,
+  "camera_day_groups": 79
+}

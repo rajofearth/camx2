@@ -1,0 +1,277 @@
+{
+  "revision": "f2ee47547450045a3e80af59caac60d8be61017b",
+  "annotation_git_blob": "e2db9265f1294e9f6d71178ccfea374779e2f313",
+  "annotation_bytes": 82693949,
+  "sources": {
+    "00064": [
+      {
+        "activity": "dismounting bike",
+        "frame_range": [
+          1324,
+          1441
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 118
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          431,
+          431
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          1126,
+          1321
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 196
+      }
+    ],
+    "00077": [
+      {
+        "activity": "dismounting bike",
+        "frame_range": [
+          1133,
+          1320
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 188
+      },
+      {
+        "activity": "mounting bike",
+        "frame_range": [
+          38,
+          192
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 155
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          195,
+          287
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          1086,
+          1130
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2
+      }
+    ],
+    "00094": [
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          144,
+          144
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          564,
+          579
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 16
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          660,
+          786
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2
+      }
+    ],
+    "00321": [
+      {
+        "activity": "carrying (small)",
+        "frame_range": [
+          198,
+          324
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 127
+      },
+      {
+        "activity": "carrying (small)",
+        "frame_range": [
+          1979,
+          2129
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 151
+      },
+      {
+        "activity": "unloading vehicle",
+        "frame_range": [
+          1892,
+          1982
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 91
+      },
+      {
+        "activity": "loading vehicle",
+        "frame_range": [
+          324,
+          402
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 79
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          273,
+          321
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 49
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          961,
+          1003
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 43
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          1276,
+          1339
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 64
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          1844,
+          1889
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 46
+      },
+      {
+        "activity": "talking on phone",
+        "frame_range": [
+          588,
+          895
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 308
+      },
+      {
+        "activity": "talking on phone",
+        "frame_range": [
+          1504,
+          1658
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 155
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          501,
+          579
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 79
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          1423,
+          1495
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 73
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          1793,
+          1826
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 34
+      },
+      {
+        "activity": "exiting",
+        "frame_range": [
+          1342,
+          1366
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 25
+      },
+      {
+        "activity": "entering",
+        "frame_range": [
+          1006,
+          1060
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 55
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          426,
+          450
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 25
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          1063,
+          1093
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 31
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          1390,
+          1420
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 31
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          2000,
+          2039
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 40
+      }
+    ]
+  },
+  "frame_index_origin": 0
+}
