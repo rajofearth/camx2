@@ -36,7 +36,8 @@ def get_embedding(sess,kind,feeds):
  for o,v in zip(sess.get_outputs(),outs):
   if o.name in (kind+'_embeds',kind+'_embeddings') and v.ndim==2:return normalize(v)
  raise ValueError('embedding output unavailable: '+str([(o.name,v.shape) for o,v in zip(sess.get_outputs(),outs)]))
-def frames(p):
+def frames(p,min_interval=1):
+ if not .1<=min_interval<=1:raise ValueError("experimental sample interval outside bounds")
  # actual source PTS emitted by showinfo; not a synthetic CFR counter
  w,h=320,180
  probe=json.loads(subprocess.check_output(['ffprobe','-v','error','-select_streams','v:0','-show_entries','stream=width,height,display_aspect_ratio','-of','json',str(p)]))['streams'][0]
@@ -44,7 +45,7 @@ def frames(p):
  except (ValueError,KeyError,ZeroDivisionError):ratio=probe['width']/probe['height']
  if not .05<=ratio<=20:raise ValueError('unsupported display aspect ratio')
  sw=max(2,round(min(w,h*ratio)/2)*2);sh=max(2,round(min(h,w/ratio)/2)*2)
- fil=f"select='isnan(prev_selected_t)+gte(t-prev_selected_t,1)',scale={sw}:{sh},setsar=1,pad=320:180:(ow-iw)/2:(oh-ih)/2,format=rgb24,showinfo"
+ fil=f"select='isnan(prev_selected_t)+gte(t-prev_selected_t,{min_interval})',scale={sw}:{sh},setsar=1,pad=320:180:(ow-iw)/2:(oh-ih)/2,format=rgb24,showinfo"
  cmd=['ffmpeg','-nostdin','-hide_banner','-loglevel','info','-threads','2','-i',str(p),'-map','0:v:0','-an','-vf',fil,'-fps_mode','passthrough','-f','rawvideo','-pix_fmt','rgb24','pipe:1']
  proc=subprocess.Popen(cmd,stdout=subprocess.PIPE,stderr=subprocess.PIPE,bufsize=0)
  q=queue.Queue();tail=[]
