@@ -1,0 +1,25 @@
+# V22 — scale real fixed-camera action supervision, then test the frozen six categories
+
+## Outcome
+
+Not production ready. On the identical three V21 held-from-fit development clips, adding 24 new fit clips (30 total, vs 6), while retaining the previous two-second MoViNet windows and thresholds, yields just one usable localized event out of twelve positive queries. No candidate was issued on six provider-empty weak contrasts; six contrasts are not an absence benchmark. V21 dev has already been examined, so this is an iterative development comparison, not independent evaluation or the official MEVA test.
+
+| Method | Top point hit V21 → V22 | IoU≥0.5 gated V21 → V22 | Positive candidates V21 → V22 | provider-empty candidates |
+|---|---:|---:|---:|---:|
+| Global MoViNet | 3/12 → 2/12 | 0/12 → 0/12 | 0/12 → 6/12 | 0/6 |
+| Actual proposals | 1/12 → 1/12 | 0/12 → 1/12 | 2/12 → 7/12 | 0/6 |
+| Fit teacher + proposals | 3/12 → 2/12 | 0/12 → 1/12 | 2/12 → 8/12 | 0/6 |
+
+Ungated IoU≥.5 counts are identical to gated in V22. Correct candidate is not equivalent to merely producing a candidate. One positive: provider intervals [0.066667,106.633333], [0.066667,25.4], [0.066667,271.2] for person_talks_to_person in G328 development clip 2018-03-07.17-00-01.17-05-01.school.G328. V21 proposal and teacher returned no boundary candidate; V22 returns [10.2,26.166667], best interval IoU .582375. All other positive queries miss IoU .5. Do not select demo-only threshold changes.
+
+## Corpus and costs
+
+MEVA official CC BY 4.0, training annotations pinned 421841a75577b697c314e952e585aecbb1b99e17. Official source https://mevadata.org/ and https://gitlab.kitware.com/meva/meva-data-repo. Source objects and pinned blob IDs in plans; provider annotations and frame timestamps, not imagined ground truth. No official test or original independent challenge was touched. Exclude all reserved dates 03-07, 03-13, 03-15 and camera IDs in manifest. All 79 candidate annotation blobs verified; two frozen batches 15 + 9, 1.861 + 1.099GB, total 2.960GB, no raw media retained or distributed. 24 new clips across 23 camera/day groups, 10 cameras, 4 dates, school 16, bus 6, hospital 2 (same facility: actors and simultaneous scenes may overlap; stage 2 excludes overlap >20 sec with previous selections). Six provider-marked empty clips; absence is weak not visually certified. Stage 1 three empty clips all G331 across dates, stage 2 three additional cameras. 862 retained positive intervals. Actual fit support counts across camera/day groups: closes vehicle door 9; enters structure 9; enters vehicle 7; opens vehicle door 9; talks to person 14; vehicle turns right 8.
+
+216,071 decoded native frames, 32,841 actual verified PTS sampled (~4.56Hz), 7,200 2s windows, maximum PTS discrepancy 0.3 microseconds, 48 missing native PTS left explicitly missing. 8,465 actual proposals; 8,332 fit-only teacher region features; loose proposal region support 3,436/8,332 (41.24%). Teacher support applies to fit only, not a test detector accuracy measure; no identity inference or tracking. 887.90s temporal model plus 314.85s proposal compute, 1,255.74s ingest excluding 883.85s source transfer and 547.63s full PTS probe. Failed 404 due boundary-crossing clip hour bucket, fixed from provider S3 object key and resumed (extra failed transfer excluded above). Peak host RSS 232,972KiB, feature cache 4,254,150B compressed. 104 OOF gate rows per variant; calibration leaves camera/day group out, original V21 left individual source out; this change prevents same-camera/day leakage but is a comparison caveat, not pure scaling ablation. Same original six supported classes only, same .5 saliency and .8 gate; no held-out threshold tuning. Fit-only geometry, actual proposals alone at inference. Frozen results cannot establish open-vocabulary retrieval, identifying people, multiple-event coverage, independent site generalization, or reliable absence.
+
+## Main bottleneck
+
+Proposal support 41.24% even on fit annotated regions; most target regions not covered by current top-two proposals. Yet global variant top point 2/12 and no boundaries shows spatial coverage alone is insufficient. Proposal and teacher's one boundary is the same query; extra teacher examples do not fix action discrimination/boundary. The next experiment should isolate fit-only proposal support vs temporal class separability with a regional oracle only on a fit cross-validation split, never use dev ground-truth regions for inference. Then test a cheap region aggregation or pose/motion sequence feature only if fit evidence makes the representation bottleneck clear.
+
+All private features and exact per-frame PTS retained in private checkpoints, no model weights, source footage or personal IDs in this repository. Repro: stage 1/2 plan scripts and manifests, action_ingest (pinned NanoDet/MoViNet and exact source PTS), compare_scale using V21 cache and 24 new verified caches. Use previous V21 dependencies and local scratch layout. No default changes.

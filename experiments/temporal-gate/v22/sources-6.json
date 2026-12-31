@@ -1,0 +1,513 @@
+[
+  {
+    "key": "drops-123-r13/2018-03-09/10/2018-03-09.10-35-00.10-40-00.school.G419.r13.avi",
+    "size": 84703126,
+    "etag": "1a53277debc8f85c6722ffcde3218580-11",
+    "clip": "2018-03-09.10-35-00.10-40-00.school.G419",
+    "blob": "9b875fe03735e632a5b9cb214edff12b8f6956c7",
+    "date": "2018-03-09",
+    "building": "school",
+    "camera": "G419",
+    "split": "unassigned-training-eligible",
+    "good_counts": {
+      "person_exits_scene_through_structure": 7,
+      "person_opens_facility_door": 7,
+      "person_talks_to_person": 1,
+      "person_texts_on_phone": 2
+    },
+    "explicit_empty": false,
+    "role": "fit-new",
+    "video_sha256": "73e2f0351870463bb795f9a8b1ca067d245c56f25fc3f1d9fb00fe6d4eed830f",
+    "geometry_sha256": "4fec21bf170fe0ef9214cdb574015cd95cd172ff3df23bb9e375b2c15a565a83",
+    "events": [
+      {
+        "label": "person_exits_scene_through_structure",
+        "span": [
+          171.566667,
+          175.0
+        ],
+        "native_frames": [
+          5145,
+          5249
+        ]
+      },
+      {
+        "label": "person_exits_scene_through_structure",
+        "span": [
+          194.933333,
+          198.066667
+        ],
+        "native_frames": [
+          5846,
+          5941
+        ]
+      },
+      {
+        "label": "person_exits_scene_through_structure",
+        "span": [
+          226.366667,
+          228.6
+        ],
+        "native_frames": [
+          6789,
+          6857
+        ]
+      },
+      {
+        "label": "person_exits_scene_through_structure",
+        "span": [
+          247.633333,
+          252.0
+        ],
+        "native_frames": [
+          7427,
+          7559
+        ]
+      },
+      {
+        "label": "person_exits_scene_through_structure",
+        "span": [
+          211.633333,
+          215.333333
+        ],
+        "native_frames": [
+          6347,
+          6459
+        ]
+      },
+      {
+        "label": "person_exits_scene_through_structure",
+        "span": [
+          294.0,
+          296.466667
+        ],
+        "native_frames": [
+          8818,
+          8893
+        ]
+      },
+      {
+        "label": "person_exits_scene_through_structure",
+        "span": [
+          187.666667,
+          191.5
+        ],
+        "native_frames": [
+          5628,
+          5744
+        ]
+      },
+      {
+        "label": "person_opens_facility_door",
+        "span": [
+          171.566667,
+          174.166667
+        ],
+        "native_frames": [
+          5145,
+          5224
+        ]
+      },
+      {
+        "label": "person_opens_facility_door",
+        "span": [
+          187.666667,
+          191.5
+        ],
+        "native_frames": [
+          5628,
+          5744
+        ]
+      },
+      {
+        "label": "person_opens_facility_door",
+        "span": [
+          194.933333,
+          196.8
+        ],
+        "native_frames": [
+          5846,
+          5903
+        ]
+      },
+      {
+        "label": "person_opens_facility_door",
+        "span": [
+          226.366667,
+          227.766667
+        ],
+        "native_frames": [
+          6789,
+          6832
+        ]
+      },
+      {
+        "label": "person_opens_facility_door",
+        "span": [
+          247.633333,
+          251.566667
+        ],
+        "native_frames": [
+          7427,
+          7546
+        ]
+      },
+      {
+        "label": "person_opens_facility_door",
+        "span": [
+          211.633333,
+          213.833333
+        ],
+        "native_frames": [
+          6347,
+          6414
+        ]
+      },
+      {
+        "label": "person_opens_facility_door",
+        "span": [
+          294.0,
+          295.4
+        ],
+        "native_frames": [
+          8818,
+          8861
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          254.6,
+          261.9
+        ],
+        "native_frames": [
+          7636,
+          7856
+        ]
+      },
+      {
+        "label": "person_texts_on_phone",
+        "span": [
+          286.7,
+          295.3
+        ],
+        "native_frames": [
+          8599,
+          8858
+        ]
+      }
+    ],
+    "decoded_frames": 9000,
+    "sampled_frames": 1368,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 247,
+    "proposal_count": 320,
+    "teacher_positive_features": 84,
+    "oracle_region_support": 84,
+    "proposal_region_match": 80,
+    "download_s": 17.35094708700126,
+    "probe_s": 23.494654251999236,
+    "proposal_s": 11.742107254003713,
+    "model_s": 23.97579391798172,
+    "ingest_wall_s": 37.42283592399872,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 150648,
+    "index_bytes": 121995,
+    "index_sha256": "ef5c69c61f4f07dca5125d821d0307c0c6e27a254a56c5cd3a7fdd15abca26c1",
+    "sampled_pts_sha256": "794a734526141a84c8dfdf88e598a5522c2879de720e1bf07bd1b43086365c66",
+    "first_last_pts": [
+      0.0666667,
+      299.9
+    ]
+  },
+  {
+    "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-10-01.11-15-01.school.G639.r13.avi",
+    "size": 119558828,
+    "etag": "9556f3f04b4430bd441b87b9fc030c7f-15",
+    "clip": "2018-03-12.11-10-01.11-15-01.school.G639",
+    "blob": "6c875f636b32e4bc76d8132cb0712bf20f56f307",
+    "date": "2018-03-12",
+    "building": "school",
+    "camera": "G639",
+    "split": "unassigned-training-eligible",
+    "good_counts": {
+      "person_enters_scene_through_structure": 8,
+      "vehicle_turns_left": 1,
+      "vehicle_turns_right": 1
+    },
+    "explicit_empty": false,
+    "role": "fit-new",
+    "video_sha256": "6448687b3787a94eb8f903f9523d40a83415df745fe122606813f9a1480e961f",
+    "geometry_sha256": "c0de304e5e6acf51858f145e9f5f84a90bddf2cc601559e3283c72985228108c",
+    "events": [
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          32.666667,
+          34.666667
+        ],
+        "native_frames": [
+          978,
+          1039
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          33.233333,
+          35.033333
+        ],
+        "native_frames": [
+          995,
+          1050
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          41.266667,
+          42.766667
+        ],
+        "native_frames": [
+          1236,
+          1282
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          92.5,
+          93.933333
+        ],
+        "native_frames": [
+          2773,
+          2817
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          265.0,
+          267.8
+        ],
+        "native_frames": [
+          7948,
+          8033
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          92.033333,
+          93.766667
+        ],
+        "native_frames": [
+          2759,
+          2812
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          267.266667,
+          268.633333
+        ],
+        "native_frames": [
+          8016,
+          8058
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          266.7,
+          268.8
+        ],
+        "native_frames": [
+          7999,
+          8063
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          214.133333,
+          218.233333
+        ],
+        "native_frames": [
+          6422,
+          6546
+        ]
+      },
+      {
+        "label": "vehicle_turns_right",
+        "span": [
+          269.833333,
+          273.7
+        ],
+        "native_frames": [
+          8093,
+          8210
+        ]
+      }
+    ],
+    "decoded_frames": 9000,
+    "sampled_frames": 1368,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 79,
+    "proposal_count": 97,
+    "teacher_positive_features": 38,
+    "oracle_region_support": 38,
+    "proposal_region_match": 31,
+    "download_s": 20.569793980001123,
+    "probe_s": 21.301405802998488,
+    "proposal_s": 11.96872568899198,
+    "model_s": 17.57330834500317,
+    "ingest_wall_s": 31.098472661000415,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 153976,
+    "index_bytes": 59595,
+    "index_sha256": "0e8f78935ecb3d244270673243fb2de7685e4842e84f41c204a384e7407c6080",
+    "sampled_pts_sha256": "794a734526141a84c8dfdf88e598a5522c2879de720e1bf07bd1b43086365c66",
+    "first_last_pts": [
+      0.0666667,
+      299.9
+    ]
+  },
+  {
+    "key": "drops-123-r13/2018-03-11/14/2018-03-11.14-15-04.14-20-04.school.G300.r13.avi",
+    "size": 150810904,
+    "etag": "11983ad4cce803241d665ee8f812dfdf-18",
+    "clip": "2018-03-11.14-15-04.14-20-04.school.G300",
+    "blob": "619adfff0dc5f5c9670c215b9b607a98c455be30",
+    "date": "2018-03-11",
+    "building": "school",
+    "camera": "G300",
+    "split": "unassigned-training-eligible",
+    "good_counts": {
+      "person_talks_to_person": 3
+    },
+    "explicit_empty": false,
+    "role": "fit-new",
+    "video_sha256": "520defdb34cbc5cc9806528b459bea5dbc33e23eca8cc8721d91c024f1de8636",
+    "geometry_sha256": "848c9d02edfd82b69c594f0597738d96403778aea5a9931cd347037764f9893a",
+    "events": [
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          140.5,
+          146.766667
+        ],
+        "native_frames": [
+          4213,
+          4402
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          211.0,
+          219.033333
+        ],
+        "native_frames": [
+          6328,
+          6570
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          243.1,
+          254.666667
+        ],
+        "native_frames": [
+          7291,
+          7639
+        ]
+      }
+    ],
+    "decoded_frames": 9000,
+    "sampled_frames": 1368,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 300,
+    "proposal_count": 553,
+    "teacher_positive_features": 30,
+    "oracle_region_support": 30,
+    "proposal_region_match": 30,
+    "download_s": 23.593275901002926,
+    "probe_s": 17.30472476599971,
+    "proposal_s": 11.43732240997997,
+    "model_s": 30.117590580008255,
+    "ingest_wall_s": 43.37026323200189,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 154744,
+    "index_bytes": 166784,
+    "index_sha256": "fbd38d11bf6a72168da3554ed0e4e8b45bcd8610d248f226ddd26d0bf5c5717c",
+    "sampled_pts_sha256": "794a734526141a84c8dfdf88e598a5522c2879de720e1bf07bd1b43086365c66",
+    "first_last_pts": [
+      0.0666667,
+      299.9
+    ]
+  },
+  {
+    "key": "drops-123-r13/2018-03-11/11/2018-03-11.11-50-01.11-55-01.bus.G505.r13.avi",
+    "size": 133762248,
+    "etag": "11774751b5ae5250cfcb2d43fac457b5-16",
+    "clip": "2018-03-11.11-50-01.11-55-01.bus.G505",
+    "blob": "d59898ab0ed490cdf616a3d5af75b3d6236df428",
+    "date": "2018-03-11",
+    "building": "bus",
+    "camera": "G505",
+    "split": "unassigned-training-eligible",
+    "good_counts": {
+      "vehicle_makes_u_turn": 1
+    },
+    "explicit_empty": false,
+    "role": "fit-new",
+    "video_sha256": "3ca3460b97f2aaae170f5c9de5a01fef5d6fe3c4052e2be87064c3a915e41ef2",
+    "geometry_sha256": "ce108eab9215dafe081e64d01aa121cc391b38fd9291d1627df93a69d351b59d",
+    "events": [
+      {
+        "label": "vehicle_makes_u_turn",
+        "span": [
+          149.7,
+          154.333333
+        ],
+        "native_frames": [
+          4489,
+          4629
+        ]
+      }
+    ],
+    "decoded_frames": 9000,
+    "sampled_frames": 1368,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 231,
+    "proposal_count": 241,
+    "teacher_positive_features": 7,
+    "oracle_region_support": 7,
+    "proposal_region_match": 7,
+    "download_s": 23.661330050999823,
+    "probe_s": 18.99906440199993,
+    "proposal_s": 10.993763814996782,
+    "model_s": 19.02489930703814,
+    "ingest_wall_s": 31.416786120000324,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 155000,
+    "index_bytes": 94338,
+    "index_sha256": "3f3da54057c906a3b8a3e1811f6f2a368960d2db5385824ed5cefe5313bf35ae",
+    "sampled_pts_sha256": "794a734526141a84c8dfdf88e598a5522c2879de720e1bf07bd1b43086365c66",
+    "first_last_pts": [
+      0.0666667,
+      299.9
+    ]
+  }
+]
