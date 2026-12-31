@@ -1,0 +1,322 @@
+{
+  "summary": {
+    "clip": {
+      "positive_queries": 53,
+      "top1_hits": 7,
+      "top3_hits": 15,
+      "merged_positive_hits": 7,
+      "mean_best_event_iou": 0.05786512032619309,
+      "macro_group_mean_iou": 0.13020449318066138,
+      "negative_queries": 33,
+      "negative_candidates": 18
+    },
+    "forward_pointwise": {
+      "positive_queries": 53,
+      "top1_hits": 4,
+      "top3_hits": 8,
+      "merged_positive_hits": 15,
+      "mean_best_event_iou": 0.15716386740474278,
+      "macro_group_mean_iou": 0.17280197946883846,
+      "negative_queries": 33,
+      "negative_candidates": 15
+    },
+    "forward_preference": {
+      "positive_queries": 53,
+      "top1_hits": 4,
+      "top3_hits": 7,
+      "merged_positive_hits": 15,
+      "mean_best_event_iou": 0.1294875848813473,
+      "macro_group_mean_iou": 0.1267150217522155,
+      "negative_queries": 33,
+      "negative_candidates": 15
+    },
+    "reverse_pointwise": {
+      "positive_queries": 53,
+      "top1_hits": 5,
+      "top3_hits": 8,
+      "merged_positive_hits": 10,
+      "mean_best_event_iou": 0.11095541996257889,
+      "macro_group_mean_iou": 0.11609701340694425,
+      "negative_queries": 33,
+      "negative_candidates": 14
+    },
+    "reverse_preference": {
+      "positive_queries": 53,
+      "top1_hits": 5,
+      "top3_hits": 9,
+      "merged_positive_hits": 6,
+      "mean_best_event_iou": 0.08909863463899773,
+      "macro_group_mean_iou": 0.07752657353826828,
+      "negative_queries": 33,
+      "negative_candidates": 14
+    }
+  },
+  "folds": [
+    {
+      "group": "commons-fiver-rabbit",
+      "train_query_count": 80,
+      "held_query_count": 6,
+      "fits": {
+        "clip": {
+          "pairs": 645,
+          "objective": 0.6659763516079019,
+          "iterations": 4
+        },
+        "forward_pointwise": {
+          "pairs": 645,
+          "objective": 0.28416963259290984,
+          "iterations": 143
+        },
+        "forward_preference": {
+          "pairs": 645,
+          "objective": 0.35504380650670353,
+          "iterations": 168
+        },
+        "reverse_pointwise": {
+          "pairs": 645,
+          "objective": 0.26984122945650285,
+          "iterations": 144
+        },
+        "reverse_preference": {
+          "pairs": 645,
+          "objective": 0.32966986942179505,
+          "iterations": 157
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "train_query_count": 80,
+      "held_query_count": 6,
+      "fits": {
+        "clip": {
+          "pairs": 690,
+          "objective": 0.6591708850631731,
+          "iterations": 6
+        },
+        "forward_pointwise": {
+          "pairs": 690,
+          "objective": 0.2696307202250448,
+          "iterations": 155
+        },
+        "forward_preference": {
+          "pairs": 690,
+          "objective": 0.3350330234539759,
+          "iterations": 164
+        },
+        "reverse_pointwise": {
+          "pairs": 690,
+          "objective": 0.25902673865254255,
+          "iterations": 124
+        },
+        "reverse_preference": {
+          "pairs": 690,
+          "objective": 0.32083583791296216,
+          "iterations": 162
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "train_query_count": 80,
+      "held_query_count": 6,
+      "fits": {
+        "clip": {
+          "pairs": 642,
+          "objective": 0.66721117620276,
+          "iterations": 4
+        },
+        "forward_pointwise": {
+          "pairs": 642,
+          "objective": 0.284850024041018,
+          "iterations": 161
+        },
+        "forward_preference": {
+          "pairs": 642,
+          "objective": 0.36003616951792583,
+          "iterations": 175
+        },
+        "reverse_pointwise": {
+          "pairs": 642,
+          "objective": 0.2700391091659854,
+          "iterations": 132
+        },
+        "reverse_preference": {
+          "pairs": 642,
+          "objective": 0.3345223319643584,
+          "iterations": 164
+        }
+      }
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "train_query_count": 77,
+      "held_query_count": 9,
+      "fits": {
+        "clip": {
+          "pairs": 738,
+          "objective": 0.6583124896573036,
+          "iterations": 5
+        },
+        "forward_pointwise": {
+          "pairs": 738,
+          "objective": 0.2737851281567687,
+          "iterations": 133
+        },
+        "forward_preference": {
+          "pairs": 738,
+          "objective": 0.34683593893273823,
+          "iterations": 162
+        },
+        "reverse_pointwise": {
+          "pairs": 738,
+          "objective": 0.26159941118138275,
+          "iterations": 126
+        },
+        "reverse_preference": {
+          "pairs": 738,
+          "objective": 0.32594972979175363,
+          "iterations": 148
+        }
+      }
+    },
+    {
+      "group": "perception-juggle-tear",
+      "train_query_count": 79,
+      "held_query_count": 7,
+      "fits": {
+        "clip": {
+          "pairs": 744,
+          "objective": 0.6584741357413612,
+          "iterations": 5
+        },
+        "forward_pointwise": {
+          "pairs": 744,
+          "objective": 0.2745105464029102,
+          "iterations": 148
+        },
+        "forward_preference": {
+          "pairs": 744,
+          "objective": 0.3443700324335252,
+          "iterations": 154
+        },
+        "reverse_pointwise": {
+          "pairs": 744,
+          "objective": 0.26302296519506024,
+          "iterations": 143
+        },
+        "reverse_preference": {
+          "pairs": 744,
+          "objective": 0.32249941254737335,
+          "iterations": 150
+        }
+      }
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "train_query_count": 79,
+      "held_query_count": 7,
+      "fits": {
+        "clip": {
+          "pairs": 732,
+          "objective": 0.6596726109978188,
+          "iterations": 6
+        },
+        "forward_pointwise": {
+          "pairs": 732,
+          "objective": 0.2800383311218417,
+          "iterations": 145
+        },
+        "forward_preference": {
+          "pairs": 732,
+          "objective": 0.353342797831932,
+          "iterations": 161
+        },
+        "reverse_pointwise": {
+          "pairs": 732,
+          "objective": 0.26877708468152783,
+          "iterations": 143
+        },
+        "reverse_preference": {
+          "pairs": 732,
+          "objective": 0.3312724711753463,
+          "iterations": 136
+        }
+      }
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "train_query_count": 48,
+      "held_query_count": 38,
+      "fits": {
+        "clip": {
+          "pairs": 531,
+          "objective": 0.6400568961822874,
+          "iterations": 6
+        },
+        "forward_pointwise": {
+          "pairs": 531,
+          "objective": 0.1925313758286517,
+          "iterations": 166
+        },
+        "forward_preference": {
+          "pairs": 531,
+          "objective": 0.21885827951584141,
+          "iterations": 173
+        },
+        "reverse_pointwise": {
+          "pairs": 531,
+          "objective": 0.18061757826308494,
+          "iterations": 170
+        },
+        "reverse_preference": {
+          "pairs": 531,
+          "objective": 0.20114207706178835,
+          "iterations": 169
+        }
+      }
+    },
+    {
+      "group": "perception-writing-paper",
+      "train_query_count": 79,
+      "held_query_count": 7,
+      "fits": {
+        "clip": {
+          "pairs": 738,
+          "objective": 0.6656800767446129,
+          "iterations": 4
+        },
+        "forward_pointwise": {
+          "pairs": 738,
+          "objective": 0.2794462101892124,
+          "iterations": 143
+        },
+        "forward_preference": {
+          "pairs": 738,
+          "objective": 0.35165163946326994,
+          "iterations": 164
+        },
+        "reverse_pointwise": {
+          "pairs": 738,
+          "objective": 0.2689706304898695,
+          "iterations": 143
+        },
+        "reverse_preference": {
+          "pairs": 738,
+          "objective": 0.3319165332050448,
+          "iterations": 146
+        }
+      }
+    }
+  ],
+  "status": "development_only_not_independent_gate",
+  "manifest_sha256": "75c2727bd77da56b62843a85c62c5ed90ee667979e24c4bd063f6cd57d2c8068",
+  "protocol_sha256": "c6806fd80bd0a2a935cb1130287fb37cca7c9b819fc643a306d8343bfbd8b98f",
+  "source_count": 11,
+  "group_count": 8,
+  "query_count": 86,
+  "pair_count": 780,
+  "label_window_count": 1861,
+  "preparation_s": 7.063814014999934,
+  "cv_s": 42.26099367000006
+}
