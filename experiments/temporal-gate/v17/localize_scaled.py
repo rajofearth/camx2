@@ -28,10 +28,21 @@ def prob(x,head):mu,sd,m=head;return float(m.predict_proba((np.asarray([[x]])-mu
 def main():
     a=argparse.ArgumentParser()
     for k in ['root','manifest','protocol','out']:a.add_argument(k,type=pathlib.Path)
-    a.add_argument('--count',type=int,required=True);x=a.parse_args();t=time.monotonic();r=x.root;obj=json.load((r/'object-annotations.json').open());ing=json.load((r/'ingest.json').open());review=json.load((r/'review.json').open());enc=v1.TextEncoder();rows,schema=prepare(ing,obj,review,r,x.count,enc)
+    a.add_argument('--count',type=int,required=True);a.add_argument('--scene-grouping',type=pathlib.Path);x=a.parse_args();t=time.monotonic();r=x.root;obj=json.load((r/'object-annotations.json').open());ing=json.load((r/'ingest.json').open());review=json.load((r/'review.json').open());enc=v1.TextEncoder();rows,schema=prepare(ing,obj,review,r,x.count,enc)
     if len({m['source'] for m in schema})<x.count-2:raise ValueError('too few training sources')
     if any(m['reviewed_absent'] is None for m in schema):raise ValueError('all train windows require actual sampled scene review')
-    source={s['id']:s for s in ing['sources'][:x.count]};group={s:'|'.join(sorted({e['label'] for e in obj['records'][s]['events']})) for s in source};gset=sorted({group[m['source']] for m in schema});oof={'raw':[],'adapted':[]};labels=[]
+    source={s['id']:s for s in ing['sources'][:x.count]};group={s:'|'.join(sorted({e['label'] for e in obj['records'][s]['events']})) for s in source};
+    if x.scene_grouping:
+        scenes=json.load(x.scene_grouping.open()); roots={k:k for k in source}
+        def find(k):
+            while roots[k]!=k:k=roots[k]
+            return k
+        for a in source:
+            if a not in scenes:raise ValueError('unreviewed scene grouping')
+            for b in source:
+                if group[a]==group[b] or scenes[a]==scenes[b]:roots[find(a)]=find(b)
+        group={k:find(k) for k in source}
+    gset=sorted({group[m['source']] for m in schema});oof={'raw':[],'adapted':[]};labels=[]
     for g in gset:
         tr=[row for row in rows if group[row['meta']['source']]!=g];held=[row for row in rows if group[row['meta']['source']]==g];w=fit(tr)
         for id in sorted({row['meta']['source'] for row in held}):
@@ -51,6 +62,6 @@ def main():
     metrics={}
     for k in ('raw','adapted'):
         pos=[v['results'][k] for v in result if v['expected']];neg=[v['results'][k] for v in result if not v['expected']];metrics[k]=dict(positive_queries=len(pos),negative_queries=len(neg),always_rank_positive_iou_ge_0_5=sum(r['best_iou']>=.5 for r in pos),gated_positive_iou_ge_0_5=sum(r['best_iou']>=.5 and not r['candidate_abstained'] for r in pos),gated_absent_candidates=sum(not r['candidate_abstained'] for r in neg),mean_top1_iou=float(np.mean([r['best_iou'] for r in pos])))
-    out=dict(status='candidate_only_external_development_full_video_localization',sources=x.count,train_pairs=len(rows),proxy_calibration_groups=len(gset),proxy_calibration_note='exact action label signature; actor/session unknown',oof_count=len(labels),threshold=.8,fit_cal_s=fit_s,external_wall_s=time.monotonic()-t,manifest_sha=c.sha(x.manifest),protocol_sha=c.sha(x.protocol),results=metrics,rows=result,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,note='Known external development groups reused, no heldout challenge access. Presence score based on sampled scene review; candidate status is never verified.')
+    out=dict(status='candidate_only_external_development_full_video_localization',sources=x.count,train_pairs=len(rows),proxy_calibration_groups=len(gset),proxy_calibration_note='conservative scene-family and exact label signature union; actor/session unknown' if x.scene_grouping else 'exact action label signature; actor/session unknown',oof_count=len(labels),threshold=.8,fit_cal_s=fit_s,external_wall_s=time.monotonic()-t,manifest_sha=c.sha(x.manifest),protocol_sha=c.sha(x.protocol),results=metrics,rows=result,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,note='Known external development groups reused, no heldout challenge access. Presence score based on sampled scene review; candidate status is never verified.')
     x.out.write_text(json.dumps(out,indent=2,allow_nan=False)+'\n');print(json.dumps({k:v for k,v in out.items() if k!='rows'},indent=2),flush=True)
 if __name__=='__main__':main()

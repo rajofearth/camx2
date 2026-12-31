@@ -1,0 +1,2685 @@
+{
+  "status": "candidate_only_external_development_full_video_localization",
+  "sources": 40,
+  "train_pairs": 190,
+  "proxy_calibration_groups": 7,
+  "proxy_calibration_note": "conservative scene-family and exact label signature union; actor/session unknown",
+  "oof_count": 380,
+  "threshold": 0.8,
+  "fit_cal_s": 18.522571452000193,
+  "external_wall_s": 3.6135509010000533,
+  "manifest_sha": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "protocol_sha": "d2d61c8557c1d5769ac67526b0328457a2503a225ab65e29fbf3e902b38ba918",
+  "results": {
+    "raw": {
+      "positive_queries": 38,
+      "negative_queries": 27,
+      "always_rank_positive_iou_ge_0_5": 0,
+      "gated_positive_iou_ge_0_5": 0,
+      "gated_absent_candidates": 0,
+      "mean_top1_iou": 0.019984012040749205
+    },
+    "adapted": {
+      "positive_queries": 38,
+      "negative_queries": 27,
+      "always_rank_positive_iou_ge_0_5": 2,
+      "gated_positive_iou_ge_0_5": 0,
+      "gated_absent_candidates": 0,
+      "mean_top1_iou": 0.04829183534970274
+    }
+  },
+  "rows": [
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "query": "Rabbit putting its muzzle into a food bowl",
+      "expected": [
+        [
+          0,
+          1.5
+        ],
+        [
+          38.5,
+          43.5
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            39.2,
+            39.76
+          ],
+          "source_pts": [
+            39.2,
+            39.48
+          ],
+          "score": 0.31869937159290945,
+          "best_iou": 0.11199999999999903,
+          "presence_candidate_score": 0.6590978840339855,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            39.48,
+            40.6
+          ],
+          "source_pts": [
+            39.48,
+            39.76,
+            40.04,
+            40.32
+          ],
+          "score": 0.25182188873377565,
+          "best_iou": 0.22400000000000092,
+          "presence_candidate_score": 0.40643947977917405,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "query": "Rabbit crouching next to the bread roll, muzzle away from the bowl",
+      "expected": [
+        [
+          2.5,
+          38
+        ],
+        [
+          44.5,
+          86.5
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            39.2,
+            39.76
+          ],
+          "source_pts": [
+            39.2,
+            39.48
+          ],
+          "score": 0.31909076427308825,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6603904790263968,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            39.76,
+            40.32
+          ],
+          "source_pts": [
+            39.76,
+            40.04
+          ],
+          "score": 0.2399280619515698,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3591242372520013,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "query": "Rabbit lifts a piece of food from the bowl",
+      "expected": [
+        [
+          43,
+          44.5
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            39.2,
+            39.76
+          ],
+          "source_pts": [
+            39.2,
+            39.48
+          ],
+          "score": 0.3186400695592319,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6589018287767303,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            39.76,
+            40.32
+          ],
+          "source_pts": [
+            39.76,
+            40.04
+          ],
+          "score": 0.23805062167520108,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3518743751877381,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "query": "A second rabbit enters the enclosure",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            85.68,
+            86.24
+          ],
+          "source_pts": [
+            85.68,
+            85.96
+          ],
+          "score": 0.2808546923393229,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5256048800341269,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            46.76,
+            49.0
+          ],
+          "source_pts": [
+            46.76,
+            47.04,
+            47.32,
+            47.6,
+            47.88,
+            48.16,
+            48.44,
+            48.72
+          ],
+          "score": 0.24859561097391925,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3933908440861211,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "query": "Rabbit drinking from a water bottle",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            39.2,
+            39.76
+          ],
+          "source_pts": [
+            39.2,
+            39.48
+          ],
+          "score": 0.30043520263205703,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5964213225695598,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            0.84,
+            1.4
+          ],
+          "source_pts": [
+            0.84,
+            1.12
+          ],
+          "score": 0.21000265643280067,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.25283642478405494,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "query": "Dog running through the enclosure",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            12.32,
+            12.88
+          ],
+          "source_pts": [
+            12.32,
+            12.6
+          ],
+          "score": 0.2254327783502676,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3289687450599914,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            12.6,
+            13.16
+          ],
+          "source_pts": [
+            12.6,
+            12.88
+          ],
+          "score": 0.21210546807933042,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.25959015591567086,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "query": "Wide side view of bicycle rear wheel and rotating pedals",
+      "expected": [
+        [
+          0,
+          24.5
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            76.0,
+            76.5
+          ],
+          "source_pts": [
+            76.0,
+            76.25
+          ],
+          "score": 0.3154610161485772,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6483135133960205,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            78.25,
+            78.75
+          ],
+          "source_pts": [
+            78.25,
+            78.5
+          ],
+          "score": 0.236514065356271,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.34599107352436587,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "query": "Close-up of moving bicycle rear derailleur and chain",
+      "expected": [
+        [
+          24.5,
+          60.5
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            89.0,
+            89.5
+          ],
+          "source_pts": [
+            89.0,
+            89.25
+          ],
+          "score": 0.3305173350880724,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6970187683899409,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            88.75,
+            89.25
+          ],
+          "source_pts": [
+            88.75,
+            89.0
+          ],
+          "score": 0.2642338453752456,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.4577241021239717,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "query": "Close-up of bicycle front chainring and rotating pedal",
+      "expected": [
+        [
+          60.5,
+          90.4
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            80.5,
+            81.0
+          ],
+          "source_pts": [
+            80.5,
+            80.75
+          ],
+          "score": 0.32591307512800793,
+          "best_iou": 0.01672240802675585,
+          "presence_candidate_score": 0.682525853906207,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            81.5,
+            82.0
+          ],
+          "source_pts": [
+            81.5,
+            81.75
+          ],
+          "score": 0.2560412826789086,
+          "best_iou": 0.01672240802675585,
+          "presence_candidate_score": 0.4237033765528021,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "query": "Cyclist riding bicycle outdoors",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            62.0,
+            62.5
+          ],
+          "source_pts": [
+            62.0,
+            62.25
+          ],
+          "score": 0.2778382516259905,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5145288061691431,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            68.0,
+            68.5
+          ],
+          "source_pts": [
+            68.0,
+            68.25
+          ],
+          "score": 0.21113117324525255,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.25644644397121374,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "query": "Motorcycle engine running",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            80.5,
+            81.0
+          ],
+          "source_pts": [
+            80.5,
+            80.75
+          ],
+          "score": 0.2809721104051569,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5260355893244538,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            60.5,
+            62.5
+          ],
+          "source_pts": [
+            60.5,
+            60.75,
+            61.0,
+            61.25,
+            61.5,
+            61.75,
+            62.0,
+            62.25
+          ],
+          "score": 0.2380118782960854,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3517254681908728,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "query": "Mechanic removes the rear wheel",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            80.25,
+            80.75
+          ],
+          "source_pts": [
+            80.25,
+            80.5
+          ],
+          "score": 0.2786708549886792,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5175879341087578,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            61.0,
+            61.5
+          ],
+          "source_pts": [
+            61.0,
+            61.25
+          ],
+          "score": 0.23223480186641193,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3298568972309006,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "query": "Hummingbird hovering in front of red feeder, beak away from feeder",
+      "expected": [
+        [
+          0,
+          27.5
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            13.066,
+            13.6
+          ],
+          "source_pts": [
+            13.066,
+            13.333
+          ],
+          "score": 0.32869033123194114,
+          "best_iou": 0.01941818181818178,
+          "presence_candidate_score": 0.6913125501664364,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            24.266,
+            24.8
+          ],
+          "source_pts": [
+            24.266,
+            24.533
+          ],
+          "score": 0.22690750848528665,
+          "best_iou": 0.019418181818181907,
+          "presence_candidate_score": 0.31032066530586705,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "query": "Hummingbird dips its beak into the feeder",
+      "expected": [
+        [
+          29,
+          51.5
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            15.466,
+            16.0
+          ],
+          "source_pts": [
+            15.466,
+            15.733
+          ],
+          "score": 0.3296754702146833,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6943968021214921,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            27.2,
+            27.733
+          ],
+          "source_pts": [
+            27.2,
+            27.466
+          ],
+          "score": 0.24067083755136615,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3620105933891351,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "query": "Hummingbird flying upward and away from feeder",
+      "expected": [
+        [
+          52,
+          61.2
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            15.466,
+            16.0
+          ],
+          "source_pts": [
+            15.466,
+            15.733
+          ],
+          "score": 0.3319764102448258,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.7015327258324817,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            17.866,
+            18.4
+          ],
+          "source_pts": [
+            17.866,
+            18.133
+          ],
+          "score": 0.2570332702907696,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.4277910036295992,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "query": "A second bird joins the hummingbird",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            15.466,
+            16.0
+          ],
+          "source_pts": [
+            15.466,
+            15.733
+          ],
+          "score": 0.3037089466991463,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6079584956637845,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            27.2,
+            27.733
+          ],
+          "source_pts": [
+            27.2,
+            27.466
+          ],
+          "score": 0.24500328866040058,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.37903941222328574,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "query": "Butterfly landing on red feeder",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            56.266,
+            56.8
+          ],
+          "source_pts": [
+            56.266,
+            56.533
+          ],
+          "score": 0.30694584318314333,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6192485272104412,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            59.2,
+            59.733
+          ],
+          "source_pts": [
+            59.2,
+            59.466
+          ],
+          "score": 0.23123786779864103,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.326153311958557,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "query": "A bird perching on a tree branch",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            57.866,
+            58.4
+          ],
+          "source_pts": [
+            57.866,
+            58.133
+          ],
+          "score": 0.24901797252636523,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.4095394145470617,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            57.866,
+            58.4
+          ],
+          "source_pts": [
+            57.866,
+            58.133
+          ],
+          "score": 0.18606425229962098,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.18437117884346974,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Handling black glasses pouch in both hands",
+      "expected": [
+        [
+          22.0,
+          26.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            5.6,
+            6.133333
+          ],
+          "source_pts": [
+            5.6,
+            5.866667
+          ],
+          "score": 0.24438937508681924,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.39317986713740327,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            2.133333,
+            3.2
+          ],
+          "source_pts": [
+            2.133333,
+            2.4,
+            2.666667,
+            2.933333
+          ],
+          "score": 0.21089112425697762,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.25567572991003484,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Handling small keyring near wooden organizer",
+      "expected": [
+        [
+          30.0,
+          34.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            16.0,
+            16.533333
+          ],
+          "source_pts": [
+            16.0,
+            16.266667
+          ],
+          "score": 0.28487797251861835,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5403369792576836,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            1.066667,
+            1.6
+          ],
+          "source_pts": [
+            1.066667,
+            1.333333
+          ],
+          "score": 0.24194107748391952,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3669696786157789,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Handling small white earbud case with both hands",
+      "expected": [
+        [
+          10.0,
+          18.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            16.0,
+            16.533333
+          ],
+          "source_pts": [
+            16.0,
+            16.266667
+          ],
+          "score": 0.2647902177919631,
+          "best_iou": 0.06666662499999987,
+          "presence_candidate_score": 0.46659237270233994,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            7.466667,
+            8.0
+          ],
+          "source_pts": [
+            7.466667,
+            7.733333
+          ],
+          "score": 0.2374625465079449,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3496172701497683,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Placing black accessory on wooden desk organizer",
+      "expected": [
+        [
+          1.0,
+          4.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            16.0,
+            16.533333
+          ],
+          "source_pts": [
+            16.0,
+            16.266667
+          ],
+          "score": 0.2830563081414124,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5336737404757479,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            5.866667,
+            6.4
+          ],
+          "source_pts": [
+            5.866667,
+            6.133333
+          ],
+          "score": 0.1915964793782679,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.1988071989551804,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Placing black pouch onto wooden organizer",
+      "expected": [
+        [
+          26.0,
+          29.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            16.0,
+            16.533333
+          ],
+          "source_pts": [
+            16.0,
+            16.266667
+          ],
+          "score": 0.265713694985987,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.46997522115843093,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            2.4,
+            2.933333
+          ],
+          "source_pts": [
+            2.4,
+            2.666667
+          ],
+          "score": 0.2146262781244882,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.26783924726693487,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Placing white case on wooden organizer",
+      "expected": [
+        [
+          18.0,
+          21.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            16.0,
+            16.533333
+          ],
+          "source_pts": [
+            16.0,
+            16.266667
+          ],
+          "score": 0.2691688556949672,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.48265401999933655,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            2.4,
+            2.933333
+          ],
+          "source_pts": [
+            2.4,
+            2.666667
+          ],
+          "score": 0.21448088631622833,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.267358976476255,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Opening a cardboard shipping carton",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            16.0,
+            16.533333
+          ],
+          "source_pts": [
+            16.0,
+            16.266667
+          ],
+          "score": 0.27757951561068817,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5135779330464206,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            0.533333,
+            1.066667
+          ],
+          "source_pts": [
+            0.533333,
+            0.8
+          ],
+          "score": 0.2551862890638383,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.42018859019954274,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Tightening a screw in the desk organizer",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            16.0,
+            16.533333
+          ],
+          "source_pts": [
+            16.0,
+            16.266667
+          ],
+          "score": 0.2798572784456511,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.521944725205296,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            5.866667,
+            6.4
+          ],
+          "source_pts": [
+            5.866667,
+            6.133333
+          ],
+          "score": 0.2321662967247887,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.32960171893705686,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "query": "Typing on a computer keyboard",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            5.333333,
+            5.866667
+          ],
+          "source_pts": [
+            5.333333,
+            5.6
+          ],
+          "score": 0.2643846315563554,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.46510759565806115,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            0.0,
+            0.533333
+          ],
+          "source_pts": [
+            0.0,
+            0.266667
+          ],
+          "score": 0.20080511355656963,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.22468668786366294,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "query": "Crouched with hands working beside the motorcycle front wheel",
+      "expected": [
+        [
+          0.0,
+          31.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            20.8,
+            21.333333
+          ],
+          "source_pts": [
+            20.8,
+            21.066667
+          ],
+          "score": 0.30780887940650087,
+          "best_iou": 0.017204290322580612,
+          "presence_candidate_score": 0.6222376361457767,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            8.533333,
+            9.6
+          ],
+          "source_pts": [
+            8.533333,
+            8.8,
+            9.066667,
+            9.333333
+          ],
+          "score": 0.2441244801458608,
+          "best_iou": 0.03440861290322577,
+          "presence_candidate_score": 0.3755594852589244,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "query": "Returning hands to motorcycle front wheel",
+      "expected": [
+        [
+          57.0,
+          59.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            18.4,
+            18.933333
+          ],
+          "source_pts": [
+            18.4,
+            18.666667
+          ],
+          "score": 0.29964473216234055,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5936189981499697,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            8.533333,
+            9.6
+          ],
+          "source_pts": [
+            8.533333,
+            8.8,
+            9.066667,
+            9.333333
+          ],
+          "score": 0.24185072722255563,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.36661599996125227,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "query": "Standing beside the motorcycle holding the handlebar",
+      "expected": [
+        [
+          34.0,
+          47.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            4.8,
+            5.333333
+          ],
+          "source_pts": [
+            4.8,
+            5.066667
+          ],
+          "score": 0.2922252895354143,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.567041934622142,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            55.2,
+            56.266667
+          ],
+          "source_pts": [
+            55.2,
+            55.466667,
+            55.733333,
+            56.0
+          ],
+          "score": 0.2319776873362257,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.328899677230193,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "query": "Turning away from motorcycle and walking toward the workbench",
+      "expected": [
+        [
+          48.0,
+          53.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            31.466667,
+            32.0
+          ],
+          "source_pts": [
+            31.466667,
+            31.733333
+          ],
+          "score": 0.27490038653508675,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5037274272649416,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            46.4,
+            46.933333
+          ],
+          "source_pts": [
+            46.4,
+            46.666667
+          ],
+          "score": 0.261954240702882,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.44820407395934114,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "query": "Inflating the tire with an air hose",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            22.4,
+            22.933333
+          ],
+          "source_pts": [
+            22.4,
+            22.666667
+          ],
+          "score": 0.28123005846971455,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5269816494485721,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            52.266667,
+            52.8
+          ],
+          "source_pts": [
+            52.266667,
+            52.533333
+          ],
+          "score": 0.22729226882041695,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.31171027876040436,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "query": "Removing the motorcycle seat",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            11.733333,
+            12.266667
+          ],
+          "source_pts": [
+            11.733333,
+            12.0
+          ],
+          "score": 0.30800711298116334,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6229229130658358,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            12.8,
+            13.333333
+          ],
+          "source_pts": [
+            12.8,
+            13.066667
+          ],
+          "score": 0.24390196700208994,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.37468039163408445,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "query": "Wiping motorcycle wheel with a cleaning cloth",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            18.666667,
+            19.2
+          ],
+          "source_pts": [
+            18.666667,
+            18.933333
+          ],
+          "score": 0.31921986698485527,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6608163250977327,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            55.2,
+            56.266667
+          ],
+          "source_pts": [
+            55.2,
+            55.466667,
+            55.733333,
+            56.0
+          ],
+          "score": 0.24614819433744967,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3835917270750371,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Human applies tape to cardboard box",
+      "expected": [
+        [
+          38.0,
+          46.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            29.1,
+            29.7
+          ],
+          "source_pts": [
+            29.1,
+            29.4
+          ],
+          "score": 0.31345182385616477,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6415447759618301,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            27.9,
+            28.5
+          ],
+          "source_pts": [
+            27.9,
+            28.2
+          ],
+          "score": 0.2681009834297884,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.47394111113250365,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Human closes cardboard box and rotates it",
+      "expected": [
+        [
+          26.0,
+          30.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            4.8,
+            5.4
+          ],
+          "source_pts": [
+            4.8,
+            5.1
+          ],
+          "score": 0.30059525402429826,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5969879675833847,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            27.6,
+            29.7
+          ],
+          "source_pts": [
+            27.6,
+            27.9,
+            28.2,
+            28.5,
+            28.8,
+            29.1,
+            29.4
+          ],
+          "score": 0.25638672558389314,
+          "best_iou": 0.5249999999999995,
+          "presence_candidate_score": 0.42512566869028207,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Human places organizing basket into cardboard box",
+      "expected": [
+        [
+          19.0,
+          22.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            27.9,
+            28.5
+          ],
+          "source_pts": [
+            27.9,
+            28.2
+          ],
+          "score": 0.2920442763854524,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5663880254068185,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            27.9,
+            28.5
+          ],
+          "source_pts": [
+            27.9,
+            28.2
+          ],
+          "score": 0.2598075480352653,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.43927355799962087,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Robot grippers press the closed box while human seals it",
+      "expected": [
+        [
+          33.0,
+          48.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            20.7,
+            21.3
+          ],
+          "source_pts": [
+            20.7,
+            21.0
+          ],
+          "score": 0.2956074135577893,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5792145515859708,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            27.9,
+            28.5
+          ],
+          "source_pts": [
+            27.9,
+            28.2
+          ],
+          "score": 0.2400738593766347,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3596899961124183,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Robot grippers spread cardboard box flaps outward",
+      "expected": [
+        [
+          6.0,
+          17.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            20.7,
+            21.3
+          ],
+          "source_pts": [
+            20.7,
+            21.0
+          ],
+          "score": 0.30344376180876365,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6070282317100785,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            27.9,
+            28.5
+          ],
+          "source_pts": [
+            27.9,
+            28.2
+          ],
+          "score": 0.2518153180879432,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.4064127634215699,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Human hands a beverage can to the robot",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            20.7,
+            21.3
+          ],
+          "source_pts": [
+            20.7,
+            21.0
+          ],
+          "score": 0.2901318385940373,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5594656532936657,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            40.5,
+            41.7
+          ],
+          "source_pts": [
+            40.5,
+            40.8,
+            41.1,
+            41.4
+          ],
+          "score": 0.20293117493388113,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.23099048198310052,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Robot lifts a printed circuit board",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            20.7,
+            21.3
+          ],
+          "source_pts": [
+            20.7,
+            21.0
+          ],
+          "score": 0.2843668779614256,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5384688615335343,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            41.4,
+            42.6
+          ],
+          "source_pts": [
+            41.4,
+            41.7,
+            42.0,
+            42.3
+          ],
+          "score": 0.2014192162032908,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.22649487670114163,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "query": "Robot pulls a loose power cable across the tabletop",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            36.9,
+            37.5
+          ],
+          "source_pts": [
+            36.9,
+            37.2
+          ],
+          "score": 0.2794916099532967,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5206022402497076,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            41.4,
+            42.6
+          ],
+          "source_pts": [
+            41.4,
+            41.7,
+            42.0,
+            42.3
+          ],
+          "score": 0.23662663691835803,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3464205277198749,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000025.mp4",
+      "query": "Power cable emerges from below wooden partition",
+      "expected": [
+        [
+          13.0,
+          18.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            47.4,
+            48.0
+          ],
+          "source_pts": [
+            47.4,
+            47.7
+          ],
+          "score": 0.2629547386410232,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.4598781248209469,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            48.9,
+            49.5
+          ],
+          "source_pts": [
+            48.9,
+            49.2
+          ],
+          "score": 0.2155684155653594,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.27096462527307774,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000025.mp4",
+      "query": "Robot drags loose cable toward right edge of table",
+      "expected": [
+        [
+          28.0,
+          36.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            21.3,
+            21.9
+          ],
+          "source_pts": [
+            21.3,
+            21.6
+          ],
+          "score": 0.2961335348451705,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5810998787050105,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            21.0,
+            22.2
+          ],
+          "source_pts": [
+            21.0,
+            21.3,
+            21.6,
+            21.9
+          ],
+          "score": 0.22722609187315745,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.31147102945270044,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000025.mp4",
+      "query": "Robot gripper reaches down and grasps cable",
+      "expected": [
+        [
+          18.0,
+          27.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            21.3,
+            21.9
+          ],
+          "source_pts": [
+            21.3,
+            21.6
+          ],
+          "score": 0.28300497609777653,
+          "best_iou": 0.06666666666666643,
+          "presence_candidate_score": 0.533485793943689,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            21.0,
+            29.1
+          ],
+          "source_pts": [
+            21.0,
+            21.3,
+            21.6,
+            21.9,
+            22.2,
+            22.5,
+            22.8,
+            23.1,
+            23.4,
+            23.7,
+            24.0,
+            24.3,
+            24.6,
+            24.9,
+            25.2,
+            25.5,
+            25.8,
+            26.1,
+            26.4,
+            26.7,
+            27.0,
+            27.3,
+            27.6,
+            27.9,
+            28.2,
+            28.5,
+            28.8
+          ],
+          "score": 0.24542963638319049,
+          "best_iou": 0.5405405405405405,
+          "presence_candidate_score": 0.3807321938371646,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000025.mp4",
+      "query": "Human seals cardboard box with tape",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            11.7,
+            12.3
+          ],
+          "source_pts": [
+            11.7,
+            12.0
+          ],
+          "score": 0.2765393605285584,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5097543676579153,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            12.0,
+            12.6
+          ],
+          "source_pts": [
+            12.0,
+            12.3
+          ],
+          "score": 0.19166521442946127,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.1989917904626583,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000025.mp4",
+      "query": "Robot lifts a beverage can",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            21.3,
+            21.9
+          ],
+          "source_pts": [
+            21.3,
+            21.6
+          ],
+          "score": 0.3009803599934743,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5983503315029066,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            21.6,
+            22.2
+          ],
+          "source_pts": [
+            21.6,
+            21.9
+          ],
+          "score": 0.2065625306157346,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.24204092136659808,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000025.mp4",
+      "query": "Robot places a printed circuit board into a tray",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            50.1,
+            50.7
+          ],
+          "source_pts": [
+            50.1,
+            50.4
+          ],
+          "score": 0.2775862604024916,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5136027219101162,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            45.0,
+            45.6
+          ],
+          "source_pts": [
+            45.0,
+            45.3
+          ],
+          "score": 0.19942692199817572,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.2206661048472234,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Human examines green circuit board above clipboard",
+      "expected": [
+        [
+          20.0,
+          25.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            30.6,
+            31.2
+          ],
+          "source_pts": [
+            30.6,
+            30.9
+          ],
+          "score": 0.26536310730720136,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.4686906191323913,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            8.4,
+            9.0
+          ],
+          "source_pts": [
+            8.4,
+            8.7
+          ],
+          "score": 0.22058956720264353,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.28800243080707566,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Human extends green circuit board toward the second robot gripper",
+      "expected": [
+        [
+          25.0,
+          32.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            30.6,
+            31.2
+          ],
+          "source_pts": [
+            30.6,
+            30.9
+          ],
+          "score": 0.27981553768414963,
+          "best_iou": 0.08571428571428541,
+          "presence_candidate_score": 0.5217914972992372,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            30.9,
+            33.0
+          ],
+          "source_pts": [
+            30.9,
+            31.2,
+            31.5,
+            31.8,
+            32.1,
+            32.4,
+            32.7
+          ],
+          "score": 0.22234744897147432,
+          "best_iou": 0.13750000000000018,
+          "presence_candidate_score": 0.294115813579868,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Human receives green printed circuit board from the robot gripper",
+      "expected": [
+        [
+          17.0,
+          20.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            33.0,
+            33.6
+          ],
+          "source_pts": [
+            33.0,
+            33.3
+          ],
+          "score": 0.29404275385623685,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5735942123174932,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            32.4,
+            33.0
+          ],
+          "source_pts": [
+            32.4,
+            32.7
+          ],
+          "score": 0.2008276198506369,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.22475277496759327,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Human writes on clipboard",
+      "expected": [
+        [
+          33.0,
+          41.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            34.5,
+            35.1
+          ],
+          "source_pts": [
+            34.5,
+            34.8
+          ],
+          "score": 0.25864584396344825,
+          "best_iou": 0.07500000000000018,
+          "presence_candidate_score": 0.44417734546673954,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            34.2,
+            36.3
+          ],
+          "source_pts": [
+            34.2,
+            34.5,
+            34.8,
+            35.1,
+            35.4,
+            35.7,
+            36.0
+          ],
+          "score": 0.23961129497538436,
+          "best_iou": 0.2624999999999993,
+          "presence_candidate_score": 0.3578963917948182,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Robot lifts green printed circuit board and carries it toward the human",
+      "expected": [
+        [
+          11.0,
+          18.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            30.6,
+            31.2
+          ],
+          "source_pts": [
+            30.6,
+            30.9
+          ],
+          "score": 0.28411829472718053,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5375598631995936,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            32.4,
+            33.0
+          ],
+          "source_pts": [
+            32.4,
+            32.7
+          ],
+          "score": 0.19652931019507672,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.21238205949401603,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Robot lowers green circuit board into black tray",
+      "expected": [
+        [
+          33.0,
+          39.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            33.0,
+            33.6
+          ],
+          "source_pts": [
+            33.0,
+            33.3
+          ],
+          "score": 0.2843144913421064,
+          "best_iou": 0.10000000000000024,
+          "presence_candidate_score": 0.5382773196025079,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            32.4,
+            33.0
+          ],
+          "source_pts": [
+            32.4,
+            32.7
+          ],
+          "score": 0.208051261509275,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.2466739051291614,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Human hands a beverage can to the robot",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            33.0,
+            33.6
+          ],
+          "source_pts": [
+            33.0,
+            33.3
+          ],
+          "score": 0.2790272504184236,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5188970027551016,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            31.8,
+            33.0
+          ],
+          "source_pts": [
+            31.8,
+            32.1,
+            32.4,
+            32.7
+          ],
+          "score": 0.18893143465343504,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.19174925382827562,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Human seals cardboard box with tape",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            34.5,
+            35.1
+          ],
+          "source_pts": [
+            34.5,
+            34.8
+          ],
+          "score": 0.26461814641610326,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.465962377037193,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            34.5,
+            35.7
+          ],
+          "source_pts": [
+            34.5,
+            34.8,
+            35.1,
+            35.4
+          ],
+          "score": 0.19880047744403723,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.21885571699991305,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "query": "Robot pulls a loose power cable across the tabletop",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            33.0,
+            33.6
+          ],
+          "source_pts": [
+            33.0,
+            33.3
+          ],
+          "score": 0.24710364901388643,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.4027467945580504,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            17.4,
+            18.0
+          ],
+          "source_pts": [
+            17.4,
+            17.7
+          ],
+          "score": 0.21291133525470066,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.2622092458248539,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Human carries blue basket toward robot workspace",
+      "expected": [
+        [
+          8.0,
+          11.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            0.6,
+            1.2
+          ],
+          "source_pts": [
+            0.6,
+            0.9
+          ],
+          "score": 0.2861995956319057,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5451623063931291,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            47.1,
+            47.7
+          ],
+          "source_pts": [
+            47.1,
+            47.4
+          ],
+          "score": 0.2321496130549115,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3295395882820364,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Human holds a beverage can out for robot gripper",
+      "expected": [
+        [
+          14.0,
+          21.0
+        ],
+        [
+          34.0,
+          41.0
+        ],
+        [
+          54.0,
+          64.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            50.7,
+            51.3
+          ],
+          "source_pts": [
+            50.7,
+            51.0
+          ],
+          "score": 0.31874167623062344,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6592377118619083,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            47.1,
+            47.7
+          ],
+          "source_pts": [
+            47.1,
+            47.4
+          ],
+          "score": 0.23314144720110452,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.3332435095911843,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Human selects beverage can from blue basket",
+      "expected": [
+        [
+          12.0,
+          15.0
+        ],
+        [
+          32.0,
+          35.0
+        ],
+        [
+          53.0,
+          56.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            54.3,
+            54.9
+          ],
+          "source_pts": [
+            54.3,
+            54.6
+          ],
+          "score": 0.2708016767076657,
+          "best_iou": 0.20000000000000048,
+          "presence_candidate_score": 0.48865448253564414,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            44.7,
+            45.3
+          ],
+          "source_pts": [
+            44.7,
+            45.0
+          ],
+          "score": 0.21421947695850516,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.26649684340102064,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Robot grasps beverage can offered by human",
+      "expected": [
+        [
+          16.0,
+          21.0
+        ],
+        [
+          37.0,
+          43.0
+        ],
+        [
+          57.0,
+          64.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            48.0,
+            48.6
+          ],
+          "source_pts": [
+            48.0,
+            48.3
+          ],
+          "score": 0.3059948458708583,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6159442765599805,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            47.1,
+            47.7
+          ],
+          "source_pts": [
+            47.1,
+            47.4
+          ],
+          "score": 0.23151337815729908,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.32717468307290704,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Robot lowers beverage can into can dispenser",
+      "expected": [
+        [
+          23.0,
+          29.0
+        ],
+        [
+          44.0,
+          52.0
+        ],
+        [
+          65.0,
+          77.0
+        ]
+      ],
+      "results": {
+        "raw": {
+          "top1": [
+            0.6,
+            1.2
+          ],
+          "source_pts": [
+            0.6,
+            0.9
+          ],
+          "score": 0.30998086512896195,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.6297188334649557,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            47.1,
+            47.7
+          ],
+          "source_pts": [
+            47.1,
+            47.4
+          ],
+          "score": 0.22049071364648154,
+          "best_iou": 0.07500000000000018,
+          "presence_candidate_score": 0.28766090282990064,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Human ties shoelaces",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            1.2,
+            1.8
+          ],
+          "source_pts": [
+            1.2,
+            1.5
+          ],
+          "score": 0.23628871909311644,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.36513589799612967,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            46.5,
+            47.7
+          ],
+          "source_pts": [
+            46.5,
+            46.8,
+            47.1,
+            47.4
+          ],
+          "score": 0.2214368356131879,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.29093952472472945,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Human writes on clipboard",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            0.6,
+            1.2
+          ],
+          "source_pts": [
+            0.6,
+            0.9
+          ],
+          "score": 0.2458716626652976,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.39839479558669655,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            46.5,
+            47.7
+          ],
+          "source_pts": [
+            46.5,
+            46.8,
+            47.1,
+            47.4
+          ],
+          "score": 0.2378466444307249,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.35109072937479724,
+          "candidate_abstained": true
+        }
+      }
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000037.mp4",
+      "query": "Robot closes cardboard box",
+      "expected": [],
+      "results": {
+        "raw": {
+          "top1": [
+            52.8,
+            53.4
+          ],
+          "source_pts": [
+            52.8,
+            53.1
+          ],
+          "score": 0.288003669575389,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.5517352500324431,
+          "candidate_abstained": true
+        },
+        "adapted": {
+          "top1": [
+            69.3,
+            69.9
+          ],
+          "source_pts": [
+            69.3,
+            69.6
+          ],
+          "score": 0.2259729797465295,
+          "best_iou": 0.0,
+          "presence_candidate_score": 0.30695974013342736,
+          "candidate_abstained": true
+        }
+      }
+    }
+  ],
+  "peak_rss_kib": 339792,
+  "note": "Known external development groups reused, no heldout challenge access. Presence score based on sampled scene review; candidate status is never verified."
+}
