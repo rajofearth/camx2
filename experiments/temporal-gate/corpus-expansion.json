@@ -1,0 +1,133 @@
+{
+  "status": "source_queue_only_not_downloaded_or_labeled_in_v4",
+  "train_target_original_source_groups": 60,
+  "development_target_original_source_groups": 10,
+  "final_untouched_test_target_original_source_groups": 10,
+  "already_consumed": "All 8 sources in labels-v4-development.json are development-only, eligible for later training, never independent test. Prior Fuut, Baxter and laboratory robot benchmarks also development only.",
+  "next_development_candidates": [
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Fuut_met_jongen-4961577.webm",
+      "credit": "Marc Plomp / Natuur Digitaal / Stichting Natuurbeelden",
+      "license": "CC BY-SA 3.0 NL https://creativecommons.org/licenses/by-sa/3.0/nl/deed.en",
+      "reason": "Previously measured long-video source; existing pre-inference annotations from cloud/temporal-model-lab/experiments/long-video-index/labels.json; development only."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Baxter_full.webm",
+      "credit": "Alomari, Muhannad; Hogg, David C.; Cohn, Anthony G., University of Leeds",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "reason": "113s robot manipulating objects, research dataset DOI 10.5518/110; previous robot bench may have used this source, explicitly development only."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Robot_arm_R2_operation_of_the_autonomous_laboratory_for_the_accelerated_synthesis_of_novel_materials_(moving_crucibles).webm",
+      "credit": "Nathan J. Szymanski et al., Nature 2023, DOI 10.1038/s41586-023-06734-w",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "reason": "87s scientific robot transfer process; 20x playback speed, label playback not real time; development only."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Deep_foundation_drilling_-_cut_simple.webm",
+      "credit": "User:Drall",
+      "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "reason": "Already consumed in development, can add manually verified second-level annotations; do not count as new source."
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:New_Atlanta_Stadium_Time-Lapse-_May_2015.webm",
+      "credit": "Atlanta Falcons",
+      "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "reason": "61s construction time-lapse, reviewed source license; label playback time only.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:SET_CONSTRUCTION_TIME_LAPSE.webm",
+      "credit": "Nicolas Mihaich",
+      "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "reason": "62s different set construction source, reviewed Vimeo license; edited playback.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Bird_feeding_frenzy_in_the_park_in_2026_in_the_Netherlands.webm",
+      "credit": "Alexis Jazz",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "reason": "117s animal interactions; prefer official 480p derivative due large original.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Eating_black_and_white_rabbit.webm",
+      "credit": "Fiver, der Hellseher",
+      "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "reason": "87s animal close-up; low-resolution motion and hard negatives.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Rufous_hummingbird_feeding_in_slow_motion.webm",
+      "credit": "HopefullyUsefulContribution",
+      "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "reason": "61s slow-motion animal action; label playback time.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Woodchipper.webm",
+      "credit": "Wikideas1",
+      "license": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "reason": "64s machinery operation; prefer official lower-resolution derivative. Generic visual labels only.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Derailleur.ogv",
+      "credit": "Inisheer",
+      "license": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "reason": "90s bicycle drivetrain, mechanically similar states; useful hard negatives.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:6._Reinforcing_The_Skirting.webm",
+      "credit": "Namangare",
+      "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "reason": "81s human manipulation in construction, visual action labels only.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Trail_walking_at_dusk.webm",
+      "credit": "Ajakei",
+      "license": "CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "reason": "85s moving camera, low-light stream; negative cases for unrelated event queries.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Cheetahs_(Acinonyx_jubatus).webm",
+      "credit": "The Nature Box",
+      "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+      "reason": "63s animal motion, distinct creator.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Video0019.webm",
+      "credit": "Thrudgelmir",
+      "license": "CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+      "reason": "110s dog running alongside bicycle; moving camera, visually similar but different action from poodle holdout.",
+      "status": "license page checked; actual source not yet acquired/annotated"
+    }
+  ],
+  "reserved_untouched_test_candidates": [
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Mast_Climber_Stability_Research.webm",
+      "credit": "NIOSH, U.S. CDC",
+      "license": "U.S. federal government public-domain work (file page PD designation)",
+      "duration_approx_s": 89,
+      "status": "reserved; not downloaded or inspected by V4; no model inference"
+    },
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:Jungheinrich_EAE_212a_autonomous_mobile_robot.webm",
+      "credit": "Marc Auledas Noguera",
+      "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "duration_approx_s": 94,
+      "status": "reserved; not downloaded or inspected by V4; no model inference"
+    }
+  ],
+  "next_actions": "Verify each file page/source SHA-256, download only licensed video, strip audio, annotate visual PTS manually before model inference, group duplicates/original source sessions, train after source-diverse development corpus. Add at least eight more independent reserved test source groups before final evaluation. Do not inspect reserved capture frames or scores until final model and protocol are frozen.",
+  "excluded_candidates": [
+    {
+      "source": "https://commons.wikimedia.org/wiki/File:A_machine_removing_coffee_husks_to_get_coffee_beans.webm",
+      "reason": "File currently tagged License review needed; no access/training until reviewed license verified."
+    }
+  ]
+}

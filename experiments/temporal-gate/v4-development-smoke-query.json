@@ -1,0 +1,133 @@
+{
+  "status": "development_starter_not_verified",
+  "query": "a dog playing on grass",
+  "wall_ms": 139.9085789998935,
+  "recordings": [
+    {
+      "recording": "dogs.ogv.npz",
+      "sha256": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e",
+      "status": "requires_visual_verification",
+      "candidate_spans": [
+        [
+          0.0,
+          11.5115
+        ],
+        [
+          13.5135,
+          17.5175
+        ],
+        [
+          23.5235,
+          30.03
+        ]
+      ],
+      "samples_in_scope": 31,
+      "sample_citations": [
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:0:0.000000",
+          "sample_pts_s": 0.0
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:1:1.001000",
+          "sample_pts_s": 1.001
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:2:2.002000",
+          "sample_pts_s": 2.002
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:3:3.003000",
+          "sample_pts_s": 3.003
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:4:4.004000",
+          "sample_pts_s": 4.004
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:5:5.005000",
+          "sample_pts_s": 5.005
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:6:6.006000",
+          "sample_pts_s": 6.006
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:7:7.007000",
+          "sample_pts_s": 7.007
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:8:8.008000",
+          "sample_pts_s": 8.008
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:9:9.009000",
+          "sample_pts_s": 9.009
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:10:10.010000",
+          "sample_pts_s": 10.01
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:11:11.011000",
+          "sample_pts_s": 11.011
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:14:14.014000",
+          "sample_pts_s": 14.014
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:15:15.015000",
+          "sample_pts_s": 15.015
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:16:16.016000",
+          "sample_pts_s": 16.016
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:17:17.017000",
+          "sample_pts_s": 17.017
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:19:19.019000",
+          "sample_pts_s": 19.019
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:24:24.024000",
+          "sample_pts_s": 24.024
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:25:25.025000",
+          "sample_pts_s": 25.025
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:26:26.026000",
+          "sample_pts_s": 26.026
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:27:27.027000",
+          "sample_pts_s": 27.027
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:28:28.028000",
+          "sample_pts_s": 28.028
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:29:29.029000",
+          "sample_pts_s": 29.029
+        },
+        {
+          "sample_id": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e:30:30.030000",
+          "sample_pts_s": 30.03
+        }
+      ]
+    },
+    {
+      "recording": "nasa.mp4.npz",
+      "sha256": "d4cd9f4ba4215871c639db89670255771042f4a9b7b683f0533f80e888eb3384",
+      "status": "insufficient_evidence",
+      "candidate_spans": [],
+      "samples_in_scope": 49,
+      "sample_citations": []
+    }
+  ]
+}
