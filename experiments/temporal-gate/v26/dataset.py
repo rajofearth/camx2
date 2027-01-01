@@ -12,7 +12,13 @@ def source_rows(role_filter):
  for s in PLAN['sources']:
   if not role_filter(s):continue
   p=WORK/s['role']/s['clip']/'meta.json'
-  if p.exists():out.append((p.parent,json.loads(p.read_text())))
+  if p.exists():
+   m=json.loads(p.read_text())
+   assert all(m[k]==s[k] for k in ('clip','role','date','camera','etag','size','blob'))
+   for n,expected in m['cache_hashes'].items():
+    with (p.parent/n).open('rb') as f:assert hashlib.file_digest(f,'sha256').hexdigest()==expected
+   if s['role']=='held-new':assert m['geometry_sha256'] is None
+   out.append((p.parent,m))
  return out
 def allowed_negatives():
  p=WORK/'reviewed-absence.json'
