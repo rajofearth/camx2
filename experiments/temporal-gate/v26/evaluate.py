@@ -48,7 +48,14 @@ def main():
    elif not meta['events']:
     query_rows.append(dict(clip=meta['clip'],label=c,positive=False,absence='provider-empty weak',candidates=len(p),top=top))
  p=[q for q in query_rows if q['positive']];n=[q for q in query_rows if not q['positive']]
- out=dict(weight_sha256=frozen['weight_sha256'],threshold=frozen['threshold'],queries=query_rows,held_sources=[{k:m[k] for k in ['clip','camera','date','video_sha256','sampled_frames']} for _,m in rows],positives=len(p),top_iou_05=sum(q['top_iou']>=.5 for q in p),mean_iou=float(np.mean([q['top_iou'] for q in p])) if p else None,point_matches=sum(q['point_match'] for q in p),event_recall=sum(q['recalled_events'] for q in p),actual_events=sum(len(q['actual']) for q in p),weak_empty_queries=len(n),weak_empty_candidates=sum(q['candidates']>0 for q in n),reviewed_absence_windows=len(audited_rows),reviewed_absence_class_rows=len(audited_rows)*len(CLASSES),reviewed_absence_false_positive_rows=sum(len(q['positive_classes']) for q in audited_rows),reviewed_absence_details=audited_rows,load_s=load,inference=timings,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+ grouped={}
+ for _,m in rows:
+  key=m['date']+'/'+m['camera'];g=grouped.setdefault(key,{'positives':0,'iou_05':0,'weak_empty_queries':0,'weak_empty_candidates':0})
+  for q in query_rows:
+   if q['clip']!=m['clip']:continue
+   if q['positive']:g['positives']+=1;g['iou_05']+=int(q['top_iou']>=.5)
+   else:g['weak_empty_queries']+=1;g['weak_empty_candidates']+=int(q['candidates']>0)
+ out=dict(weight_sha256=frozen['weight_sha256'],threshold=frozen['threshold'],queries=query_rows,held_sources=[{k:m[k] for k in ['clip','camera','date','video_sha256','sampled_frames']} for _,m in rows],positives=len(p),top_iou_05=sum(q['top_iou']>=.5 for q in p),mean_iou=float(np.mean([q['top_iou'] for q in p])) if p else None,point_matches=sum(q['point_match'] for q in p),event_recall=sum(q['recalled_events'] for q in p),actual_events=sum(len(q['actual']) for q in p),weak_empty_queries=len(n),weak_empty_candidates=sum(q['candidates']>0 for q in n),camera_day_groups=grouped,reviewed_absence_windows=len(audited_rows),reviewed_absence_class_rows=len(audited_rows)*len(CLASSES),reviewed_absence_false_positive_rows=sum(len(q['positive_classes']) for q in audited_rows),reviewed_absence_details=audited_rows,load_s=load,inference=timings,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
  (WORK/'evaluation.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
  print({k:v for k,v in out.items() if k not in ['queries','held_sources','inference']})
 if __name__=='__main__':main()
