@@ -1,0 +1,112 @@
+[
+  {
+    "member": "otw/homes/video/00398.mp4",
+    "size": 340577040,
+    "sha256": "d345a96df7ecb0ec6e0f46b4a81ece397d4c16573241cc98e135021e628d28b9",
+    "duration_s": 160.287311,
+    "split": "new-family-ingestion-only",
+    "group": "OTW-prefix-conservative-single-group",
+    "events": [
+      {
+        "activity": "talking on phone",
+        "frame_range": [
+          1299,
+          3210
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 1912,
+        "source_pts": [
+          43.298044,
+          106.974044
+        ]
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          1107,
+          1284
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 178,
+        "source_pts": [
+          36.900444,
+          42.798222
+        ]
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          3219,
+          4048
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 830,
+        "source_pts": [
+          107.273933,
+          134.896856
+        ]
+      }
+    ],
+    "decoded_frames": 4810,
+    "sampled_frames": 690,
+    "missing_source_pts": 0,
+    "excluded_samples_without_pts": 0,
+    "max_pts_error_s": 0.0,
+    "windows": 160,
+    "proposals": 178,
+    "probe_s": 73.45631571400008,
+    "flow_s": 12.255727031042625,
+    "proposal_s": 8.082794322021073,
+    "ingest_wall_s": 43.72853382000176,
+    "index_bytes": 153348,
+    "index_sha256": "383caaa63abc621a2caf4036a11fb7f084a148aa5f97ef1831fc931a52c9f884",
+    "peak_rss_kib": 145948,
+    "sampled_pts_sha256": "3adcd7a8a1f429882e2692bbf05bd874103bb9e64d5c25e4182e5c63b24c332b",
+    "first_last_pts": [
+      0.0,
+      160.253978
+    ]
+  },
+  {
+    "member": "otw/homes/video/00150.mp4",
+    "size": 21456451,
+    "sha256": "94c8948a93a74855c62f8bf30048b6d6868038f1917932eec54fb89162ef4d06",
+    "duration_s": 104.637867,
+    "split": "new-family-ingestion-only",
+    "group": "OTW-prefix-conservative-single-group",
+    "events": [
+      {
+        "activity": "conversation",
+        "frame_range": [
+          179,
+          3074
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2896,
+        "source_pts": [
+          5.972633,
+          102.569133
+        ]
+      }
+    ],
+    "decoded_frames": 3136,
+    "sampled_frames": 523,
+    "missing_source_pts": 0,
+    "excluded_samples_without_pts": 0,
+    "max_pts_error_s": 0.0,
+    "windows": 105,
+    "proposals": 206,
+    "probe_s": 17.66011321300175,
+    "flow_s": 8.53394157103321,
+    "proposal_s": 4.29510231599852,
+    "ingest_wall_s": 17.113949079997838,
+    "index_bytes": 150191,
+    "index_sha256": "0c69373aeb5897a8d704cb4c43f7926e840f5a9c62b83c89b8c9da7cd1fd3e2f",
+    "peak_rss_kib": 146428,
+    "sampled_pts_sha256": "72e980077680fa928b8885a30dc2fcd8038d66c3e70bf7333e88278546240a44",
+    "first_last_pts": [
+      0.0,
+      104.5044
+    ]
+  }
+]
