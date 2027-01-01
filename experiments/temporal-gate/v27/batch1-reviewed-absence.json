@@ -1,0 +1,16 @@
+{
+  "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+  "source_sha256": "9f2c07027730921c1484cddbce488446aa98c1a9cb9c24dad0ea517f126dc93e",
+  "observed_contexts": [
+    [
+      30.2,
+      39.8
+    ],
+    [
+      150.2,
+      159.8
+    ]
+  ],
+  "sample_count": 74,
+  "review": "No visible person or vehicle action in staged empty room across all actual reviewed model-resolution samples; not exhaustive continuous absence. Strong negatives only observed anchor-local context."
+}
