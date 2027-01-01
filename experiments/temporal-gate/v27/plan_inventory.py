@@ -9,7 +9,7 @@ R=pathlib.Path(__file__).resolve().parent;P=R.parent
 REV='421841a75577b697c314e952e585aecbb1b99e17'
 CLASSES=['person_closes_vehicle_door','person_enters_scene_through_structure','person_enters_vehicle','person_opens_vehicle_door','person_talks_to_person','vehicle_turns_right']
 ORIGINAL_SEALED_CAMS={'G326','G339','G341','G509'};ORIGINAL_SEALED_DATE='2018-03-15'
-FIT_DATES={'2018-03-05','2018-03-09','2018-03-11'}
+FIT_DATES={'2018-03-05','2018-03-09','2018-03-11','2018-03-12'}
 HELD_DATES={'2018-03-07','2018-03-13'}
 # Fit cameras chosen from past action annotation coverage + additional environments.
 FIT_CAMS={'G299','G300','G301','G329','G331','G419','G505','G638','G639','G330','G340','G421'}
@@ -116,7 +116,7 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--workers',type=int,default=8);args=ap.parse_args()
     pool,excluded=candidates();print('bounded annotation candidates',collections.Counter(s['role'] for s in pool),flush=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as ex:rows=[r for r in ex.map(annotate,pool) if r]
-    fit,fstats=select(rows,'fit',80,30);held,hstats=select(rows,'held',20,10)
+    fit,fstats=select(rows,'fit',96,30);held,hstats=select(rows,'held',20,10)
     assert not ({s['date'] for s in fit}&{s['date'] for s in held}) and not ({s['camera'] for s in fit}&{s['camera'] for s in held})
     assert not ({gid(s) for s in held}&set(excluded)) and not any(s['previously_ingested'] for s in held)
     assert all(s['date']!=ORIGINAL_SEALED_DATE and s['camera'] not in ORIGINAL_SEALED_CAMS for s in fit+held)
