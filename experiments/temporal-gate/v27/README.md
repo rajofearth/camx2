@@ -51,3 +51,16 @@ Two fit clips, 222,060,292 source bytes, one genuinely new source G639 (March11 
 Reviewed all 74 actual model-resolution samples in two new 10s ranges of the reprocessed empty room; exact previous source SHA checked and contact sheets deleted. Only anchor-local observed context strong-negative label, not whole-clip absence. Actual target builder produced 60 reviewed class rows across 10 anchors in this one group; provider-empty other anchors remain weak.
 
 Actual integration forward/backward on both verified fit-only cached sequences: 594 anchors total, positive rows by six diagnostic classes 3/52/6/3/70/6 on new clip, all parameter gradients finite, 0.217s CPU check, peak process RSS 314,516KiB. **No optimizer step, new learned weights, evaluation or accuracy claim.** Eight synthetic function/shape/target tests also pass. No training of the full 96-source manifest yet. Next bounded fit batches must grow rare event supervision and reviewed cross-camera absence; do not promote until matched new held metrics. Current strong-negative coverage is a start, not the 50/event/class deployment gate.
+
+## Resumable fit batches and training entry point
+The bounded sequential wrapper `resume_fit.py` verifies the immutable manifest and V26 encoder, validates each existing cache digest, selects no held sources, writes an atomic progress file before/after every fit source, and skips all already verified sources on resume. It limits batch count/transfer and max single source. Progress records are actual cache observations, not claims that the whole batch completed. Example on the existing CPU environment (paths may differ):
+
+```sh
+python resume_fit.py --weights /path/to/exact-V26-checkpoint.pt --limit 5 --max-batch-mib 900 --progress /path/to/fit-progress.json
+# inspect actual interval/anchor counts by class, counting only positives with observed anchors
+python train_fit.py --inspect-only --output-dir /unused/path
+# explicitly partial fit-only diagnostic; minimum six verified clips / four groups
+python train_fit.py --pilot --epochs 8 --output-dir /new/fit-only-pilot-dir
+```
+
+The training entry point verifies cache and source metadata, checks finite gradients, records deterministic optimizer steps and exact cache digests, refuses to overwrite a checkpoint, and keeps a state_dict/report. Neither lower fit loss nor a partial pilot qualifies for held evaluation or a release. Full-fit mode refuses a partial manifest or inadequate cross-group strong absence support. The additional synthetic coverage test distinguishes annotated but unsampled intervals from observed positive anchors. No held clip acquisition path was added. Detached background shell execution on this cloud did not survive initialization, so use the managed command session or resume sequentially from verified reports after it ends; never run concurrent copies in the same cache directory.
