@@ -1,0 +1,394 @@
+{
+  "weight_sha256": "a80dc024028d5c89d8bcf5582476c8c744a63b44606cd5a1a293ff57ec170856",
+  "threshold": 0.5,
+  "queries": [
+    {
+      "clip": "2018-03-12.10-15-01.10-20-01.school.G423",
+      "label": "person_enters_scene_through_structure",
+      "positive": true,
+      "actual": [
+        [
+          73.733333,
+          75.366667
+        ],
+        [
+          85.533333,
+          87.0
+        ],
+        [
+          161.566667,
+          162.933333
+        ],
+        [
+          281.366667,
+          282.766667
+        ]
+      ],
+      "top": {
+        "score": 0.9037281274795532,
+        "point": 115.0,
+        "span": [
+          113.47243750095367,
+          116.26581740379333
+        ]
+      },
+      "candidates": 112,
+      "top_iou": 0.0,
+      "point_match": false,
+      "recalled_events": 2
+    },
+    {
+      "clip": "2018-03-12.10-15-01.10-20-01.school.G423",
+      "label": "person_talks_to_person",
+      "positive": true,
+      "actual": [
+        [
+          7.166667,
+          24.1
+        ],
+        [
+          17.666667,
+          36.4
+        ],
+        [
+          135.766667,
+          187.966667
+        ]
+      ],
+      "top": {
+        "score": 0.8940708637237549,
+        "point": 22.0,
+        "span": [
+          16.03202199935913,
+          24.80941367149353
+        ]
+      },
+      "candidates": 75,
+      "top_iou": 0.4572971630135572,
+      "point_match": true,
+      "recalled_events": 0
+    },
+    {
+      "clip": "2018-03-12.11-10-01.11-15-01.school.G423",
+      "label": "person_enters_scene_through_structure",
+      "positive": true,
+      "actual": [
+        [
+          287.5,
+          288.833333
+        ],
+        [
+          291.166667,
+          293.666667
+        ],
+        [
+          104.733333,
+          106.266667
+        ],
+        [
+          171.4,
+          173.033333
+        ],
+        [
+          187.0,
+          189.033333
+        ],
+        [
+          195.1,
+          198.166667
+        ]
+      ],
+      "top": {
+        "score": 0.9419756531715393,
+        "point": 214.0,
+        "span": [
+          212.65550029277802,
+          214.9379117488861
+        ]
+      },
+      "candidates": 171,
+      "top_iou": 0.0,
+      "point_match": false,
+      "recalled_events": 3
+    },
+    {
+      "clip": "2018-03-12.11-10-01.11-15-01.school.G423",
+      "label": "person_talks_to_person",
+      "positive": true,
+      "actual": [
+        [
+          0.066667,
+          10.066667
+        ],
+        [
+          0.066667,
+          51.9
+        ],
+        [
+          28.466667,
+          34.433333
+        ],
+        [
+          46.433333,
+          54.5
+        ],
+        [
+          61.2,
+          68.666667
+        ],
+        [
+          68.833333,
+          79.866667
+        ],
+        [
+          54.533333,
+          62.7
+        ]
+      ],
+      "top": {
+        "score": 0.9266209006309509,
+        "point": 29.0,
+        "span": [
+          18.67304515838623,
+          32.556122064590454
+        ]
+      },
+      "candidates": 77,
+      "top_iou": 0.26784071373925006,
+      "point_match": true,
+      "recalled_events": 6
+    },
+    {
+      "clip": "2018-03-12.10-20-00.10-25-00.hospital.G436",
+      "label": "person_closes_vehicle_door",
+      "positive": true,
+      "actual": [
+        [
+          170.166667,
+          173.033333
+        ]
+      ],
+      "top": null,
+      "candidates": 0,
+      "top_iou": 0,
+      "point_match": false,
+      "recalled_events": 0
+    },
+    {
+      "clip": "2018-03-12.10-20-00.10-25-00.hospital.G436",
+      "label": "person_opens_vehicle_door",
+      "positive": true,
+      "actual": [
+        [
+          123.233333,
+          128.833333
+        ]
+      ],
+      "top": null,
+      "candidates": 0,
+      "top_iou": 0,
+      "point_match": false,
+      "recalled_events": 0
+    },
+    {
+      "clip": "2018-03-12.10-20-00.10-25-00.hospital.G436",
+      "label": "vehicle_turns_right",
+      "positive": true,
+      "actual": [
+        [
+          125.266667,
+          128.233333
+        ]
+      ],
+      "top": null,
+      "candidates": 0,
+      "top_iou": 0,
+      "point_match": false,
+      "recalled_events": 0
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.hospital.G436",
+      "label": "person_talks_to_person",
+      "positive": true,
+      "actual": [
+        [
+          0.066667,
+          77.2
+        ],
+        [
+          80.7,
+          86.433333
+        ],
+        [
+          223.733333,
+          265.833333
+        ]
+      ],
+      "top": {
+        "score": 0.7433069348335266,
+        "point": 265.0,
+        "span": [
+          260.978129863739,
+          268.88215231895447
+        ]
+      },
+      "candidates": 9,
+      "top_iou": 0.10753776531699126,
+      "point_match": true,
+      "recalled_events": 0
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "label": "person_closes_vehicle_door",
+      "positive": false,
+      "absence": "provider-empty weak",
+      "candidates": 0,
+      "top": null
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "label": "person_enters_scene_through_structure",
+      "positive": false,
+      "absence": "provider-empty weak",
+      "candidates": 0,
+      "top": null
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "label": "person_enters_vehicle",
+      "positive": false,
+      "absence": "provider-empty weak",
+      "candidates": 0,
+      "top": null
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "label": "person_opens_vehicle_door",
+      "positive": false,
+      "absence": "provider-empty weak",
+      "candidates": 0,
+      "top": null
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "label": "person_talks_to_person",
+      "positive": false,
+      "absence": "provider-empty weak",
+      "candidates": 5,
+      "top": {
+        "score": 0.7980542778968811,
+        "point": 67.0,
+        "span": [
+          60.80892324447632,
+          70.21514701843262
+        ]
+      }
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "label": "vehicle_turns_right",
+      "positive": false,
+      "absence": "provider-empty weak",
+      "candidates": 0,
+      "top": null
+    }
+  ],
+  "held_sources": [
+    {
+      "clip": "2018-03-12.10-15-01.10-20-01.school.G423",
+      "camera": "G423",
+      "date": "2018-03-12",
+      "video_sha256": "d5c869b46c7301259a1b97c1e75ee18096dcc7fdf2eb6a51d6f288746ec1be31",
+      "sampled_frames": 1125
+    },
+    {
+      "clip": "2018-03-12.11-10-01.11-15-01.school.G423",
+      "camera": "G423",
+      "date": "2018-03-12",
+      "video_sha256": "dd43180df7493c569e4576565c9579dd8fe0b8db118811c5bac7cbf44a75238c",
+      "sampled_frames": 1125
+    },
+    {
+      "clip": "2018-03-12.10-20-00.10-25-00.hospital.G436",
+      "camera": "G436",
+      "date": "2018-03-12",
+      "video_sha256": "b0f308faad52a2aa93c75d97664c02f290ccdc750783a81cd6a9739d98935c99",
+      "sampled_frames": 1125
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.hospital.G436",
+      "camera": "G436",
+      "date": "2018-03-12",
+      "video_sha256": "3dc2852bb089a7a8c188f338fa44a9d437a80706da5764a66381478926697ab5",
+      "sampled_frames": 1125
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "camera": "G424",
+      "date": "2018-03-12",
+      "video_sha256": "363bb64b2523ad6a27c6cc911452fbf41ce5b9d86f9fb55fb8756257d3f54fd2",
+      "sampled_frames": 1125
+    }
+  ],
+  "positives": 8,
+  "top_iou_05": 0,
+  "mean_iou": 0.10408445525872481,
+  "point_matches": 3,
+  "event_recall": 11,
+  "actual_events": 26,
+  "weak_empty_queries": 6,
+  "weak_empty_candidates": 1,
+  "camera_day_groups": {
+    "2018-03-12/G423": {
+      "positives": 4,
+      "iou_05": 0,
+      "weak_empty_queries": 0,
+      "weak_empty_candidates": 0
+    },
+    "2018-03-12/G436": {
+      "positives": 4,
+      "iou_05": 0,
+      "weak_empty_queries": 0,
+      "weak_empty_candidates": 0
+    },
+    "2018-03-12/G424": {
+      "positives": 0,
+      "iou_05": 0,
+      "weak_empty_queries": 6,
+      "weak_empty_candidates": 1
+    }
+  },
+  "reviewed_absence_windows": 0,
+  "reviewed_absence_class_rows": 0,
+  "reviewed_absence_false_positive_rows": 0,
+  "reviewed_absence_details": [],
+  "load_s": 0.008427460998063907,
+  "inference": [
+    {
+      "clip": "2018-03-12.10-15-01.10-20-01.school.G423",
+      "windows": 297,
+      "wall_s": 1.3847459830139996
+    },
+    {
+      "clip": "2018-03-12.11-10-01.11-15-01.school.G423",
+      "windows": 297,
+      "wall_s": 0.966126990999328
+    },
+    {
+      "clip": "2018-03-12.10-20-00.10-25-00.hospital.G436",
+      "windows": 297,
+      "wall_s": 1.1489782959979493
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.hospital.G436",
+      "windows": 297,
+      "wall_s": 0.9569639000110328
+    },
+    {
+      "clip": "2018-03-12.10-20-04.10-25-04.school.G424",
+      "windows": 297,
+      "wall_s": 1.2199895540106809
+    }
+  ],
+  "peak_rss_kib": 399636
+}
