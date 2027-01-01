@@ -20,6 +20,7 @@ python ingest.py --role fit-new --workers 2
 python ingest.py --role fit-reprocessed --workers 1
 # Review conservative empty sampled-frame windows; save only anonymous interval labels
 # in /tmp/camx2-v26-work/reviewed-absence.json (empty if no verified windows).
+cp reviewed-absence.json /tmp/camx2-v26-work/reviewed-absence.json
 python train.py --smoke --epochs 2 --max-per-source 60
 python train.py
 python ingest.py --role held-new --workers 2
@@ -37,3 +38,9 @@ Temporary data under /tmp/camx2-v26-work. Delete raw footage and frame arrays on
 ## First actual result
 
 One newly ingested five-minute staged CCTV clip (G299, 9,007 native frame records, 1,126 exact sampled PTS, 65 labeled events). Fit-only smoke ran on 60 real temporal windows (42 conversation positives, one enters structure positive, 2 opposite-action weighted negatives, 315 weak other-label negatives). Loss 2.63884 → 2.24377 across 2 epochs (1.633s on 4 CPU threads), presence .68773 → .48098, boundary 2.33015 → 1.87418, spatial 5.67777 → 5.53410. **Optimization smoke, not recognition accuracy, zero held data accessed.** Exact report included. Unit suite checks PTS drop/rejection, differentiable model, conservative full-context absence, and NMS. No promotion before actual held metrics.
+
+Expanded smoke after six clips: 4 previously unseen + 2 reprocessed; 54,027 native frame records, 6,753 actual samples, 188 provider action intervals. 269 supervised windows from fixed per-source cap 60; 52 structure entry, 137 conversation, 4 right-turn positive rows. 41 weighted opposite-action negatives and 1,380 weak other-label rows. Two epochs CPU 20.95s, loss 2.133 → 1.656. Still no holdout evaluation; not an accuracy claim.
+
+Explicit sampled-frame absence review: inspected 151 actual model-resolution RGB frames (four fixed ~10s sections at ~10s, 60s, 120s, 220s of staged room camera G331, 2018-03-05 clip 14:10:01). The visible room is empty of people and vehicles throughout all inspected frames; provider activities list is also empty. Only those inspected intervals are included in reviewed-absence.json, and an anchor receives a strong negative only when its entire temporal context is within them. These are model-resolution, sampled observations, not claims about unseen timestamps, occluded spaces, or all camera days. This is just one camera/day; not yet a diversity goal. Retain audited anchors preferentially before weak negative subsampling. The raw review contact sheets were deleted.
+
+OTW acquisition: 6 range responses exactly verified, 671,088,640 bytes (640 MiB) of archived source, pinned archive ETag and explicit Content-Range, per-part SHA256 in manifest. No new complete member count or label counts claimed before model freeze.

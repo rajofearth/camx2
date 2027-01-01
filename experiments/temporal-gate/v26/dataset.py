@@ -56,8 +56,11 @@ class Windows(Dataset):
     pos=[v for v in local if v[4].any()];neg=[v for v in local if not v[4].any()]
     keep=pos[:]
     if len(keep)>int(.7*max_anchors):keep=[pos[i] for i in rng.choice(len(pos),int(.7*max_anchors),replace=False)]
-    n=min(max_anchors-len(keep),len(neg))
-    keep.extend(neg[i] for i in rng.choice(len(neg),n,replace=False));local=sorted(keep,key=lambda a:a[1])
+    audited=[a for a in neg if a[-1]];weak=[a for a in neg if not a[-1]]
+    budget=max_anchors-len(keep)
+    if len(audited)>budget:audited=[audited[i] for i in rng.choice(len(audited),budget,replace=False)]
+    keep.extend(audited);n=min(max_anchors-len(keep),len(weak))
+    keep.extend(weak[i] for i in rng.choice(len(weak),n,replace=False));local=sorted(keep,key=lambda a:a[1])
    self.anchors.extend(local)
  def __len__(self):return len(self.anchors)
  def __getitem__(self,i):

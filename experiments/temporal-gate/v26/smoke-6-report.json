@@ -1,0 +1,144 @@
+{
+  "status": "fit-only optimization",
+  "tag": "spatial-smoke",
+  "classes": [
+    "person_closes_vehicle_door",
+    "person_enters_scene_through_structure",
+    "person_enters_vehicle",
+    "person_opens_vehicle_door",
+    "person_talks_to_person",
+    "vehicle_turns_right"
+  ],
+  "plan_sha256": "17076658d931740d7e8ac9d80f4b162b12bd8f958d22d741ee5427aa78648c1a",
+  "train_sources": [
+    {
+      "clip": "2018-03-11.13-50-00.13-55-00.school.G299",
+      "role": "fit-new",
+      "date": "2018-03-11",
+      "camera": "G299",
+      "video_sha256": "4accf0b1aa289e9746ec1bf7c4d6a3112995a49842f441013f0727fb7dd30ca3",
+      "geometry_sha256": "68989365c5fab72d2f2061ac64bdce3d22912df56ad828906a7ebd7319387650",
+      "cache_hashes": {
+        "frames.npy": "870182aac92a7f6239c875d43e33615773dab08d0da47dfb204e0785eafd0247",
+        "pts.npy": "7f58e34de4b202cf8da68eb03412fd7047e01121d36412aac43abaa94863cc38",
+        "heat.npy": "66599898bd8b42992328c0cfe74640511fc7eff3e8988521762990cab9512a78"
+      },
+      "sampled_frames": 1126
+    },
+    {
+      "clip": "2018-03-09.10-15-00.10-20-00.school.G639",
+      "role": "fit-new",
+      "date": "2018-03-09",
+      "camera": "G639",
+      "video_sha256": "fda34039be693598715b5fffabd0ce4678dc5a0f1ce6c24e4e61f0c4fc148540",
+      "geometry_sha256": "68744216a1e33d91944f184c9e296cf503430df8643571265b712e852ac86dfc",
+      "cache_hashes": {
+        "frames.npy": "18bf980a91201374c825a1436711bf310dc633e9b4aaf731a9734ad521213fd7",
+        "pts.npy": "09e2a3e3ac74401bcffdd9bc10aa9705d6b18c52cc3489608c31d1d4e205d085",
+        "heat.npy": "822a61f5c20a68552b29e43466aeb80b8751c65060327bfb7e6b600e32918a01"
+      },
+      "sampled_frames": 1125
+    },
+    {
+      "clip": "2018-03-11.17-20-01.17-25-01.school.G419",
+      "role": "fit-new",
+      "date": "2018-03-11",
+      "camera": "G419",
+      "video_sha256": "e6d2e89cc077b3072da1bd358db66a6217dfa3075f8fac7490bbd57594564b81",
+      "geometry_sha256": "cfe01e967df86dcd6810f17be38a4232f81ab78dc166eb185ce7cd609b35c627",
+      "cache_hashes": {
+        "frames.npy": "3fc43b0ee54e2e902ee7b917ee8c48a4fae7bd4605f140c17c028ebcc56cfdbd",
+        "pts.npy": "09e2a3e3ac74401bcffdd9bc10aa9705d6b18c52cc3489608c31d1d4e205d085",
+        "heat.npy": "1e1f73b57906d89834612b0b5d01f434ae6c6d0fbd952f1044cf01327d4ce1b4"
+      },
+      "sampled_frames": 1125
+    },
+    {
+      "clip": "2018-03-11.17-20-01.17-25-01.school.G638",
+      "role": "fit-new",
+      "date": "2018-03-11",
+      "camera": "G638",
+      "video_sha256": "14531e85fae04eb6fb8d4b075d81a4aa5fcdb74dd0c03be796952164a03fa35d",
+      "geometry_sha256": "81812f030b75429d9aa087ba7efe5754444005a45f7bc5075dd3b2c0c0a919a1",
+      "cache_hashes": {
+        "frames.npy": "025c1f73ddd7110c4ba6b95a54fa7f6b5dc8f66ec1001ff983cf42a5bb245014",
+        "pts.npy": "09e2a3e3ac74401bcffdd9bc10aa9705d6b18c52cc3489608c31d1d4e205d085",
+        "heat.npy": "c9b3980ab3043b5bb8555dbee00eeb3662a913dc0167a0254f884ab05080d090"
+      },
+      "sampled_frames": 1125
+    },
+    {
+      "clip": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "role": "fit-reprocessed",
+      "date": "2018-03-11",
+      "camera": "G419",
+      "video_sha256": "d6e4bd7fa80c79038e801518f7a1665791a3c3777b6cada5522dfd795fd4c8b6",
+      "geometry_sha256": "bd1c5b9dff2b97e924f4ac0387b8adb36d6435e1e0c897f9c64944979b884f31",
+      "cache_hashes": {
+        "frames.npy": "63af3a8d89737e5c0d28f627fa0fe1fd60562de11931849baf40885f982e8c73",
+        "pts.npy": "7f58e34de4b202cf8da68eb03412fd7047e01121d36412aac43abaa94863cc38",
+        "heat.npy": "61408941df05902356387a0c4611f5689afa4a98046c3083eaff4e92e8e683bc"
+      },
+      "sampled_frames": 1126
+    },
+    {
+      "clip": "2018-03-05.13-15-01.13-20-01.bus.G331",
+      "role": "fit-reprocessed",
+      "date": "2018-03-05",
+      "camera": "G331",
+      "video_sha256": "cd22be693020c5d72405a8ff71af83fa929bc67de43e15d807e0954e7cbb044c",
+      "geometry_sha256": "ab10b86a2e4bd1d7a7e5fc10c3ba5f28e639f483a3d6eba59859dab8f726d4b8",
+      "cache_hashes": {
+        "frames.npy": "4203be39b0756f9bb42153185f6d122943d61c89d2d2c1d53a9d7060d09a6e43",
+        "pts.npy": "7f58e34de4b202cf8da68eb03412fd7047e01121d36412aac43abaa94863cc38",
+        "heat.npy": "1325236a3c2ab5766bc1e0b841093f64dfd26507cfa87f813aac4f7498583800"
+      },
+      "sampled_frames": 1126
+    }
+  ],
+  "counts": {
+    "windows": 269,
+    "source_count": 6,
+    "positive_by_class": {
+      "person_closes_vehicle_door": 0,
+      "person_enters_scene_through_structure": 52,
+      "person_enters_vehicle": 0,
+      "person_opens_vehicle_door": 0,
+      "person_talks_to_person": 137,
+      "vehicle_turns_right": 4
+    },
+    "opposite_negative_rows": 41,
+    "reviewed_absence_rows": 0,
+    "weak_other_rows": 1380,
+    "weak_empty_rows": 0
+  },
+  "parameters": 12830,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.132721596934095,
+      "presence_loss": 0.5865258470343835,
+      "boundary_loss": 1.1555709654956945,
+      "spatial_loss": 5.708729377023349,
+      "wall_s": 11.412516540003708
+    },
+    {
+      "epoch": 2,
+      "loss": 1.6556217803387836,
+      "presence_loss": 0.4556069950188846,
+      "boundary_loss": 0.5131751602467108,
+      "spatial_loss": 5.102017305154339,
+      "wall_s": 9.521170897001866
+    }
+  ],
+  "wall_s": 20.952618121998967,
+  "peak_rss_kib": 592384,
+  "torch": "2.5.1+cpu",
+  "cpu_threads": 4,
+  "weight_sha256": "2c8b98f6c1a1da41db74953222122aff4d7a8af820281fc4128f5ba12765c7c4",
+  "weight_bytes": 59513,
+  "epochs": 2,
+  "max_per_source": 60,
+  "threshold": 0.5,
+  "nms_iou": 0.5
+}
