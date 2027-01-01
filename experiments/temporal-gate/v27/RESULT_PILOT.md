@@ -18,3 +18,18 @@ Training: actual 26,271 trainable parameters (V26 spatial encoder frozen), eight
 None meets the frozen ≥50 observed intervals / ≥10 groups provisional eligibility. Reviewed anchor-local absence remains only 10 anchors/class across one camera-day group. The 96-source fit manifest is still incomplete; more groups with actual decoded and observed action coverage plus manually reviewed cross-group absence are required before any held evaluation. Remaining 88 planned fit clips have not been processed in V27, and the pilot is not used as a release candidate. No held data was acquired or accessed.
 
 Nine synthetic tests pass (model/target/cache and coverage test). `fit-pilot-report.json` preserves full exact source/cache digest provenance and epoch loss breakdown.
+
+## Next bounded diversity batch, no new optimizer
+
+Completed all five newly selected fit-only camera/day groups with five previously unseen cameras, 722,980,692 additional source bytes. Total **13/96 fit clips, 13 camera/day groups, 10 distinct cameras**, 117,029 native decoded frame records, 14,628 actual sampled PTS, 3,861 valid temporal anchors, 838 provider-good event annotation intervals (all labels), 1,846,544,980 source bytes, and 69,957,944 compressed cache bytes. No transient raw AVI, frame arrays, or review sheets remain. All 20 held remain sealed, no new optimizer run beyond the eight-source pilot.
+
+Latest actual observed-interval/positive-group support: entry 81/6, conversation 153/9, right-turn 11/5. Conversation is close to the group threshold; entry needs four more positive groups, right-turn still needs substantial coverage. All six classes remain below the frozen eligibility gate. One additional provider-empty staged stairwell reviewed: 74 sampled images, 37 ambiguous early samples rejected as strong absence, 37 later samples accepted only for local observed context; combined reviewed negatives now 15 anchor rows/class across two groups. `batch3-reviewed-absence.json` gives exact accepted/rejected interval provenance; `diversity-fit-batch-report.json` gives immutable cache hash records and actual counts. The next stage should keep growing distinct-camera positives and independently reviewed absence; all 83 unprocessed fit clips remain in the original frozen manifest.
+
+Resume only when previous managed session has ended, with a new progress path (verify existing caches first):
+
+```sh
+python resume_fit.py --weights /path/to/exact-V26-checkpoint.pt --limit 5 --max-batch-mib 900 --diversity --review-empty --progress /path/to/new-batch-progress.json
+python train_fit.py --inspect-only --output-dir /unused/path
+```
+
+Diversity selection prefers previously unseen cameras, then camera/day groups, right-turn and multi-class metadata, bounded event richness. The optional provider-empty is only staged for immediate manual context review, never automatically certified; remove any review sheets afterward and keep only exact reviewed interval metadata. If interrupted, verified reports automatically skip completed sources; stale active raw staging should be cleaned only after process termination is confirmed. No held acquisition path or threshold tuning.

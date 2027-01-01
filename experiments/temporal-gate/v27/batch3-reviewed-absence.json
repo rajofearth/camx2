@@ -1,0 +1,21 @@
+{
+  "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+  "source_sha256": "acd74d17885a867a53ae2e1519c3825666bd637a1a4b4ce4bfe2d1fbd550c481",
+  "cache_sha256": "0740f17c74c7456fc3120bf40b7b7aeee961d2b07ac58203d56fea01f9c1eef7",
+  "reviewed_sample_count": 74,
+  "accepted_contexts": [
+    [
+      150.2,
+      159.8
+    ]
+  ],
+  "accepted_sample_count": 37,
+  "rejected_contexts": [
+    [
+      30.2,
+      39.8
+    ]
+  ],
+  "rejected_sample_count": 37,
+  "review": "All 74 actual model-resolution samples inspected. The earlier interval has ambiguous colored motion at the upper stair railing, so do not certify absence there. The later 37 samples show no visible person/vehicle action in the staged stairwell; certify only anchors whose full local observed context fits inside this interval. Not exhaustive continuous absence."
+}
