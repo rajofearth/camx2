@@ -56,6 +56,6 @@ def main():
    out.append(r)
  pos=[r for r in out if r['actual']];neg=[r for r in out if r['weak_empty']]
  metrics={k:dict(positive_queries=len(pos),positive_top1_points=sum(r[k]['point_hit'] for r in pos),gated_iou50=sum(r[k]['ungated_iou']>=.5 and r[k]['candidate'] for r in pos),provider_empty_queries=len(neg),provider_empty_candidates=sum(r[k]['candidate'] for r in neg)) for k in methods}
- result=dict(fit_count=len(fit),held_count=len(held),source_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),fit_camera_day_overlap=sorted(set(s['group'] for s in fit)&set(s['group'] for s in held)),metrics=metrics,fit_wall_s=t-start,scoring_s=time.monotonic()-t,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,per_query=out)
+ result=dict(fit_count=len(fit),held_count=len(held),source_sha256=hashlib.sha256(src.read_bytes()).hexdigest(),fit_camera_day_overlap=sorted(set(s['group'] for s in fit)&set(s['group'] for s in held)),fit_camera_overlap=sorted({s['group'].split('/')[1] for s in fit}&{s['group'].split('/')[1] for s in held}),fit_day_overlap=sorted({s['group'].split('/')[0] for s in fit}&{s['group'].split('/')[0] for s in held}),metrics=metrics,fit_wall_s=t-start,scoring_s=time.monotonic()-t,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,per_query=out)
  (WORK/'baseline-eval.json').write_text(json.dumps(result,indent=2)+'\n');print(metrics)
 if __name__=='__main__':main()
