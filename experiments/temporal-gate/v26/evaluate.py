@@ -22,7 +22,9 @@ def main():
  net=SpatialActionNet(len(CLASSES));net.load_state_dict(state['state']);net.eval();load=time.monotonic()-t
  rows=source_rows(lambda s:s['role']=='held-new')
  assert len(rows)==sum(s['role']=='held-new' for s in PLAN['sources'])
- query_rows=[];timings=[]
+ query_rows=[];timings=[];audited_rows=[]
+ review_path=WORK/'reviewed-held-absence.json';review=json.loads(review_path.read_text()) if review_path.exists() else {}
+ half=(PLAN['window_samples']-1)*PLAN['frame_spacing_s']/2+.24
  for folder,meta in rows:
   d=Windows([(folder,meta)],train=False);preds={c:[] for c in CLASSES};t=time.monotonic()
   with torch.inference_mode():
@@ -30,6 +32,8 @@ def main():
     logits,off,_=net(x);scores=logits.sigmoid().numpy();offsets=off.expm1().numpy()
     for i,r in enumerate(ids.tolist()):
      anchor=d.anchors[r][1]
+     if any(a<=anchor-half and anchor+half<=b for a,b in review.get(meta['clip'],[])):
+      audited_rows.append(dict(clip=meta['clip'],anchor=anchor,positive_classes=[c for k,c in enumerate(CLASSES) if scores[i,k]>=frozen['threshold']]))
      for k,c in enumerate(CLASSES):
       if scores[i,k]<frozen['threshold']:continue
       st=max(meta['first_pts'],anchor-float(offsets[i,k,0]));en=min(meta['last_pts'],anchor+float(offsets[i,k,1]))
@@ -44,7 +48,7 @@ def main():
    elif not meta['events']:
     query_rows.append(dict(clip=meta['clip'],label=c,positive=False,absence='provider-empty weak',candidates=len(p),top=top))
  p=[q for q in query_rows if q['positive']];n=[q for q in query_rows if not q['positive']]
- out=dict(weight_sha256=frozen['weight_sha256'],threshold=frozen['threshold'],queries=query_rows,held_sources=[{k:m[k] for k in ['clip','camera','date','video_sha256','sampled_frames']} for _,m in rows],positives=len(p),top_iou_05=sum(q['top_iou']>=.5 for q in p),mean_iou=float(np.mean([q['top_iou'] for q in p])) if p else None,point_matches=sum(q['point_match'] for q in p),event_recall=sum(q['recalled_events'] for q in p),actual_events=sum(len(q['actual']) for q in p),weak_empty_queries=len(n),weak_empty_candidates=sum(q['candidates']>0 for q in n),load_s=load,inference=timings,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+ out=dict(weight_sha256=frozen['weight_sha256'],threshold=frozen['threshold'],queries=query_rows,held_sources=[{k:m[k] for k in ['clip','camera','date','video_sha256','sampled_frames']} for _,m in rows],positives=len(p),top_iou_05=sum(q['top_iou']>=.5 for q in p),mean_iou=float(np.mean([q['top_iou'] for q in p])) if p else None,point_matches=sum(q['point_match'] for q in p),event_recall=sum(q['recalled_events'] for q in p),actual_events=sum(len(q['actual']) for q in p),weak_empty_queries=len(n),weak_empty_candidates=sum(q['candidates']>0 for q in n),reviewed_absence_windows=len(audited_rows),reviewed_absence_class_rows=len(audited_rows)*len(CLASSES),reviewed_absence_false_positive_rows=sum(len(q['positive_classes']) for q in audited_rows),reviewed_absence_details=audited_rows,load_s=load,inference=timings,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
  (WORK/'evaluation.json').write_text(json.dumps(out,indent=2,allow_nan=False)+'\n')
  print({k:v for k,v in out.items() if k not in ['queries','held_sources','inference']})
 if __name__=='__main__':main()
