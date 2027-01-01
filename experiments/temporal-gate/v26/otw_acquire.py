@@ -9,7 +9,13 @@ def sha(p):
  with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def acquire(cap_mib):
  root=ROOT/'otw';root.mkdir(exist_ok=True);ranges=[]
- for lo in range(0,cap_mib*1024**2,120*1024**2):
+ manifest=root/'ranges.json'
+ if manifest.exists():
+  ranges=json.loads(manifest.read_text());expected=0
+  for row in ranges:
+   p=root/f"part-{row['start']:012d}.bin";assert row['start']==expected and p.stat().st_size==row['bytes'] and sha(p)==row['sha256'];expected=row['end']+1
+ else:expected=0
+ for lo in range(expected,cap_mib*1024**2,120*1024**2):
   hi=min(lo+120*1024**2,cap_mib*1024**2)-1;n=hi-lo+1
   p=root/f'part-{lo:012d}.bin';h=root/f'part-{lo:012d}.header'
   if p.exists() and h.exists() and p.stat().st_size==n:
@@ -34,7 +40,7 @@ def enumerate_new():
   with tarfile.open(fileobj=proc.stdout,mode='r|gz') as tar:
    for m in tar:
     if not m.isfile() or not m.name.endswith('.mp4') or '/homes/video/' not in m.name or m.name in prior:continue
-    if m.size>350*1024**2:continue
+    if m.size>400*1024**2:continue
     f=tar.extractfile(m)
     with tempfile.NamedTemporaryFile(dir=root,suffix='.mp4',delete=False) as fd:tmp=pathlib.Path(fd.name)
     try:
@@ -47,7 +53,7 @@ def enumerate_new():
  finally:proc.stdout.close();proc.terminate();proc.wait()
  (root/'new-complete-members.json').write_text(json.dumps(rows,indent=2)+'\n');print('new exact complete members',len(rows))
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--cap-mib',type=int,default=640);ap.add_argument('--enumerate',action='store_true');a=ap.parse_args();assert 120<=a.cap_mib<=640
+ ap=argparse.ArgumentParser();ap.add_argument('--cap-mib',type=int,default=640);ap.add_argument('--enumerate',action='store_true');a=ap.parse_args();assert 120<=a.cap_mib<=850
  if a.enumerate:enumerate_new()
  else:acquire(a.cap_mib)
 if __name__=='__main__':main()
