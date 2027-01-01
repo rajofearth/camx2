@@ -1,0 +1,74 @@
+{
+  "status": "fit-only optimization",
+  "tag": "spatial-smoke",
+  "classes": [
+    "person_closes_vehicle_door",
+    "person_enters_scene_through_structure",
+    "person_enters_vehicle",
+    "person_opens_vehicle_door",
+    "person_talks_to_person",
+    "vehicle_turns_right"
+  ],
+  "plan_sha256": "17076658d931740d7e8ac9d80f4b162b12bd8f958d22d741ee5427aa78648c1a",
+  "train_sources": [
+    {
+      "clip": "2018-03-11.13-50-00.13-55-00.school.G299",
+      "role": "fit-new",
+      "date": "2018-03-11",
+      "camera": "G299",
+      "video_sha256": "4accf0b1aa289e9746ec1bf7c4d6a3112995a49842f441013f0727fb7dd30ca3",
+      "geometry_sha256": "68989365c5fab72d2f2061ac64bdce3d22912df56ad828906a7ebd7319387650",
+      "cache_hashes": {
+        "frames.npy": "870182aac92a7f6239c875d43e33615773dab08d0da47dfb204e0785eafd0247",
+        "pts.npy": "7f58e34de4b202cf8da68eb03412fd7047e01121d36412aac43abaa94863cc38",
+        "heat.npy": "66599898bd8b42992328c0cfe74640511fc7eff3e8988521762990cab9512a78"
+      },
+      "sampled_frames": 1126
+    }
+  ],
+  "counts": {
+    "windows": 60,
+    "source_count": 1,
+    "positive_by_class": {
+      "person_closes_vehicle_door": 0,
+      "person_enters_scene_through_structure": 1,
+      "person_enters_vehicle": 0,
+      "person_opens_vehicle_door": 0,
+      "person_talks_to_person": 42,
+      "vehicle_turns_right": 0
+    },
+    "opposite_negative_rows": 2,
+    "reviewed_absence_rows": 0,
+    "weak_other_rows": 315,
+    "weak_empty_rows": 0
+  },
+  "parameters": 12830,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 2.6388362725575765,
+      "presence_loss": 0.6877320249875386,
+      "boundary_loss": 2.3301450888315838,
+      "spatial_loss": 5.677767181396485,
+      "wall_s": 1.0029090200114297
+    },
+    {
+      "epoch": 2,
+      "loss": 2.2437671661376952,
+      "presence_loss": 0.4809843420982361,
+      "boundary_loss": 1.8741786400477092,
+      "spatial_loss": 5.534101327260335,
+      "wall_s": 0.6269474979926599
+    }
+  ],
+  "wall_s": 1.6331794089928735,
+  "peak_rss_kib": 482812,
+  "torch": "2.5.1+cpu",
+  "cpu_threads": 4,
+  "weight_sha256": "52782d3c97a604fbcec9d957a66d3c27f11fb19acd0ca885e386e7a04fd095f9",
+  "weight_bytes": 59513,
+  "epochs": 2,
+  "max_per_source": 60,
+  "threshold": 0.5,
+  "nms_iou": 0.5
+}

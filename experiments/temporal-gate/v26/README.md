@@ -1,0 +1,39 @@
+# V26: spatial action map and boundary head (review experiment)
+
+Status: **prototype trained on real fit footage; no accuracy claim, no promotion.** V25 pooled/flow approach failed to materially improve temporal localization. This experiment learns a spatial map per action, jointly estimates presence and onset/offset in seconds, and predicts via actual frames rather than annotation geometry at runtime. Six fixed event labels, no open-ended language, no tracking, face recognition, individual identities, or private footage. Tiny 12,830-parameter pilot is deliberately not a claimed replacement for a 2B-parameter foundation model.
+
+## Design
+
+- References: [SlowFast, ICCV 2019](https://openaccess.thecvf.com/content_ICCV_2019/papers/Feichtenhofer_SlowFast_Networks_for_Video_Recognition_ICCV_2019_paper.pdf), [R-C3D](https://arxiv.org/abs/1703.07814), [ActionFormer, ECCV 2022](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/7278_ECCV_2022_paper.php) for spatiotemporal features, supervised region/proposal learning and direct boundaries, respectively. No copied model weights.
+- Exact staged [MEVA data](https://mevadata.org/) source, CC BY 4.0 from provider. Frozen manifest has 12 previously unseen fit clips and 9 reprocessed fit clips (20 camera/day groups in 9 cameras on 3 dates), 5 untouched held clips in 3 separate camera/day groups. Original V21 dev and reserved dates/cameras excluded. Same facility; recurrent actors possible. This is not independent venue evaluation.
+- Original pinned provider annotation/source object IDs and SHA verification; source frame PTS matched within 2 ms, unmatched samples dropped explicitly; reject if >5% unmatched rather than silently invent timestamps. Geometry only used in fit as anonymous spatial action cells. Provider-empty and other label negatives weak. Reviewed empty frame runs are limited to fully context-contained anchors; not guaranteed continuous absence or exhaustive annotation.
+- CPU-only 192×112 RGB real samples with ≥0.25 s sampling gap, 8 actual frames spaced ~0.5s, stride 1s. Spatial map 24×14, class-specific attention, direct log(1+seconds) onset/offset head, BCE presence + Huber boundary + spatial distribution supervision. AdamW lr .0015, batch 8, fixed seed 2601, 8 epochs final, per-source cap 160. Final candidate threshold .5 and NMS IoU .5 predeclared. Held source decode blocked until full-fitted weights freeze. No threshold tuning after holdout.
+- V22 prior baseline exact fit and leave-camera/day OOF gate functions reused, prior 30 fit clips. Evaluate same held sources only after learned model freeze. Old fits may overlap camera/day, making comparison unmatched training-set control. Exact historical V22 weights/caches are temporary from earlier project runs; never load previous dev media.
+- Separate [Out the Window (OTW)](https://stresearch.github.io/otw/) staged outdoor data, CC BY 4.0. Bounded range acquisition verifies archive size/ETag HTTP206 and SHA256. No full 48GB transfer, ignore incomplete members, no raw content committed. Held external media not enumerated until model freeze; only verified unambiguous class mapping permissible. One conservative group until independent camera/site metadata is demonstrated. No external accuracy claim yet.
+
+## Reproduce (CPU cloud)
+```sh
+# Python 3.11, torch 2.5.1+cpu, numpy, scipy, scikit-learn, pillow, pyyaml; ffmpeg/ffprobe + curl.
+cd experiments/temporal-gate/v26
+python test_v26.py
+python ingest.py --role fit-new --workers 2
+python ingest.py --role fit-reprocessed --workers 1
+# Review conservative empty sampled-frame windows; save only anonymous interval labels
+# in /tmp/camx2-v26-work/reviewed-absence.json (empty if no verified windows).
+python train.py --smoke --epochs 2 --max-per-source 60
+python train.py
+python ingest.py --role held-new --workers 2
+python evaluate.py
+# Historic exact dependencies / cached weights from V22:
+PYTHONPATH=/tmp/camx2-diverse/deps python baseline_ingest.py
+python baseline.py
+# Optional independent source staging/pinned archive range acquisition:
+python otw_acquire.py --cap-mib 640
+python otw_acquire.py --enumerate
+```
+
+Temporary data under /tmp/camx2-v26-work. Delete raw footage and frame arrays on completion; checkpoint retains source hashes, anonymous aggregate event statistics, training/log/evaluation evidence. No model artifact in Git. Held evaluation test is not official challenge test.
+
+## First actual result
+
+One newly ingested five-minute staged CCTV clip (G299, 9,007 native frame records, 1,126 exact sampled PTS, 65 labeled events). Fit-only smoke ran on 60 real temporal windows (42 conversation positives, one enters structure positive, 2 opposite-action weighted negatives, 315 weak other-label negatives). Loss 2.63884 → 2.24377 across 2 epochs (1.633s on 4 CPU threads), presence .68773 → .48098, boundary 2.33015 → 1.87418, spatial 5.67777 → 5.53410. **Optimization smoke, not recognition accuracy, zero held data accessed.** Exact report included. Unit suite checks PTS drop/rejection, differentiable model, conservative full-context absence, and NMS. No promotion before actual held metrics.
