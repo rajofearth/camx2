@@ -34,5 +34,17 @@
     "end": 671088639,
     "bytes": 41943040,
     "sha256": "00acfe9539db055839f80707df0cedca14f658b216e7750afc7195676f3fce50"
+  },
+  {
+    "start": 671088640,
+    "end": 796917759,
+    "bytes": 125829120,
+    "sha256": "1ddbee6a1fb102d3170a64cd5af4136dcd7dba97ad74e9ea3eba5de5f63e337d"
+  },
+  {
+    "start": 796917760,
+    "end": 891289599,
+    "bytes": 94371840,
+    "sha256": "7d80946f8c9f12f85d532c7d9d5ef8edd055fadd19a2855cfb17e50fe5d7d726"
   }
 ]

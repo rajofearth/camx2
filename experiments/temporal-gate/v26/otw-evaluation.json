@@ -1,0 +1,75 @@
+{
+  "weight_sha256": "a80dc024028d5c89d8bcf5582476c8c744a63b44606cd5a1a293ff57ec170856",
+  "annotation_git_blob": "e2db9265f1294e9f6d71178ccfea374779e2f313",
+  "group": "OTW conservative single group; prior ingestion-only and new source separated",
+  "results": [
+    {
+      "member": "otw/homes/video/00398.mp4",
+      "size": 340577040,
+      "sha256": "d345a96df7ecb0ec6e0f46b4a81ece397d4c16573241cc98e135021e628d28b9",
+      "duration_s": 160.287311,
+      "split": "new-family-ingestion-only",
+      "group": "OTW-prefix-conservative-single-group",
+      "fresh": false,
+      "reason": "no unambiguous supported annotation",
+      "queries": []
+    },
+    {
+      "member": "otw/homes/video/00150.mp4",
+      "size": 21456451,
+      "sha256": "94c8948a93a74855c62f8bf30048b6d6868038f1917932eec54fb89162ef4d06",
+      "duration_s": 104.637867,
+      "split": "new-family-ingestion-only",
+      "group": "OTW-prefix-conservative-single-group",
+      "fresh": false,
+      "frames": 3136,
+      "samples": 392,
+      "max_pts_error": 0.0,
+      "events": [
+        {
+          "label": "person_talks_to_person",
+          "span": [
+            5.972633,
+            102.569133
+          ]
+        }
+      ],
+      "windows": 101,
+      "inference_wall_s": 0.4806144019967178,
+      "queries": [
+        {
+          "class_name": "person_talks_to_person",
+          "gt": [
+            [
+              5.972633,
+              102.569133
+            ]
+          ],
+          "top": {
+            "score": 0.8516130447387695,
+            "point": 101.0,
+            "span": [
+              98.48004245758057,
+              103.81142830848694
+            ]
+          },
+          "candidates": 29,
+          "top_iou": 0.04179416283210023,
+          "top_point": true
+        }
+      ]
+    },
+    {
+      "member": "otw/homes/video/00397.mp4",
+      "size": 372731019,
+      "sha256": "a1761d25d01b89cee0770818b9086e193239cafcf39bfb70af1862d0909faf5b",
+      "duration_s": 175.068456,
+      "group": "OTW-prefix-conservative-single-group",
+      "role": "external-held-acquisition-only",
+      "fresh": true,
+      "reason": "no unambiguous supported annotation",
+      "queries": []
+    }
+  ],
+  "peak_rss_kib": 379480
+}
