@@ -37,10 +37,10 @@ class SpatialActionNet(nn.Module):
   offsets=F.softplus(self.boundary(pooled)+self.boundary_bias)
   return logits,offsets,maps
 
-def loss(pred,label,weights,offset_target,heat,spatial=True):
+def loss(pred,label,weights,offset_target,heat,spatial=True,presence_pos_scale=None):
  logits,offsets,maps=pred
- valid=weights.sum().clamp_min(1)
- cls=(F.binary_cross_entropy_with_logits(logits,label,reduction='none')*weights).sum()/valid
+ pw=weights if presence_pos_scale is None else weights*torch.where(label>.5,presence_pos_scale[None,:],1.)
+ cls=(F.binary_cross_entropy_with_logits(logits,label,reduction='none')*pw).sum()/pw.sum().clamp_min(1)
  pos=(label*weights).sum().clamp_min(1)
  boundary=(F.smooth_l1_loss(offsets,offset_target,reduction='none').sum(-1)*label*weights).sum()/pos
  if spatial:
