@@ -42,8 +42,8 @@ def objective(o,t,valid):
     cw=t['clip_weights'];cl=(F.binary_cross_entropy_with_logits(o['clip'],t['clip_target'],reduction='none')*cw).sum()/cw.sum().clamp_min(1)
     return p+.5*ep+.4*d+.3*overlap+.3*cl
 
-def load_sources(caches):
-    tr,ca=cohort();manifest=R/'manifest.json';assert digest(manifest)==MANIFEST
+def load_sources(caches,registered=None):
+    tr,ca=cohort() if registered is None else ([x["clip"] for x in registered["train"]],[x["clip"] for x in registered["calibration"]]);manifest=R/'manifest.json';assert digest(manifest)==MANIFEST
     eligible={s['clip']:s for s in json.loads(manifest.read_text())['sources'] if s['role']=='fit' and s['date']!='2018-03-09'}
     review=json.loads((WORK/'reviewed-absence.json').read_text())
     new=json.loads((R/'V27B_NEW_REVIEW.json').read_text());review[new['clip']]=[r['span'] for r in new['accepted']]
@@ -54,6 +54,9 @@ def load_sources(caches):
         assert m['role']==r['role']=='fit' and m['clip']==r['clip']==clip and m['group']==r['group']==s['date']+'/'+s['camera']
         assert m['manifest_sha256']==MANIFEST and m['encoder_sha256']==EXPECTED and r['model_sha256']==ARTIFACT and r['gate']
         assert m['source_sha256']==r['source_sha256'] and m['cache_sha256']==r['old_cache_sha256']
+        if registered is not None:
+            expected=next(x for x in registered['train']+registered['calibration'] if x['clip']==clip)
+            assert all(m[k]==expected[k] for k in ('source_sha256','cache_sha256','group'))
         assert digest(f/'anonymous-spatial-cache.npz')==m['cache_sha256'] and digest(g/'vectors.npz')==r['cache_sha256']
         with np.load(f/'anonymous-spatial-cache.npz',allow_pickle=False) as a,np.load(g/'vectors.npz',allow_pickle=False) as b:
             valid=a['valid'];pts=a['anchor_pts'];assert np.array_equal(valid,b['valid']) and np.array_equal(pts,b['anchor_pts'],equal_nan=True)
@@ -61,7 +64,7 @@ def load_sources(caches):
             fresh=b['features'].astype(np.float32)
         t=make_targets(pts,valid,m['events'],review.get(clip,[]),class_names=list(SUPPORTED))
         rows.append(dict(clip=clip,group=m['group'],events=m['events'],old=old,fresh=fresh,valid=valid,pts=pts,targets=t,review=review.get(clip,[]),source_sha256=m['source_sha256'],old_cache_sha256=m['cache_sha256'],new_cache_sha256=r['cache_sha256']))
-    return rows[:12],rows[12:]
+    return rows[:len(tr)],rows[len(tr):]
 def norm(train,arm):
     x=np.concatenate([s[arm][s['valid']] for s in train]);return x.mean(0),x.std(0).clip(1e-4)
 def x_input(row,arm,stats):
@@ -104,16 +107,20 @@ def score(arm,ca,output,freeze):
         dur[c]=dict(truth=summary([b-a for r in q for a,b in r['truth']]),pred=summary([p['span'][1]-p['span'][0] for r in q for p in r['predictions']]))
     return dict(arm=arm,metrics=summarize_queries(rows),duration_s=dur,forward_s=forward,decode_s=decode,groups={g:summarize_queries([r for r in rows if r['group']==g])['micro'] for g in sorted({r['group'] for r in rows})})
 def main():
-    p=argparse.ArgumentParser();p.add_argument('--cache',type=pathlib.Path,required=True);p.add_argument('--out',type=pathlib.Path,required=True);a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('--cache',type=pathlib.Path,required=True);p.add_argument('--out',type=pathlib.Path,required=True);p.add_argument('--expanded',action='store_true');a=p.parse_args()
     torch.set_num_threads(4);torch.set_num_interop_threads(1)
     if a.out.exists():raise ValueError('refuse overwrite')
-    tr,ca=load_sources(a.cache);a.out.mkdir()
-    f=dict(protocol=digest(R/'V28_FEASIBILITY_PROTOCOL.md'),model=ARTIFACT,train=[{k:r[k] for k in ('clip','group','source_sha256','old_cache_sha256','new_cache_sha256')} for r in tr],calibration=[{k:r[k] for k in ('clip','group','source_sha256','old_cache_sha256','new_cache_sha256')} for r in ca],epochs=8,seed=2702)
+    registered=None
+    if a.expanded:
+        from v28_expand import registered_freeze
+        registered=registered_freeze()
+    tr,ca=load_sources(a.cache,registered);a.out.mkdir()
+    f=dict(protocol=digest(R/('V28_EXPANDED_PROTOCOL.md' if a.expanded else 'V28_FEASIBILITY_PROTOCOL.md')),model=ARTIFACT,registered_freeze=digest(R/'V28_EXPANDED_FREEZE.json') if a.expanded else None,train=[{k:r[k] for k in ('clip','group','source_sha256','old_cache_sha256','new_cache_sha256')} for r in tr],calibration=[{k:r[k] for k in ('clip','group','source_sha256','old_cache_sha256','new_cache_sha256')} for r in ca],epochs=8,seed=2702)
     path=a.out/'freeze.json';path.write_text(json.dumps(f,indent=2)+'\n');sha=digest(path)
     a1,c1=train('old',tr,a.out,sha);a2,c2=train('fresh',tr,a.out,sha)
     assert c1.keys()==c2.keys() and all(torch.equal(c1[k],c2[k]) for k in c1)
     ev=[score(k,ca,a.out,sha) for k in ('old','fresh')]
     def ap(e):return {g:v['provider_label_metrics']['0.5']['ap'] for g,v in e['groups'].items() if v['provider_label_metrics']['0.5']['ap'] is not None}
-    report=dict(status='studied fit-only matched representation ablation; not independent or releasable',freeze_sha256=sha,held_opened=0,march9_scored=0,train_count=12,calibration_count=8,training=[a1,a2],evaluation=ev,paired_group_AP50=paired_group_bootstrap(ap(ev[1]),ap(ev[0])),peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+    report=dict(status='studied fit-only matched representation ablation; not independent or releasable',freeze_sha256=sha,held_opened=0,march9_scored=0,train_count=len(tr),calibration_count=len(ca),training=[a1,a2],evaluation=ev,paired_group_AP50=paired_group_bootstrap(ap(ev[1]),ap(ev[0])),peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
     (a.out/'report.json').write_text(json.dumps(report,indent=2,allow_nan=False)+'\n');print(json.dumps(report,allow_nan=False),flush=True)
 if __name__=='__main__':main()

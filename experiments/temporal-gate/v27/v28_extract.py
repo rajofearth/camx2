@@ -60,11 +60,17 @@ def prep(frame):
     y,x=(172-nh)//2,(172-nw)//2;out[y:y+nh,x:x+nw]=arr
     return np.ascontiguousarray(out.transpose(2,0,1)[None],dtype=np.float32)/255.
 
-def stage(s,prev,old,stream,tmp):
+def download(s,prev,tmp):
     video=tmp/'temporary.avi';headers=tmp/'headers.txt';start=time.monotonic()
     subprocess.run(['curl','-fLsS','--retry','1','--max-time','240','--max-filesize',str(s['size']),'-D',str(headers),'-o',str(video),ing.URL+s['key']],check=True)
     if video.stat().st_size!=s['size'] or digest(video)!=prev['source_sha256']:raise ValueError('source changed')
-    transfer=time.monotonic()-start;t=time.monotonic();native=ing.source_probe(video);sp=ing.spec(video);probe=time.monotonic()-t
+    return time.monotonic()-start
+
+def stage(s,prev,old,stream,tmp,prefetched_transfer=None):
+    video=tmp/'temporary.avi';headers=tmp/'headers.txt'
+    transfer=download(s,prev,tmp) if prefetched_transfer is None else prefetched_transfer
+    if video.stat().st_size!=s['size'] or digest(video)!=prev['source_sha256']:raise ValueError('staged source changed')
+    t=time.monotonic();native=ing.source_probe(video);sp=ing.spec(video);probe=time.monotonic()-t
     t=time.monotonic();sampled,frames=ing.decode(video,sp);ids,pts,error,keep=ing.match_pts(native,sampled);frames=frames[keep];decode=time.monotonic()-t
     video.unlink();headers.unlink()
     assert len(native)==prev['decoded_native_frames'] and len(pts)==prev['actual_sample_pts']
