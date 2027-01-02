@@ -1,0 +1,226 @@
+{
+  "status": "non-training invariants only; no optimizer step; no held or March9",
+  "parameters": 88714,
+  "wall_s": 2.089612191000924,
+  "peak_rss_kib": 237460,
+  "rows": [
+    {
+      "clip": "2018-03-11.16-35-00.16-40-00.school.G639",
+      "source_sha256": "24caca00faa5542c11dbe13673c3a2604411b88264f26c454c145624a989dcef",
+      "cache_sha256": "fd870543023d947ef467d1e110442411939e7f417d57fe2cfea5fec6137812a2",
+      "valid_anchor_count": 297,
+      "loss_finite": 8.712127685546875,
+      "levels": [
+        {
+          "stride": 1,
+          "valid": 297,
+          "positive_anchors": [
+            52,
+            25
+          ],
+          "event_balanced_positive_weight": [
+            37.0,
+            4.0
+          ],
+          "boundary_weight": [
+            37.0,
+            4.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 2,
+          "valid": 148,
+          "positive_anchors": [
+            0,
+            0
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            0.0
+          ],
+          "boundary_weight": [
+            0.0,
+            0.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 4,
+          "valid": 73,
+          "positive_anchors": [
+            0,
+            13
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            1.0
+          ],
+          "boundary_weight": [
+            0.0,
+            1.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 8,
+          "valid": 36,
+          "positive_anchors": [
+            0,
+            0
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            0.0
+          ],
+          "boundary_weight": [
+            0.0,
+            0.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 16,
+          "valid": 17,
+          "positive_anchors": [
+            0,
+            0
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            0.0
+          ],
+          "boundary_weight": [
+            0.0,
+            0.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    },
+    {
+      "clip": "2018-03-11.11-50-00.11-55-00.school.G330",
+      "source_sha256": "6cefbe6ffaee3c404d329e8d6d6d879a46473729494c74c79b4944c7d21f020a",
+      "cache_sha256": "886ea9d7d47a51ded2a0c33fbc0a6cd8f89c446fa47d91fb54d5d8f5d903bd4a",
+      "valid_anchor_count": 297,
+      "loss_finite": 23.512035369873047,
+      "levels": [
+        {
+          "stride": 1,
+          "valid": 297,
+          "positive_anchors": [
+            18,
+            79
+          ],
+          "event_balanced_positive_weight": [
+            9.0,
+            7.0
+          ],
+          "boundary_weight": [
+            9.0,
+            6.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 2,
+          "valid": 148,
+          "positive_anchors": [
+            0,
+            34
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            5.0
+          ],
+          "boundary_weight": [
+            0.0,
+            3.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 4,
+          "valid": 73,
+          "positive_anchors": [
+            0,
+            39
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            4.0
+          ],
+          "boundary_weight": [
+            0.0,
+            2.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 8,
+          "valid": 36,
+          "positive_anchors": [
+            0,
+            24
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            7.000000476837158
+          ],
+          "boundary_weight": [
+            0.0,
+            4.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "stride": 16,
+          "valid": 17,
+          "positive_anchors": [
+            0,
+            13
+          ],
+          "event_balanced_positive_weight": [
+            0.0,
+            6.0
+          ],
+          "boundary_weight": [
+            0.0,
+            1.0
+          ],
+          "reviewed_negative_weight": [
+            0.0,
+            0.0
+          ]
+        }
+      ]
+    }
+  ]
+}
