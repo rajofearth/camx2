@@ -1,0 +1,10 @@
+{
+  "accepted": false,
+  "reason": "moving/nonstable baseline or widespread changes",
+  "quality": {
+    "baseline_noise": 89.72212219238281,
+    "global_change_p90": 0.0,
+    "changed_area": 0.0
+  },
+  "compute_s": 0.00016642200000660523
+}

@@ -1,0 +1,740 @@
+[
+  {
+    "query": "a grebe bird standing over a nest containing a pale egg among reeds",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.10367395899993426,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000006",
+        "pts_s": 10.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.09584677219390869,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2942456603050232,
+        "candidate_start_s": 5.0,
+        "candidate_end_s": 15.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000015",
+        "pts_s": 27.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.04650000110268593,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.288810133934021,
+        "candidate_start_s": 22.0,
+        "candidate_end_s": 32.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000025",
+        "pts_s": 50.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.027044663205742836,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2874569892883301,
+        "candidate_start_s": 45.0,
+        "candidate_end_s": 55.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000000",
+        "pts_s": 0.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2853384017944336,
+        "candidate_start_s": 0,
+        "candidate_end_s": 5.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000083",
+        "pts_s": 190.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.07790268212556839,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2758451998233795,
+        "candidate_start_s": 185.0,
+        "candidate_end_s": 195.0
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.36363636363636365,
+      "events": [
+        {
+          "truth": [
+            0,
+            27.5
+          ],
+          "hit": true,
+          "coverage": 0.36363636363636365
+        }
+      ]
+    },
+    "metrics_top5": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.7454545454545455,
+      "events": [
+        {
+          "truth": [
+            0,
+            27.5
+          ],
+          "hit": true,
+          "coverage": 0.7454545454545455
+        }
+      ]
+    },
+    "truth_negative": false
+  },
+  {
+    "query": "a close-up of a grebe sitting on a reed nest with striped baby chicks riding on its back",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.07220103999998173,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000171",
+        "pts_s": 342.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.07052105665206909,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.31919506192207336,
+        "candidate_start_s": 337.0,
+        "candidate_end_s": 347.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000079",
+        "pts_s": 182.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.042989470064640045,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.3176957368850708,
+        "candidate_start_s": 177.0,
+        "candidate_end_s": 187.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000148",
+        "pts_s": 304.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.08121640980243683,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.3173760175704956,
+        "candidate_start_s": 299.0,
+        "candidate_end_s": 309.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000006",
+        "pts_s": 10.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.09584677219390869,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.31632328033447266,
+        "candidate_start_s": 5.0,
+        "candidate_end_s": 15.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000050",
+        "pts_s": 112.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.06790268421173096,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.31584304571151733,
+        "candidate_start_s": 107.0,
+        "candidate_end_s": 117.0
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": 0.0,
+      "mean_interval_coverage": 0.0,
+      "events": [
+        {
+          "truth": [
+            162.5,
+            187.5
+          ],
+          "hit": false,
+          "coverage": 0.0
+        }
+      ]
+    },
+    "metrics_top5": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.4,
+      "events": [
+        {
+          "truth": [
+            162.5,
+            187.5
+          ],
+          "hit": true,
+          "coverage": 0.4
+        }
+      ]
+    },
+    "truth_negative": false
+  },
+  {
+    "query": "a grebe swimming in water beside tall green reeds with a striped baby bird",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.06479902799992487,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000148",
+        "pts_s": 304.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.08121640980243683,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.3242855668067932,
+        "candidate_start_s": 299.0,
+        "candidate_end_s": 309.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000110",
+        "pts_s": 240.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.05103558301925659,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.31542059779167175,
+        "candidate_start_s": 235.0,
+        "candidate_end_s": 245.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000171",
+        "pts_s": 342.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.07052105665206909,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.31401899456977844,
+        "candidate_start_s": 337.0,
+        "candidate_end_s": 347.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000128",
+        "pts_s": 270.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.10421168804168701,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.31113818287849426,
+        "candidate_start_s": 265.0,
+        "candidate_end_s": 275.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000134",
+        "pts_s": 280.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.09165577590465546,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.31011801958084106,
+        "candidate_start_s": 275.0,
+        "candidate_end_s": 285.0
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.06666666666666667,
+      "events": [
+        {
+          "truth": [
+            202.5,
+            352.5
+          ],
+          "hit": true,
+          "coverage": 0.06666666666666667
+        }
+      ]
+    },
+    "metrics_top5": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.3333333333333333,
+      "events": [
+        {
+          "truth": [
+            202.5,
+            352.5
+          ],
+          "hit": true,
+          "coverage": 0.3333333333333333
+        }
+      ]
+    },
+    "truth_negative": false
+  },
+  {
+    "query": "a distant bird swimming in a pond in front of a large bank of yellow iris flowers",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.042822080999940226,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000180",
+        "pts_s": 370.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.011507262475788593,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.3118254542350769,
+        "candidate_start_s": 365.0,
+        "candidate_end_s": 375.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000178",
+        "pts_s": 360.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.012140159495174885,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.3102872669696808,
+        "candidate_start_s": 355.0,
+        "candidate_end_s": 365.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000183",
+        "pts_s": 385.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.010401234962046146,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.30852368474006653,
+        "candidate_start_s": 380.0,
+        "candidate_end_s": 390.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000187",
+        "pts_s": 405.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.015877269208431244,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.3084513545036316,
+        "candidate_start_s": 400.0,
+        "candidate_end_s": 410.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000185",
+        "pts_s": 395.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.01027850341051817,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.30622485280036926,
+        "candidate_start_s": 390.0,
+        "candidate_end_s": 400.0
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.18181818181818182,
+      "events": [
+        {
+          "truth": [
+            352.5,
+            407.5
+          ],
+          "hit": true,
+          "coverage": 0.18181818181818182
+        }
+      ]
+    },
+    "metrics_top5": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.8636363636363636,
+      "events": [
+        {
+          "truth": [
+            352.5,
+            407.5
+          ],
+          "hit": true,
+          "coverage": 0.8636363636363636
+        }
+      ]
+    },
+    "truth_negative": false
+  },
+  {
+    "query": "an adult grebe and a striped juvenile swimming side by side in golden evening light on open water",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.025832446000094933,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000278",
+        "pts_s": 590.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.0817737877368927,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.299200177192688,
+        "candidate_start_s": 585.0,
+        "candidate_end_s": 595.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000268",
+        "pts_s": 574.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.06804285198450089,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.29564160108566284,
+        "candidate_start_s": 569.0,
+        "candidate_end_s": 579.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000245",
+        "pts_s": 517.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.0535370372235775,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2924886643886566,
+        "candidate_start_s": 512.0,
+        "candidate_end_s": 522.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000256",
+        "pts_s": 545.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.043835870921611786,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.28926998376846313,
+        "candidate_start_s": 540.0,
+        "candidate_end_s": 550.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000287",
+        "pts_s": 615.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.03662998974323273,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.28654763102531433,
+        "candidate_start_s": 610.0,
+        "candidate_end_s": 618.12
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": 0.0,
+      "mean_interval_coverage": 0.0,
+      "events": [
+        {
+          "truth": [
+            482.5,
+            532.5
+          ],
+          "hit": false,
+          "coverage": 0.0
+        }
+      ]
+    },
+    "metrics_top5": {
+      "event_recall": 1.0,
+      "mean_interval_coverage": 0.2,
+      "events": [
+        {
+          "truth": [
+            482.5,
+            532.5
+          ],
+          "hit": true,
+          "coverage": 0.2
+        }
+      ]
+    },
+    "truth_negative": false
+  },
+  {
+    "query": "a large elephant standing on a grassy field",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.024521711000033974,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000259",
+        "pts_s": 550.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.07374546676874161,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.248671293258667,
+        "candidate_start_s": 545.0,
+        "candidate_end_s": 555.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000273",
+        "pts_s": 582.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.042010895907878876,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2367861419916153,
+        "candidate_start_s": 577.0,
+        "candidate_end_s": 587.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000253",
+        "pts_s": 535.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.03988126665353775,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2361997365951538,
+        "candidate_start_s": 530.0,
+        "candidate_end_s": 540.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000184",
+        "pts_s": 390.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.009993101470172405,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2330491542816162,
+        "candidate_start_s": 385.0,
+        "candidate_end_s": 395.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000187",
+        "pts_s": 405.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.015877269208431244,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2281234860420227,
+        "candidate_start_s": 400.0,
+        "candidate_end_s": 410.0
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": null,
+      "mean_interval_coverage": null,
+      "events": []
+    },
+    "metrics_top5": {
+      "event_recall": null,
+      "mean_interval_coverage": null,
+      "events": []
+    },
+    "truth_negative": true
+  },
+  {
+    "query": "an airplane flying above the pond",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.02481867799997417,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000197",
+        "pts_s": 425.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.04091103747487068,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.26167380809783936,
+        "candidate_start_s": 420.0,
+        "candidate_end_s": 430.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000271",
+        "pts_s": 579.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.05947131663560867,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2614397704601288,
+        "candidate_start_s": 574.0,
+        "candidate_end_s": 584.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000253",
+        "pts_s": 535.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.03988126665353775,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2542838454246521,
+        "candidate_start_s": 530.0,
+        "candidate_end_s": 540.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000279",
+        "pts_s": 592.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.059161584824323654,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.25311702489852905,
+        "candidate_start_s": 587.0,
+        "candidate_end_s": 597.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000124",
+        "pts_s": 264.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.060585327446460724,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.25179293751716614,
+        "candidate_start_s": 259.0,
+        "candidate_end_s": 269.0
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": null,
+      "mean_interval_coverage": null,
+      "events": []
+    },
+    "metrics_top5": {
+      "event_recall": null,
+      "mean_interval_coverage": null,
+      "events": []
+    },
+    "truth_negative": true
+  },
+  {
+    "query": "a domestic dog running along the shore",
+    "candidate_only": true,
+    "presence_status": "requires_verification",
+    "query_wall_s": 0.027718869000182167,
+    "ranked_segments": [
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000273",
+        "pts_s": 582.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.042010895907878876,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2759586572647095,
+        "candidate_start_s": 577.0,
+        "candidate_end_s": 587.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000261",
+        "pts_s": 554.0,
+        "reason": "motion",
+        "mean_abs_delta": 0.0600421242415905,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.2720499634742737,
+        "candidate_start_s": 549.0,
+        "candidate_end_s": 559.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000253",
+        "pts_s": 535.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.03988126665353775,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.27059313654899597,
+        "candidate_start_s": 530.0,
+        "candidate_end_s": 540.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000218",
+        "pts_s": 470.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.03813507780432701,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.26785776019096375,
+        "candidate_start_s": 465.0,
+        "candidate_end_s": 475.0
+      },
+      {
+        "id": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca:000264",
+        "pts_s": 565.0,
+        "reason": "uniform",
+        "mean_abs_delta": 0.023797746747732162,
+        "video_sha256": "5b96a2deef53240ef36894e57e763913751904886517ff49ce53dc2e2adb47ca",
+        "source": "clip-image",
+        "model_sha256": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+        "cosine": 0.255980521440506,
+        "candidate_start_s": 560.0,
+        "candidate_end_s": 570.0
+      }
+    ],
+    "sample_count": 288,
+    "max_sample_gap_s": 5.0,
+    "metrics_top1": {
+      "event_recall": null,
+      "mean_interval_coverage": null,
+      "events": []
+    },
+    "metrics_top5": {
+      "event_recall": null,
+      "mean_interval_coverage": null,
+      "events": []
+    },
+    "truth_negative": true
+  }
+]

@@ -1,0 +1,12 @@
+test_distinct_event_mean (__main__.Contract.test_distinct_event_mean) ... ok
+test_embedding_normalization (__main__.Contract.test_embedding_normalization) ... ok
+test_negative_explicit_unknown (__main__.Contract.test_negative_explicit_unknown) ... ok
+test_no_overlap (__main__.Contract.test_no_overlap) ... ok
+test_reject_nonfinite (__main__.Contract.test_reject_nonfinite) ... ok
+test_reject_zero (__main__.Contract.test_reject_zero) ... ok
+test_union_not_double_counted (__main__.Contract.test_union_not_double_counted) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.004s
+
+OK

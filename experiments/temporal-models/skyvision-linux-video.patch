@@ -1,0 +1,56 @@
+diff --git a/src/core/video_pipe.cpp b/src/core/video_pipe.cpp
+index cd2ac0d..25fad6a 100644
+--- a/src/core/video_pipe.cpp
++++ b/src/core/video_pipe.cpp
+@@ -26,7 +26,9 @@ static std::string find_ffmpeg() {
+     if (const char * e = getenv("FFMPEG")) {
+         std::string p = e;
+         // cmd.exe cannot launch a quoted command whose path uses forward slashes
++        #ifdef _WIN32
+         std::replace(p.begin(), p.end(), '/', '\\');
++        #endif
+         return p;
+     }
+ #ifdef _WIN32
+@@ -35,7 +37,11 @@ static std::string find_ffmpeg() {
+     const char * candidates[] = { "ffmpeg" };
+ #endif
+     for (const char * c : candidates) {
++#ifdef _WIN32
+         std::string cmd = std::string(c) + " -version 2>NUL >NUL";
++#else
++        std::string cmd = std::string(c) + " -version 2>/dev/null >/dev/null";
++#endif
+         if (system(cmd.c_str()) == 0) return c;
+     }
+     return {};
+@@ -47,7 +53,11 @@ static bool probe_metadata(const std::string & ffmpeg, const std::string & path,
+                            double & duration, int & w, int & h) {
+     // wrap the whole line in an extra quote pair: cmd /c otherwise strips the leading
+     // quote of a quoted exe path and mangles the command
++#ifdef _WIN32
+     std::string cmd = "\"\"" + ffmpeg + "\" -i \"" + path + "\" -f null - 2>&1\"";
++#else
++    std::string cmd = "\"" + ffmpeg + "\" -i \"" + path + "\" -f null - 2>&1";
++#endif
+     FILE * p = popen(cmd.c_str(), "r");
+     if (!p) return false;
+     std::string buf;
+@@ -102,10 +112,17 @@ bool load_video_file(const std::string & path, double fps, int max_frames, Media
+ 
+     char vf[128];
+     snprintf(vf, sizeof(vf), "fps=%.4f", eff_fps);
++#ifdef _WIN32
+     std::string cmd = "\"\"" + ffmpeg + "\" -nostdin -hide_banner -loglevel error -i \"" + path + "\" -vf " + vf +
+                       " -frames:v " + std::to_string(n) +
+                       " -pix_fmt rgb24 -f rawvideo -\"";
+     FILE * p = popen(cmd.c_str(), "rb");
++#else
++    std::string cmd = "\"" + ffmpeg + "\" -nostdin -hide_banner -loglevel error -i \"" + path + "\" -vf " + vf +
++                      " -frames:v " + std::to_string(n) +
++                      " -pix_fmt rgb24 -f rawvideo -";
++    FILE * p = popen(cmd.c_str(), "r");
++#endif
+     if (!p) { fprintf(stderr, "cannot spawn ffmpeg\n"); return false; }
+ 
+     out.kind = MediaKind::Video;

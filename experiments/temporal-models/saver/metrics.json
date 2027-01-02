@@ -1,0 +1,71 @@
+{
+  "model": "SAVER-0.8B Q4_K_M + exact-source F16 vision projector",
+  "runtime_commit": "4ce0974e706b419540b3b3e94d08210963761654",
+  "hardware": "shared EPYC cloud x64 CPU, 4 threads, not Snapdragon",
+  "sparse_preparation_included": false,
+  "source_duration_s": 50.033058,
+  "image_max_tokens": 128,
+  "context": 4096,
+  "hover_ground_truth_s": [
+    18.0,
+    37.75
+  ],
+  "postflight_ground_truth_s": [
+    39.75,
+    50.033058
+  ],
+  "observations": [
+    {
+      "mode": "cold",
+      "fps": 0.1,
+      "source_frames": 5,
+      "wall_seconds": 17.131375136999964,
+      "sampled_peak_rss_kib": 1299544,
+      "raw_span_s": [
+        0.0,
+        41.0
+      ],
+      "iou": 0.482
+    },
+    {
+      "mode": "cold",
+      "fps": 0.2,
+      "source_frames": 10,
+      "wall_seconds": 48.885330675000034,
+      "sampled_peak_rss_kib": 1305912,
+      "raw_span_s": [
+        0.0,
+        41.0
+      ],
+      "iou": 0.482
+    },
+    {
+      "mode": "warm",
+      "fps": 0.1,
+      "source_frames": 5,
+      "wall_seconds": 13.279683878000014,
+      "server_startup_seconds": 5.721549880999987,
+      "server_peak_rss_kib": 1346800,
+      "raw_span_s": [
+        0.0,
+        41.0
+      ],
+      "iou": 0.482,
+      "cached_prompt_tokens": 0
+    },
+    {
+      "mode": "warm-postflight",
+      "fps": 0.1,
+      "source_frames": 5,
+      "wall_seconds": 11.88404648200003,
+      "server_peak_rss_kib": 1346800,
+      "raw_span_s": [
+        17.0,
+        42.0
+      ],
+      "iou": 0.068,
+      "cached_prompt_tokens": 0
+    }
+  ],
+  "note": "Speed gate only on prepared sparse video; accuracy gate failed, optional experiment, not production default."
+}

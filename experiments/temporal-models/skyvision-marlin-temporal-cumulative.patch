@@ -1,0 +1,328 @@
+diff --git a/src/core/ggml_dump.hpp b/src/core/ggml_dump.hpp
+index b880f8a..be164ec 100644
+--- a/src/core/ggml_dump.hpp
++++ b/src/core/ggml_dump.hpp
+@@ -21,6 +21,7 @@
+ 
+ #include <cstdint>
+ #include <cstdio>
++#include <cstring>
+ #include <string>
+ #include <vector>
+ 
+diff --git a/src/core/tokenizer.cpp b/src/core/tokenizer.cpp
+index 8d4f897..fe1d358 100644
+--- a/src/core/tokenizer.cpp
++++ b/src/core/tokenizer.cpp
+@@ -1,4 +1,5 @@
+ #include "tokenizer.hpp"
++#include <cstdint>
+ 
+ #include "unicode_ranges.inc"
+ #include "vqa_util.hpp"
+diff --git a/src/core/video_pipe.cpp b/src/core/video_pipe.cpp
+index cd2ac0d..25fad6a 100644
+--- a/src/core/video_pipe.cpp
++++ b/src/core/video_pipe.cpp
+@@ -26,7 +26,9 @@ static std::string find_ffmpeg() {
+     if (const char * e = getenv("FFMPEG")) {
+         std::string p = e;
+         // cmd.exe cannot launch a quoted command whose path uses forward slashes
++        #ifdef _WIN32
+         std::replace(p.begin(), p.end(), '/', '\\');
++        #endif
+         return p;
+     }
+ #ifdef _WIN32
+@@ -35,7 +37,11 @@ static std::string find_ffmpeg() {
+     const char * candidates[] = { "ffmpeg" };
+ #endif
+     for (const char * c : candidates) {
++#ifdef _WIN32
+         std::string cmd = std::string(c) + " -version 2>NUL >NUL";
++#else
++        std::string cmd = std::string(c) + " -version 2>/dev/null >/dev/null";
++#endif
+         if (system(cmd.c_str()) == 0) return c;
+     }
+     return {};
+@@ -47,7 +53,11 @@ static bool probe_metadata(const std::string & ffmpeg, const std::string & path,
+                            double & duration, int & w, int & h) {
+     // wrap the whole line in an extra quote pair: cmd /c otherwise strips the leading
+     // quote of a quoted exe path and mangles the command
++#ifdef _WIN32
+     std::string cmd = "\"\"" + ffmpeg + "\" -i \"" + path + "\" -f null - 2>&1\"";
++#else
++    std::string cmd = "\"" + ffmpeg + "\" -i \"" + path + "\" -f null - 2>&1";
++#endif
+     FILE * p = popen(cmd.c_str(), "r");
+     if (!p) return false;
+     std::string buf;
+@@ -102,10 +112,17 @@ bool load_video_file(const std::string & path, double fps, int max_frames, Media
+ 
+     char vf[128];
+     snprintf(vf, sizeof(vf), "fps=%.4f", eff_fps);
++#ifdef _WIN32
+     std::string cmd = "\"\"" + ffmpeg + "\" -nostdin -hide_banner -loglevel error -i \"" + path + "\" -vf " + vf +
+                       " -frames:v " + std::to_string(n) +
+                       " -pix_fmt rgb24 -f rawvideo -\"";
+     FILE * p = popen(cmd.c_str(), "rb");
++#else
++    std::string cmd = "\"" + ffmpeg + "\" -nostdin -hide_banner -loglevel error -i \"" + path + "\" -vf " + vf +
++                      " -frames:v " + std::to_string(n) +
++                      " -pix_fmt rgb24 -f rawvideo -";
++    FILE * p = popen(cmd.c_str(), "r");
++#endif
+     if (!p) { fprintf(stderr, "cannot spawn ffmpeg\n"); return false; }
+ 
+     out.kind = MediaKind::Video;
+diff --git a/src/models/marlin/marlin_model.cpp b/src/models/marlin/marlin_model.cpp
+index c79e7e4..0aa806d 100644
+--- a/src/models/marlin/marlin_model.cpp
++++ b/src/models/marlin/marlin_model.cpp
+@@ -1,3 +1,4 @@
++#include <climits>
+ // marlin_model.cpp - Marlin-2B backend (Qwen3.5 hybrid text + Qwen3-VL ViT).
+ //
+ // Text decoder: 24 layers, 18 gated-delta linear-attention layers + 6 full
+@@ -33,6 +34,7 @@
+ #include "stage_buf.hpp"
+ #include "../videochat3/vc3_preprocess.hpp"   // smart_resize / resize_bicubic_antialias
+ #include "marlin_preprocess.hpp"
++#include "temporal_prompt.hpp"
+ 
+ #include <algorithm>
+ #include <chrono>
+@@ -107,7 +109,7 @@ private:
+     bool run_text(TextGraph & g, const std::vector<int> & toks,
+                   const std::vector<float> * img_feats, const std::vector<int> * img_pos,
+                   const std::vector<int> & mpos, std::vector<float> & logits_out);
+-    std::string render_prompt(int n_img_tokens, const std::string & user_text, bool video) const;
++    std::string render_prompt(int n_img_tokens, const std::string & user_text, bool video, const std::vector<double> & centers = {}) const;
+     int sample(const std::vector<float> & logits, const vqa::GenParams & gp);
+     void dump(const ggml_cgraph * gf, const char * name);
+ 
+@@ -154,7 +156,6 @@ private:
+ 
+     ggml_gallocr_t allocr = nullptr;
+     int n_past = 0;
+-    std::vector<int> last_mpos;          // 3-axis position of the last prompt token
+     int mrope_delta = 0;                 // continuation offset (get_rope_index)
+ 
+     // static decode graph (T=1): same gf object across steps -> CUDA graph capture
+@@ -1043,6 +1044,7 @@ bool Marlin::run_text(TextGraph & g, const std::vector<int> & toks,
+     const int S = n_past + T;
+     if (S > n_ctx) { fprintf(stderr, "context overflow (%d > %d)\n", S, n_ctx); return false; }
+     const int n_img = (img_feats && img_pos) ? (int)(img_feats->size() / n_embd) : 0;
++    if (n_img > 0 && (int)img_pos->size()!=n_img) return false;
+     static const bool prof = getenv("MARLIN_PROF") != nullptr;
+     static double tb = 0, ta = 0, tc = 0; static int ns = 0;
+     auto tick = []() { return std::chrono::steady_clock::now(); };
+@@ -1140,20 +1142,20 @@ bool Marlin::run_text(TextGraph & g, const std::vector<int> & toks,
+     return true;
+ }
+ 
+-std::string Marlin::render_prompt(int n_img_tokens, const std::string & user_text, bool video) const {
+-    // chat_template.jinja: single vision block for the whole video, plain text
+-    // prompt after it (Marlin's training format; timestamps live in the mrope
+-    // t-axis, not in the prompt text)
++std::string Marlin::render_prompt(int n_img_tokens, const std::string & user_text, bool video,
++                                  const std::vector<double> & centers) const {
+     std::string s = "<|im_start|>user\n";
+     if (n_img_tokens > 0) {
+-        const char * pad = video ? "<|video_pad|>" : "<|image_pad|>";
+-        s += "<|vision_start|>";
+-        for (int i = 0; i < n_img_tokens; i++) s += pad;
+-        s += "<|vision_end|>";
++        if (video) {
++            if (centers.empty() || n_img_tokens % (int)centers.size()) throw std::invalid_argument("video group mismatch");
++            s += marlin_temporal::visual_blocks(centers, n_img_tokens/(int)centers.size());
++        } else {
++            s += "<|vision_start|>";
++            for (int i = 0; i < n_img_tokens; ++i) s += "<|image_pad|>";
++            s += "<|vision_end|>";
++        }
+     }
+     s += user_text;
+-    // official chat template: the assistant prefix carries the ms-swift
+-    // non-thinking artifact, so generations start clean
+     s += "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n";
+     return s;
+ }
+@@ -1195,8 +1197,18 @@ bool Marlin::ask(const vqa::MediaInput & media, const std::string & prompt,
+     int grid[3] = {0, 0, 0};     // (temporal steps, merged h, merged w)
+     const auto tv0 = std::chrono::steady_clock::now();
+     const bool video_kind = media.kind == vqa::MediaKind::Video;
++    std::vector<double> time_centers;
++    if (video_kind) {
++        if (media.timestamps.size()!=media.frames.size()) { fprintf(stderr,"missing frame timestamps\n");return false; }
++        try { time_centers=marlin_temporal::centers(media.timestamps,vc.temporal_patch); }
++        catch(const std::exception& e) { fprintf(stderr,"video timing: %s\n",e.what());return false; }
++        fprintf(stderr,"temporal group centers (seconds):");
++        for(double t:time_centers) fprintf(stderr," %.1f",t);
++        fprintf(stderr,"\n");
++    }
+     {
+-        const int text_overhead = (int)tok_.encode(render_prompt(1, user_text, video_kind)).size();
++        const int dummy = video_kind ? (int)time_centers.size() : 1;
++        const int text_overhead = (int)tok_.encode(render_prompt(dummy,user_text,video_kind,time_centers)).size() - dummy;
+         const int budget = n_ctx - gp.max_tokens - text_overhead - 16;
+         if (budget <= 0) {
+             fprintf(stderr, "n_ctx %d too small: prompt %d tokens + max_new %d leaves nothing for the image\n",
+@@ -1228,53 +1240,18 @@ bool Marlin::ask(const vqa::MediaInput & media, const std::string & prompt,
+     fprintf(stderr, "[perf] vision encode: %.0f ms (%d tokens)\n",
+             std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-tv0).count(), n_img);
+ 
+-    const std::string text = render_prompt(n_img, user_text, video_kind);
++    if(video_kind && grid[0]!=(int)time_centers.size()) { fprintf(stderr,"vision temporal grid mismatch\n");return false; }
++    const std::string text = render_prompt(n_img,user_text,video_kind,time_centers);
+     const std::vector<int> ids = tok_.encode(text);
+     const int pad_id = video_kind ? id_video_pad : id_image_pad;
+-    std::vector<int> img_pos;
+-    for (int i = 0; i < (int)ids.size(); i++) if (ids[i] == pad_id) img_pos.push_back(i);
+-    if ((int)img_pos.size() != n_img) {
+-        fprintf(stderr, "placeholder mismatch: %d pad tokens vs %d vision tokens\n",
+-                (int)img_pos.size(), n_img);
+-        if (n_img > 0) return false;
+-    }
+-
+-    // mrope position ids (get_rope_index): text runs share (p,p,p); the vision
+-    // run uses (t, h, w) over the merged grid; after a vision segment the text
+-    // counter advances by max(h, w)
+-    std::vector<int> mpos;
+-    mpos.reserve((size_t)4 * ids.size());
+-    {
+-        std::vector<int> axis[3];
+-        int cur = 0;
+-        for (size_t i = 0; i < ids.size();) {
+-            if ((int)i == (img_pos.empty() ? -1 : img_pos[0]) && !img_pos.empty()) {
+-                // whole vision run
+-                const int gt = grid[0], mh = grid[1], mw = grid[2];
+-                for (int t = 0; t < gt; t++)
+-                    for (int h = 0; h < mh; h++)
+-                        for (int w = 0; w < mw; w++) {
+-                            axis[0].push_back(cur + t);
+-                            axis[1].push_back(cur + h);
+-                            axis[2].push_back(cur + w);
+-                        }
+-                cur += std::max(mh, mw);
+-                i += img_pos.size();
+-                img_pos.clear();
+-                continue;
+-            }
+-            axis[0].push_back(cur); axis[1].push_back(cur); axis[2].push_back(cur);
+-            cur++;
+-            i++;
+-        }
+-        mpos.insert(mpos.end(), axis[0].begin(), axis[0].end());
+-        mpos.insert(mpos.end(), axis[1].begin(), axis[1].end());
+-        mpos.insert(mpos.end(), axis[2].begin(), axis[2].end());
+-        for (int i = 0; i < (int)ids.size(); i++) mpos.push_back(i);    // absolute KV slots
+-        last_mpos = {axis[0].back(), axis[1].back(), axis[2].back()};
+-        const int mx = std::max({axis[0].back(), axis[1].back(), axis[2].back()});
+-        mrope_delta = (mx + 1) - (int)ids.size();
+-    }
++    const int groups = n_img > 0 ? (video_kind ? grid[0] : 1) : 0;
++    marlin_temporal::Positions positions;
++    try { positions=marlin_temporal::positions(ids,pad_id,groups,grid[1],grid[2]); }
++    catch(const std::exception& e) { fprintf(stderr,"mRoPE: %s\n",e.what());return false; }
++    const std::vector<int>& img_pos=positions.visual_positions;
++    const std::vector<int>& mpos=positions.axes;
++    if ((int)img_pos.size()!=n_img) { fprintf(stderr,"visual positions mismatch\n");return false; }
++    mrope_delta=positions.delta;
+ 
+     fprintf(stderr, "prompt: %d tokens (%d image), max_new %d\n", (int)ids.size(), n_img, gp.max_tokens);
+     int max_new = gp.max_tokens;
+@@ -1307,13 +1284,9 @@ bool Marlin::ask(const vqa::MediaInput & media, const std::string & prompt,
+         if (gp.on_token) gp.on_token(piece.c_str(), gp.on_token_ud);
+         n_dec++;
+         if (step + 1 >= max_new) break;
+-        step_pos[0] = last_mpos[0] + mrope_delta;
+-        step_pos[1] = last_mpos[1] + mrope_delta;
+-        step_pos[2] = last_mpos[2] + mrope_delta;
+-        step_pos[3] = n_past;               // KV slot
++        step_pos=marlin_temporal::continuation(n_past,mrope_delta);
+         step_tok[0] = next;
+         if (!run_text(g, step_tok, nullptr, nullptr, step_pos, logits)) break;
+-        last_mpos = {step_pos[0], step_pos[1], step_pos[2]};
+         next = sample(logits, gp);
+     }
+     auto t2 = std::chrono::steady_clock::now();
+diff --git a/src/models/marlin/temporal_prompt.hpp b/src/models/marlin/temporal_prompt.hpp
+new file mode 100644
+index 0000000..3888d32
+--- /dev/null
++++ b/src/models/marlin/temporal_prompt.hpp
+@@ -0,0 +1,63 @@
++// Independent video prompt formatting and MRoPE positions following public
++// Transformers Qwen3VLProcessor and Qwen3.5 get_rope_index for split video grids.
++#pragma once
++#include <algorithm>
++#include <cmath>
++#include <iomanip>
++#include <locale>
++#include <sstream>
++#include <stdexcept>
++#include <string>
++#include <vector>
++namespace marlin_temporal {
++inline std::vector<double> centers(const std::vector<double>& timestamps, int patch) {
++    if (timestamps.empty() || patch <= 0) throw std::invalid_argument("missing video timing");
++    for (size_t i=0; i<timestamps.size(); ++i)
++        if (!std::isfinite(timestamps[i]) || timestamps[i]<0 || (i && timestamps[i]<timestamps[i-1]))
++            throw std::invalid_argument("invalid video timing");
++    std::vector<double> out;
++    for (size_t i=0; i<timestamps.size(); i+=patch) {
++        const size_t end=std::min(i+size_t(patch)-1,timestamps.size()-1);
++        out.push_back((timestamps[i]+timestamps[end])/2.);
++    }
++    return out;
++}
++inline std::string visual_blocks(const std::vector<double>& c, int per_group) {
++    if (c.empty() || per_group <= 0) throw std::invalid_argument("invalid visual groups");
++    std::ostringstream s; s.imbue(std::locale::classic()); s<<std::fixed<<std::setprecision(1);
++    for (double t:c) {
++        s<<"<"<<t<<" seconds><|vision_start|>";
++        for (int n=0;n<per_group;++n) s<<"<|video_pad|>";
++        s<<"<|vision_end|>";
++    }
++    return s.str();
++}
++struct Positions { std::vector<int> axes, visual_positions; int delta=0; };
++inline Positions positions(const std::vector<int>& ids, int pad_id, int groups, int h, int w) {
++    if (ids.empty() || groups < 0 || (groups && (h<=0 || w<=0))) throw std::invalid_argument("invalid visual grid");
++    Positions result; std::vector<int> axis[3]; int cur=0,seen=0;
++    for (size_t i=0;i<ids.size();) {
++        if (groups && ids[i]==pad_id) {
++            size_t j=i; while(j<ids.size() && ids[j]==pad_id) ++j;
++            if ((int)(j-i)!=h*w || seen>=groups) throw std::invalid_argument("visual run length or group count mismatch");
++            for(int y=0;y<h;++y) for(int x=0;x<w;++x) {
++                axis[0].push_back(cur); axis[1].push_back(cur+y); axis[2].push_back(cur+x);
++                result.visual_positions.push_back((int)i+y*w+x);
++            }
++            ++seen;cur+=std::max(h,w);i=j;
++        } else {
++            if(ids[i]==pad_id) throw std::invalid_argument("unexpected visual pad");
++            for(auto& a:axis)a.push_back(cur);
++            ++cur;++i;
++        }
++    }
++    if(seen!=groups) throw std::invalid_argument("missing visual run");
++    for(const auto& a:axis) result.axes.insert(result.axes.end(),a.begin(),a.end());
++    for(size_t i=0;i<ids.size();++i) result.axes.push_back((int)i); // GGML absolute KV slot
++    result.delta=cur-(int)ids.size();
++    return result;
++}
++inline std::vector<int> continuation(int past, int delta) {
++    return {past+delta,past+delta,past+delta,past};
++}
++}
+diff --git a/src/models/videochat3/vc3_model.cpp b/src/models/videochat3/vc3_model.cpp
+index 744485e..e425a79 100644
+--- a/src/models/videochat3/vc3_model.cpp
++++ b/src/models/videochat3/vc3_model.cpp
+@@ -1,3 +1,4 @@
++#include <climits>
+ // vc3_model.cpp - VideoChat3-4B backend (Qwen3 text decoder + VideoChat3 ViT).
+ //
+ // Conventions:

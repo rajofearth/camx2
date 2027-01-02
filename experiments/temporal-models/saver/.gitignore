@@ -1,0 +1,19 @@
+# Local opt-in benchmark artifacts; never commit downloaded models/media/logs.
+*.gguf
+*.safetensors
+*.bin
+*.mp4
+*.ogv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.log
+*http.txt
+*output.txt
+*log.txt
+__pycache__/
+llama-build/
+llama-convert/
+reliability-fixtures/
+*inputs/

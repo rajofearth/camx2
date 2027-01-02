@@ -1,0 +1,104 @@
+{
+  "fixtures": [
+    {
+      "name": "nasa",
+      "source_duration": 50.033058,
+      "file": "saver2/nasa-singlepass.mp4",
+      "source_grid_s": [
+        0.0,
+        10.0,
+        20.0,
+        30.0,
+        40.0
+      ],
+      "probe": {
+        "frames": [
+          {
+            "pts_time": "0.000000",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "pts_time": "10.000000"
+          },
+          {
+            "pts_time": "20.000000"
+          },
+          {
+            "pts_time": "30.000000"
+          },
+          {
+            "pts_time": "40.000000"
+          }
+        ],
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "duration": "50.000000",
+            "nb_frames": "5"
+          }
+        ]
+      },
+      "preprocessing_s": 10.544051615999933,
+      "sha256": "b50afd060d0c1364177e1ea2bd5c445e57ed3f01c7aac7dfbb88b1be9e08ac90"
+    },
+    {
+      "name": "dogs",
+      "source_duration": 30.964267,
+      "file": "saver2/dogs-singlepass.mp4",
+      "source_grid_s": [
+        0.0,
+        10.0,
+        20.0,
+        30.0
+      ],
+      "probe": {
+        "frames": [
+          {
+            "pts_time": "0.000000",
+            "side_data_list": [
+              {}
+            ]
+          },
+          {
+            "pts_time": "10.000000"
+          },
+          {
+            "pts_time": "20.000000"
+          },
+          {
+            "pts_time": "30.000000"
+          }
+        ],
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "duration": "40.000000",
+            "nb_frames": "4"
+          }
+        ]
+      },
+      "preprocessing_s": 6.757231036999883,
+      "sha256": "e50fb966dc859738afb739eef0d9b6b65ddca450af93123cf66bb64807303495"
+    }
+  ],
+  "gt": {
+    "nasa_hover": [
+      18,
+      37.75
+    ],
+    "nasa_postflight": [
+      39.75,
+      50.033058
+    ],
+    "dogs_facing": [
+      13,
+      23
+    ],
+    "dogs_helicopter": null
+  },
+  "dogs_annotation": "1fps contact sheet manually inspected before inference: poodles pause rough play, stand facing each other about 13\u201323s; play resumes at24s. No helicopter visible anywhere. Approx \u00b11s. Source Wikimedia Commons A.W. Living in Monrovia, CC BY-SA2.0."
+}

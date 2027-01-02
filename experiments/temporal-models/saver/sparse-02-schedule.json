@@ -1,0 +1,62 @@
+{
+  "source_sample_seconds": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45
+  ],
+  "encoded_probe": {
+    "frames": [
+      {
+        "pts_time": "0.000000",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "pts_time": "5.000000"
+      },
+      {
+        "pts_time": "10.000000"
+      },
+      {
+        "pts_time": "15.000000"
+      },
+      {
+        "pts_time": "20.000000"
+      },
+      {
+        "pts_time": "25.000000"
+      },
+      {
+        "pts_time": "30.000000"
+      },
+      {
+        "pts_time": "35.000000"
+      },
+      {
+        "pts_time": "40.000000"
+      },
+      {
+        "pts_time": "45.000000"
+      }
+    ],
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "1/5",
+        "avg_frame_rate": "1/5",
+        "duration": "50.000000",
+        "nb_frames": "10"
+      }
+    ]
+  },
+  "resize": "320x320 Lanczos, silent H264"
+}

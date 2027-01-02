@@ -1,0 +1,42 @@
+{
+  "source_sample_seconds": [
+    0,
+    10,
+    20,
+    30,
+    40
+  ],
+  "encoded_probe": {
+    "frames": [
+      {
+        "pts_time": "0.000000",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "pts_time": "10.000000"
+      },
+      {
+        "pts_time": "20.000000"
+      },
+      {
+        "pts_time": "30.000000"
+      },
+      {
+        "pts_time": "40.000000"
+      }
+    ],
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "1/10",
+        "avg_frame_rate": "1/10",
+        "duration": "50.000000",
+        "nb_frames": "5"
+      }
+    ]
+  },
+  "resize": "320x320 Lanczos, silent H264"
+}

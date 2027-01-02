@@ -1,0 +1,15 @@
+{
+  "ingest_wall_s": 63.791122262000044,
+  "wall_s_per_source_min": 6.192110489419535,
+  "model_init_s": 2.2463979980002478,
+  "encoder_s": 40.74274091499865,
+  "self_peak_KiB": 217732,
+  "child_peak_KiB": 183328,
+  "index_bytes": 283005,
+  "rows": 288,
+  "duration_s": 618.12,
+  "scan_count": 619,
+  "uniform": 124,
+  "adaptive": 164,
+  "max_gap_s": 5.0
+}

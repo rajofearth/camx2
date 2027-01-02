@@ -1,0 +1,69 @@
+{
+  "source_sha256": "6b0a43cfc89cd37aaf46225b6dde9dfca18f81c7da7db30b0b99459672b843d0",
+  "duration_s": 50.033058,
+  "sparse_source_times": [
+    0,
+    10,
+    20,
+    30,
+    40
+  ],
+  "sparse_probe": {
+    "frames": [
+      {
+        "pts_time": "0.000000",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "pts_time": "10.000000"
+      },
+      {
+        "pts_time": "20.000000"
+      },
+      {
+        "pts_time": "30.000000"
+      },
+      {
+        "pts_time": "40.000000"
+      }
+    ],
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "r_frame_rate": "1/10",
+        "duration": "50.000000",
+        "nb_frames": "5"
+      }
+    ]
+  },
+  "sparse_sha256": "2aeec342cc55247d19845288ac33144b45b92c26b5d9d30bc31d199cf78e8cb9",
+  "sparse_preprocessing_wall_s": 17.121183757999916,
+  "motion_scan_wall_s": 17.619341593999934,
+  "model_cold_wall_s": 100.39891021900007,
+  "total_wall_s": 135.9196340399999,
+  "model_peak_rss_kib": 1299732,
+  "model_exit": -15,
+  "model_raw": "\n<think>\n\n</think>\n\n\\boxed{[0.0, 41.",
+  "model_coarse_s": null,
+  "motion_quality": {
+    "baseline_noise": 1.2331790924072266,
+    "global_change_p90": 0.011501736111111112,
+    "changed_area": 0.05531141493055555,
+    "displacement_p90_px": 108.91906474043073,
+    "high_displacement_threshold_px": 76.24334531830151,
+    "stability_threshold_px_per_sec": 5.445953237021537
+  },
+  "motion_candidates": [
+    [
+      18.75,
+      36.75
+    ]
+  ],
+  "accepted_motion_supported_candidates": [],
+  "abstain": true,
+  "query": "the small helicopter remains airborne and hovering above the ground after lifting off, before descending",
+  "motion_mode": "stable-displacement"
+}
