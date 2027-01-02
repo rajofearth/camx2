@@ -1,0 +1,15 @@
+# V27B nested training-group calibration (predeclared)
+
+No original V27 held exposure, no further March9 development evaluation/tuning. All sources are previously studied original fit; no independent quality claim.
+
+Fit-only nested train March5/11 (45 clips, 22 camera/day groups); calibration March12 (28 clips, 12 groups); exclude March9 entirely from model inputs, scoring and threshold selection. Same camera IDs recur on different days. Freeze exact fit cache identities and new review metadata before optimizer runs. Existing 10 reviewed context intervals in nested train and 5 in nested calibration remain unchanged; separate four newly reviewed sampled contexts in one previously unreviewed calibration group (150 actual PTS; visible empty interior, not four independent event contrasts) are included only for calibration absence scoring, not for train labels. Nine reviewed local contexts across four groups are far below release gate. No raw footage retained.
+
+Fresh A original V27 and B event-balanced focal from seed2702, same shuffled 45 training clips ×8 epochs, AdamW lr .001, weight decay .01, grad norm1, 4 CPU threads, same frozen maps; no March9 or held evaluation. Candidate profile comparisons are nested calibration, not external validation.
+
+Three fixed decoders:
+- A-NMS and B-NMS: same anchored regressed intervals, no quality/score modification. Select presence≥threshold, rank presence, fixed temporal NMS .5, fixed cap.
+- B-peak-boundary: eligibility presence≥threshold, require local max within ±2 consecutive valid anchor indices (do not bridge invalid or gaps >1.5s, earliest-index tie wins). Predict span via existing offsets, clip to first/last actual valid anchor. Find closest valid anchor to each predicted boundary; boundary rank score = presence × (0.5 + 0.5 × sqrt(onset probability × end probability)); same NMS .5 and cap. This is a proposal reduction/ranking heuristic, not a learned new checkpoint, intended to limit redundant dense proposals and rank boundary confidence.
+
+Fixed per-class presence threshold grid [.50, .65, .80, .90] × candidate cap [5,10,25,50]. Every method and grid cell scored on identical calibration queries and same provider label metrics. No post-result grid additions. Compare AP50 and AP at .3/.7, recall50, precision50, top_iou50, candidate count, verified absence time false alarm and event count. Show class-specific fixed budget curves at threshold .50 and report class profile with largest AP50 among profiles with recall>=.25, <=10% verified negative time and cap<=25 (tie: higher recall, lower candidates, higher threshold; no profile if constraints unmet). These are predeclared exploratory constraints, not release acceptance. Provider labels incomplete, unannotated pairs censored from AP. No independent false alarm inference from sparse reviewed contexts.
+
+Report exact train schedule, compute and parameters; fixed-budget comparisons equal data/steps, not equal FLOPs. No public weights and no production promotion. Do not subsequently tune against March9 or consume original held for this experiment.

@@ -1,0 +1,48 @@
+{
+  "status": "new separately versioned fit-only sampled-context review; not independent event-level contrasts or existing freeze change",
+  "clip": "2018-03-12.10-15-00.10-20-00.school.G421",
+  "group": "2018-03-12/G421",
+  "source_sha256": "b535c3caab1c034cde5bb100304460d903a9c0931a49fd0b65ae496ea5723fce",
+  "classes": [
+    "person_enters_scene_through_structure",
+    "person_talks_to_person"
+  ],
+  "reviewer": "assistant visually inspected all actual model-resolution PTS samples",
+  "context": "visible indoor entrance and seating area remained unoccupied throughout the four sampled windows; no visible entry/conversation in observed field. Exterior/occluded spaces not certified.",
+  "accepted": [
+    {
+      "span": [
+        30.2,
+        39.8
+      ],
+      "actual_samples": 37
+    },
+    {
+      "span": [
+        100.066667,
+        109.933333
+      ],
+      "actual_samples": 38
+    },
+    {
+      "span": [
+        170.2,
+        179.8
+      ],
+      "actual_samples": 37
+    },
+    {
+      "span": [
+        240.066667,
+        249.933333
+      ],
+      "actual_samples": 38
+    }
+  ],
+  "rejected": [],
+  "total_samples": 150,
+  "independent_camera_day_groups": 1,
+  "distinct_separated_contexts": 4,
+  "independent_event_contrasts_claimed": 0,
+  "prior_v27_review_unchanged": true
+}
