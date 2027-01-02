@@ -22,6 +22,9 @@ class Tests(unittest.TestCase):
   self.assertEqual(r['reviewed_seconds'],6);self.assertEqual(r['false_alarm_seconds'],4);self.assertEqual(r['fully_contained_false_alarm_events'],1);self.assertEqual(r['censored_crossing_events'],2)
  def test_false_alarm_no_review(self):
   self.assertIsNone(reviewed_false_alarm([pred(0,3)],[])['time_false_alarm_rate'])
+ def test_summary(self):
+  q=[dict(clip='x',label=SUPPORTED[0],truth=[[0,2]],predictions=[pred(0,2,.9)],reviewed=[[3,5]])]
+  r=summarize_queries(q);self.assertEqual(r['micro']['top_iou50'],1);self.assertEqual(r['micro']['mean_fragment_count'],1);self.assertEqual(r['micro']['verified_absence_seconds'],2);self.assertEqual(r['per_class'][SUPPORTED[1]]['positive_queries'],0)
  def test_bootstrap(self):
   r=paired_group_bootstrap({'a':1,'b':1},{'a':0,'b':0});self.assertEqual(r['ci95'],[1,1])
   with self.assertRaises(ValueError):paired_group_bootstrap({'a':1},{'b':0})

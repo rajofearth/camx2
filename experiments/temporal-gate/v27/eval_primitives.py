@@ -124,3 +124,17 @@ def paired_group_bootstrap(a,b,seed=2702,n=2000):
     if not all(math.isfinite(x) for x in diff):raise ValueError('nonfinite group metric')
     rng=random.Random(seed);v=sorted(sum(rng.choice(diff) for _ in keys)/len(keys) for _ in range(n))
     return dict(groups=len(keys),mean_difference=sum(diff)/len(keys),ci95=[v[int(.025*(n-1))],v[int(.975*(n-1))]],seed=seed,resamples=n)
+
+def summarize_queries(queries):
+    """Per-class and micro metrics, positive-query top match and fragmentation."""
+    if len({(q['clip'],q['label']) for q in queries})!=len(queries):raise ValueError('duplicate query')
+    if any(q['label'] not in SUPPORTED for q in queries):raise ValueError('unsupported label')
+    def stats(rows):
+        pos=[q for q in rows if q['truth']]
+        top=[max((iou(q['predictions'][0]['span'],a) for a in q['truth']),default=0.) if q['predictions'] else 0. for q in pos]
+        fragments=[sum(overlap(p['span'],a)>0 for p in q['predictions']) for q in pos for a in q['truth']]
+        absence=[reviewed_false_alarm(q['predictions'],q.get('reviewed',[])) for q in rows]
+        secs=sum(v['reviewed_seconds'] for v in absence);false_sec=sum(v['false_alarm_seconds'] for v in absence)
+        events=sum(v['fully_contained_false_alarm_events'] for v in absence)
+        return dict(positive_queries=len(pos),top_iou50=sum(x>=.5 for x in top),mean_top_iou=sum(top)/len(top) if top else None,candidates=sum(len(q['predictions']) for q in rows),mean_fragment_count=sum(fragments)/len(fragments) if fragments else None,missed_top_queries=sum(x<.5 for x in top),reported_truth_censored=sum(len(q.get('censored_truth',[])) for q in rows),provider_label_metrics={str(t):ranked_metrics(rows,t) for t in (.3,.5,.7)},verified_absence_seconds=secs,false_alarm_seconds=false_sec,time_false_alarm_rate=false_sec/secs if secs else None,fully_contained_false_alarm_events=events,censored_crossing_events=sum(v['censored_crossing_events'] for v in absence),events_per_reviewed_hour=events*3600/secs if secs else None)
+    return dict(micro=stats(queries),per_class={c:stats([q for q in queries if q['label']==c]) for c in SUPPORTED})
