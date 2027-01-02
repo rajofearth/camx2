@@ -1,0 +1,818 @@
+{
+  "status": "fit-only expansion and recovery; no further training, held evaluation or release",
+  "base_source_commit": "17c7746ce8fef81a00068e34cfcf87da50332230",
+  "manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+  "encoder_sha256": "a80dc024028d5c89d8bcf5582476c8c744a63b44606cd5a1a293ff57ec170856",
+  "frozen_fit_total": 96,
+  "frozen_held_total": 20,
+  "held_opened": 0,
+  "distinct_cameras": 12,
+  "distinct_source_sha256": 61,
+  "provider_good_intervals_all_labels": 4272,
+  "remaining_right_turn_metadata_intervals": 0,
+  "runtime": {
+    "python": "3.12.16",
+    "torch": "2.5.1+cpu",
+    "numpy": "1.26.4"
+  },
+  "cloud_reset": "Recovered exact checkpoint, all prior 42 source-cache hashes revalidated. First source G300 repeated after reset with identical cache digest. No additional pilot trained.",
+  "counts": {
+    "clips": 61,
+    "groups": 45,
+    "native_frames": 549185,
+    "actual_sample_pts": 68646,
+    "actual_anchors": 18116,
+    "source_bytes": 8868664604,
+    "cache_bytes": 320798126,
+    "per_class": {
+      "person_closes_vehicle_door": {
+        "provider_intervals": 18,
+        "observed_intervals": 18,
+        "positive_groups": 8,
+        "positive_anchors": 37,
+        "reviewed_negative_anchors": 95,
+        "reviewed_negative_groups": 10,
+        "provisional_support": false
+      },
+      "person_enters_scene_through_structure": {
+        "provider_intervals": 319,
+        "observed_intervals": 318,
+        "positive_groups": 24,
+        "positive_anchors": 567,
+        "reviewed_negative_anchors": 95,
+        "reviewed_negative_groups": 10,
+        "provisional_support": true
+      },
+      "person_enters_vehicle": {
+        "provider_intervals": 16,
+        "observed_intervals": 16,
+        "positive_groups": 6,
+        "positive_anchors": 85,
+        "reviewed_negative_anchors": 95,
+        "reviewed_negative_groups": 10,
+        "provisional_support": false
+      },
+      "person_opens_vehicle_door": {
+        "provider_intervals": 18,
+        "observed_intervals": 18,
+        "positive_groups": 8,
+        "positive_anchors": 40,
+        "reviewed_negative_anchors": 95,
+        "reviewed_negative_groups": 10,
+        "provisional_support": false
+      },
+      "person_talks_to_person": {
+        "provider_intervals": 469,
+        "observed_intervals": 468,
+        "positive_groups": 28,
+        "positive_anchors": 4252,
+        "reviewed_negative_anchors": 95,
+        "reviewed_negative_groups": 10,
+        "provisional_support": true
+      },
+      "vehicle_turns_right": {
+        "provider_intervals": 50,
+        "observed_intervals": 49,
+        "positive_groups": 11,
+        "positive_anchors": 188,
+        "reviewed_negative_anchors": 95,
+        "reviewed_negative_groups": 10,
+        "provisional_support": false
+      }
+    }
+  },
+  "batches": [
+    {
+      "batch": 9,
+      "completed": 7,
+      "wall_s": 801.279939,
+      "source_bytes": 1023995524,
+      "decoded_native_frames": 63020,
+      "actual_sample_pts": 7877,
+      "valid_anchors": 2079,
+      "rows": [
+        {
+          "clip": "2018-03-09.10-40-00.10-45-00.school.G300",
+          "group": "2018-03-09/G300",
+          "source_bytes": 177021376,
+          "decoded_native_frames": 9006,
+          "actual_sample_pts": 1126,
+          "valid_anchors": 297,
+          "cache_bytes": 5593824,
+          "source_sha256": "7ad123b0803f5592e6fdf8d0913d2bcfb0e4312fd0148efc422a29ac8672670c",
+          "cache_sha256": "2bd1cb6fcda6a8399d501294c1b629b49e1408225615966bb87c89f8c6613f5a"
+        },
+        {
+          "clip": "2018-03-12.11-10-01.11-15-01.admin.G329",
+          "group": "2018-03-12/G329",
+          "source_bytes": 147389652,
+          "decoded_native_frames": 9002,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5566150,
+          "source_sha256": "b316ddcc0f38608578e1797bb4c0510e408524cc43389dde43b3a16a9da56694",
+          "cache_sha256": "878cd0d2132af363c84313766056301979c33bc1a785545238dce175dbbd3f67"
+        },
+        {
+          "clip": "2018-03-12.11-10-05.11-15-05.school.G300",
+          "group": "2018-03-12/G300",
+          "source_bytes": 110374910,
+          "decoded_native_frames": 9000,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5496158,
+          "source_sha256": "44dca89fbd83df30505eff9baf497c03348fc41eeca729b96de9380fe2d538f5",
+          "cache_sha256": "9df28db943534848207067a1aa3b1f937aef2f363256d52002b53a6c9cd7de4a"
+        },
+        {
+          "clip": "2018-03-09.10-40-01.10-45-01.bus.G505",
+          "group": "2018-03-09/G505",
+          "source_bytes": 163244786,
+          "decoded_native_frames": 9002,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5661489,
+          "source_sha256": "ff99998cd5426b8cd8941be9c8bc9c03d64c7d2f0f43917b265de76031e5a504",
+          "cache_sha256": "16e52967780bb526ee1794a0e1983941d4de758500fcf5fc47fd11456710a690"
+        },
+        {
+          "clip": "2018-03-05.14-10-00.14-15-00.school.G299",
+          "group": "2018-03-05/G299",
+          "source_bytes": 147216220,
+          "decoded_native_frames": 9007,
+          "actual_sample_pts": 1126,
+          "valid_anchors": 297,
+          "cache_bytes": 5606168,
+          "source_sha256": "40390c45da5a4e9e6510ffdcfd68c3daff817511c91417b0ca682fdc87b7414d",
+          "cache_sha256": "ffd07f4789ef2294bd3517dcf11facbb59a51295e93e8e27981fb248427db26f"
+        },
+        {
+          "clip": "2018-03-05.14-00-00.14-05-00.admin.G329",
+          "group": "2018-03-05/G329",
+          "source_bytes": 152451080,
+          "decoded_native_frames": 9002,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5533525,
+          "source_sha256": "19f894354f9d3848dce94940d3052d8ea84cc5f5ab87b33b59e22b11f0f466a9",
+          "cache_sha256": "230bd8033d56b85898e4c37fad56dd444cdc09d708a7de79317330f4e1a93a55"
+        },
+        {
+          "clip": "2018-03-12.10-30-01.10-35-01.school.G639",
+          "group": "2018-03-12/G639",
+          "source_bytes": 126297500,
+          "decoded_native_frames": 9001,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 3132013,
+          "source_sha256": "e90186aa4123211dea447d44c29a6a0a59169567cb693d1a9165647ef0b200d4",
+          "cache_sha256": "05d912fb91e9cb90bc27af8c52c59e385a58b93315fb0979fb11f7d48f2412c1"
+        }
+      ]
+    },
+    {
+      "batch": 10,
+      "completed": 6,
+      "wall_s": 559.983102,
+      "source_bytes": 1035747758,
+      "decoded_native_frames": 54010,
+      "actual_sample_pts": 6751,
+      "valid_anchors": 1782,
+      "rows": [
+        {
+          "clip": "2018-03-05.13-20-00.13-25-00.school.G300",
+          "group": "2018-03-05/G300",
+          "source_bytes": 242569040,
+          "decoded_native_frames": 9005,
+          "actual_sample_pts": 1126,
+          "valid_anchors": 297,
+          "cache_bytes": 5581197,
+          "source_sha256": "54ad5d78b148f1e0313bc25c1c5544103437e2c883d557f68d6cd50ad65f4b3e",
+          "cache_sha256": "024684fdba3fb83e6fcba1d7c6333ac8e12c22d34ce0437bf5c011ac00598fff"
+        },
+        {
+          "clip": "2018-03-12.10-45-00.10-50-00.school.G638",
+          "group": "2018-03-12/G638",
+          "source_bytes": 160705586,
+          "decoded_native_frames": 9001,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5565229,
+          "source_sha256": "0a882ac18f107dd20895612318fb464c8b0b534649127b0a89c6c2d4d072679a",
+          "cache_sha256": "e7deaee7a5e4ac2aae1200580af27b1dfd25c1d47a62c7e908c79de98ccbec1b"
+        },
+        {
+          "clip": "2018-03-11.13-55-01.14-00-01.bus.G505",
+          "group": "2018-03-11/G505",
+          "source_bytes": 135444568,
+          "decoded_native_frames": 9000,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5652165,
+          "source_sha256": "c34193069fdcec012c567cd11c2c2570cb534891052022fcaa403ed37b1347b0",
+          "cache_sha256": "a40f625e8315e2a07fecbd5ad3cdc9bd51ec1c379d95f07a6612885d79a08f5f"
+        },
+        {
+          "clip": "2018-03-11.13-50-01.13-55-01.bus.G505",
+          "group": "2018-03-11/G505",
+          "source_bytes": 143226680,
+          "decoded_native_frames": 9002,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5656018,
+          "source_sha256": "a8c8e033511b1304aa2003c1face55418e2da7174c440d8c22a52e225eac6c82",
+          "cache_sha256": "24c741489890a20dcc9fc6eeaef4690b9caa9c43cf4a89e66346fb5b8a0c9935"
+        },
+        {
+          "clip": "2018-03-11.11-30-01.11-35-01.bus.G505",
+          "group": "2018-03-11/G505",
+          "source_bytes": 175450282,
+          "decoded_native_frames": 9002,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5662438,
+          "source_sha256": "6e2bcf0069cac4502f5c9d54a2cecf4ac40165debb5e6deba9f80e7813d8b419",
+          "cache_sha256": "3466de358909aa184030d24c9680ec4bde1b828fb825d8e10695a0f0d663af77"
+        },
+        {
+          "clip": "2018-03-12.11-00-00.11-05-00.bus.G505",
+          "group": "2018-03-12/G505",
+          "source_bytes": 178351602,
+          "decoded_native_frames": 9000,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 5668140,
+          "source_sha256": "9b68f28513625eec340b65962882351121af6c14379aa3bb6989c8dd07bac79e",
+          "cache_sha256": "4e83956564127678e37d6991e24059e983fbbeed0d835d45a82ac09b438a101c"
+        }
+      ]
+    },
+    {
+      "batch": 11,
+      "completed": 6,
+      "wall_s": 836.506006,
+      "source_bytes": 1026009098,
+      "decoded_native_frames": 54047,
+      "actual_sample_pts": 6756,
+      "valid_anchors": 1782,
+      "rows": [
+        {
+          "clip": "2018-03-11.17-15-00.17-20-00.school.G639",
+          "group": "2018-03-11/G639",
+          "source_bytes": 166575356,
+          "decoded_native_frames": 9002,
+          "actual_sample_pts": 1125,
+          "valid_anchors": 297,
+          "cache_bytes": 3138370,
+          "source_sha256": "2c466989431d8375a927500ee71887db326c1233280d2493ddb3f48f00b29dfe",
+          "cache_sha256": "66571ca6965843a3a3f7c792f3714ee6ce313eaa385333659fd55fb3a98af5e4"
+        },
+        {
+          "clip": "2018-03-11.13-55-00.14-00-00.school.G299",
+          "group": "2018-03-11/G299",
+          "source_bytes": 173338430,
+          "decoded_native_frames": 9008,
+          "actual_sample_pts": 1126,
+          "valid_anchors": 297,
+          "cache_bytes": 5660531,
+          "source_sha256": "6a29d0d3863288d3ed908639d849724deec7f1ed795511e972142bad9761d495",
+          "cache_sha256": "1f02de6d86be7ce5b9d36dd06ab62cf91f1d6570a4dc0eb85d0cc073ebbcc64d"
+        },
+        {
+          "clip": "2018-03-11.11-50-00.11-55-00.school.G330",
+          "group": "2018-03-11/G330",
+          "source_bytes": 194916128,
+          "decoded_native_frames": 9008,
+          "actual_sample_pts": 1126,
+          "valid_anchors": 297,
+          "cache_bytes": 5638668,
+          "source_sha256": "6cefbe6ffaee3c404d329e8d6d6d879a46473729494c74c79b4944c7d21f020a",
+          "cache_sha256": "8d3b979e746e40af1e72d233330fcf47035f2ba630dbdffd682e8e235d838b0f"
+        },
+        {
+          "clip": "2018-03-09.10-35-00.10-40-00.school.G299",
+          "group": "2018-03-09/G299",
+          "source_bytes": 203921720,
+          "decoded_native_frames": 9011,
+          "actual_sample_pts": 1127,
+          "valid_anchors": 297,
+          "cache_bytes": 5658160,
+          "source_sha256": "104b8fe2ddf093a8c62ba9d61f96ce4158b86879604d9d9a3227121a148f04ee",
+          "cache_sha256": "6306fccf99667e97f40ee876ecc64064b1b72a576ef3f0969d4527bc08ba9099"
+        },
+        {
+          "clip": "2018-03-09.10-15-00.10-20-00.school.G330",
+          "group": "2018-03-09/G330",
+          "source_bytes": 218757120,
+          "decoded_native_frames": 9008,
+          "actual_sample_pts": 1126,
+          "valid_anchors": 297,
+          "cache_bytes": 5650086,
+          "source_sha256": "f70d11834009d360487c1c58775591512a481876b869a7cab0411723f91152e2",
+          "cache_sha256": "f283c82b5c088bfffb7a8c7332ca71e12fac6ff24c8930b2dc808ff661819be2"
+        },
+        {
+          "clip": "2018-03-05.13-15-01.13-20-01.bus.G331",
+          "group": "2018-03-05/G331",
+          "source_bytes": 68500344,
+          "decoded_native_frames": 9010,
+          "actual_sample_pts": 1126,
+          "valid_anchors": 297,
+          "cache_bytes": 5529903,
+          "source_sha256": "cd22be693020c5d72405a8ff71af83fa929bc67de43e15d807e0954e7cbb044c",
+          "cache_sha256": "4af811f97dd7704672c2432bec4c44fae66ab89b001469c74ea89a55a11fe07b"
+        }
+      ]
+    }
+  ],
+  "source_cache_ids": [
+    {
+      "clip": "2018-03-05.13-10-00.13-15-00.bus.G340",
+      "group": "2018-03-05/G340",
+      "source_sha256": "6c369788c1da0d8d76440ad1185ca34d3063190b1ecd384c6ee3392f5be45853",
+      "cache_sha256": "52736682ce8209c8bfeb0b44bc8fb65e6f71708a51e3cc8fdf9bb274679045b8",
+      "source_bytes": 189464352,
+      "cache_bytes": 5477307
+    },
+    {
+      "clip": "2018-03-05.13-15-00.13-20-00.school.G330",
+      "group": "2018-03-05/G330",
+      "source_sha256": "bf7c4ccfd249c36cd3d9ee0e4bc5702d80b75f724f9f209773dac51ffad33c44",
+      "cache_sha256": "f07654c575b0e8f9bf709bc84a8a9c255375e5f7ef9b63e07442c6269a626de5",
+      "source_bytes": 138097612,
+      "cache_bytes": 5649797
+    },
+    {
+      "clip": "2018-03-05.13-15-01.13-20-01.bus.G331",
+      "group": "2018-03-05/G331",
+      "source_sha256": "cd22be693020c5d72405a8ff71af83fa929bc67de43e15d807e0954e7cbb044c",
+      "cache_sha256": "4af811f97dd7704672c2432bec4c44fae66ab89b001469c74ea89a55a11fe07b",
+      "source_bytes": 68500344,
+      "cache_bytes": 5529903
+    },
+    {
+      "clip": "2018-03-05.13-20-00.13-25-00.school.G300",
+      "group": "2018-03-05/G300",
+      "source_sha256": "54ad5d78b148f1e0313bc25c1c5544103437e2c883d557f68d6cd50ad65f4b3e",
+      "cache_sha256": "024684fdba3fb83e6fcba1d7c6333ac8e12c22d34ce0437bf5c011ac00598fff",
+      "source_bytes": 242569040,
+      "cache_bytes": 5581197
+    },
+    {
+      "clip": "2018-03-05.13-20-01.13-25-00.bus.G505",
+      "group": "2018-03-05/G505",
+      "source_sha256": "9db1f1989fd44c9bf782fcd571f4703533cab63299d5cf95851a04c0eec04f4d",
+      "cache_sha256": "2e42ea00558abcf33c8864406ff533219221000e215341f3ff7ee8273e9150fd",
+      "source_bytes": 144909068,
+      "cache_bytes": 5662238
+    },
+    {
+      "clip": "2018-03-05.14-00-00.14-05-00.admin.G329",
+      "group": "2018-03-05/G329",
+      "source_sha256": "19f894354f9d3848dce94940d3052d8ea84cc5f5ab87b33b59e22b11f0f466a9",
+      "cache_sha256": "230bd8033d56b85898e4c37fad56dd444cdc09d708a7de79317330f4e1a93a55",
+      "source_bytes": 152451080,
+      "cache_bytes": 5533525
+    },
+    {
+      "clip": "2018-03-05.14-00-00.14-05-00.school.G421",
+      "group": "2018-03-05/G421",
+      "source_sha256": "dad32a9a55ed154e90263963dbb7e8f3257354dedd0104fd9cad32125633189b",
+      "cache_sha256": "1123dbd52957014ac80a00815718fc285b34ab44032f098cedbeafc481cbbb60",
+      "source_bytes": 130549998,
+      "cache_bytes": 5629925
+    },
+    {
+      "clip": "2018-03-05.14-05-01.14-10-01.school.G419",
+      "group": "2018-03-05/G419",
+      "source_sha256": "a951fae6e6f3debfb16e4b43194b82f6eb32ea85ffa0f3b5507ab8526cf44159",
+      "cache_sha256": "bf892e4a544d6e9f557032b926e6439193a3e1c637303ec8033c08e8dde576fe",
+      "source_bytes": 71095522,
+      "cache_bytes": 5573052
+    },
+    {
+      "clip": "2018-03-05.14-10-00.14-15-00.school.G299",
+      "group": "2018-03-05/G299",
+      "source_sha256": "40390c45da5a4e9e6510ffdcfd68c3daff817511c91417b0ca682fdc87b7414d",
+      "cache_sha256": "ffd07f4789ef2294bd3517dcf11facbb59a51295e93e8e27981fb248427db26f",
+      "source_bytes": 147216220,
+      "cache_bytes": 5606168
+    },
+    {
+      "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+      "group": "2018-03-05/G331",
+      "source_sha256": "9f2c07027730921c1484cddbce488446aa98c1a9cb9c24dad0ea517f126dc93e",
+      "cache_sha256": "8c482da79e4eee0f82e5d54443d7234d5fc0dcbacb1825200977853260c528b9",
+      "source_bytes": 48624060,
+      "cache_bytes": 5489552
+    },
+    {
+      "clip": "2018-03-09.10-10-01.10-15-01.hospital.G301",
+      "group": "2018-03-09/G301",
+      "source_sha256": "ec2f2a9e3b31499ac114f1fb7d8d1829b8e5b0807050cee89a9c60056b1295b6",
+      "cache_sha256": "29e555c4e78d260730f8eee9de2380e428adbc90337d637b7322d4a832893c6b",
+      "source_bytes": 101995076,
+      "cache_bytes": 5427290
+    },
+    {
+      "clip": "2018-03-09.10-15-00.10-20-00.bus.G331",
+      "group": "2018-03-09/G331",
+      "source_sha256": "d782b3efec1a60241a59828951d57d28b81e9529f2bd559f8a008f79d5873b3c",
+      "cache_sha256": "5412e044d6d0c3f3070eca19b272ede7c6c266d69aeba7a1d8deaa3e49c00886",
+      "source_bytes": 61797662,
+      "cache_bytes": 5479557
+    },
+    {
+      "clip": "2018-03-09.10-15-00.10-20-00.school.G330",
+      "group": "2018-03-09/G330",
+      "source_sha256": "f70d11834009d360487c1c58775591512a481876b869a7cab0411723f91152e2",
+      "cache_sha256": "f283c82b5c088bfffb7a8c7332ca71e12fac6ff24c8930b2dc808ff661819be2",
+      "source_bytes": 218757120,
+      "cache_bytes": 5650086
+    },
+    {
+      "clip": "2018-03-09.10-15-00.10-20-00.school.G419",
+      "group": "2018-03-09/G419",
+      "source_sha256": "30d2cab4682aff4fdb56d7d4f9813e09f38a83e80e58ea428c16755d7ace7632",
+      "cache_sha256": "ffb1be3e84e1238937c01f543a301f8b1f13af27e0f8485aae3711740b3527c0",
+      "source_bytes": 102712734,
+      "cache_bytes": 5623947
+    },
+    {
+      "clip": "2018-03-09.10-20-00.10-25-00.school.G299",
+      "group": "2018-03-09/G299",
+      "source_sha256": "a8df02f0824f53562b9d55c250e36d591dba42006c91b9ba408c6eec5dd7f75a",
+      "cache_sha256": "6758d6371e4bc4e9eb12941f880a84c40425eed35b0f33a3d405f965c423fb22",
+      "source_bytes": 171680006,
+      "cache_bytes": 5648620
+    },
+    {
+      "clip": "2018-03-09.10-35-00.10-39-59.school.G330",
+      "group": "2018-03-09/G330",
+      "source_sha256": "8eca2cb67e2935d2c354f56cd4ad31814dc4483bdac9d67f9aec2046710faa75",
+      "cache_sha256": "653542e6f173c48058612d7f33676f078c1d1070532a64435131b4406c8e77be",
+      "source_bytes": 212029678,
+      "cache_bytes": 5591591
+    },
+    {
+      "clip": "2018-03-09.10-35-00.10-40-00.school.G299",
+      "group": "2018-03-09/G299",
+      "source_sha256": "104b8fe2ddf093a8c62ba9d61f96ce4158b86879604d9d9a3227121a148f04ee",
+      "cache_sha256": "6306fccf99667e97f40ee876ecc64064b1b72a576ef3f0969d4527bc08ba9099",
+      "source_bytes": 203921720,
+      "cache_bytes": 5658160
+    },
+    {
+      "clip": "2018-03-09.10-40-00.10-45-00.school.G300",
+      "group": "2018-03-09/G300",
+      "source_sha256": "7ad123b0803f5592e6fdf8d0913d2bcfb0e4312fd0148efc422a29ac8672670c",
+      "cache_sha256": "2bd1cb6fcda6a8399d501294c1b629b49e1408225615966bb87c89f8c6613f5a",
+      "source_bytes": 177021376,
+      "cache_bytes": 5593824
+    },
+    {
+      "clip": "2018-03-09.10-40-00.10-45-00.school.G421",
+      "group": "2018-03-09/G421",
+      "source_sha256": "69f8bf802cff1cfae9a8ad4fa6be7f8608a04b54b62ccdce12712797d64f707f",
+      "cache_sha256": "f2883231a8d622d11338198e91d568a8aa3e352271517c6f25730eea5a197535",
+      "source_bytes": 121686036,
+      "cache_bytes": 5563762
+    },
+    {
+      "clip": "2018-03-09.10-40-00.10-45-00.school.G639",
+      "group": "2018-03-09/G639",
+      "source_sha256": "29c9d811dfa9974305ee0a1c5563c8fcf138f140eedb15a148f8e4d2179f4780",
+      "cache_sha256": "1fb5ca816174d2ff76a0eb913e18c4091f56e4ac6c33eb29a40eebe6a59026ce",
+      "source_bytes": 177066958,
+      "cache_bytes": 3188632
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.admin.G329",
+      "group": "2018-03-09/G329",
+      "source_sha256": "a0770c152c04e09403d916ecd468a0460a4a65256e35f22bca1fd07a10e832d4",
+      "cache_sha256": "64253364f371073e4d3bb5e0d92714cdf690f37da17343c1c7a92c3571c91d67",
+      "source_bytes": 142732638,
+      "cache_bytes": 5564966
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.bus.G340",
+      "group": "2018-03-09/G340",
+      "source_sha256": "7819a74a6c4e089dcf80d834de58366fefd779105f327538df3dc691fc06cba8",
+      "cache_sha256": "51d908df6125ee26f3bf4e70c818c2ddf5375c190ff96cfa81ff61a4fc549756",
+      "source_bytes": 133819652,
+      "cache_bytes": 5491271
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.bus.G505",
+      "group": "2018-03-09/G505",
+      "source_sha256": "ff99998cd5426b8cd8941be9c8bc9c03d64c7d2f0f43917b265de76031e5a504",
+      "cache_sha256": "16e52967780bb526ee1794a0e1983941d4de758500fcf5fc47fd11456710a690",
+      "source_bytes": 163244786,
+      "cache_bytes": 5661489
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G638",
+      "group": "2018-03-09/G638",
+      "source_sha256": "efd1a3fbbf948b1f1b41ef56254c854ec9a95f383ce3a0de6bd4a93fcebec735",
+      "cache_sha256": "7103a475af948c6c7fd48e0aebc8f491d154381f823669c5675d64e27f3754a0",
+      "source_bytes": 196147644,
+      "cache_bytes": 5580893
+    },
+    {
+      "clip": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "group": "2018-03-11/G419",
+      "source_sha256": "d6e4bd7fa80c79038e801518f7a1665791a3c3777b6cada5522dfd795fd4c8b6",
+      "cache_sha256": "31feb66bbe4e74deb1a58778a394df0c36fe1c645b223617ee497fd7a2256b08",
+      "source_bytes": 95260946,
+      "cache_bytes": 5624627
+    },
+    {
+      "clip": "2018-03-11.11-30-01.11-35-01.bus.G505",
+      "group": "2018-03-11/G505",
+      "source_sha256": "6e2bcf0069cac4502f5c9d54a2cecf4ac40165debb5e6deba9f80e7813d8b419",
+      "cache_sha256": "3466de358909aa184030d24c9680ec4bde1b828fb825d8e10695a0f0d663af77",
+      "source_bytes": 175450282,
+      "cache_bytes": 5662438
+    },
+    {
+      "clip": "2018-03-11.11-35-01.11-40-01.bus.G505",
+      "group": "2018-03-11/G505",
+      "source_sha256": "8bb2f45f783c9b834093ef2701a8b43ec4a74e79093a056243b906d4c8eb0ea2",
+      "cache_sha256": "648d279474f724e48eb60b8c863b2fa3ed3dc8618f5a8e6cdbbe66759ff67c80",
+      "source_bytes": 163596366,
+      "cache_bytes": 5663946
+    },
+    {
+      "clip": "2018-03-11.11-50-00.11-55-00.school.G330",
+      "group": "2018-03-11/G330",
+      "source_sha256": "6cefbe6ffaee3c404d329e8d6d6d879a46473729494c74c79b4944c7d21f020a",
+      "cache_sha256": "8d3b979e746e40af1e72d233330fcf47035f2ba630dbdffd682e8e235d838b0f",
+      "source_bytes": 194916128,
+      "cache_bytes": 5638668
+    },
+    {
+      "clip": "2018-03-11.13-50-01.13-55-01.admin.G329",
+      "group": "2018-03-11/G329",
+      "source_sha256": "75f460c46e21ae862c14f5df500da64fdead7a47af13549c07b71fb283c1719f",
+      "cache_sha256": "b089094a34be358f8af0faedd5993ab2fc84af374e6edf2ab473f73ff9c2387a",
+      "source_bytes": 143159978,
+      "cache_bytes": 5566594
+    },
+    {
+      "clip": "2018-03-11.13-50-01.13-55-01.bus.G505",
+      "group": "2018-03-11/G505",
+      "source_sha256": "a8c8e033511b1304aa2003c1face55418e2da7174c440d8c22a52e225eac6c82",
+      "cache_sha256": "24c741489890a20dcc9fc6eeaef4690b9caa9c43cf4a89e66346fb5b8a0c9935",
+      "source_bytes": 143226680,
+      "cache_bytes": 5656018
+    },
+    {
+      "clip": "2018-03-11.13-55-00.14-00-00.school.G299",
+      "group": "2018-03-11/G299",
+      "source_sha256": "6a29d0d3863288d3ed908639d849724deec7f1ed795511e972142bad9761d495",
+      "cache_sha256": "1f02de6d86be7ce5b9d36dd06ab62cf91f1d6570a4dc0eb85d0cc073ebbcc64d",
+      "source_bytes": 173338430,
+      "cache_bytes": 5660531
+    },
+    {
+      "clip": "2018-03-11.13-55-01.14-00-01.bus.G505",
+      "group": "2018-03-11/G505",
+      "source_sha256": "c34193069fdcec012c567cd11c2c2570cb534891052022fcaa403ed37b1347b0",
+      "cache_sha256": "a40f625e8315e2a07fecbd5ad3cdc9bd51ec1c379d95f07a6612885d79a08f5f",
+      "source_bytes": 135444568,
+      "cache_bytes": 5652165
+    },
+    {
+      "clip": "2018-03-11.13-55-01.14-00-01.school.G421",
+      "group": "2018-03-11/G421",
+      "source_sha256": "19664b87727b70c19a7143d9e6a6a6269892ec5385f0659de79b0401c57fb07f",
+      "cache_sha256": "9b837a7b094523e21bfa8c79eb83c0b1631124d333a1f145606c5ccd1edea518",
+      "source_bytes": 118375358,
+      "cache_bytes": 5525322
+    },
+    {
+      "clip": "2018-03-11.14-00-00.14-05-00.school.G299",
+      "group": "2018-03-11/G299",
+      "source_sha256": "d2ccfe678761e0acb11a29ca84f6a9cced67d49d8a26f838f9240d4352eecb5d",
+      "cache_sha256": "2b4bf5dcb0a18687ebb4979820eca3dae5d2d3e75c5178b99807d4aaeb36df00",
+      "source_bytes": 158891766,
+      "cache_bytes": 5663623
+    },
+    {
+      "clip": "2018-03-11.14-10-01.14-15-01.school.G639",
+      "group": "2018-03-11/G639",
+      "source_sha256": "e44202b48d48316889074f327be73472bc5ee49219ffd0261b841228f87ebab2",
+      "cache_sha256": "6ea280d373fcc600fc6c836b6a6df50e56c6ace29f393876b260afcc10fb97fb",
+      "source_bytes": 178466648,
+      "cache_bytes": 3140664
+    },
+    {
+      "clip": "2018-03-11.14-10-08.14-15-08.hospital.G301",
+      "group": "2018-03-11/G301",
+      "source_sha256": "649dd7aa553c5b01bfe2a362d4f23559e17fa1a1fa58ac563f091735278fd7d8",
+      "cache_sha256": "13007faa46c21e732e685ccc444988aa5191f9d675a0508aa19e8104a29a927c",
+      "source_bytes": 120827506,
+      "cache_bytes": 5405575
+    },
+    {
+      "clip": "2018-03-11.14-20-00.14-25-00.school.G638",
+      "group": "2018-03-11/G638",
+      "source_sha256": "b8b777ec1c5c9811a4378e8850afc51e3424c7620b1c49b23bcb0a6a3a21288c",
+      "cache_sha256": "fdc4d07163cf9d25d79eb0ea521c1962abf4b32831514d45e5c3af1b2641d0ca",
+      "source_bytes": 197012614,
+      "cache_bytes": 5613193
+    },
+    {
+      "clip": "2018-03-11.16-15-00.16-20-00.school.G639",
+      "group": "2018-03-11/G639",
+      "source_sha256": "7aabb8a38fef64db6da66f10a5a6a3a34eed0f3a0cef66560b4dc0664360b82f",
+      "cache_sha256": "41358544a554aecc9db69c0a03053a03a19f574dbcea4b0f4cbf83ed80d81cbe",
+      "source_bytes": 168051216,
+      "cache_bytes": 3129561
+    },
+    {
+      "clip": "2018-03-11.16-35-00.16-40-00.school.G639",
+      "group": "2018-03-11/G639",
+      "source_sha256": "24caca00faa5542c11dbe13673c3a2604411b88264f26c454c145624a989dcef",
+      "cache_sha256": "be78a58607827e76e8899a4b687a8aa7f4e9cca746f8b60d4f84d029d2fc18d3",
+      "source_bytes": 173436232,
+      "cache_bytes": 3159549
+    },
+    {
+      "clip": "2018-03-11.17-10-04.17-15-04.school.G300",
+      "group": "2018-03-11/G300",
+      "source_sha256": "95377fd72f36f09d184e3c0ee1746433d6a7a839d0b7cf4f54f52a8930f9713b",
+      "cache_sha256": "a200bfe516b3fc0d73d6cc5eeea170e76b8d0261ded386cfb885681bc3b7ce2c",
+      "source_bytes": 140001374,
+      "cache_bytes": 5620305
+    },
+    {
+      "clip": "2018-03-11.17-10-08.17-15-08.bus.G340",
+      "group": "2018-03-11/G340",
+      "source_sha256": "d6e3fdf6d85fee544fd5806ad0de79f002a4879fbeb534392ec4102cb8f288c9",
+      "cache_sha256": "23b1d2bf3b172182d8cdbdaed49d88d89ea96f99d1a443b1841de61e60914519",
+      "source_bytes": 143939990,
+      "cache_bytes": 5440196
+    },
+    {
+      "clip": "2018-03-11.17-15-00.17-20-00.bus.G331",
+      "group": "2018-03-11/G331",
+      "source_sha256": "0cad176b299a1070d54baaf96d44e60467567b2168bf6897c2d3f53f445fd173",
+      "cache_sha256": "691506e4b47fb1bd60304b87860b6aa4c1464868698912f196a0b53cc1470466",
+      "source_bytes": 62181144,
+      "cache_bytes": 5520587
+    },
+    {
+      "clip": "2018-03-11.17-15-00.17-20-00.school.G330",
+      "group": "2018-03-11/G330",
+      "source_sha256": "9f78fb18dd528f173acd72ece4d26d9c8a3380bfa644bf4e62a2d75d46e50288",
+      "cache_sha256": "c295d3f42ff0895887653b3591e3854209899b5ce72c0841564d89d3af954fdf",
+      "source_bytes": 177051948,
+      "cache_bytes": 5602743
+    },
+    {
+      "clip": "2018-03-11.17-15-00.17-20-00.school.G639",
+      "group": "2018-03-11/G639",
+      "source_sha256": "2c466989431d8375a927500ee71887db326c1233280d2493ddb3f48f00b29dfe",
+      "cache_sha256": "66571ca6965843a3a3f7c792f3714ee6ce313eaa385333659fd55fb3a98af5e4",
+      "source_bytes": 166575356,
+      "cache_bytes": 3138370
+    },
+    {
+      "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+      "group": "2018-03-12/G639",
+      "source_sha256": "321ae898cc7c0d3bfb042ce45672df2091697fb94ea16650b22fb01726ddcade",
+      "cache_sha256": "00bba679d100b669b616e2efa62491912fd6d26f64c9a8dabf8a81f15bae6633",
+      "source_bytes": 107958740,
+      "cache_bytes": 3104410
+    },
+    {
+      "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+      "group": "2018-03-12/G505",
+      "source_sha256": "2944bdc3eb71bd97c6818654f80560ffe636ecba580ae757d2b787306a0c0ccd",
+      "cache_sha256": "2a87cd99431b006465a54020f03efe5dce9b04772328016f3ce975d65e2be54a",
+      "source_bytes": 176796218,
+      "cache_bytes": 5629950
+    },
+    {
+      "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+      "group": "2018-03-12/G330",
+      "source_sha256": "562f09e2fe07883d6d82d07cf41eeb00bb8d19ef9aa1f2737d4d068a819328cf",
+      "cache_sha256": "72a50743bcdc98b266088c53b866da57ad421a3c47457d8749f2ed65871c4db1",
+      "source_bytes": 218551588,
+      "cache_bytes": 5667242
+    },
+    {
+      "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+      "group": "2018-03-12/G419",
+      "source_sha256": "acd74d17885a867a53ae2e1519c3825666bd637a1a4b4ce4bfe2d1fbd550c481",
+      "cache_sha256": "0740f17c74c7456fc3120bf40b7b7aeee961d2b07ac58203d56fea01f9c1eef7",
+      "source_bytes": 70239386,
+      "cache_bytes": 5568220
+    },
+    {
+      "clip": "2018-03-12.10-25-00.10-30-00.bus.G331",
+      "group": "2018-03-12/G331",
+      "source_sha256": "89af8ebb81a91a742b6ed47d4ee009e24a95979acaf90c3dc433ffe1d010429b",
+      "cache_sha256": "3e0f664cdf63fd73a3a8d1c2893933edf318f7904f7b8a0e760940cd159ad1c9",
+      "source_bytes": 61365024,
+      "cache_bytes": 5467534
+    },
+    {
+      "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+      "group": "2018-03-12/G638",
+      "source_sha256": "03bda6b2ca832ac0eba7719ed6238664033819b6d1a6092a4b1fdf4871b59cb5",
+      "cache_sha256": "eb222da6fc64fc83b077d12cb7bbff92b267b6e1ca4f756f94e1f64a51e1e6aa",
+      "source_bytes": 125750086,
+      "cache_bytes": 5533230
+    },
+    {
+      "clip": "2018-03-12.10-30-01.10-35-01.school.G639",
+      "group": "2018-03-12/G639",
+      "source_sha256": "e90186aa4123211dea447d44c29a6a0a59169567cb693d1a9165647ef0b200d4",
+      "cache_sha256": "05d912fb91e9cb90bc27af8c52c59e385a58b93315fb0979fb11f7d48f2412c1",
+      "source_bytes": 126297500,
+      "cache_bytes": 3132013
+    },
+    {
+      "clip": "2018-03-12.10-40-01.10-45-01.school.G639",
+      "group": "2018-03-12/G639",
+      "source_sha256": "2e0991cdae0c024abae13fff47ee5e6d0e58c5f9f179861671c05b1efe1eefdb",
+      "cache_sha256": "05a26d0d95823df6c84b36b2b7e2ad695c6e9c8f026b754f78d7250dac0f97d8",
+      "source_bytes": 113718780,
+      "cache_bytes": 3114505
+    },
+    {
+      "clip": "2018-03-12.10-45-00.10-50-00.school.G638",
+      "group": "2018-03-12/G638",
+      "source_sha256": "0a882ac18f107dd20895612318fb464c8b0b534649127b0a89c6c2d4d072679a",
+      "cache_sha256": "e7deaee7a5e4ac2aae1200580af27b1dfd25c1d47a62c7e908c79de98ccbec1b",
+      "source_bytes": 160705586,
+      "cache_bytes": 5565229
+    },
+    {
+      "clip": "2018-03-12.11-00-00.11-05-00.bus.G505",
+      "group": "2018-03-12/G505",
+      "source_sha256": "9b68f28513625eec340b65962882351121af6c14379aa3bb6989c8dd07bac79e",
+      "cache_sha256": "4e83956564127678e37d6991e24059e983fbbeed0d835d45a82ac09b438a101c",
+      "source_bytes": 178351602,
+      "cache_bytes": 5668140
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+      "group": "2018-03-12/G340",
+      "source_sha256": "8823980cf68a2f2f9574ccb883aab9de0bf7b52a52ba67265a30b9ad35eeb97a",
+      "cache_sha256": "ec27bc8a6480c5adfc9ebd246101015be75d5cb068e78a82318cf924b6780d32",
+      "source_bytes": 126702938,
+      "cache_bytes": 5473913
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.hospital.G301",
+      "group": "2018-03-12/G301",
+      "source_sha256": "09c95f120ef09220b68b6f05c00a72d895bbff67bd68c5070104f06147a1c79e",
+      "cache_sha256": "4404cca60784cbda49f50d78bb3674a6ebc610677479e3348ce7bb6a1a94f58d",
+      "source_bytes": 97785794,
+      "cache_bytes": 5435574
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+      "group": "2018-03-12/G299",
+      "source_sha256": "3a93389d23a82512c442c34bd75ab84cf2a72bf020c397ad79fabd7d5222356f",
+      "cache_sha256": "9c4597c9e234d3578146115f14ac406d4fefb7c1574bc04db2abdcc66fca16fc",
+      "source_bytes": 185677304,
+      "cache_bytes": 5638760
+    },
+    {
+      "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+      "group": "2018-03-12/G505",
+      "source_sha256": "66b9a1f3c7fbacfd87ebf1efd545e6ecfc6e090df39bd44acf6f9a74b83c6934",
+      "cache_sha256": "3d0578e3e4b185303521e39a7a0c9f000549e0e2348b3cd669cf6b0c54435292",
+      "source_bytes": 191633522,
+      "cache_bytes": 5664169
+    },
+    {
+      "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+      "group": "2018-03-12/G421",
+      "source_sha256": "58cfab040b9b5523f86bdc143533582b6cae9d7900aad2b2768187622fa3c9c9",
+      "cache_sha256": "41138e86e55dd5d346818785f452e38e8f3afabf8f193c6f82cf8baecc002ad4",
+      "source_bytes": 122071062,
+      "cache_bytes": 5531502
+    },
+    {
+      "clip": "2018-03-12.11-10-01.11-15-01.admin.G329",
+      "group": "2018-03-12/G329",
+      "source_sha256": "b316ddcc0f38608578e1797bb4c0510e408524cc43389dde43b3a16a9da56694",
+      "cache_sha256": "878cd0d2132af363c84313766056301979c33bc1a785545238dce175dbbd3f67",
+      "source_bytes": 147389652,
+      "cache_bytes": 5566150
+    },
+    {
+      "clip": "2018-03-12.11-10-05.11-15-05.school.G300",
+      "group": "2018-03-12/G300",
+      "source_sha256": "44dca89fbd83df30505eff9baf497c03348fc41eeca729b96de9380fe2d538f5",
+      "cache_sha256": "9df28db943534848207067a1aa3b1f937aef2f363256d52002b53a6c9cd7de4a",
+      "source_bytes": 110374910,
+      "cache_bytes": 5496158
+    }
+  ]
+}
