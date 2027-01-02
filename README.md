@@ -6,9 +6,9 @@ CamX2 combines a live camera workspace with recorded-video analysis and timestam
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Research and results](#research-and-results) · [Full setup guide](docs/GETTING-STARTED.md)
 
-![CamX2 actual recorded analysis UI on a simulated fixed-camera loading yard, showing playback at two seconds and a completed five-sample evidence pipeline](docs/media/yard-workspace.png)
+![Actual CamX2 recording analysis: real motorway footage at 16 seconds, complete evidence pipeline with 25 decoded samples, and tentative truck and car detector candidates](docs/media/road-workspace.png)
 
-*Actual CamX2 workspace with a simulated loading-yard recording. Five decoded timestamps, source playback, and measured sample changes; the scene is synthetic, not real CCTV or a model-accuracy benchmark.*
+*Real footage, real analysis. CamX2 sampled a 24.5-second motorway recording at 25 exact timestamps. At 00:16, YOLO26n returned two truck boxes and two car boxes, not verified vehicle counts. Video: [Kathinka Engels / Sounds of Changes](https://commons.wikimedia.org/wiki/File:Motorway_A40_-_on_bridge_above_the_traffic.webm), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), resized and muted; [source and reproduction](docs/REAL-FOOTAGE-DEMO.md).*
 
 ## One workspace, two workflows
 
@@ -68,9 +68,9 @@ Routes: `/` live grid · `/monitor` operations overview · `/analysis` recorded 
 
 ## Verified application behavior
 
-The consolidated standalone build passed **34/34** unit and contract tests, all eight main HTTP routes, and actual browser checks with camera access disabled. With checksum-verified model files, the original YOLO11n / RF-DETR and optional YOLO26n returned real inference responses. The optional evidence profile analyzed a three-sample synthetic video in **2.55 s**; four bounded queries returned in **15–31 ms** on the shared Linux x64 CPU. These are fixture smoke times, not general CCTV throughput or model accuracy.
+The consolidated standalone build passed **34/34** unit and contract tests, all eight main HTTP routes, and actual browser checks with camera access disabled. With checksum-verified model files, the original YOLO11n / RF-DETR and optional YOLO26n returned real inference responses. The optional evidence profile analyzed **24.5 s of real fixed-view traffic footage in 12.45 s** on the shared Linux x64 CPU, including extraction and analysis of 25 exact timestamps. The browser sought to 00:16, retrieved actual truck and car detector candidates, and declined to infer what happened at unsampled 00:16.500. This is a single real-video pipeline run, not a CCTV benchmark or verified event accuracy.
 
-[Inspect the simulated-yard timestamp query](docs/media/yard-query.png) · [See explicit abstention](docs/media/query-abstention.png) · [Integration report and exact branch provenance](docs/INTEGRATION-2027-01-02.md)
+[Inspect the actual vehicle query and unsampled-time abstention](docs/media/road-query.png) · [Real footage source and test details](docs/REAL-FOOTAGE-DEMO.md) · [Integration report and exact branch provenance](docs/INTEGRATION-2027-01-02.md)
 
 ## Research and results
 
