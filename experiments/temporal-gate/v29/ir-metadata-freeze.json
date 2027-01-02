@@ -1,0 +1,69 @@
+{
+  "status": "technical IR-only fit feasibility; no labeled event/absence support assumed; sealed IR dev metadata only",
+  "license": "MEVA CC BY4, public drops-123-r13 training resource, not drop4",
+  "provider": "https://mevadata.org/resources/README-meva-kf1-data.html",
+  "modality": "provider clip table identifies all four cameras IR; primary paper thermal IR EO pairs",
+  "metadata_source": "https://gitlab.kitware.com/meva/meva-data-repo/-/blob/master/metadata/meva-clip-camera-and-time-table.txt",
+  "selection": "two distinct IR cameras and dates; daytime 11h, deterministic SHA ordering, 5min clip; 20MiB per source cap",
+  "fit": [
+    {
+      "clip": "2018-03-05.11-00-00.11-05-00.school.G474",
+      "key": "drops-123-r13/2018-03-05/11/2018-03-05.11-00-00.11-05-00.school.G474.r13.avi",
+      "size": 2762322,
+      "etag": "f7236a09032d1e8eaf02ecda2b0f0f80",
+      "date": "2018-03-05",
+      "camera": "G474",
+      "group": "2018-03-05/G474",
+      "role": "fit-ir",
+      "modality": "IR",
+      "building": "school",
+      "annotation_metadata": {
+        "status": "not present in pinned public training path",
+        "path": "annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-05/11/2018-03-05.11-00-00.11-05-00.school.G474.activities.yml"
+      }
+    },
+    {
+      "clip": "2018-03-11.11-45-00.11-50-00.hospital.G476",
+      "key": "drops-123-r13/2018-03-11/11/2018-03-11.11-45-00.11-50-00.hospital.G476.r13.avi",
+      "size": 2267250,
+      "etag": "573c0936dbe8a23e41b7cdc62d8209d4",
+      "date": "2018-03-11",
+      "camera": "G476",
+      "group": "2018-03-11/G476",
+      "role": "fit-ir",
+      "modality": "IR",
+      "building": "hospital",
+      "annotation_metadata": {
+        "status": "not present in pinned public training path",
+        "path": "annotation/DIVA-phase-2/MEVA/kitware-meva-training/2018-03-11/11/2018-03-11.11-45-00.11-50-00.hospital.G476.activities.yml"
+      }
+    }
+  ],
+  "dev_sealed": [
+    {
+      "clip": "2018-03-12.11-00-00.11-05-00.bus.G475",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-00-00.11-05-00.bus.G475.r13.avi",
+      "size": 3194872,
+      "etag": "e042b96a76cf53df7254da61c3ebf56a",
+      "date": "2018-03-12",
+      "camera": "G475",
+      "group": "2018-03-12/G475",
+      "role": "dev-ir-sealed",
+      "modality": "IR",
+      "building": "bus"
+    },
+    {
+      "clip": "2018-03-12.11-10-00.11-15-00.hospital.G479",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-10-00.11-15-00.hospital.G479.r13.avi",
+      "size": 2133960,
+      "etag": "9f5eab979a00e3d94ca5b97d78d99acc",
+      "date": "2018-03-12",
+      "camera": "G479",
+      "group": "2018-03-12/G479",
+      "role": "dev-ir-sealed",
+      "modality": "IR",
+      "building": "hospital"
+    }
+  ],
+  "no_scoring": "No semantic labels, no identity tracking, no RGB mixing, no optimizer steps. Exact PTS + replicated gray/RGB compatibility and real-feature sensitivity only."
+}
