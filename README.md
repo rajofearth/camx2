@@ -80,11 +80,12 @@ The research program targets accurate activity localization in fixed-camera foot
 | :--- | :--- |
 | **3.26 s** to decode, resize and run streaming MoViNet on a 32.1 s source (Windows ARM64 CPU, two threads) | Bounded native visual inference; excludes indexing and query. [Native measurements](experiments/temporal-gate/MOVINET_NATIVE_ARM64.md) |
 | **63.79 s** cold ingest, **35.3 ms** median cached query on a 618.12 s licensed video (x64 CPU, four threads) | Experimental candidate retrieval rather than confirmed event localization. [Long-video report](experiments/long-video-index/README.md) |
-| **42/96** fit clips, **47,262** real sampled timestamps (V27) | Multi-scale CCTV training progress; twenty held clips remain unopened. No held accuracy or production promotion. [Latest snapshot](experiments/temporal-gate/v27/RESULT_42_FIT.md) |
+| **96/96** fit clips, **108,034** real sampled timestamps (V27, 2 Jan 2027) | Full original fit cohort completed; 20 held clips remain sealed. No independent recognition result or product promotion. [Pinned full-fit report](https://github.com/rajofearth/camx2/blob/5e3fb5b64d59f3e2a89d32cb29b7953bf5fffacf/experiments/temporal-gate/v27/RESULT_96_FIT.md) |
+| **20** previously studied fit clips (V28: 12 training, 8 calibration) | Matched MoViNet representation ablation: AP50 .106→.136, AP70 .027→.025; grouped AP50 confidence interval includes zero. Fit-only exploratory evidence, not independent validation. [Pinned matched report](https://github.com/rajofearth/camx2/blob/d517806d7f54a63af4084e89818b4e6a573756df/experiments/temporal-gate/v27/RESULT_V28_MATCHED.md) |
 
-These measurements refer to separate experiments, not an end-to-end speed comparison. Project reports retain the actual test conditions, unsuccessful baselines, source provenance and reproduction instructions. In V26, the spatial action model reached **0/8** held query spans at IoU ≥ 0.5; this failure is why V27 remains a research candidate rather than an automatic upgrade.
+These measurements refer to separate experiments, not an end-to-end speed comparison. Project reports retain the actual test conditions, unsuccessful baselines, source provenance and reproduction instructions. In V26, the spatial action model reached **0/8** held query spans at IoU ≥ 0.5; this failure is why V27 and V28 remain research candidates rather than automatic upgrades.
 
-[Explore the temporal research lab (V1–V27)](experiments/README.md) · [Read the native runtime experiments](experiments/temporal-models/README.md)
+[Explore the temporal research lab and pinned updates (V1–V28)](experiments/README.md) · [Read the native runtime experiments](experiments/temporal-models/README.md)
 
 ## Develop and verify
 

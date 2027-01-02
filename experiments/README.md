@@ -50,7 +50,14 @@ The app does not automatically load any temporal experiment. Results use distinc
 - [V25 physical optical flow](temporal-gate/v25/RESULT_V25.md)
 - [V26 spatial action maps](temporal-gate/v26/RESULT_V26.md)
 - [V27 cached multiscale design](temporal-gate/v27/README.md)
-- [V27 latest fit-only milestone](temporal-gate/v27/RESULT_42_FIT.md)
+- [V27 42-clip fit snapshot included in the consolidated default branch](temporal-gate/v27/RESULT_42_FIT.md)
+
+### Subsequent research (pinned snapshots, 2 January 2027)
+
+- [V27 complete 96-source experimental fit and failure diagnosis](https://github.com/rajofearth/camx2/blob/5e3fb5b64d59f3e2a89d32cb29b7953bf5fffacf/experiments/temporal-gate/v27/RESULT_96_FIT.md)
+- [V28 matched representation ablation, 12 training and eight calibration clips](https://github.com/rajofearth/camx2/blob/d517806d7f54a63af4084e89818b4e6a573756df/experiments/temporal-gate/v27/RESULT_V28_MATCHED.md)
+
+The later reports are pinned to their exact research-branch commits; the consolidated default retains its original experiment snapshot and stable runtime. Full fit coverage, optimization and fit-only calibration do not demonstrate independent accuracy. No held footage was accessed and no model promoted in either report.
 
 ## Source history
 
