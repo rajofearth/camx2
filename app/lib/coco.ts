@@ -185,6 +185,6 @@ export function cocoClassName(
   classId: number,
   model: DetectionModel = "rfdetr",
 ): string {
-  const classes = model === "yolo" ? YOLO_COCO_CLASSES : RF_DETR_COCO_CLASSES;
+  const classes = model !== "rfdetr" ? YOLO_COCO_CLASSES : RF_DETR_COCO_CLASSES;
   return classes[classId] ?? `class_${classId}`;
 }

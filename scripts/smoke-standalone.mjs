@@ -57,12 +57,13 @@ try {
   const netDenied=await fetchLocal("/api/camera-stream?source="+encodeURIComponent("rtsp://example.invalid/dead"));assert.equal(netDenied.status,400);
   const originDenied=await fetchLocal("/api/health",{headers:{Origin:"https://example.invalid"}});if(process.env.CAMX2_SMOKE_REQUIRE_PROXY !== "0") assert.equal(originDenied.status,403);
   console.log("local relay, external-path/network/origin denial",206,denied.status,netDenied.status,originDenied.status);
-  for (const model of ["yolo","rfdetr"]) {
+  for (const model of ["yolo","rfdetr","yolo26"]) {
     const form=new FormData();form.set("model",model); form.set("frame",new Blob([await readFile(frame)],{type:"image/png"}),"synthetic.png");
     const start=performance.now(); const response=await fetchLocal("/api/detect",{method:"POST",body:form});
     const result=await response.json();console.log("detector",model,response.status,JSON.stringify({ok:result.ok,frame:result.frame,count:result.detections?.length,latencyMs:Math.round(performance.now()-start),error:result.message}));
-    if(health.models[model]) {assert.equal(response.status,200);assert.equal(result.ok,true);}
+    if(health.models[model]) {assert.equal(response.status,200);assert.equal(result.ok,true);assert.equal(typeof result.frame.width,"number");assert.ok(result.detections.every(d=>[d.x1,d.y1,d.x2,d.y2,d.confidence,d.class].every(Number.isFinite)&&d.x2>d.x1&&d.y2>d.y1&&d.x1>=0&&d.y1>=0&&d.x2<=result.frame.width&&d.y2<=result.frame.height));}
     else assert.equal(response.status,503);
+    if(model==="yolo26"&&process.env.CAMX2_SMOKE_REQUIRE_YOLO26==="1")assert.equal(health.models.yolo26,true,"exact new model verified");
   }
   if (process.env.CAMX2_SMOKE_BROWSER === "1") {
     const { chromium } = await import(process.env.CAMX2_PLAYWRIGHT_ENTRY || "playwright");

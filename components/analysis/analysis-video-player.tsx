@@ -22,8 +22,10 @@ export function AnalysisVideoPlayer({
   src,
   title,
   overlays,
-  statusLabel = "REC",
+  statusLabel = "LOCAL FILE",
   timelineMarkers = [],
+  sampleTimesMs = [],
+  seekRequest,
   className,
 }: {
   readonly src: string | null;
@@ -31,6 +33,8 @@ export function AnalysisVideoPlayer({
   readonly overlays?: React.ReactNode;
   readonly statusLabel?: string;
   readonly timelineMarkers?: readonly number[];
+  readonly sampleTimesMs?: readonly number[];
+  readonly seekRequest?: { ms: number; sequence: number } | null;
   readonly className?: string;
 }): React.JSX.Element {
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -96,6 +100,29 @@ export function AnalysisVideoPlayer({
     return Math.min(100, (currentTime / duration) * 100);
   }, [currentTime, duration]);
 
+  useEffect(() => {
+    const videoElement = videoRef.current;
+    if (
+      !videoElement ||
+      !seekRequest ||
+      !src ||
+      !Number.isFinite(seekRequest.ms) ||
+      duration <= 0
+    )
+      return;
+    videoElement.currentTime = Math.min(
+      duration,
+      Math.max(0, seekRequest.ms / 1000),
+    );
+    setCurrentTime(videoElement.currentTime);
+  }, [seekRequest, src, duration]);
+  const actualMarkers =
+    duration > 0 && sampleTimesMs.length
+      ? sampleTimesMs
+          .filter((ms) => ms >= 0 && ms <= duration * 1000)
+          .map((ms) => (100 * ms) / (duration * 1000))
+      : timelineMarkers;
+
   const togglePlayback = async () => {
     const videoElement = videoRef.current;
     if (!videoElement || !src) {
@@ -145,9 +172,9 @@ export function AnalysisVideoPlayer({
       <div className="relative flex min-h-0 flex-1 items-center justify-center bg-black">
         <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex items-center justify-between bg-linear-to-b from-black/80 via-black/35 to-transparent px-3 py-2">
           <MonoLabel variant="silver">{title}</MonoLabel>
-          <div className="inline-flex items-center gap-1.5 border border-op-critical/40 bg-op-base/80 px-2 py-1">
-            <span className="size-2 animate-pulse rounded-full bg-op-critical" />
-            <MonoLabel variant="critical">{statusLabel}</MonoLabel>
+          <div className="inline-flex items-center gap-1.5 border border-op-border-active bg-op-base/80 px-2 py-1">
+            <span className="size-2 rounded-full bg-op-silver" />
+            <MonoLabel variant="silver">{statusLabel}</MonoLabel>
           </div>
         </div>
 
@@ -157,7 +184,7 @@ export function AnalysisVideoPlayer({
             <video
               ref={videoRef}
               src={src}
-              className="h-full w-full object-contain grayscale"
+              className="h-full w-full object-contain"
               playsInline
               preload="metadata"
             />
@@ -189,13 +216,11 @@ export function AnalysisVideoPlayer({
             className="absolute top-0 left-0 h-full bg-op-silver rounded-full"
             style={{ width: `${progressPercentage}%` }}
           />
-          {/* Threat markers – variable widths matching reference */}
-          {timelineMarkers.map((marker, i) => (
+          {/* Actual recorded sample positions, not event/threat markers. */}
+          {actualMarkers.map((marker, i) => (
             <div
-              key={marker}
-              className={`absolute top-0 h-full bg-op-critical pointer-events-none ${
-                i === 0 ? "w-px" : i === 1 ? "w-1.75" : "w-px"
-              }`}
+              key={`${marker}-${i}`}
+              className="absolute top-0 h-full w-0.5 bg-foreground pointer-events-none"
               style={{ left: `${marker}%` }}
             />
           ))}

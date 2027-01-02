@@ -11,6 +11,12 @@ const MODEL_CONFIG = {
     inputName: "input",
     logLabel: "RF-DETR",
   },
+  yolo26: {
+    fileName: "yolo26n.onnx",
+    inputName: "images",
+    outputNames: { output: "output0" },
+    logLabel: "YOLO26n",
+  },
   yolo: {
     fileName: "yolo11n.onnx",
     inputName: "images",
@@ -34,7 +40,7 @@ export async function getSession(
   try {
     const modelPath = join(modelDirectory(), config.fileName);
     if (!await modelAvailable(config.fileName)) {
-      throw new Error("Model file missing or still a Git LFS pointer. Restore the repository model with git lfs pull.");
+      throw new Error(modelType === "yolo26" ? "YOLO26n optional artifact missing or checksum invalid. Hydrate it explicitly or select the original model." : "Model file missing or still a Git LFS pointer. Restore the repository model with git lfs pull.");
     }
     let session: ort.InferenceSession;
     if (process.env.CAMX2_EXECUTION_PROVIDER === "webgpu") {
@@ -42,6 +48,17 @@ export async function getSession(
       catch { session = await ort.InferenceSession.create(modelPath, { executionProviders: ["cpu"] }); }
     } else {
       session = await ort.InferenceSession.create(modelPath, { executionProviders: ["cpu"] });
+    }
+    if (modelType === "yolo26") {
+      const input = session.inputMetadata.find(m => m.name === "images");
+      const output = session.outputMetadata.find(m => m.name === "output0");
+      if (!input || !output || !("shape" in input) || !("shape" in output) ||
+          input.type !== "float32" || output.type !== "float32" ||
+          JSON.stringify(input.shape) !== "[1,3,640,640]" ||
+          JSON.stringify(output.shape) !== "[1,300,6]") {
+        await session.release();
+        throw new Error("Unexpected optional YOLO26n export contract");
+      }
     }
     sessions.set(modelType, session);
 
@@ -88,7 +105,7 @@ export function getOutputNames(
 };
 export function getOutputNames(
   session: ort.InferenceSession,
-  modelType: "yolo",
+  modelType: "yolo" | "yolo26",
 ): {
   readonly output: string;
 };

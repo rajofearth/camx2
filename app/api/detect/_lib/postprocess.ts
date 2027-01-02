@@ -446,8 +446,13 @@ export function postprocessYolo(
   }
   const classCount = channelCount - 4;
   const outputData = getTensorData(output, "output0");
-  const xScale = imageInfo.origWidth / imageInfo.inputWidth;
-  const yScale = imageInfo.origHeight / imageInfo.inputHeight;
+  // For square-letterboxed input, decode/NMS in canvas space before
+  // inverse mapping and clipping. No letterbox metadata retains legacy path.
+  const letterbox = imageInfo.letterbox;
+  const boundsW = letterbox ? imageInfo.inputWidth : imageInfo.origWidth;
+  const boundsH = letterbox ? imageInfo.inputHeight : imageInfo.origHeight;
+  const xScale = boundsW / imageInfo.inputWidth;
+  const yScale = boundsH / imageInfo.inputHeight;
   const detections: Detection[] = [];
 
   for (let anchorIndex = 0; anchorIndex < anchorCount; anchorIndex++) {
@@ -474,10 +479,10 @@ export function postprocessYolo(
     const height = +outputData[3 * anchorCount + anchorIndex];
     if (![cx, cy, width, height].every(Number.isFinite)) continue;
 
-    const x1 = clamp((cx - width / 2) * xScale, 0, imageInfo.origWidth);
-    const y1 = clamp((cy - height / 2) * yScale, 0, imageInfo.origHeight);
-    const x2 = clamp((cx + width / 2) * xScale, 0, imageInfo.origWidth);
-    const y2 = clamp((cy + height / 2) * yScale, 0, imageInfo.origHeight);
+    const x1 = clamp((cx - width / 2) * xScale, 0, boundsW);
+    const y1 = clamp((cy - height / 2) * yScale, 0, boundsH);
+    const x2 = clamp((cx + width / 2) * xScale, 0, boundsW);
+    const y2 = clamp((cy + height / 2) * yScale, 0, boundsH);
     if (x2 <= x1 || y2 <= y1) continue;
 
     detections.push({
@@ -490,5 +495,37 @@ export function postprocessYolo(
     });
   }
 
-  return applyClassAwareNms(detections, YOLO_NMS_IOU_THRESHOLD);
+  const selected = applyClassAwareNms(detections, YOLO_NMS_IOU_THRESHOLD);
+  if (!letterbox) return selected;
+  const sx = imageInfo.origWidth / letterbox.scaledWidth;
+  const sy = imageInfo.origHeight / letterbox.scaledHeight;
+  return selected.map(d => ({
+    ...d,
+    x1: clamp((d.x1 - letterbox.left) * sx, 0, imageInfo.origWidth),
+    x2: clamp((d.x2 - letterbox.left) * sx, 0, imageInfo.origWidth),
+    y1: clamp((d.y1 - letterbox.top) * sy, 0, imageInfo.origHeight),
+    y2: clamp((d.y2 - letterbox.top) * sy, 0, imageInfo.origHeight),
+  })).filter(d => d.x2 > d.x1 && d.y2 > d.y1);
+}
+
+
+/** Exact official v8.4.0 YOLO26n FP32 NMS-free export: 300 rows of xyxy, score, class. */
+export function postprocessYolo26(output: ort.Tensor, imageInfo: ImageInfo): Detection[] {
+  if (JSON.stringify(output.dims) !== "[1,300,6]" || !(output.data instanceof Float32Array) || output.data.length !== 1800) {
+    throw new InferenceError("Unexpected YOLO26n output contract");
+  }
+  const box = imageInfo.letterbox;
+  if (!box || box.scaledWidth <= 0 || box.scaledHeight <= 0) throw new InferenceError("Missing YOLO26 letterbox metadata");
+  const scaleX = imageInfo.origWidth / box.scaledWidth, scaleY = imageInfo.origHeight / box.scaledHeight;
+  const detections: Detection[] = [];
+  for (let i = 0; i < 1800; i += 6) {
+    const [l,t,r,b,confidence,cls] = output.data.subarray(i,i+6);
+    if (![l,t,r,b,confidence,cls].every(Number.isFinite) || confidence < YOLO_CONFIDENCE_THRESHOLD || confidence > 1 || !Number.isInteger(cls) || cls < 0 || cls >= 80) continue;
+    const x1 = clamp((l-box.left)*scaleX,0,imageInfo.origWidth), y1 = clamp((t-box.top)*scaleY,0,imageInfo.origHeight);
+    const x2 = clamp((r-box.left)*scaleX,0,imageInfo.origWidth), y2 = clamp((b-box.top)*scaleY,0,imageInfo.origHeight);
+    if (x2 <= x1 || y2 <= y1) continue;
+    detections.push({ x1, y1, x2, y2, confidence, class: cls });
+  }
+  // The official model is end-to-end; applying legacy NMS would discard model-selected outputs.
+  return detections.sort((a,b)=>b.confidence-a.confidence).slice(0,MAX_DETECTIONS);
 }

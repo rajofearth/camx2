@@ -8,6 +8,7 @@ export interface ImageInfo {
   readonly origHeight: number;
   readonly inputWidth: number;
   readonly inputHeight: number;
+  readonly letterbox?: { readonly left: number; readonly top: number; readonly scaledWidth: number; readonly scaledHeight: number };
 }
 
 const MAX_IMAGE_SIZE_BYTES = 10 * 1024 * 1024;
@@ -23,6 +24,7 @@ const MODEL_DIMENSIONS: Record<
 > = {
   rfdetr: { width: 312, height: 312 },
   yolo: { width: 640, height: 640 },
+  yolo26: { width: 640, height: 640 },
 };
 
 export async function preprocess(
@@ -72,8 +74,20 @@ export async function preprocess(
 
   // Preprocess (resize, remove alpha, get raw RGB data)
   let resized: Buffer;
+  let letterbox: ImageInfo["letterbox"];
   try {
-    resized = await sharp(imageBuffer)
+    if (modelType === "yolo26" || modelType === "yolo") {
+      const ratio = Math.min(modelWidth / origWidth, modelHeight / origHeight);
+      const scaledWidth = Math.max(1, Math.round(origWidth * ratio));
+      const scaledHeight = Math.max(1, Math.round(origHeight * ratio));
+      const left = Math.floor((modelWidth-scaledWidth)/2), top = Math.floor((modelHeight-scaledHeight)/2);
+      letterbox = { left, top, scaledWidth, scaledHeight };
+      resized = await sharp(imageBuffer, { limitInputPixels: 32_000_000 })
+        .flatten({ background: {r:114,g:114,b:114} }).toColourspace("srgb")
+        .resize(scaledWidth, scaledHeight, { fit:"fill", kernel:sharp.kernel.linear })
+        .extend({left,right:modelWidth-scaledWidth-left,top,bottom:modelHeight-scaledHeight-top,background:{r:114,g:114,b:114}})
+        .raw().toBuffer();
+    } else resized = await sharp(imageBuffer)
       .removeAlpha()
       .resize(modelWidth, modelHeight, {
         fit: "fill",
@@ -138,6 +152,7 @@ export async function preprocess(
       origHeight,
       inputWidth: modelWidth,
       inputHeight: modelHeight,
+      ...(letterbox ? {letterbox} : {}),
     },
   };
 }

@@ -12,8 +12,9 @@ FROM deps AS build
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl && rm -rf /var/lib/apt/lists/*
 COPY . .
 ARG CAMX2_FETCH_MODELS=1
+ARG CAMX2_FETCH_YOLO26=0
 ARG NEXT_PUBLIC_LMSTUDIO_BASE_URL=http://host.docker.internal:1234
-ENV CAMX2_FETCH_MODELS=${CAMX2_FETCH_MODELS} NEXT_PUBLIC_LMSTUDIO_BASE_URL=${NEXT_PUBLIC_LMSTUDIO_BASE_URL}
+ENV CAMX2_FETCH_YOLO26=${CAMX2_FETCH_YOLO26} CAMX2_FETCH_MODELS=${CAMX2_FETCH_MODELS} NEXT_PUBLIC_LMSTUDIO_BASE_URL=${NEXT_PUBLIC_LMSTUDIO_BASE_URL}
 RUN node scripts/hydrate-models.mjs
 RUN pnpm exec tsc --noEmit && pnpm test && pnpm build && node scripts/finalize-standalone.mjs
 

@@ -21,7 +21,7 @@ services:
       target: vlm
     init: true
     read_only: true
-    tmpfs: [/tmp:rw,nosuid,nodev,size=64m]
+    tmpfs: ["/tmp:rw,nosuid,nodev,size=64m"]
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     networks: [local-inference]
@@ -40,7 +40,7 @@ services:
       target: embedding
     init: true
     read_only: true
-    tmpfs: [/tmp:rw,nosuid,nodev,size=64m]
+    tmpfs: ["/tmp:rw,nosuid,nodev,size=64m"]
     cap_drop: [ALL]
     security_opt: [no-new-privileges:true]
     networks: [local-inference]

@@ -1,0 +1,14 @@
+# Opt-in bounded recorded analysis without generative or embedding models.
+# docker compose -f compose.yaml -f compose.evidence.yaml up --build -d
+services:
+  camx2:
+    build:
+      args:
+        CAMX2_FETCH_YOLO26: "1"
+    environment:
+      CAMX2_EVIDENCE_MODE: "1"
+      CAMX2_LOCAL_AI: "0"
+    volumes:
+      - camx2-evidence-data:/app/tmp
+volumes:
+  camx2-evidence-data:

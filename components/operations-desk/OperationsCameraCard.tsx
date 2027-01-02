@@ -72,7 +72,7 @@ export interface OperationsCameraCardProps {
 }
 
 function formatDetectionModel(model: DetectionModel): string {
-  return model === "yolo" ? "YOLO" : "RF-DETR";
+  return model === "yolo26" ? "YOLO26n (optional)" : model === "yolo" ? "YOLO11n" : "RF-DETR";
 }
 
 export function OperationsCameraCard({
@@ -136,6 +136,7 @@ export function OperationsCameraCard({
       setIsWatchActive(false);
       if (
         parsed.detectionModel === "yolo" ||
+        parsed.detectionModel === "yolo26" ||
         parsed.detectionModel === "rfdetr"
       ) {
         setDetectionModel(parsed.detectionModel);
@@ -293,7 +294,7 @@ export function OperationsCameraCard({
   const toggleDetectionModel = (e: React.MouseEvent<HTMLButtonElement>) => {
     e.preventDefault();
     e.stopPropagation();
-    setDetectionModel((prev) => (prev === "rfdetr" ? "yolo" : "rfdetr"));
+    setDetectionModel((prev) => (prev === "rfdetr" ? "yolo" : prev === "yolo" ? "yolo26" : "rfdetr"));
   };
 
   const handleDeviceChange = (e: React.ChangeEvent<HTMLSelectElement>) => {
@@ -711,7 +712,7 @@ export function OperationsCameraCard({
                   "0 2px 4px rgba(0, 0, 0, 0.2)";
               }}
             >
-              Switch to {detectionModel === "rfdetr" ? "YOLO" : "RF-DETR"}
+              Switch to {formatDetectionModel(detectionModel === "rfdetr" ? "yolo" : detectionModel === "yolo" ? "yolo26" : "rfdetr")}
             </button>
             <button
               type="button"

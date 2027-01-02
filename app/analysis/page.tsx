@@ -2,10 +2,10 @@
 
 import Link from "next/link";
 import type React from "react";
-import { useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { AnalysisVideoPlayer } from "@/components/analysis/analysis-video-player";
 import { useAnalysisSession } from "@/components/analysis/video-watch-session";
-import { Badge } from "@/components/ui/badge";
+import type { VideoAnalysisArtifactsResponse } from "@/types/video-analysis";
 
 // ─── Pipeline step definition ────────────────────────────────────────────────
 
@@ -24,6 +24,7 @@ function buildPipelineSteps(
   analyzedFrames: number,
   totalFrames: number,
   hasError: boolean,
+  evidenceMode: boolean,
 ): PipelineStep[] {
   const completed = (step: string) => {
     const order = [
@@ -80,7 +81,7 @@ function buildPipelineSteps(
     {
       id: "combining",
       icon: "memory",
-      label: "VLM Context Analysis",
+      label: evidenceMode ? "Summarize Samples" : "Model Summary",
       stat:
         status("summarizing") === "complete" || uploadPhase === "completed"
           ? "done"
@@ -96,99 +97,6 @@ function buildPipelineSteps(
     },
   ];
 }
-
-// ─── Face crop thumbnails (mock – face recognition not yet wired) ─────────────
-
-type FaceCrop =
-  | {
-      id: string;
-      border: string;
-      highlight: false;
-      label: string;
-      processing?: false;
-    }
-  | {
-      id: string;
-      border: string;
-      highlight: true;
-      label: string;
-      processing?: false;
-    }
-  | {
-      id: string;
-      border: string;
-      highlight?: false;
-      label: null;
-      processing: true;
-    };
-
-const FACE_CROPS: FaceCrop[] = [
-  {
-    id: "14:21:10",
-    border: "border-op-border-active",
-    label: "14:21:10",
-    highlight: false,
-  },
-  {
-    id: "UNKNOWN",
-    border: "border-op-critical",
-    label: "UID: UNKNOWN",
-    highlight: true,
-  },
-  {
-    id: "14:22:04",
-    border: "border-op-border-active",
-    label: "14:22:04",
-    highlight: false,
-  },
-  {
-    id: "PROC",
-    border: "border-op-border-active",
-    label: null,
-    processing: true,
-  },
-];
-
-// ─── Event log rows (mock + real phase label) ─────────────────────────────────
-
-const MOCK_EVENT_ROWS = [
-  {
-    time: "14:21:10.05",
-    cam: "NORTH_ENT",
-    cls: "PERSON",
-    conf: "0.94",
-    note: "Individual carrying dark briefcase, steady pace.",
-    tone: "normal",
-    active: false,
-  },
-  {
-    time: "14:21:45.22",
-    cam: "NORTH_ENT",
-    cls: "UNAUTHORIZED",
-    conf: "0.88",
-    note: "Subject loitering near restricted access door B. Face partially obscured.",
-    tone: "error",
-    active: false,
-  },
-  {
-    time: "14:22:01.00",
-    cam: "NORTH_ENT",
-    cls: "VEHICLE",
-    conf: "0.91",
-    note: "White delivery van, license plate illegible due to glare.",
-    tone: "normal",
-    active: false,
-  },
-  {
-    time: "14:22:04.15",
-    cam: "NORTH_ENT",
-    cls: "PERSON",
-    conf: "0.96",
-    note: "Multiple individuals entering frame from east corridor.",
-    tone: "normal",
-    active: true,
-  },
-] as const;
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
@@ -210,6 +118,84 @@ export default function AnalysisPage(): React.JSX.Element {
     error,
   } = useAnalysisSession();
 
+  const evidenceMode = job?.provider === "local-evidence";
+  const [artifactData, setArtifactData] =
+    useState<VideoAnalysisArtifactsResponse | null>(null);
+  const [artifactFailure, setArtifactFailure] = useState<string | null>(null);
+  const [seekRequest, setSeekRequest] = useState<{
+    ms: number;
+    sequence: number;
+  } | null>(null);
+  useEffect(() => {
+    setArtifactData(null);
+    setArtifactFailure(null);
+    setSeekRequest(null);
+    if (!job || job.status !== "completed") return;
+    const controller = new AbortController();
+    const id = job.jobId;
+    fetch(`/api/video-analysis/jobs/${id}/artifacts`, {
+      cache: "no-store",
+      signal: controller.signal,
+    })
+      .then(async (response) => {
+        if (!response.ok) throw Error("Could not load recorded observations");
+        const data = (await response.json()) as VideoAnalysisArtifactsResponse;
+        if (!data.ok || data.job.jobId !== id || !Array.isArray(data.frames))
+          throw Error("Observation response does not match recording");
+        if (!controller.signal.aborted) setArtifactData(data);
+      })
+      .catch((error) => {
+        if (!controller.signal.aborted)
+          setArtifactFailure(
+            error instanceof Error
+              ? error.message
+              : "Could not load observations",
+          );
+      });
+    return () => controller.abort();
+  }, [job?.jobId, job?.status]);
+  const frames =
+    artifactData?.job.jobId === job?.jobId ? (artifactData?.frames ?? []) : [];
+  const exportObservations = () => {
+    if (!job || !frames.length) return;
+    const content = {
+      provider: job.provider,
+      source: job.sourceFileName,
+      summary: job.summary?.summaryText,
+      frames: frames.map(
+        ({
+          timestampMs,
+          timestampLabel,
+          sceneSummary,
+          visibleObjects,
+          events,
+          continuityNotes,
+          observation,
+          modelKey,
+        }) => ({
+          timestampMs,
+          timestampLabel,
+          sceneSummary,
+          visibleObjects,
+          events,
+          continuityNotes,
+          observation,
+          modelKey,
+        }),
+      ),
+    };
+    const url = URL.createObjectURL(
+      new Blob([JSON.stringify(content, null, 2)], {
+        type: "application/json",
+      }),
+    );
+    const anchor = document.createElement("a");
+    anchor.href = url;
+    anchor.download = "camx2-observations.json";
+    anchor.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
   const pipelineSteps = useMemo(
     () =>
       buildPipelineSteps(
@@ -217,12 +203,13 @@ export default function AnalysisPage(): React.JSX.Element {
         analyzedFrames,
         totalFrames,
         uploadPhase === "error",
+        evidenceMode,
       ),
-    [analyzedFrames, totalFrames, uploadPhase],
+    [analyzedFrames, totalFrames, uploadPhase, evidenceMode],
   );
 
-  const seqLabel = job?.jobId?.slice(0, 7).toUpperCase() ?? "SEQ-094";
-  const cameraLabel = job?.sourceFileName ?? "CAM-04-NORTH_ENTRANCE";
+  const seqLabel = job?.jobId?.slice(0, 7).toUpperCase() ?? "NO RECORDING";
+  const cameraLabel = job?.sourceFileName ?? "No video selected";
 
   return (
     <div className="flex h-full min-h-0 overflow-hidden p-2 gap-2">
@@ -260,7 +247,7 @@ export default function AnalysisPage(): React.JSX.Element {
           </button>
 
           <div className="flex justify-between items-center text-[10px] font-mono text-op-text-sec">
-            <span>MAX: 2GB (MP4, MKV)</span>
+            <span>MAX: 128 MiB</span>
             <span>H.264/H.265</span>
           </div>
 
@@ -392,33 +379,21 @@ export default function AnalysisPage(): React.JSX.Element {
           <AnalysisVideoPlayer
             src={selectedVideoUrl}
             title={cameraLabel.toUpperCase()}
-            timelineMarkers={[20, 45, 70]}
-            overlays={
-              selectedVideoUrl ? (
-                <>
-                  {/* PERSON bbox */}
-                  <div className="absolute top-[30%] left-[45%] w-32 h-64 border border-op-silver bg-op-silver/10 pointer-events-none">
-                    <div className="absolute -top-5 -left-px bg-op-silver text-op-base px-1 text-[9px] font-mono font-bold uppercase">
-                      PERSON 94%
-                    </div>
-                  </div>
-                  {/* UNAUTHORIZED bbox */}
-                  <div className="absolute top-[45%] left-[20%] w-24 h-48 border border-op-critical bg-op-critical/10 pointer-events-none">
-                    <div className="absolute -top-5 -left-px bg-op-critical text-foreground px-1 text-[9px] font-mono font-bold uppercase">
-                      UNAUTHORIZED 88%
-                    </div>
-                  </div>
-                </>
-              ) : null
+            statusLabel={selectedVideoUrl ? "LOCAL FILE" : "NO FILE"}
+            sampleTimesMs={
+              evidenceMode ? frames.map((frame) => frame.timestampMs) : []
             }
+            seekRequest={evidenceMode ? seekRequest : null}
           />
 
           {/* Summary strip */}
           {job?.summary && (
-            <div className="border-t border-op-border bg-op-elevated px-4 py-3 shrink-0">
+            <div className="border-t border-op-border bg-op-elevated px-4 py-3 shrink-0 max-h-48 overflow-y-auto">
               <div className="flex items-center justify-between mb-1">
                 <span className="font-mono text-[10px] text-op-text-sec uppercase tracking-widest">
-                  Analysis Summary
+                  {evidenceMode
+                    ? "Sampled evidence"
+                    : "Unverified model summary"}
                 </span>
                 <div className="flex items-center gap-3">
                   <span className="font-mono text-[10px] text-op-text-sec">
@@ -433,11 +408,11 @@ export default function AnalysisPage(): React.JSX.Element {
                     <span className="material-symbols-outlined text-[12px]">
                       psychology
                     </span>
-                    Query with AI
+                    {evidenceMode ? "Query observations" : "Query model"}
                   </Link>
                 </div>
               </div>
-              <p className="text-sm leading-6 text-op-silver">
+              <p className="text-sm leading-6 text-op-silver whitespace-pre-wrap">
                 {job.summary.summaryText}
               </p>
             </div>
@@ -449,140 +424,88 @@ export default function AnalysisPage(): React.JSX.Element {
           </div>
         </div>
 
-        {/* Bottom row – flex-[2] */}
-        <div className="flex-2 flex gap-2 overflow-hidden min-h-0">
-          {/* Face Track Cluster */}
-          <div className="w-80 bg-op-surface border border-op-border rounded-sm flex flex-col overflow-hidden shrink-0">
-            <div className="h-8 border-b border-op-border bg-op-elevated px-3 flex items-center justify-between shrink-0">
-              <span className="font-mono text-[10px] text-foreground uppercase tracking-widest">
-                Face Track Cluster
-              </span>
-              <div className="flex items-center gap-2">
-                <Badge variant="outline-warning" className="text-[8px]">
-                  MOCK
-                </Badge>
-                <span className="material-symbols-outlined text-[14px] text-op-text-sec">
-                  group
-                </span>
-              </div>
-            </div>
-            <div className="flex-1 p-2 grid grid-cols-3 gap-2 overflow-y-auto content-start">
-              {FACE_CROPS.map((crop) => (
-                <div
-                  key={crop.id}
-                  className={`aspect-square border ${crop.border} bg-op-base relative group`}
-                >
-                  {crop.processing === true ? (
-                    <div className="w-full h-full flex items-center justify-center">
-                      <span className="font-mono text-[10px] text-op-text-sec">
-                        PROCESSING
+        <div className="flex-2 flex flex-col bg-op-surface border border-op-border rounded-sm overflow-hidden min-h-0">
+          <div className="h-10 border-b border-op-border bg-op-elevated px-4 flex items-center justify-between shrink-0">
+            <span className="font-mono text-xs text-foreground uppercase tracking-widest">
+              {evidenceMode ? "Sample observations" : "Frame descriptions"}
+            </span>
+            <button
+              type="button"
+              disabled={!frames.length}
+              onClick={exportObservations}
+              className="bg-foreground text-op-base px-3 py-1.5 text-[10px] font-mono font-bold uppercase rounded-sm disabled:opacity-35"
+            >
+              Export observations
+            </button>
+          </div>
+          <div className="px-4 py-2 border-b border-op-border text-xs text-op-text-sec">
+            {evidenceMode
+              ? "Actual sampled decoder timestamps. Colors and pixel differences are measured; object candidates are tentative, not incidents."
+              : "Model descriptions may be inaccurate. No identity, event, or confidence is independently confirmed here."}
+          </div>
+          <div className="flex-1 overflow-y-auto">
+            {!frames.length && (
+              <p className="p-4 text-sm text-op-text-sec" role="status">
+                {artifactFailure ??
+                  (job?.status === "completed"
+                    ? "Loading actual observations…"
+                    : job
+                      ? phaseLabel
+                      : "Upload a local recording to see observations.")}
+              </p>
+            )}
+            {frames.map((frame) => (
+              <div
+                key={frame.frameIndex}
+                className="grid grid-cols-[7rem_1fr] gap-3 px-4 py-3 border-b border-op-border text-xs items-start"
+              >
+                <div className="font-mono text-op-silver">
+                  <button
+                    type="button"
+                    disabled={!evidenceMode || !selectedVideoUrl}
+                    className="text-left hover:text-foreground disabled:cursor-default"
+                    onClick={() =>
+                      setSeekRequest((old) => ({
+                        ms: frame.timestampMs,
+                        sequence: (old?.sequence ?? 0) + 1,
+                      }))
+                    }
+                    aria-label={`Seek to sampled frame ${frame.timestampLabel}`}
+                  >
+                    {frame.timestampLabel}
+                  </button>
+                  <div className="text-op-text-sec mt-1">
+                    Sample {frame.frameIndex + 1}
+                  </div>
+                </div>
+                <div className="min-w-0">
+                  <p className="text-op-silver leading-relaxed">
+                    {frame.sceneSummary}
+                  </p>
+                  {frame.observation && (
+                    <div className="flex flex-wrap gap-2 mt-2">
+                      {frame.observation.colors.map((c) => (
+                        <span
+                          key={c.label}
+                          className="border border-op-border px-2 py-1 rounded-sm font-mono text-op-text-sec"
+                        >
+                          {c.label} {c.percent}%
+                        </span>
+                      ))}
+                      <span className="border border-op-border px-2 py-1 rounded-sm font-mono text-op-text-sec">
+                        Change{" "}
+                        {frame.observation.changedPixelPercent === null
+                          ? "—"
+                          : `${frame.observation.changedPixelPercent}%`}
                       </span>
                     </div>
-                  ) : crop.highlight ? (
-                    <>
-                      <div className="w-full h-full bg-op-elevated opacity-70 group-hover:opacity-100 transition-opacity" />
-                      <div className="absolute top-0 right-0 w-2 h-2 bg-op-critical rounded-full translate-x-1 -translate-y-1" />
-                      <div className="absolute bottom-0 w-full bg-op-critical text-center py-0.5 font-mono text-[8px] text-foreground font-bold">
-                        {crop.label}
-                      </div>
-                    </>
-                  ) : (
-                    <>
-                      {/* Greyed placeholder – face recognition not wired */}
-                      <div className="w-full h-full bg-op-elevated opacity-70 group-hover:opacity-100 transition-opacity" />
-                      <div className="absolute bottom-0 w-full bg-op-elevated/90 text-center py-0.5 border-t border-op-border font-mono text-[8px] text-foreground">
-                        {crop.label}
-                      </div>
-                    </>
                   )}
+                  <p className="text-op-text-sec mt-2">
+                    {frame.continuityNotes[0]}
+                  </p>
                 </div>
-              ))}
-            </div>
-          </div>
-
-          {/* Analysis Event Log */}
-          <div className="flex-1 bg-op-surface border border-op-border rounded-sm flex flex-col overflow-hidden">
-            <div className="h-10 border-b border-op-border bg-op-elevated px-4 flex items-center justify-between shrink-0">
-              <span className="font-mono text-[10px] text-foreground uppercase tracking-widest">
-                Analysis Event Log
-              </span>
-              <button
-                type="button"
-                className="bg-foreground text-op-base px-3 py-1.5 text-[10px] font-mono font-bold uppercase tracking-wider rounded-sm hover:bg-op-silver transition-colors flex items-center gap-1"
-              >
-                <span className="material-symbols-outlined text-[12px]">
-                  download
-                </span>
-                Export Report
-              </button>
-            </div>
-
-            {/* Table header */}
-            <div className="grid grid-cols-12 gap-2 px-4 py-2 border-b border-op-border bg-op-surface font-mono text-[9px] text-op-text-sec uppercase tracking-wider shrink-0">
-              <div className="col-span-2">TIME</div>
-              <div className="col-span-2">CAMERA</div>
-              <div className="col-span-2">CLASS</div>
-              <div className="col-span-1 text-right">CONF</div>
-              <div className="col-span-5 pl-4">VLM NOTE</div>
-            </div>
-
-            {/* Table body */}
-            <div className="flex-1 overflow-y-auto font-mono text-[10px]">
-              {MOCK_EVENT_ROWS.map((row) => (
-                <div
-                  key={`${row.time}-${row.cls}`}
-                  className={`grid grid-cols-12 gap-2 px-4 py-2 border-b border-op-border items-center relative transition-colors ${
-                    row.tone === "error"
-                      ? "bg-op-critical/5 hover:bg-op-critical/10 text-op-critical"
-                      : row.active
-                        ? "bg-op-elevated hover:bg-op-elevated text-op-text-sec"
-                        : "hover:bg-op-elevated text-op-text-sec"
-                  }`}
-                >
-                  {row.active && (
-                    <div className="absolute left-0 top-0 bottom-0 w-0.5 bg-foreground" />
-                  )}
-                  <div
-                    className={`col-span-2 ${row.active ? "text-foreground" : "text-op-silver"}`}
-                  >
-                    {row.time}
-                  </div>
-                  <div className="col-span-2 truncate text-op-text-sec">
-                    {row.cam}
-                  </div>
-                  <div
-                    className={`col-span-2 ${row.tone === "error" ? "font-bold" : ""}`}
-                  >
-                    {row.cls}
-                  </div>
-                  <div
-                    className={`col-span-1 text-right ${row.tone === "error" ? "font-bold" : "text-op-silver"}`}
-                  >
-                    {row.conf}
-                  </div>
-                  <div
-                    className={`col-span-5 pl-4 truncate ${row.tone === "error" ? "" : "text-op-text-sec"}`}
-                  >
-                    {row.note}
-                  </div>
-                </div>
-              ))}
-
-              {/* Live job phase row */}
-              {job && job.status !== "completed" && (
-                <div className="grid grid-cols-12 gap-2 px-4 py-2 border-b border-op-border items-center text-op-text-sec">
-                  <div className="col-span-2 text-op-warning animate-pulse">
-                    LIVE
-                  </div>
-                  <div className="col-span-2 truncate">PIPELINE</div>
-                  <div className="col-span-2 text-op-warning">
-                    {job.status.toUpperCase()}
-                  </div>
-                  <div className="col-span-1 text-right">—</div>
-                  <div className="col-span-5 pl-4 truncate">{phaseLabel}</div>
-                </div>
-              )}
-            </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -596,7 +519,7 @@ export default function AnalysisPage(): React.JSX.Element {
           <span className="material-symbols-outlined text-[16px]">
             psychology
           </span>
-          Query with AI
+          {evidenceMode ? "Query observations" : "Query model"}
           <span className="material-symbols-outlined text-[14px]">
             arrow_forward
           </span>
