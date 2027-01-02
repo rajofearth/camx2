@@ -17,7 +17,7 @@ def verify_report(s):
     assert digest(a)==m['cache_sha256'] and a.stat().st_size==m['cache_bytes']
     return {k:m[k] for k in ('clip','group','source_bytes','decoded_native_frames','actual_sample_pts','valid_anchors','cache_bytes','source_sha256','cache_sha256')}
 
-def select_fit_batch(fit, classes, existing, reviewed, limit, max_bytes, diversity, review_empty_count=0):
+def select_fit_batch(fit, classes, existing, reviewed, limit, max_bytes, diversity, review_empty_count=0, priority_class=None):
     """Select from the frozen fit role only, prioritizing new reviewed groups.
 
     Reserve a bounded number of provider-empty clips for later visual review;
@@ -25,6 +25,7 @@ def select_fit_batch(fit, classes, existing, reviewed, limit, max_bytes, diversi
     If supported-positive clips run out, finish the remaining frozen fit corpus.
     """
     assert all(s['role']=='fit' for s in fit)
+    assert priority_class is None or priority_class in classes
     fit=sorted(fit,key=lambda s:(not bool(s['good_counts']),-sum(c in s['good_counts'] for c in classes if c!='person_talks_to_person'),s['size'],s['clip']))
     completed={r['clip'] for r in existing};selected=[];budget=0;selected_for_review=set()
     by_name={s['clip']:s for s in fit};group=lambda s:s['date']+'/'+s['camera']
@@ -47,20 +48,22 @@ def select_fit_batch(fit, classes, existing, reviewed, limit, max_bytes, diversi
             # Prefer action-rich clips; don't strand required sources after they run out.
             def key(s):
                 g=s['good_counts'];return (not any(g.get(c) for c in supported),s['camera'] in seen_cameras,group(s) in seen_groups,not bool(g.get('vehicle_turns_right')), -sum(bool(g.get(c)) for c in supported), -sum(min(g.get(c,0),5) for c in supported),s['size'],s['clip'])
-            best=min(choices,key=key)
+            best=min(choices,key=lambda s:(not bool(s['good_counts'].get(priority_class)), -s['good_counts'].get(priority_class,0),key(s)) if priority_class is not None else key(s))
+        elif priority_class is not None:
+            best=min(choices,key=lambda s:(not bool(s['good_counts'].get(priority_class)),-s['good_counts'].get(priority_class,0),s['size'],s['clip']))
         else:best=choices[0]
         add(best)
     return selected,budget,selected_for_review
 
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--weights',required=True,type=pathlib.Path);ap.add_argument('--limit',type=int,default=5);ap.add_argument('--max-batch-mib',type=int,default=900);ap.add_argument('--progress',required=True,type=pathlib.Path);ap.add_argument('--diversity',action='store_true');ap.add_argument('--review-empty',action='store_true',help='Stage one new fit-only provider-empty for separate manual review; not certified absence');ap.add_argument('--review-empty-count',type=int,default=0,help='Reserve up to this many fit-only provider-empty clips in distinct not-yet-reviewed groups, for immediate manual review');args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument('--weights',required=True,type=pathlib.Path);ap.add_argument('--limit',type=int,default=5);ap.add_argument('--max-batch-mib',type=int,default=900);ap.add_argument('--progress',required=True,type=pathlib.Path);ap.add_argument('--diversity',action='store_true');ap.add_argument('--review-empty',action='store_true',help='Stage one new fit-only provider-empty for separate manual review; not certified absence');ap.add_argument('--review-empty-count',type=int,default=0,help='Reserve up to this many fit-only provider-empty clips in distinct not-yet-reviewed groups, for immediate manual review');ap.add_argument('--priority-class',choices=['person_closes_vehicle_door','person_enters_scene_through_structure','person_enters_vehicle','person_opens_vehicle_door','person_talks_to_person','vehicle_turns_right'],help='Prefer the greatest remaining provider interval count for a rare class; actual decoded support still measured separately');args=ap.parse_args()
     assert 1<=args.limit<=8 and 0<args.max_batch_mib<=1000 and 0<=args.review_empty_count<=args.limit and digest(args.weights)==EXPECTED
     assert digest(R/'manifest.json')==MANIFEST
     m=json.loads((R/'manifest.json').read_text());fit=[s for s in m['sources'] if s['role']=='fit']
     existing=[r for s in fit if (r:=verify_report(s)) is not None]
     rp=WORK/'reviewed-absence.json';reviewed=json.loads(rp.read_text()) if rp.exists() else {}
-    selected,budget,review_names=select_fit_batch(fit,m['classes'],existing,reviewed,args.limit,args.max_batch_mib*1024**2,args.diversity,max(int(args.review_empty),args.review_empty_count))
-    state=dict(status='running',pid=os.getpid(),started_at=now(),manifest_sha256=MANIFEST,encoder_sha256=EXPECTED,prior_verified=existing,selection_strategy='diversity-and-supported-classes' if args.diversity else 'rare-actions',planned=[dict(clip=s['clip'],source_bytes=s['size'],group=s['date']+'/'+s['camera'],provider_empty=s['explicit_empty'],review_requested=s['clip'] in review_names) for s in selected],planned_bytes=budget,completed=[],failures=[],active=None)
+    selected,budget,review_names=select_fit_batch(fit,m['classes'],existing,reviewed,args.limit,args.max_batch_mib*1024**2,args.diversity,max(int(args.review_empty),args.review_empty_count),args.priority_class)
+    state=dict(status='running',pid=os.getpid(),started_at=now(),manifest_sha256=MANIFEST,encoder_sha256=EXPECTED,prior_verified=existing,selection_strategy='diversity-and-supported-classes' if args.diversity else 'rare-actions',priority_class=args.priority_class,planned=[dict(clip=s['clip'],source_bytes=s['size'],group=s['date']+'/'+s['camera'],provider_empty=s['explicit_empty'],review_requested=s['clip'] in review_names) for s in selected],planned_bytes=budget,completed=[],failures=[],active=None)
     def persist():
         state['updated_at']=now();tmp=args.progress.with_suffix('.tmp');tmp.write_text(json.dumps(state,indent=2)+'\n');tmp.replace(args.progress)
     p=None

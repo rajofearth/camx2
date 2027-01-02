@@ -14,6 +14,11 @@ class SelectionTest(unittest.TestCase):
         fit=[row("reviewed","d1","c1",empty=True),row("another","d1","c1",empty=True),row("non-supported","d2","c2")]
         selected,budget,reviews=select_fit_batch(fit,[C],[dict(clip="reviewed",group="d1/c1")],{"reviewed":[[0,10]]},2,20,True,2)
         self.assertEqual({s["clip"] for s in selected},{"another","non-supported"});self.assertEqual(reviews,set());self.assertEqual(budget,20)
+    def test_explicit_rare_class_priority(self):
+        rare="vehicle_turns_right";fit=[row("unseen-common","d1","c1",positive=True),row("same-camera-rare","d2","c2"),row("small-rare","d3","c3")]
+        fit[1]["good_counts"]={rare:11};fit[2]["good_counts"]={rare:1}
+        selected,budget,reviews=select_fit_batch(fit,[C,rare],[],{},2,20,True,0,rare)
+        self.assertEqual([s["clip"] for s in selected],["same-camera-rare","small-rare"]);self.assertEqual(budget,20)
     def test_held_forbidden(self):
         h=row("h","d1","c1");h["role"]="held"
         with self.assertRaises(AssertionError):select_fit_batch([h],[C],[],{},1,10,True,1)
