@@ -62,8 +62,21 @@ def prep(frame):
 
 def download(s,prev,tmp):
     video=tmp/'temporary.avi';headers=tmp/'headers.txt';start=time.monotonic()
-    subprocess.run(['curl','-fLsS','--retry','1','--max-time','240','--max-filesize',str(s['size']),'-D',str(headers),'-o',str(video),ing.URL+s['key']],check=True)
-    if video.stat().st_size!=s['size'] or digest(video)!=prev['source_sha256']:raise ValueError('source changed')
+    # Preserve partial bytes only inside this active temporary source; resume
+    # bounded transfers after transient timeout instead of discarding progress.
+    for attempt in range(4):
+        resume=video.stat().st_size if video.exists() else 0
+        if resume==s['size']:break
+        if resume>s['size']:raise ValueError('source size cap exceeded')
+        cmd=['curl','-fLsS','--max-time','240','--max-filesize',str(s['size']),'-D',str(headers),'-o',str(video)]
+        if resume:cmd+=['-C',str(resume)]
+        result=subprocess.run(cmd+[ing.URL+s['key']])
+        current=video.stat().st_size if video.exists() else 0
+        if current>s['size']:raise ValueError('source size cap exceeded')
+        if result.returncode==0 and current==s['size']:break
+        print(f'bounded transfer retry {attempt+1}: {current}/{s["size"]} bytes',flush=True)
+        if result.returncode not in (0,18,28,56):raise ValueError(f'source transfer error {result.returncode}')
+    if video.stat().st_size!=s['size'] or digest(video)!=prev['source_sha256']:raise ValueError('source changed or incomplete')
     return time.monotonic()-start
 
 def stage(s,prev,old,stream,tmp,prefetched_transfer=None):
