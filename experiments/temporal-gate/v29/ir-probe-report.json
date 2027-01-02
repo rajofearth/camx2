@@ -1,0 +1,129 @@
+{
+  "status": "IR technical modality feasibility only; no supervised performance, no optimizer steps, no mixed RGB, no held or IR sealed dev",
+  "freeze_sha256": "96b876bcd2d39367e3b8c2ec01db47474c90c35a68058bc9e308aaf5193c068d",
+  "artifact_sha256": "0565d6e2173caf3e144e6a0a6461edfef9dc5cccacf9a093f311f8a8f05434c8",
+  "rows": [
+    {
+      "clip": "2018-03-05.11-00-00.11-05-00.school.G474",
+      "group": "2018-03-05/G474",
+      "modality": "IR",
+      "source_sha256": "c4c5fb0c2aa8b6c4fd4161e3d5fd38ea8d7e3c8dd702aa5e0cd55cd114a24883",
+      "source_md5": "f7236a09032d1e8eaf02ecda2b0f0f80",
+      "source_bytes": 2762322,
+      "native_frames": 9008,
+      "missing_native_pts": 2,
+      "actual_sample_pts": 1126,
+      "actual_pts_first": 0.066667,
+      "actual_pts_last": 300.066667,
+      "native_sample_p50_delta_s": 0.266666999999984,
+      "native_resolution": [
+        352,
+        240
+      ],
+      "max_pts_error_s": 3.000000000086267e-07,
+      "transfer_s": 14.017406142000254,
+      "probe_s": 1.6473958810020122,
+      "decode_s": 4.447612888998265,
+      "decoded_channels_equal": false,
+      "channel_difference_mean": 0.5122159931912375,
+      "channel_difference_max": 14,
+      "rgb_encoding": {
+        "wall_s": 15.409212203001516,
+        "p50_ms": 7.332637000217801,
+        "p95_ms": 44.56446450058138,
+        "resets": 1
+      },
+      "gray_encoding": {
+        "wall_s": 13.899119342997437,
+        "p50_ms": 8.440922001682338,
+        "p95_ms": 33.147516001008626,
+        "resets": 1
+      },
+      "rgb_gray_feature_max_abs_diff": 1.104600191116333,
+      "gray_temporal_variation": 0.054007578641176224,
+      "gray_adjacent_median_l2": 0.2962062954902649,
+      "deterministic_reset": true,
+      "all_anchors": 300,
+      "valid_anchors": 297,
+      "coverage": 0.99,
+      "head_eligible": true,
+      "head": {
+        "parameters": 88714,
+        "valid_levels": [
+          297,
+          148,
+          73,
+          36,
+          17
+        ],
+        "finite_gradient": true,
+        "weights_unchanged": true,
+        "optimizer_steps": 0
+      },
+      "semantic_events_verified": 0,
+      "reviewed_absence_events": 0,
+      "peak_rss_kib": 537040
+    },
+    {
+      "clip": "2018-03-11.11-45-00.11-50-00.hospital.G476",
+      "group": "2018-03-11/G476",
+      "modality": "IR",
+      "source_sha256": "de8ff35e3d1c50e62763def1dab66f205d0c91368094c3d8d3459699b0908581",
+      "source_md5": "573c0936dbe8a23e41b7cdc62d8209d4",
+      "source_bytes": 2267250,
+      "native_frames": 9008,
+      "missing_native_pts": 2,
+      "actual_sample_pts": 1126,
+      "actual_pts_first": 0.066667,
+      "actual_pts_last": 300.066667,
+      "native_sample_p50_delta_s": 0.266666999999984,
+      "native_resolution": [
+        352,
+        240
+      ],
+      "max_pts_error_s": 3.000000000086267e-07,
+      "transfer_s": 11.90269648100002,
+      "probe_s": 1.7504357600009826,
+      "decode_s": 6.970996271997137,
+      "decoded_channels_equal": false,
+      "channel_difference_mean": 0.5539158231704093,
+      "channel_difference_max": 14,
+      "rgb_encoding": {
+        "wall_s": 20.96929373799867,
+        "p50_ms": 10.72889699935331,
+        "p95_ms": 60.83714924989181,
+        "resets": 1
+      },
+      "gray_encoding": {
+        "wall_s": 10.977860056998907,
+        "p50_ms": 6.810869499531691,
+        "p95_ms": 24.919483998928627,
+        "resets": 1
+      },
+      "rgb_gray_feature_max_abs_diff": 0.36859822273254395,
+      "gray_temporal_variation": 0.027707790955901146,
+      "gray_adjacent_median_l2": 0.431681364774704,
+      "deterministic_reset": true,
+      "all_anchors": 300,
+      "valid_anchors": 297,
+      "coverage": 0.99,
+      "head_eligible": true,
+      "head": {
+        "parameters": 88714,
+        "valid_levels": [
+          297,
+          148,
+          73,
+          36,
+          17
+        ],
+        "finite_gradient": true,
+        "weights_unchanged": true,
+        "optimizer_steps": 0
+      },
+      "semantic_events_verified": 0,
+      "reviewed_absence_events": 0,
+      "peak_rss_kib": 558564
+    }
+  ]
+}
