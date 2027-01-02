@@ -36,7 +36,7 @@ def coarse_bins(x, valid, count=16):
     return torch.stack(out),torch.stack(mask)
 
 class CachedMultiScale(nn.Module):
-    def __init__(self,in_channels=32,classes=6,width=48,coarse_count=16):
+    def __init__(self,in_channels=32,classes=6,width=48,coarse_count=16,quality=False):
         super().__init__();self.classes=classes;self.width=width;self.coarse_count=coarse_count
         self.spatial_map=nn.Conv2d(in_channels,classes,1)
         self.project=nn.Linear(in_channels,width)
@@ -47,6 +47,8 @@ class CachedMultiScale(nn.Module):
         self.fuse=nn.Sequential(nn.Linear(width*3,width),nn.LayerNorm(width),nn.SiLU(),nn.Linear(width,width),nn.LayerNorm(width),nn.SiLU())
         self.presence=nn.Linear(width,1); self.onset=nn.Linear(width,1);self.offset=nn.Linear(width,1);self.span=nn.Linear(width,2)
         self.clip_presence=nn.Linear(width,1)
+        # Optional ablation head initialized after baseline parameters; default is unchanged.
+        self.quality=nn.Linear(width,1) if quality else None
     def forward(self,x,valid,pts):
         b,t,c,h,w=x.shape
         if valid.shape!=(b,t) or pts.shape!=(b,t):raise ValueError('sequence shape')
@@ -74,9 +76,11 @@ class CachedMultiScale(nn.Module):
         # Positive log1p seconds to event boundaries; supports durations >64s.
         span=F.softplus(self.span(f))*m
         global_f=(f*m).sum(2)/m.sum(2).clamp_min(1)
-        return dict(presence=p.masked_fill(~valid[:,None,:],-1e4),onset=on.masked_fill(~valid[:,None,:],-1e4),
+        result=dict(presence=p.masked_fill(~valid[:,None,:],-1e4),onset=on.masked_fill(~valid[:,None,:],-1e4),
                     offset=off.masked_fill(~valid[:,None,:],-1e4),span=span,spatial=maps*m[...,None],
                     clip_presence=self.clip_presence(global_f).squeeze(-1),scale_weights=self.scale_gate(y).softmax(-1)*m)
+        if self.quality is not None:result['quality']=self.quality(f).squeeze(-1).masked_fill(~valid[:,None,:],-1e4)
+        return result
 
 def loss(out,y,weights,span_target,on,off,endpoint_weights,valid,spatial_targets=None,clip_target=None,clip_weights=None):
     """Weights distinguish exact/reviewed, opposite, weak, and missing supervision."""
