@@ -1,0 +1,3705 @@
+{
+  "status": "read-only fixed expanded calibration diagnosis; not tuning or new evidence",
+  "freeze_sha256": "ae19cf8cd3c2fc9d5884a7c53622739a4b1c6c2a51b79914a8e15e73bbcca796",
+  "threshold": 0.65,
+  "nms": 0.5,
+  "cap25": 25,
+  "held_opened": 0,
+  "march9_scored": 0,
+  "arms": {
+    "old": {
+      "summaries": {
+        "person_enters_scene_through_structure": {
+          "positive_queries": 10,
+          "top_hit": 1,
+          "raw_oracle": 2,
+          "capped_oracle": 2,
+          "no_candidate": 6,
+          "rank_gap": {
+            "n": 2,
+            "median": 0.009375900030136108,
+            "p10": 0.0018751800060272219,
+            "p90": 0.016876620054244996
+          },
+          "first_match_rank": {
+            "n": 2,
+            "median": 1.5,
+            "p10": 1.1,
+            "p90": 1.9
+          },
+          "absolute_onset_error": {
+            "n": 4,
+            "median": 102.47687277293396,
+            "p10": 2.60832336413079,
+            "p90": 202.1279971637372
+          },
+          "absolute_offset_error": {
+            "n": 4,
+            "median": 102.67524638388896,
+            "p10": 2.6304351846577827,
+            "p90": 201.71772401224555
+          },
+          "scores": {
+            "positive": {
+              "n": 100,
+              "median": 0.41584135591983795,
+              "p10": 0.09624433070421219,
+              "p90": 0.883009934425354
+            },
+            "reviewed_negative": {
+              "n": 45,
+              "median": 0.01631222292780876,
+              "p10": 0.00819850042462349,
+              "p90": 0.051972483098506925
+            },
+            "weak_negative": {
+              "n": 3158,
+              "median": 0.05093702673912048,
+              "p10": 0.00839971425011754,
+              "p90": 0.3867438733577728
+            },
+            "unknown": {
+              "n": 5013,
+              "median": 0.04182840883731842,
+              "p10": 0.010117532312870025,
+              "p90": 0.2629991233348846
+            }
+          },
+          "reviewed_false_alarm_sources": []
+        },
+        "person_talks_to_person": {
+          "positive_queries": 15,
+          "top_hit": 5,
+          "raw_oracle": 9,
+          "capped_oracle": 9,
+          "no_candidate": 4,
+          "rank_gap": {
+            "n": 9,
+            "median": 0.0,
+            "p10": 0.0,
+            "p90": 0.023902893066406253
+          },
+          "first_match_rank": {
+            "n": 9,
+            "median": 1.0,
+            "p10": 1.0,
+            "p90": 9.400000000000002
+          },
+          "absolute_onset_error": {
+            "n": 11,
+            "median": 6.73599036972243,
+            "p10": 0.48743853741873977,
+            "p90": 58.51468534309822
+          },
+          "absolute_offset_error": {
+            "n": 11,
+            "median": 7.635514003072359,
+            "p10": 1.4217228343889303,
+            "p90": 63.86192557473214
+          },
+          "scores": {
+            "positive": {
+              "n": 1215,
+              "median": 0.9732454419136047,
+              "p10": 0.5024603962898254,
+              "p90": 0.9783653020858765
+            },
+            "reviewed_negative": {
+              "n": 45,
+              "median": 0.03144092485308647,
+              "p10": 0.020055853202939036,
+              "p90": 0.05783911272883415
+            },
+            "weak_negative": {
+              "n": 2043,
+              "median": 0.04550357162952423,
+              "p10": 0.017375462502241135,
+              "p90": 0.7548065066337585
+            },
+            "unknown": {
+              "n": 5013,
+              "median": 0.13408654928207397,
+              "p10": 0.011847451142966748,
+              "p90": 0.9454235434532166
+            }
+          },
+          "reviewed_false_alarm_sources": []
+        }
+      },
+      "records": {
+        "person_enters_scene_through_structure": [
+          {
+            "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 32,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.8653133902986849,
+            "capped_oracle_iou": 0.8653133902986849,
+            "first_match_rank": 2,
+            "raw_first_match_rank": 3,
+            "raw_candidate_count": 58,
+            "candidate_count": 25,
+            "top_score": 0.9342772364616394,
+            "rank_gap_to_match": 0.018751800060272217,
+            "top_start_error_s": 196.8809810498023,
+            "top_end_error_s": 197.33013109257507,
+            "top_duration_s": 3.1491500427727885,
+            "matched_truth_duration_s": 2.7,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 4,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 1,
+            "candidate_count": 1,
+            "top_score": 0.670936107635498,
+            "rank_gap_to_match": null,
+            "top_start_error_s": 8.072764496065625,
+            "top_end_error_s": 8.020361675202858,
+            "top_duration_s": 2.447597179137233,
+            "matched_truth_duration_s": 2.5,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-15-00.10-20-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 3,
+            "candidate_count": 1,
+            "top_score": 0.8563889265060425,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 3.4991123346415804,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 38.933332000000036,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 20,
+            "reviewed_anchor_score": {
+              "n": 20,
+              "median": 0.05143445357680321,
+              "p10": 0.036877280287444594,
+              "p90": 0.052606334537267686
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-00.10-25-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 2,
+            "candidate_count": 1,
+            "top_score": 0.8615536689758301,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 3.8870852595099166,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 9.600000000000023,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 5,
+            "reviewed_anchor_score": {
+              "n": 5,
+              "median": 0.01631222292780876,
+              "p10": 0.015679690800607205,
+              "p90": 0.016993531584739686
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.008540511131286621,
+              "p10": 0.008388073369860648,
+              "p90": 0.008742836490273475
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 1,
+            "candidate_count": 1,
+            "top_score": 0.6742599010467529,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 2.692227838076805,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-01.10-30-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 2,
+            "candidate_count": 2,
+            "top_score": 0.8179807066917419,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 2.511347953509329,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 4,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-01.10-35-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 9,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-40-01.10-45-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 3,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-45-00.10-50-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 1,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-50-00.10-55-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 5,
+            "candidate_count": 4,
+            "top_score": 0.7607965469360352,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 2.223789370359995,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 2,
+            "candidate_count": 1,
+            "top_score": 0.7155819535255432,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 4.827000502294837,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-00-00.11-05-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 1,
+            "candidate_count": 1,
+            "top_score": 0.6642117500305176,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 2.8982539777097145,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.008226484060287476,
+              "p10": 0.008037917874753475,
+              "p90": 0.008501065894961357
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+            "group": "2018-03-12/G299",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 1,
+            "candidate_count": 1,
+            "top_score": 0.6934067010879517,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -204.3767183554236,
+            "top_end_error_s": -203.5981209778186,
+            "top_duration_s": 2.811930377605009,
+            "matched_truth_duration_s": 2.0333330000000274,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-05.11-10-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 7,
+            "candidate_count": 5,
+            "top_score": 0.857306957244873,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 1.8936004859136197,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-01.11-15-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 4,
+            "top_iou": 0.7231954637300249,
+            "raw_oracle_iou": 0.8072793865770046,
+            "capped_oracle_iou": 0.7231954637300249,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 27,
+            "candidate_count": 17,
+            "top_score": 0.9364960193634033,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -0.26642002187300307,
+            "top_end_error_s": 0.32046668870989237,
+            "top_duration_s": 2.1202207105828954,
+            "matched_truth_duration_s": 1.533334,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-05.11-15-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          }
+        ],
+        "person_talks_to_person": [
+          {
+            "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 1,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 3,
+            "top_iou": 0.1403959339841739,
+            "raw_oracle_iou": 0.8614205970552995,
+            "capped_oracle_iou": 0.675716825767475,
+            "first_match_rank": 2,
+            "raw_first_match_rank": 2,
+            "raw_candidate_count": 297,
+            "candidate_count": 24,
+            "top_score": 0.918828547000885,
+            "rank_gap_to_match": 0.007493376731872559,
+            "top_start_error_s": -21.015845925038207,
+            "top_end_error_s": -18.912058001625297,
+            "top_duration_s": 27.537121923412883,
+            "matched_truth_duration_s": 25.433333999999974,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 2,
+            "top_iou": 0.5761452906204788,
+            "raw_oracle_iou": 0.6755386009243061,
+            "capped_oracle_iou": 0.5882836870833724,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 70,
+            "candidate_count": 25,
+            "top_score": 0.9611412286758423,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -0.48743853741873977,
+            "top_end_error_s": -3.6044995594631075,
+            "top_duration_s": 6.049605977955636,
+            "matched_truth_duration_s": 9.166667000000004,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 3,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 33,
+            "top_iou": 0.5501310391192158,
+            "raw_oracle_iou": 0.9639944497975277,
+            "capped_oracle_iou": 0.7803653671516044,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.9804643392562866,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": 0.816555275311714,
+            "top_end_error_s": -10.010291199842158,
+            "top_duration_s": 13.239820524846152,
+            "matched_truth_duration_s": 24.066667000000024,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-15-00.10-20-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 4,
+            "candidate_count": 1,
+            "top_score": 0.8948531746864319,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 3.9252064366811226,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 38.933332000000036,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 20,
+            "reviewed_anchor_score": {
+              "n": 20,
+              "median": 0.024034108966588974,
+              "p10": 0.02347501236945391,
+              "p90": 0.041556396707892455
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-00.10-25-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 7,
+            "candidate_count": 2,
+            "top_score": 0.9191749095916748,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 3.0117941693727346,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 9.600000000000023,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 5,
+            "reviewed_anchor_score": {
+              "n": 5,
+              "median": 0.017259633168578148,
+              "p10": 0.016533591598272324,
+              "p90": 0.017840974405407904
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.0557989627122879,
+              "p10": 0.05498792789876461,
+              "p90": 0.05948774442076683
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 54,
+            "top_iou": 0.5590879351672599,
+            "raw_oracle_iou": 0.9288760027504774,
+            "capped_oracle_iou": 0.9288760027504774,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 261,
+            "candidate_count": 25,
+            "top_score": 0.9801749587059021,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": 0.13211401264905476,
+            "top_end_error_s": 6.519605582196959,
+            "top_duration_s": 14.9541585695479,
+            "matched_truth_duration_s": 8.566666999999995,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-01.10-30-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-01.10-35-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.8170039592433824,
+            "capped_oracle_iou": 0.5471037953612384,
+            "first_match_rank": 6,
+            "raw_first_match_rank": 27,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.8744422197341919,
+            "rank_gap_to_match": 0.04159259796142578,
+            "top_start_error_s": 58.51468534309822,
+            "top_end_error_s": 63.86192557473214,
+            "top_duration_s": 25.28057423163392,
+            "matched_truth_duration_s": 19.933334000000002,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-40-01.10-45-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 3,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.24234792274724334,
+            "capped_oracle_iou": 0.2394266521659784,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.9212609529495239,
+            "rank_gap_to_match": null,
+            "top_start_error_s": 80.4693845024997,
+            "top_end_error_s": 103.06113082687283,
+            "top_duration_s": 26.625079324373132,
+            "matched_truth_duration_s": 4.033332999999999,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-45-00.10-50-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 3,
+            "candidate_count": 1,
+            "top_score": 0.6959888935089111,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -10.701293729724853,
+            "top_end_error_s": -7.635514003072359,
+            "top_duration_s": 9.065779726652494,
+            "matched_truth_duration_s": 6.0,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-50-00.10-55-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 261,
+            "candidate_count": 25,
+            "top_score": 0.963524580001831,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 18.133879350787737,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 3,
+            "candidate_count": 2,
+            "top_score": 0.6888619661331177,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 2.584546249467664,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-00-00.11-05-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 2,
+            "candidate_count": 1,
+            "top_score": 0.7968608736991882,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 7.31798420888002,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 1,
+            "top_iou": 0.26075826844326133,
+            "raw_oracle_iou": 0.9773784430714215,
+            "capped_oracle_iou": 0.6435640106512455,
+            "first_match_rank": 23,
+            "raw_first_match_rank": 192,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.9622202515602112,
+            "rank_gap_to_match": 0.019480466842651367,
+            "top_start_error_s": -16.670823930368698,
+            "top_end_error_s": -13.764367241534671,
+            "top_duration_s": 27.406456688834027,
+            "matched_truth_duration_s": 24.5,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.0325939878821373,
+              "p10": 0.03202892877161503,
+              "p90": 0.03314812518656254
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+            "group": "2018-03-12/G299",
+            "truth": 29,
+            "top_iou": 0.4922803464716486,
+            "raw_oracle_iou": 0.9504964823588371,
+            "capped_oracle_iou": 0.8399756913368913,
+            "first_match_rank": 6,
+            "raw_first_match_rank": 9,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.9804690480232239,
+            "rank_gap_to_match": 0.0014390349388122559,
+            "top_start_error_s": -6.73599036972243,
+            "top_end_error_s": -6.482993640060528,
+            "top_duration_s": 19.552996729661885,
+            "matched_truth_duration_s": 19.299999999999983,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-05.11-10-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 1,
+            "top_iou": 0.5524223235953301,
+            "raw_oracle_iou": 0.8042307241598035,
+            "capped_oracle_iou": 0.8042307241598035,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.9669172763824463,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -2.8277786333656536,
+            "top_end_error_s": -1.4217228343889303,
+            "top_duration_s": 8.072721798976715,
+            "matched_truth_duration_s": 6.666665999999992,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 10,
+            "candidate_count": 4,
+            "top_score": 0.9056496620178223,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 5.261247425974869,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-01.11-15-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 25,
+            "candidate_count": 12,
+            "top_score": 0.90861576795578,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 3.3485877207539545,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-05.11-15-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 1,
+            "top_iou": 0.6164229639188036,
+            "raw_oracle_iou": 0.8478693219941945,
+            "capped_oracle_iou": 0.6612843081665597,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.9579803943634033,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -1.8373741249881803,
+            "top_end_error_s": -1.0154317981017655,
+            "top_duration_s": 6.421942326886409,
+            "matched_truth_duration_s": 5.599999999999994,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          }
+        ]
+      }
+    },
+    "fresh": {
+      "summaries": {
+        "person_enters_scene_through_structure": {
+          "positive_queries": 10,
+          "top_hit": 4,
+          "raw_oracle": 5,
+          "capped_oracle": 5,
+          "no_candidate": 0,
+          "rank_gap": {
+            "n": 5,
+            "median": 0.0,
+            "p10": 0.0,
+            "p90": 0.0020081162452697757
+          },
+          "first_match_rank": {
+            "n": 5,
+            "median": 1.0,
+            "p10": 1.0,
+            "p90": 1.6
+          },
+          "absolute_onset_error": {
+            "n": 10,
+            "median": 24.225668331586377,
+            "p10": 0.08867260904722585,
+            "p90": 262.2151630125175
+          },
+          "absolute_offset_error": {
+            "n": 10,
+            "median": 23.429323656813118,
+            "p10": 0.20061404133900887,
+            "p90": 262.29676093874093
+          },
+          "scores": {
+            "positive": {
+              "n": 100,
+              "median": 0.6878930330276489,
+              "p10": 0.13812275379896163,
+              "p90": 0.954683941602707
+            },
+            "reviewed_negative": {
+              "n": 45,
+              "median": 0.009724787436425686,
+              "p10": 0.0028905717190355062,
+              "p90": 0.01694302894175053
+            },
+            "weak_negative": {
+              "n": 3158,
+              "median": 0.01507598115131259,
+              "p10": 0.002889935811981559,
+              "p90": 0.4575822561979294
+            },
+            "unknown": {
+              "n": 5013,
+              "median": 0.07122663408517838,
+              "p10": 0.007892752811312676,
+              "p90": 0.25847308039665223
+            }
+          },
+          "reviewed_false_alarm_sources": []
+        },
+        "person_talks_to_person": {
+          "positive_queries": 15,
+          "top_hit": 3,
+          "raw_oracle": 9,
+          "capped_oracle": 9,
+          "no_candidate": 0,
+          "rank_gap": {
+            "n": 9,
+            "median": 0.031738460063934326,
+            "p10": 0.0,
+            "p90": 0.16274590492248536
+          },
+          "first_match_rank": {
+            "n": 9,
+            "median": 3.0,
+            "p10": 1.0,
+            "p90": 9.200000000000003
+          },
+          "absolute_onset_error": {
+            "n": 15,
+            "median": 12.914245604699687,
+            "p10": 2.0711925448817,
+            "p90": 234.43333399999997
+          },
+          "absolute_offset_error": {
+            "n": 15,
+            "median": 19.795913225324757,
+            "p10": 2.7066604229812685,
+            "p90": 231.4311936742115
+          },
+          "scores": {
+            "positive": {
+              "n": 1215,
+              "median": 0.9584154486656189,
+              "p10": 0.42486609816551213,
+              "p90": 0.9856940627098083
+            },
+            "reviewed_negative": {
+              "n": 45,
+              "median": 0.02494744397699833,
+              "p10": 0.01934187076985836,
+              "p90": 0.7416008949279785
+            },
+            "weak_negative": {
+              "n": 2043,
+              "median": 0.022379161790013313,
+              "p10": 0.01864658296108246,
+              "p90": 0.7130954623222351
+            },
+            "unknown": {
+              "n": 5013,
+              "median": 0.4238058030605316,
+              "p10": 0.027181652933359148,
+              "p90": 0.9341967701911926
+            }
+          },
+          "reviewed_false_alarm_sources": [
+            {
+              "clip": "2018-03-12.10-15-00.10-20-00.school.G421",
+              "group": "2018-03-12/G421",
+              "truth": 0,
+              "top_iou": 0.0,
+              "raw_oracle_iou": 0.0,
+              "capped_oracle_iou": 0.0,
+              "first_match_rank": null,
+              "raw_first_match_rank": null,
+              "raw_candidate_count": 297,
+              "candidate_count": 25,
+              "top_score": 0.976889431476593,
+              "rank_gap_to_match": null,
+              "top_start_error_s": null,
+              "top_end_error_s": null,
+              "top_duration_s": 8.779557130870641,
+              "matched_truth_duration_s": null,
+              "reviewed_absence": {
+                "reviewed_seconds": 38.933332000000036,
+                "false_alarm_seconds": 29.309109611721855,
+                "time_false_alarm_rate": 0.7528024986847216,
+                "fully_contained_false_alarm_events": 0,
+                "censored_crossing_events": 8,
+                "events_per_reviewed_hour": 0.0
+              },
+              "reviewed_anchor_count": 20,
+              "reviewed_anchor_score": {
+                "n": 20,
+                "median": 0.7071146965026855,
+                "p10": 0.6760891735553741,
+                "p90": 0.7614720821380615
+              }
+            }
+          ]
+        }
+      },
+      "records": {
+        "person_enters_scene_through_structure": [
+          {
+            "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 2,
+            "top_iou": 0.5070321826330395,
+            "raw_oracle_iou": 0.512321047831038,
+            "capped_oracle_iou": 0.512321047831038,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 7,
+            "candidate_count": 7,
+            "top_score": 0.9055802226066589,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -0.3755547116102491,
+            "top_end_error_s": -0.5654654971808668,
+            "top_duration_s": 1.3434222144293813,
+            "matched_truth_duration_s": 1.533332999999999,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 32,
+            "top_iou": 0.5796020353029309,
+            "raw_oracle_iou": 0.9257177498977812,
+            "capped_oracle_iou": 0.9257177498977812,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 81,
+            "candidate_count": 25,
+            "top_score": 0.9717870950698853,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -0.9558016604285058,
+            "top_end_error_s": 0.3739546462572463,
+            "top_duration_s": 3.163089306685748,
+            "matched_truth_duration_s": 1.833332999999996,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 3,
+            "candidate_count": 3,
+            "top_score": 0.803605318069458,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 2.8954496352389754,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 4,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 26,
+            "candidate_count": 25,
+            "top_score": 0.8881549835205078,
+            "rank_gap_to_match": null,
+            "top_start_error_s": 272.1816660384733,
+            "top_end_error_s": 271.7232418576986,
+            "top_duration_s": 2.0415758192253293,
+            "matched_truth_duration_s": 2.5,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-15-00.10-20-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 38.933332000000036,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 20,
+            "reviewed_anchor_score": {
+              "n": 20,
+              "median": 0.01455265935510397,
+              "p10": 0.013696703687310218,
+              "p90": 0.018035948649048804
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-00.10-25-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 9.600000000000023,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 5,
+            "reviewed_anchor_score": {
+              "n": 5,
+              "median": 0.009724787436425686,
+              "p10": 0.009675082005560397,
+              "p90": 0.009817572124302388
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.0028985950630158186,
+              "p10": 0.002855120156891644,
+              "p90": 0.002952809282578528
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 47,
+            "candidate_count": 25,
+            "top_score": 0.8339830636978149,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 1.9122853193603362,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-01.10-30-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 4,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 3,
+            "candidate_count": 2,
+            "top_score": 0.8003948926925659,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -47.01699188807201,
+            "top_end_error_s": -46.29318181644537,
+            "top_duration_s": 2.590477071626637,
+            "matched_truth_duration_s": 1.8666669999999925,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-01.10-35-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 9,
+            "top_iou": 0.8786765787375284,
+            "raw_oracle_iou": 0.8786765787375284,
+            "capped_oracle_iou": 0.8786765787375284,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 10,
+            "candidate_count": 10,
+            "top_score": 0.9543675184249878,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -0.07369794395328455,
+            "top_end_error_s": -0.1414931588933399,
+            "top_duration_s": 1.6322047850599475,
+            "matched_truth_duration_s": 1.7000000000000028,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-40-01.10-45-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 3,
+            "top_iou": 0.7122342161244942,
+            "raw_oracle_iou": 0.7122342161244942,
+            "capped_oracle_iou": 0.7122342161244942,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 4,
+            "candidate_count": 4,
+            "top_score": 0.8953986167907715,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -0.09033646072433044,
+            "top_end_error_s": -0.47282217419808603,
+            "top_duration_s": 1.4841812865262511,
+            "matched_truth_duration_s": 1.8666670000000067,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-45-00.10-50-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 1,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 8,
+            "candidate_count": 8,
+            "top_score": 0.8125664591789246,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -194.65325055861464,
+            "top_end_error_s": -194.62256567590214,
+            "top_duration_s": 1.8640178827125027,
+            "matched_truth_duration_s": 1.833332999999982,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-50-00.10-55-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 7,
+            "candidate_count": 5,
+            "top_score": 0.8489600419998169,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -226.63805185163957,
+            "top_end_error_s": -225.59332956163615,
+            "top_duration_s": 2.8113892900034685,
+            "matched_truth_duration_s": 1.7666670000000408,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-00-00.11-05-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.005423365160822868,
+              "p10": 0.0053200682159513235,
+              "p90": 0.005543246958404779
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+            "group": "2018-03-12/G299",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 20,
+            "candidate_count": 20,
+            "top_score": 0.8494173884391785,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -261.1077737874113,
+            "top_end_error_s": -261.24937416996784,
+            "top_duration_s": 1.8917326174434876,
+            "matched_truth_duration_s": 2.0333330000000274,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-05.11-10-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 1,
+            "candidate_count": 1,
+            "top_score": 0.6901103854179382,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 1.5498928480735685,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 4,
+            "candidate_count": 2,
+            "top_score": 0.8215222954750061,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 3.087631470343169,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-01.11-15-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 4,
+            "top_iou": 0.4468647290431777,
+            "raw_oracle_iou": 0.7805095628391097,
+            "capped_oracle_iou": 0.7805095628391097,
+            "first_match_rank": 2,
+            "raw_first_match_rank": 2,
+            "raw_candidate_count": 30,
+            "candidate_count": 22,
+            "top_score": 0.9800887703895569,
+            "rank_gap_to_match": 0.003346860408782959,
+            "top_start_error_s": -1.4343447751007439,
+            "top_end_error_s": -0.20718302827741653,
+            "top_duration_s": 2.7604957468233273,
+            "matched_truth_duration_s": 1.533334,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-05.11-15-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          }
+        ],
+        "person_talks_to_person": [
+          {
+            "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 1,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 13,
+            "candidate_count": 3,
+            "top_score": 0.9550328850746155,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -223.633334,
+            "top_end_error_s": -225.10321316086674,
+            "top_duration_s": 7.563453839133264,
+            "matched_truth_duration_s": 9.033332999999999,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 3,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.5806116042660361,
+            "capped_oracle_iou": 0.5806116042660361,
+            "first_match_rank": 3,
+            "raw_first_match_rank": 9,
+            "raw_candidate_count": 9,
+            "candidate_count": 3,
+            "top_score": 0.8037347793579102,
+            "rank_gap_to_match": 0.15164309740066528,
+            "top_start_error_s": -187.866667,
+            "top_end_error_s": -187.8806957478276,
+            "top_duration_s": 5.452638252172435,
+            "matched_truth_duration_s": 5.466667000000001,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 8,
+            "candidate_count": 1,
+            "top_score": 0.8969340324401855,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 9.966256184047142,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 2,
+            "top_iou": 0.4058330160910068,
+            "raw_oracle_iou": 0.41961575493707653,
+            "capped_oracle_iou": 0.4058330160910068,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 33,
+            "candidate_count": 17,
+            "top_score": 0.8766732215881348,
+            "rank_gap_to_match": null,
+            "top_start_error_s": 5.317257654939638,
+            "top_end_error_s": -0.12927322894846327,
+            "top_duration_s": 3.7201361161119024,
+            "matched_truth_duration_s": 9.166667000000004,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-05-01.10-10-01.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 3,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.5829577714300195,
+            "capped_oracle_iou": 0.5068613310374983,
+            "first_match_rank": 3,
+            "raw_first_match_rank": 9,
+            "raw_candidate_count": 25,
+            "candidate_count": 7,
+            "top_score": 0.9479273557662964,
+            "rank_gap_to_match": 0.10667157173156738,
+            "top_start_error_s": -45.933334,
+            "top_end_error_s": -43.59426020850266,
+            "top_duration_s": 8.072406791497345,
+            "matched_truth_duration_s": 5.733333000000002,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 33,
+            "top_iou": 0.3043177234083073,
+            "raw_oracle_iou": 0.9204712032795157,
+            "capped_oracle_iou": 0.7772045248700852,
+            "first_match_rank": 2,
+            "raw_first_match_rank": 3,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.989586591720581,
+            "rank_gap_to_match": 0.00022941827774047852,
+            "top_start_error_s": 8.478269394849022,
+            "top_end_error_s": 10.545533845183229,
+            "top_duration_s": 18.867264450334204,
+            "matched_truth_duration_s": 16.799999999999997,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-15-00.10-20-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 297,
+            "candidate_count": 25,
+            "top_score": 0.976889431476593,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 8.779557130870641,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 38.933332000000036,
+              "false_alarm_seconds": 29.309109611721855,
+              "time_false_alarm_rate": 0.7528024986847216,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 8,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 20,
+            "reviewed_anchor_score": {
+              "n": 20,
+              "median": 0.7071146965026855,
+              "p10": 0.6760891735553741,
+              "p90": 0.7614720821380615
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-00.10-25-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+            "group": "2018-03-12/G419",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 9.600000000000023,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 5,
+            "reviewed_anchor_score": {
+              "n": 5,
+              "median": 0.018651770427823067,
+              "p10": 0.01859513409435749,
+              "p90": 0.01887562610208988
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.bus.G331",
+            "group": "2018-03-12/G331",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.02228724956512451,
+              "p10": 0.019976551830768585,
+              "p90": 0.025190873071551323
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-00.10-30-00.school.G330",
+            "group": "2018-03-12/G330",
+            "truth": 54,
+            "top_iou": 0.6956186536107907,
+            "raw_oracle_iou": 0.9899754608784033,
+            "capped_oracle_iou": 0.9654556591971866,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 271,
+            "candidate_count": 25,
+            "top_score": 0.9902560114860535,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -1.9800229021269047,
+            "top_end_error_s": 2.074785811468388,
+            "top_duration_s": 13.321475713595305,
+            "matched_truth_duration_s": 9.266667000000012,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-25-01.10-30-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 13,
+            "candidate_count": 4,
+            "top_score": 0.850579559803009,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 8.066179410406724,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.5003619730843332,
+            "raw_oracle_iou": 0.7909299736207664,
+            "capped_oracle_iou": 0.7079553226780086,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 49,
+            "candidate_count": 11,
+            "top_score": 0.9790056347846985,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": 2.207947009013893,
+            "top_end_error_s": -3.6544723402505888,
+            "top_duration_s": 5.870913650735519,
+            "matched_truth_duration_s": 11.733333,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-30-01.10-35-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 2,
+            "top_iou": 0.005319513721118788,
+            "raw_oracle_iou": 0.3929354520893316,
+            "capped_oracle_iou": 0.307171074179188,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 11,
+            "candidate_count": 2,
+            "top_score": 0.9650057554244995,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -5.8999999999999995,
+            "top_end_error_s": -19.795913225324757,
+            "top_duration_s": 6.037420774675244,
+            "matched_truth_duration_s": 19.933334000000002,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-40-01.10-45-01.school.G639",
+            "group": "2018-03-12/G639",
+            "truth": 3,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 11,
+            "candidate_count": 3,
+            "top_score": 0.7871878743171692,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -119.833334,
+            "top_end_error_s": -118.00975573962305,
+            "top_duration_s": 5.856911260376958,
+            "matched_truth_duration_s": 4.033332999999999,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-45-00.10-50-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 196,
+            "candidate_count": 25,
+            "top_score": 0.9819328188896179,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -12.914245604699687,
+            "top_end_error_s": -11.457336890968293,
+            "top_duration_s": 7.456908713731394,
+            "matched_truth_duration_s": 6.0,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-50-00.10-55-00.school.G638",
+            "group": "2018-03-12/G638",
+            "truth": 2,
+            "top_iou": 0.1522587312756337,
+            "raw_oracle_iou": 0.43572080632058974,
+            "capped_oracle_iou": 0.3815804530689027,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 244,
+            "candidate_count": 25,
+            "top_score": 0.9709068536758423,
+            "rank_gap_to_match": null,
+            "top_start_error_s": -4.036482022375083,
+            "top_end_error_s": -9.84088573347637,
+            "top_duration_s": 6.528929288898723,
+            "matched_truth_duration_s": 12.33333300000001,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 243,
+            "candidate_count": 11,
+            "top_score": 0.9820537567138672,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 18.68216415322895,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.10-55-00.11-00-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-00-00.11-05-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+            "group": "2018-03-12/G340",
+            "truth": 1,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.7919787624545899,
+            "capped_oracle_iou": 0.5775125356575245,
+            "first_match_rank": 7,
+            "raw_first_match_rank": 106,
+            "raw_candidate_count": 245,
+            "candidate_count": 10,
+            "top_score": 0.9800354838371277,
+            "rank_gap_to_match": 0.031738460063934326,
+            "top_start_error_s": -269.933334,
+            "top_end_error_s": -274.42445411714186,
+            "top_duration_s": 20.00887988285813,
+            "matched_truth_duration_s": 24.5,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.hospital.G301",
+            "group": "2018-03-12/G301",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 19.20000000000002,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": 0.0,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": 0.0
+            },
+            "reviewed_anchor_count": 10,
+            "reviewed_anchor_score": {
+              "n": 10,
+              "median": 0.020390696823596954,
+              "p10": 0.020234112069010733,
+              "p90": 0.020567815750837326
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+            "group": "2018-03-12/G299",
+            "truth": 29,
+            "top_iou": 0.6761696927368168,
+            "raw_oracle_iou": 0.9467510077287928,
+            "capped_oracle_iou": 0.8114975086514667,
+            "first_match_rank": 1,
+            "raw_first_match_rank": 1,
+            "raw_candidate_count": 267,
+            "candidate_count": 25,
+            "top_score": 0.9905331134796143,
+            "rank_gap_to_match": 0.0,
+            "top_start_error_s": -1.1508793416133187,
+            "top_end_error_s": -3.6690800381720976,
+            "top_duration_s": 11.215133303441235,
+            "matched_truth_duration_s": 13.733334000000013,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-05-05.11-10-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 1,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.5184594750074717,
+            "capped_oracle_iou": 0.5184594750074717,
+            "first_match_rank": 6,
+            "raw_first_match_rank": 17,
+            "raw_candidate_count": 212,
+            "candidate_count": 25,
+            "top_score": 0.9177945256233215,
+            "rank_gap_to_match": 0.10205733776092529,
+            "top_start_error_s": -241.633334,
+            "top_end_error_s": -235.6498473497747,
+            "top_duration_s": 12.6501526502253,
+            "matched_truth_duration_s": 6.666665999999992,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+            "group": "2018-03-12/G505",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 0,
+            "candidate_count": 0,
+            "top_score": null,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": null,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+            "group": "2018-03-12/G421",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 270,
+            "candidate_count": 25,
+            "top_score": 0.9776692986488342,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 5.317159783308079,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-01.11-15-01.admin.G329",
+            "group": "2018-03-12/G329",
+            "truth": 0,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.0,
+            "capped_oracle_iou": 0.0,
+            "first_match_rank": null,
+            "raw_first_match_rank": null,
+            "raw_candidate_count": 47,
+            "candidate_count": 16,
+            "top_score": 0.973648726940155,
+            "rank_gap_to_match": null,
+            "top_start_error_s": null,
+            "top_end_error_s": null,
+            "top_duration_s": 4.5987871936451015,
+            "matched_truth_duration_s": null,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          },
+          {
+            "clip": "2018-03-12.11-10-05.11-15-05.school.G300",
+            "group": "2018-03-12/G300",
+            "truth": 1,
+            "top_iou": 0.0,
+            "raw_oracle_iou": 0.8056188543826631,
+            "capped_oracle_iou": 0.7629956908717469,
+            "first_match_rank": 18,
+            "raw_first_match_rank": 115,
+            "raw_candidate_count": 248,
+            "candidate_count": 25,
+            "top_score": 0.9784940481185913,
+            "rank_gap_to_match": 0.20715713500976562,
+            "top_start_error_s": -34.133334000000005,
+            "top_end_error_s": -31.36102378425368,
+            "top_duration_s": 8.37231021574632,
+            "matched_truth_duration_s": 5.599999999999994,
+            "reviewed_absence": {
+              "reviewed_seconds": 0,
+              "false_alarm_seconds": 0,
+              "time_false_alarm_rate": null,
+              "fully_contained_false_alarm_events": 0,
+              "censored_crossing_events": 0,
+              "events_per_reviewed_hour": null
+            },
+            "reviewed_anchor_count": 0,
+            "reviewed_anchor_score": {
+              "n": 0
+            }
+          }
+        ]
+      }
+    }
+  }
+}
