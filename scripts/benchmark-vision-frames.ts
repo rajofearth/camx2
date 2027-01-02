@@ -15,9 +15,9 @@ async function main(){
  const provider=new LocalOpenAiVideoAnalysisProvider({provider:"local-openai",baseUrl:base,apiToken:"",frameModelKey:key,summaryModelKey:key,embeddingModelKey:"nomic-embed-text-v1.5-q4"});
  const store=new LocalVideoAnalysisStore(),manifest=await extractVideoFrames({fingerprint,sourceFileName:"test-pattern.mp4",sourcePath:path,sourceByteLength:bytes.length,store});
  if(manifest.frameCount!==4)throw Error("Expected 4 synthetic frames");
- const started=performance.now();const frames=await analyzeFrames({fingerprint,manifest,provider,store,concurrency:1});
- const frameTotalMs=performance.now()-started;const timeline=buildTimeline(frames),summaryStart=performance.now();const summary=await provider.summarizeTimeline(timeline);
- const summaryMs=performance.now()-summaryStart;const result={model:key,fixture:fingerprint,timestamps:frames.map(f=>f.timestampMs),frameTotalMs,summaryMs,
+ const started=performance.now();const {frames,failedFrameIndices}=await analyzeFrames({fingerprint,manifest,provider,store,concurrency:1});
+ const frameTotalMs=performance.now()-started;if (!frames.length) throw Error('No valid frame observations');const timeline=buildTimeline(frames),summaryStart=performance.now();const summary=await provider.summarizeTimeline(timeline);
+ const summaryMs=performance.now()-summaryStart;const result={model:key,fixture:fingerprint,timestamps:frames.map(f=>f.timestampMs),frameTotalMs,summaryMs,failedFrameIndices,
   frames:frames.map(({frameIndex,timestampMs,timestampLabel,sceneSummary,visibleObjects,events,continuityNotes,latencyMs})=>({frameIndex,timestampMs,timestampLabel,sceneSummary,visibleObjects,events,continuityNotes,latencyMs})),timeline:timeline.map(({startTimestampMs,endTimestampMs,summary})=>({startTimestampMs,endTimestampMs,summary})),summary:summary.summaryText};
  console.log(JSON.stringify(result,null,2));
 }

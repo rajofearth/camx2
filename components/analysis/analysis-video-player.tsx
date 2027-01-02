@@ -50,7 +50,8 @@ export function AnalysisVideoPlayer({
     }
 
     const handleLoadedMetadata = () => {
-      setDuration(videoElement.duration || 0);
+      setDuration(Number.isFinite(videoElement.duration) ? videoElement.duration : 0);
+      setCurrentTime(videoElement.currentTime || 0);
     };
     const handleTimeUpdate = () => {
       setCurrentTime(videoElement.currentTime || 0);
@@ -62,6 +63,9 @@ export function AnalysisVideoPlayer({
     videoElement.addEventListener("timeupdate", handleTimeUpdate);
     videoElement.addEventListener("play", handlePlay);
     videoElement.addEventListener("pause", handlePause);
+    // The video element mounts only after file selection, so initialize on source changes.
+    setIsPlaying(!videoElement.paused);
+    handleLoadedMetadata();
 
     return () => {
       videoElement.removeEventListener("loadedmetadata", handleLoadedMetadata);
@@ -69,7 +73,7 @@ export function AnalysisVideoPlayer({
       videoElement.removeEventListener("play", handlePlay);
       videoElement.removeEventListener("pause", handlePause);
     };
-  }, []);
+  }, [src]);
 
   useEffect(() => {
     const videoElement = videoRef.current;
@@ -78,15 +82,13 @@ export function AnalysisVideoPlayer({
     }
 
     videoElement.muted = isMuted;
-  }, [isMuted]);
+  }, [isMuted, src]);
 
   useEffect(() => {
     const videoElement = videoRef.current;
-    if (!videoElement || src) {
-      return;
-    }
+    if (src) return;
 
-    videoElement.pause();
+    videoElement?.pause();
     setIsPlaying(false);
     setCurrentTime(0);
     setDuration(0);
