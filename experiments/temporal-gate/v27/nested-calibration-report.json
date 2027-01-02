@@ -1,0 +1,5869 @@
+{
+  "status": "nested calibration only; no held or March9 scoring, no production promotion",
+  "freeze_sha256": "176b0e71e171739240481cc5011ae14e71b22ee586702bef0283d2d0b009acdd",
+  "train_clips": 45,
+  "calibration_clips": 28,
+  "held_opened": 0,
+  "march9_scored": 0,
+  "assigned_event_audit": {
+    "assigned": 454,
+    "observed": 474,
+    "unassigned": 20
+  },
+  "training": [
+    {
+      "arm": "A",
+      "training_wall_s": 28.20772636500078,
+      "parameter_count": 26271,
+      "weight_sha256": "22b865c4b1b4448fceb11272f240bea4386cb0313876c9ad59d0f5fa4083d502",
+      "weight_bytes": 115158,
+      "epochs": [
+        {
+          "epoch": 1,
+          "steps": 45,
+          "mean_loss": 2.598091575834486,
+          "components": {
+            "presence": 0.6893776006168789,
+            "endpoints": 0.7082631740305159,
+            "direct": 0.8492427448431651,
+            "overlap": 0.510205802652571,
+            "spatial": 4.589242511325413,
+            "clip": 0.47991680602232617
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": 45,
+          "mean_loss": 2.3401142981317307,
+          "components": {
+            "presence": 0.6204724954234229,
+            "endpoints": 0.5367424898677402,
+            "direct": 0.7679270240995619,
+            "overlap": 0.494279240237342,
+            "spatial": 4.3291792021857365,
+            "clip": 0.43326704535219407
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": 45,
+          "mean_loss": 2.1486584153440265,
+          "components": {
+            "presence": 0.5189941214190589,
+            "endpoints": 0.5214576135079066,
+            "direct": 0.6915295862489277,
+            "overlap": 0.46929210821787515,
+            "spatial": 4.161200798882378,
+            "clip": 0.397652812798818
+          }
+        },
+        {
+          "epoch": 4,
+          "steps": 45,
+          "mean_loss": 2.002751707699564,
+          "components": {
+            "presence": 0.44164490269290074,
+            "endpoints": 0.5072468116879463,
+            "direct": 0.6251467663380835,
+            "overlap": 0.4524794989162021,
+            "spatial": 4.068684238857693,
+            "clip": 0.3598131736119588
+          }
+        },
+        {
+          "epoch": 5,
+          "steps": 45,
+          "mean_loss": 2.005037858751085,
+          "components": {
+            "presence": 0.45786243031422297,
+            "endpoints": 0.5124586636821429,
+            "direct": 0.6383525574786796,
+            "overlap": 0.44656042125489975,
+            "spatial": 3.9835875193277994,
+            "clip": 0.3497313474615415
+          }
+        },
+        {
+          "epoch": 6,
+          "steps": 45,
+          "mean_loss": 1.8828251626756456,
+          "components": {
+            "presence": 0.41734569221735,
+            "endpoints": 0.4898846631248792,
+            "direct": 0.5391732764740785,
+            "overlap": 0.4246655298603906,
+            "spatial": 3.9271551026238334,
+            "clip": 0.3067904738088449
+          }
+        },
+        {
+          "epoch": 7,
+          "steps": 45,
+          "mean_loss": 1.8590164330270555,
+          "components": {
+            "presence": 0.4188792078031434,
+            "endpoints": 0.4774735218948788,
+            "direct": 0.5515473136678338,
+            "overlap": 0.41149788300196327,
+            "spatial": 3.873356898625692,
+            "clip": 0.2755357947614458
+          }
+        },
+        {
+          "epoch": 8,
+          "steps": 45,
+          "mean_loss": 1.8335056967205472,
+          "components": {
+            "presence": 0.4073698134885894,
+            "endpoints": 0.47145018974939984,
+            "direct": 0.544316589853002,
+            "overlap": 0.408684104681015,
+            "spatial": 3.833519469367133,
+            "clip": 0.27791665080520844
+          }
+        }
+      ],
+      "peak_rss_kib_process": 912784
+    },
+    {
+      "arm": "B",
+      "training_wall_s": 54.76463633300045,
+      "parameter_count": 26271,
+      "weight_sha256": "bc85575fa51955ab3dd58b91de813677a12a68483d7aa42090c27295b008862a",
+      "weight_bytes": 115158,
+      "epochs": [
+        {
+          "epoch": 1,
+          "steps": 45,
+          "mean_loss": 1.7892049570878348,
+          "components": {
+            "presence": 0.06135167533324824,
+            "positive_focal": 0.05474074234565099,
+            "negative_focal": 0.06796260858989424,
+            "endpoints": 0.655851071410709,
+            "direct": 0.5413784467511706,
+            "overlap": 0.4583705140484704,
+            "spatial": 4.526432885064019,
+            "clip": 0.4685953875382741
+          }
+        },
+        {
+          "epoch": 2,
+          "steps": 45,
+          "mean_loss": 1.638506040804916,
+          "components": {
+            "presence": 0.05691627226769924,
+            "positive_focal": 0.039990257885721,
+            "negative_focal": 0.07384228664967749,
+            "endpoints": 0.5173623594972823,
+            "direct": 0.4955999811490377,
+            "overlap": 0.4406574196285672,
+            "spatial": 4.311404842800564,
+            "clip": 0.43396783537334865
+          }
+        },
+        {
+          "epoch": 3,
+          "steps": 45,
+          "mean_loss": 1.5838841698235935,
+          "components": {
+            "presence": 0.05342029875351323,
+            "positive_focal": 0.042443936773472364,
+            "negative_focal": 0.06439666036102507,
+            "endpoints": 0.5047996123631795,
+            "direct": 0.4775725911060969,
+            "overlap": 0.4358890414237976,
+            "spatial": 4.15460713174608,
+            "clip": 0.4178228189547857
+          }
+        },
+        {
+          "epoch": 4,
+          "steps": 45,
+          "mean_loss": 1.520187004407247,
+          "components": {
+            "presence": 0.05496812727716234,
+            "positive_focal": 0.045115814026859075,
+            "negative_focal": 0.06482044056885772,
+            "endpoints": 0.49899823317925135,
+            "direct": 0.392847122086419,
+            "overlap": 0.4101433065202501,
+            "spatial": 4.069931046168009,
+            "clip": 0.4051721865932147
+          }
+        },
+        {
+          "epoch": 5,
+          "steps": 45,
+          "mean_loss": 1.4885332076085938,
+          "components": {
+            "presence": 0.05463790016041862,
+            "positive_focal": 0.05325614880356524,
+            "negative_focal": 0.05601965117578705,
+            "endpoints": 0.5036926297677888,
+            "direct": 0.3687435626983643,
+            "overlap": 0.3972814202308655,
+            "spatial": 3.9971280733744305,
+            "clip": 0.3864716546403037
+          }
+        },
+        {
+          "epoch": 6,
+          "steps": 45,
+          "mean_loss": 1.4410507738590241,
+          "components": {
+            "presence": 0.05162708676523632,
+            "positive_focal": 0.039827842596504424,
+            "negative_focal": 0.06342633138928148,
+            "endpoints": 0.4847420281834073,
+            "direct": 0.34692154195573593,
+            "overlap": 0.38493455979559155,
+            "spatial": 3.9261309623718263,
+            "clip": 0.3585915696289804
+          }
+        },
+        {
+          "epoch": 7,
+          "steps": 45,
+          "mean_loss": 1.407015440861384,
+          "components": {
+            "presence": 0.051855310031937225,
+            "positive_focal": 0.04702006052765581,
+            "negative_focal": 0.056690559329258074,
+            "endpoints": 0.4790551079644097,
+            "direct": 0.34793352774447867,
+            "overlap": 0.38868560791015627,
+            "spatial": 3.8603543281555175,
+            "clip": 0.29260861194796034
+          }
+        },
+        {
+          "epoch": 8,
+          "steps": 45,
+          "mean_loss": 1.3934283081028196,
+          "components": {
+            "presence": 0.051969287254744104,
+            "positive_focal": 0.04508712159262763,
+            "negative_focal": 0.0588514529582527,
+            "endpoints": 0.47797081387705276,
+            "direct": 0.3440906716717614,
+            "overlap": 0.382143415345086,
+            "spatial": 3.8151639620463054,
+            "clip": 0.2905383618341552
+          }
+        }
+      ],
+      "peak_rss_kib_process": 913280
+    }
+  ],
+  "forward_wall_s": {
+    "A": 0.9737018729992997,
+    "B": 1.4778061040051398
+  },
+  "score_distributions": {
+    "A": {
+      "person_enters_scene_through_structure": {
+        "positive": {
+          "n": 100,
+          "median": 0.8744328320026398,
+          "p10": 0.19067991748452193,
+          "p90": 0.9059354484081269
+        },
+        "reviewed_negative": {
+          "n": 45,
+          "median": 0.05264699459075928,
+          "p10": 0.05137534663081169,
+          "p90": 0.053917691111564636
+        },
+        "weak_negative": {
+          "n": 3158,
+          "median": 0.053917016834020615,
+          "p10": 0.050978799164295194,
+          "p90": 0.8821031749248505
+        },
+        "unknown": {
+          "n": 5013,
+          "median": 0.09224997460842133,
+          "p10": 0.05202174931764603,
+          "p90": 0.46047987341880803
+        }
+      },
+      "person_talks_to_person": {
+        "positive": {
+          "n": 1215,
+          "median": 0.9237958788871765,
+          "p10": 0.6268707275390625,
+          "p90": 0.9265500903129578
+        },
+        "reviewed_negative": {
+          "n": 45,
+          "median": 0.08395019173622131,
+          "p10": 0.07611139714717866,
+          "p90": 0.08924304842948913
+        },
+        "weak_negative": {
+          "n": 2043,
+          "median": 0.08920802175998688,
+          "p10": 0.07618861496448517,
+          "p90": 0.7920005202293395
+        },
+        "unknown": {
+          "n": 5013,
+          "median": 0.6687677502632141,
+          "p10": 0.11488340348005295,
+          "p90": 0.8825447678565979
+        }
+      }
+    },
+    "B": {
+      "person_enters_scene_through_structure": {
+        "positive": {
+          "n": 100,
+          "median": 0.6545999348163605,
+          "p10": 0.5938333570957184,
+          "p90": 0.6860488653182983
+        },
+        "reviewed_negative": {
+          "n": 45,
+          "median": 0.4404565989971161,
+          "p10": 0.4381102204322815,
+          "p90": 0.4635496139526368
+        },
+        "weak_negative": {
+          "n": 3158,
+          "median": 0.5114700794219971,
+          "p10": 0.4403798431158066,
+          "p90": 0.6837575912475586
+        },
+        "unknown": {
+          "n": 5013,
+          "median": 0.5615401268005371,
+          "p10": 0.49036874175071715,
+          "p90": 0.6536003828048706
+        }
+      },
+      "person_talks_to_person": {
+        "positive": {
+          "n": 1215,
+          "median": 0.7329384684562683,
+          "p10": 0.6748702883720398,
+          "p90": 0.746051049232483
+        },
+        "reviewed_negative": {
+          "n": 45,
+          "median": 0.539893388748169,
+          "p10": 0.5257947564125061,
+          "p90": 0.5646018624305725
+        },
+        "weak_negative": {
+          "n": 2043,
+          "median": 0.5719403028488159,
+          "p10": 0.5260262131690979,
+          "p90": 0.7033674359321594
+        },
+        "unknown": {
+          "n": 5013,
+          "median": 0.670586884021759,
+          "p10": 0.6006474971771241,
+          "p90": 0.7045880794525147
+        }
+      }
+    }
+  },
+  "grid_decode_and_score_wall_s": {
+    "A-NMS": 0.8989544480009499,
+    "B-NMS": 0.9938404189997527,
+    "B-peak-boundary": 0.7764194640003552
+  },
+  "grid": [
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 59,
+        "mean_fragment_count": 0.47619047619047616,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.021748093176664606,
+            "recall": 0.07936507936507936,
+            "precision": 0.2,
+            "true_positive": 5,
+            "scored_predictions": 25,
+            "actual_events": 63,
+            "censored_predictions": 34
+          },
+          "0.5": {
+            "ap": 0.0007215007215007215,
+            "recall": 0.015873015873015872,
+            "precision": 0.04,
+            "true_positive": 1,
+            "scored_predictions": 25,
+            "actual_events": 63,
+            "censored_predictions": 34
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 25,
+            "actual_events": 63,
+            "censored_predictions": 34
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 102,
+        "mean_fragment_count": 0.8253968253968254,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.05322983894412466,
+            "recall": 0.15873015873015872,
+            "precision": 0.2127659574468085,
+            "true_positive": 10,
+            "scored_predictions": 47,
+            "actual_events": 63,
+            "censored_predictions": 55
+          },
+          "0.5": {
+            "ap": 0.00037792894935752074,
+            "recall": 0.015873015873015872,
+            "precision": 0.02127659574468085,
+            "true_positive": 1,
+            "scored_predictions": 47,
+            "actual_events": 63,
+            "censored_predictions": 55
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 47,
+            "actual_events": 63,
+            "censored_predictions": 55
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 183,
+        "mean_fragment_count": 1.3492063492063493,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.07923622419258788,
+            "recall": 0.2857142857142857,
+            "precision": 0.19148936170212766,
+            "true_positive": 18,
+            "scored_predictions": 94,
+            "actual_events": 63,
+            "censored_predictions": 89
+          },
+          "0.5": {
+            "ap": 0.00018244845831052726,
+            "recall": 0.015873015873015872,
+            "precision": 0.010638297872340425,
+            "true_positive": 1,
+            "scored_predictions": 94,
+            "actual_events": 63,
+            "censored_predictions": 89
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 94,
+            "actual_events": 63,
+            "censored_predictions": 89
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 308,
+        "mean_fragment_count": 1.7142857142857142,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0763322177771466,
+            "recall": 0.36507936507936506,
+            "precision": 0.13609467455621302,
+            "true_positive": 23,
+            "scored_predictions": 169,
+            "actual_events": 63,
+            "censored_predictions": 139
+          },
+          "0.5": {
+            "ap": 0.0009337068160597572,
+            "recall": 0.047619047619047616,
+            "precision": 0.01775147928994083,
+            "true_positive": 3,
+            "scored_predictions": 169,
+            "actual_events": 63,
+            "censored_predictions": 139
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 169,
+            "actual_events": 63,
+            "censored_predictions": 139
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 50,
+        "mean_fragment_count": 0.4603174603174603,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.021748093176664606,
+            "recall": 0.07936507936507936,
+            "precision": 0.20833333333333334,
+            "true_positive": 5,
+            "scored_predictions": 24,
+            "actual_events": 63,
+            "censored_predictions": 26
+          },
+          "0.5": {
+            "ap": 0.0007215007215007215,
+            "recall": 0.015873015873015872,
+            "precision": 0.041666666666666664,
+            "true_positive": 1,
+            "scored_predictions": 24,
+            "actual_events": 63,
+            "censored_predictions": 26
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 24,
+            "actual_events": 63,
+            "censored_predictions": 26
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 84,
+        "mean_fragment_count": 0.8095238095238095,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.05322983894412466,
+            "recall": 0.15873015873015872,
+            "precision": 0.22727272727272727,
+            "true_positive": 10,
+            "scored_predictions": 44,
+            "actual_events": 63,
+            "censored_predictions": 40
+          },
+          "0.5": {
+            "ap": 0.00037792894935752074,
+            "recall": 0.015873015873015872,
+            "precision": 0.022727272727272728,
+            "true_positive": 1,
+            "scored_predictions": 44,
+            "actual_events": 63,
+            "censored_predictions": 40
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 44,
+            "actual_events": 63,
+            "censored_predictions": 40
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 159,
+        "mean_fragment_count": 1.3174603174603174,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.07619671051477633,
+            "recall": 0.2698412698412698,
+            "precision": 0.19101123595505617,
+            "true_positive": 17,
+            "scored_predictions": 89,
+            "actual_events": 63,
+            "censored_predictions": 70
+          },
+          "0.5": {
+            "ap": 0.00018244845831052726,
+            "recall": 0.015873015873015872,
+            "precision": 0.011235955056179775,
+            "true_positive": 1,
+            "scored_predictions": 89,
+            "actual_events": 63,
+            "censored_predictions": 70
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 89,
+            "actual_events": 63,
+            "censored_predictions": 70
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 277,
+        "mean_fragment_count": 1.6349206349206349,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.07415912631834086,
+            "recall": 0.3492063492063492,
+            "precision": 0.14012738853503184,
+            "true_positive": 22,
+            "scored_predictions": 157,
+            "actual_events": 63,
+            "censored_predictions": 120
+          },
+          "0.5": {
+            "ap": 0.0009337068160597572,
+            "recall": 0.047619047619047616,
+            "precision": 0.01910828025477707,
+            "true_positive": 3,
+            "scored_predictions": 157,
+            "actual_events": 63,
+            "censored_predictions": 120
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 157,
+            "actual_events": 63,
+            "censored_predictions": 120
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 42,
+        "mean_fragment_count": 0.4126984126984127,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.018140589569160998,
+            "recall": 0.06349206349206349,
+            "precision": 0.19047619047619047,
+            "true_positive": 4,
+            "scored_predictions": 21,
+            "actual_events": 63,
+            "censored_predictions": 21
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 21,
+            "actual_events": 63,
+            "censored_predictions": 21
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 21,
+            "actual_events": 63,
+            "censored_predictions": 21
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 74,
+        "mean_fragment_count": 0.7619047619047619,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.04945054945054945,
+            "recall": 0.14285714285714285,
+            "precision": 0.21951219512195122,
+            "true_positive": 9,
+            "scored_predictions": 41,
+            "actual_events": 63,
+            "censored_predictions": 33
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 41,
+            "actual_events": 63,
+            "censored_predictions": 33
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 41,
+            "actual_events": 63,
+            "censored_predictions": 33
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 141,
+        "mean_fragment_count": 1.2698412698412698,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.07309508672349736,
+            "recall": 0.25396825396825395,
+            "precision": 0.18604651162790697,
+            "true_positive": 16,
+            "scored_predictions": 86,
+            "actual_events": 63,
+            "censored_predictions": 55
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 86,
+            "actual_events": 63,
+            "censored_predictions": 55
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 86,
+            "actual_events": 63,
+            "censored_predictions": 55
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 216,
+        "mean_fragment_count": 1.4761904761904763,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.06954757903902226,
+            "recall": 0.31746031746031744,
+            "precision": 0.13986013986013987,
+            "true_positive": 20,
+            "scored_predictions": 143,
+            "actual_events": 63,
+            "censored_predictions": 73
+          },
+          "0.5": {
+            "ap": 0.00013338668800853674,
+            "recall": 0.015873015873015872,
+            "precision": 0.006993006993006993,
+            "true_positive": 1,
+            "scored_predictions": 143,
+            "actual_events": 63,
+            "censored_predictions": 73
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 143,
+            "actual_events": 63,
+            "censored_predictions": 73
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 28,
+        "mean_fragment_count": 0.38095238095238093,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.018140589569160998,
+            "recall": 0.06349206349206349,
+            "precision": 0.25,
+            "true_positive": 4,
+            "scored_predictions": 16,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 16,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 16,
+            "actual_events": 63,
+            "censored_predictions": 12
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 38,
+        "mean_fragment_count": 0.6984126984126984,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.04945054945054945,
+            "recall": 0.14285714285714285,
+            "precision": 0.34615384615384615,
+            "true_positive": 9,
+            "scored_predictions": 26,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 26,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 26,
+            "actual_events": 63,
+            "censored_predictions": 12
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 54,
+        "mean_fragment_count": 0.7142857142857143,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.03779289493575208,
+            "recall": 0.15873015873015872,
+            "precision": 0.23809523809523808,
+            "true_positive": 10,
+            "scored_predictions": 42,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 42,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 42,
+            "actual_events": 63,
+            "censored_predictions": 12
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.04438111523894776,
+        "candidates": 62,
+        "mean_fragment_count": 0.7142857142857143,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.031746031746031744,
+            "recall": 0.15873015873015872,
+            "precision": 0.2,
+            "true_positive": 10,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 12
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 12
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 95,
+        "mean_fragment_count": 1.223021582733813,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.13515564851876577,
+            "recall": 0.17985611510791366,
+            "precision": 0.423728813559322,
+            "true_positive": 25,
+            "scored_predictions": 59,
+            "actual_events": 139,
+            "censored_predictions": 36
+          },
+          "0.5": {
+            "ap": 0.08203979631969316,
+            "recall": 0.1079136690647482,
+            "precision": 0.2542372881355932,
+            "true_positive": 15,
+            "scored_predictions": 59,
+            "actual_events": 139,
+            "censored_predictions": 36
+          },
+          "0.7": {
+            "ap": 0.010910516869523249,
+            "recall": 0.03597122302158273,
+            "precision": 0.0847457627118644,
+            "true_positive": 5,
+            "scored_predictions": 59,
+            "actual_events": 139,
+            "censored_predictions": 36
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 180,
+        "mean_fragment_count": 1.9568345323741008,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.20600377763870067,
+            "recall": 0.2805755395683453,
+            "precision": 0.34210526315789475,
+            "true_positive": 39,
+            "scored_predictions": 114,
+            "actual_events": 139,
+            "censored_predictions": 66
+          },
+          "0.5": {
+            "ap": 0.11425107602291176,
+            "recall": 0.16546762589928057,
+            "precision": 0.20175438596491227,
+            "true_positive": 23,
+            "scored_predictions": 114,
+            "actual_events": 139,
+            "censored_predictions": 66
+          },
+          "0.7": {
+            "ap": 0.013856053236722614,
+            "recall": 0.050359712230215826,
+            "precision": 0.06140350877192982,
+            "true_positive": 7,
+            "scored_predictions": 114,
+            "actual_events": 139,
+            "censored_predictions": 66
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 422,
+        "mean_fragment_count": 4.0359712230215825,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2938646065316225,
+            "recall": 0.4316546762589928,
+            "precision": 0.21505376344086022,
+            "true_positive": 60,
+            "scored_predictions": 279,
+            "actual_events": 139,
+            "censored_predictions": 143
+          },
+          "0.5": {
+            "ap": 0.15032403978703665,
+            "recall": 0.2589928057553957,
+            "precision": 0.12903225806451613,
+            "true_positive": 36,
+            "scored_predictions": 279,
+            "actual_events": 139,
+            "censored_predictions": 143
+          },
+          "0.7": {
+            "ap": 0.018283286742052544,
+            "recall": 0.08633093525179857,
+            "precision": 0.043010752688172046,
+            "true_positive": 12,
+            "scored_predictions": 279,
+            "actual_events": 139,
+            "censored_predictions": 143
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 772,
+        "mean_fragment_count": 7.23021582733813,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.384323632144679,
+            "recall": 0.6115107913669064,
+            "precision": 0.1619047619047619,
+            "true_positive": 85,
+            "scored_predictions": 525,
+            "actual_events": 139,
+            "censored_predictions": 247
+          },
+          "0.5": {
+            "ap": 0.18386584678549955,
+            "recall": 0.3597122302158273,
+            "precision": 0.09523809523809523,
+            "true_positive": 50,
+            "scored_predictions": 525,
+            "actual_events": 139,
+            "censored_predictions": 247
+          },
+          "0.7": {
+            "ap": 0.024611820994560135,
+            "recall": 0.1366906474820144,
+            "precision": 0.03619047619047619,
+            "true_positive": 19,
+            "scored_predictions": 525,
+            "actual_events": 139,
+            "censored_predictions": 247
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 90,
+        "mean_fragment_count": 1.223021582733813,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.13515564851876577,
+            "recall": 0.17985611510791366,
+            "precision": 0.44642857142857145,
+            "true_positive": 25,
+            "scored_predictions": 56,
+            "actual_events": 139,
+            "censored_predictions": 34
+          },
+          "0.5": {
+            "ap": 0.08203979631969316,
+            "recall": 0.1079136690647482,
+            "precision": 0.26785714285714285,
+            "true_positive": 15,
+            "scored_predictions": 56,
+            "actual_events": 139,
+            "censored_predictions": 34
+          },
+          "0.7": {
+            "ap": 0.010910516869523249,
+            "recall": 0.03597122302158273,
+            "precision": 0.08928571428571429,
+            "true_positive": 5,
+            "scored_predictions": 56,
+            "actual_events": 139,
+            "censored_predictions": 34
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 165,
+        "mean_fragment_count": 1.9568345323741008,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.20600377763870067,
+            "recall": 0.2805755395683453,
+            "precision": 0.35135135135135137,
+            "true_positive": 39,
+            "scored_predictions": 111,
+            "actual_events": 139,
+            "censored_predictions": 54
+          },
+          "0.5": {
+            "ap": 0.11425107602291176,
+            "recall": 0.16546762589928057,
+            "precision": 0.2072072072072072,
+            "true_positive": 23,
+            "scored_predictions": 111,
+            "actual_events": 139,
+            "censored_predictions": 54
+          },
+          "0.7": {
+            "ap": 0.013856053236722614,
+            "recall": 0.050359712230215826,
+            "precision": 0.06306306306306306,
+            "true_positive": 7,
+            "scored_predictions": 111,
+            "actual_events": 139,
+            "censored_predictions": 54
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 369,
+        "mean_fragment_count": 3.9928057553956835,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2938646065316225,
+            "recall": 0.4316546762589928,
+            "precision": 0.23529411764705882,
+            "true_positive": 60,
+            "scored_predictions": 255,
+            "actual_events": 139,
+            "censored_predictions": 114
+          },
+          "0.5": {
+            "ap": 0.15032403978703665,
+            "recall": 0.2589928057553957,
+            "precision": 0.1411764705882353,
+            "true_positive": 36,
+            "scored_predictions": 255,
+            "actual_events": 139,
+            "censored_predictions": 114
+          },
+          "0.7": {
+            "ap": 0.018283286742052544,
+            "recall": 0.08633093525179857,
+            "precision": 0.047058823529411764,
+            "true_positive": 12,
+            "scored_predictions": 255,
+            "actual_events": 139,
+            "censored_predictions": 114
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 627,
+        "mean_fragment_count": 7.093525179856115,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.384323632144679,
+            "recall": 0.6115107913669064,
+            "precision": 0.19813519813519814,
+            "true_positive": 85,
+            "scored_predictions": 429,
+            "actual_events": 139,
+            "censored_predictions": 198
+          },
+          "0.5": {
+            "ap": 0.18386584678549955,
+            "recall": 0.3597122302158273,
+            "precision": 0.11655011655011654,
+            "true_positive": 50,
+            "scored_predictions": 429,
+            "actual_events": 139,
+            "censored_predictions": 198
+          },
+          "0.7": {
+            "ap": 0.024611820994560135,
+            "recall": 0.1366906474820144,
+            "precision": 0.04428904428904429,
+            "true_positive": 19,
+            "scored_predictions": 429,
+            "actual_events": 139,
+            "censored_predictions": 198
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.22448001430358408,
+        "candidates": 72,
+        "mean_fragment_count": 1.158273381294964,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.12836862530714638,
+            "recall": 0.16546762589928057,
+            "precision": 0.5476190476190477,
+            "true_positive": 23,
+            "scored_predictions": 42,
+            "actual_events": 139,
+            "censored_predictions": 30
+          },
+          "0.5": {
+            "ap": 0.08000368935620734,
+            "recall": 0.10071942446043165,
+            "precision": 0.3333333333333333,
+            "true_positive": 14,
+            "scored_predictions": 42,
+            "actual_events": 139,
+            "censored_predictions": 30
+          },
+          "0.7": {
+            "ap": 0.010231814548361312,
+            "recall": 0.02877697841726619,
+            "precision": 0.09523809523809523,
+            "true_positive": 4,
+            "scored_predictions": 42,
+            "actual_events": 139,
+            "censored_predictions": 30
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.22448001430358408,
+        "candidates": 115,
+        "mean_fragment_count": 1.8129496402877698,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.19316848602643064,
+            "recall": 0.2517985611510791,
+            "precision": 0.5147058823529411,
+            "true_positive": 35,
+            "scored_predictions": 68,
+            "actual_events": 139,
+            "censored_predictions": 47
+          },
+          "0.5": {
+            "ap": 0.11054854354340087,
+            "recall": 0.1510791366906475,
+            "precision": 0.3088235294117647,
+            "true_positive": 21,
+            "scored_predictions": 68,
+            "actual_events": 139,
+            "censored_predictions": 47
+          },
+          "0.7": {
+            "ap": 0.013302649805621342,
+            "recall": 0.04316546762589928,
+            "precision": 0.08823529411764706,
+            "true_positive": 6,
+            "scored_predictions": 68,
+            "actual_events": 139,
+            "censored_predictions": 47
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.22448001430358408,
+        "candidates": 208,
+        "mean_fragment_count": 3.712230215827338,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2839709063284249,
+            "recall": 0.4028776978417266,
+            "precision": 0.3916083916083916,
+            "true_positive": 56,
+            "scored_predictions": 143,
+            "actual_events": 139,
+            "censored_predictions": 65
+          },
+          "0.5": {
+            "ap": 0.14619974481245,
+            "recall": 0.23741007194244604,
+            "precision": 0.23076923076923078,
+            "true_positive": 33,
+            "scored_predictions": 143,
+            "actual_events": 139,
+            "censored_predictions": 65
+          },
+          "0.7": {
+            "ap": 0.017393277100281424,
+            "recall": 0.07194244604316546,
+            "precision": 0.06993006993006994,
+            "true_positive": 10,
+            "scored_predictions": 143,
+            "actual_events": 139,
+            "censored_predictions": 65
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.22448001430358408,
+        "candidates": 329,
+        "mean_fragment_count": 6.81294964028777,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.37597485962103716,
+            "recall": 0.5827338129496403,
+            "precision": 0.32793522267206476,
+            "true_positive": 81,
+            "scored_predictions": 247,
+            "actual_events": 139,
+            "censored_predictions": 82
+          },
+          "0.5": {
+            "ap": 0.1804136415118691,
+            "recall": 0.3381294964028777,
+            "precision": 0.1902834008097166,
+            "true_positive": 47,
+            "scored_predictions": 247,
+            "actual_events": 139,
+            "censored_predictions": 82
+          },
+          "0.7": {
+            "ap": 0.023760165870061602,
+            "recall": 0.1223021582733813,
+            "precision": 0.06882591093117409,
+            "true_positive": 17,
+            "scored_predictions": 247,
+            "actual_events": 139,
+            "censored_predictions": 82
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1596525865299073,
+        "candidates": 40,
+        "mean_fragment_count": 1.0719424460431655,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.09608225927801846,
+            "recall": 0.1079136690647482,
+            "precision": 0.5769230769230769,
+            "true_positive": 15,
+            "scored_predictions": 26,
+            "actual_events": 139,
+            "censored_predictions": 14
+          },
+          "0.5": {
+            "ap": 0.0748385906659288,
+            "recall": 0.08633093525179857,
+            "precision": 0.46153846153846156,
+            "true_positive": 12,
+            "scored_predictions": 26,
+            "actual_events": 139,
+            "censored_predictions": 14
+          },
+          "0.7": {
+            "ap": 0.010231814548361312,
+            "recall": 0.02877697841726619,
+            "precision": 0.15384615384615385,
+            "true_positive": 4,
+            "scored_predictions": 26,
+            "actual_events": 139,
+            "censored_predictions": 14
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1596525865299073,
+        "candidates": 67,
+        "mean_fragment_count": 1.7266187050359711,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.1630416280245592,
+            "recall": 0.19424460431654678,
+            "precision": 0.5294117647058824,
+            "true_positive": 27,
+            "scored_predictions": 51,
+            "actual_events": 139,
+            "censored_predictions": 16
+          },
+          "0.5": {
+            "ap": 0.10589995472215016,
+            "recall": 0.1366906474820144,
+            "precision": 0.37254901960784315,
+            "true_positive": 19,
+            "scored_predictions": 51,
+            "actual_events": 139,
+            "censored_predictions": 16
+          },
+          "0.7": {
+            "ap": 0.013302649805621342,
+            "recall": 0.04316546762589928,
+            "precision": 0.11764705882352941,
+            "true_positive": 6,
+            "scored_predictions": 51,
+            "actual_events": 139,
+            "censored_predictions": 16
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1596525865299073,
+        "candidates": 139,
+        "mean_fragment_count": 3.6258992805755397,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2612735712387502,
+            "recall": 0.34532374100719426,
+            "precision": 0.3902439024390244,
+            "true_positive": 48,
+            "scored_predictions": 123,
+            "actual_events": 139,
+            "censored_predictions": 16
+          },
+          "0.5": {
+            "ap": 0.14280817235612933,
+            "recall": 0.22302158273381295,
+            "precision": 0.25203252032520324,
+            "true_positive": 31,
+            "scored_predictions": 123,
+            "actual_events": 139,
+            "censored_predictions": 16
+          },
+          "0.7": {
+            "ap": 0.017393277100281424,
+            "recall": 0.07194244604316546,
+            "precision": 0.08130081300813008,
+            "true_positive": 10,
+            "scored_predictions": 123,
+            "actual_events": 139,
+            "censored_predictions": 16
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1596525865299073,
+        "candidates": 203,
+        "mean_fragment_count": 6.719424460431655,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.35702416651698377,
+            "recall": 0.5251798561151079,
+            "precision": 0.39037433155080214,
+            "true_positive": 73,
+            "scored_predictions": 187,
+            "actual_events": 139,
+            "censored_predictions": 16
+          },
+          "0.5": {
+            "ap": 0.17764208826266517,
+            "recall": 0.3237410071942446,
+            "precision": 0.24064171122994651,
+            "true_positive": 45,
+            "scored_predictions": 187,
+            "actual_events": 139,
+            "censored_predictions": 16
+          },
+          "0.7": {
+            "ap": 0.023760165870061602,
+            "recall": 0.1223021582733813,
+            "precision": 0.09090909090909091,
+            "true_positive": 17,
+            "scored_predictions": 187,
+            "actual_events": 139,
+            "censored_predictions": 16
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 120,
+        "mean_fragment_count": 0.20634920634920634,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.012025012025012025,
+            "recall": 0.07936507936507936,
+            "precision": 0.1,
+            "true_positive": 5,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 70
+          },
+          "0.5": {
+            "ap": 0.001924001924001924,
+            "recall": 0.031746031746031744,
+            "precision": 0.04,
+            "true_positive": 2,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 70
+          },
+          "0.7": {
+            "ap": 0.0007215007215007215,
+            "recall": 0.015873015873015872,
+            "precision": 0.02,
+            "true_positive": 1,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 70
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 229,
+        "mean_fragment_count": 0.4444444444444444,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.02593678722710981,
+            "recall": 0.15873015873015872,
+            "precision": 0.1,
+            "true_positive": 10,
+            "scored_predictions": 100,
+            "actual_events": 63,
+            "censored_predictions": 129
+          },
+          "0.5": {
+            "ap": 0.009472606246799796,
+            "recall": 0.09523809523809523,
+            "precision": 0.06,
+            "true_positive": 6,
+            "scored_predictions": 100,
+            "actual_events": 63,
+            "censored_predictions": 129
+          },
+          "0.7": {
+            "ap": 0.002857142857142857,
+            "recall": 0.047619047619047616,
+            "precision": 0.03,
+            "true_positive": 3,
+            "scored_predictions": 100,
+            "actual_events": 63,
+            "censored_predictions": 129
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 544,
+        "mean_fragment_count": 1.0634920634920635,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.053564260088369904,
+            "recall": 0.36507936507936506,
+            "precision": 0.092,
+            "true_positive": 23,
+            "scored_predictions": 250,
+            "actual_events": 63,
+            "censored_predictions": 294
+          },
+          "0.5": {
+            "ap": 0.028492556442867006,
+            "recall": 0.2698412698412698,
+            "precision": 0.068,
+            "true_positive": 17,
+            "scored_predictions": 250,
+            "actual_events": 63,
+            "censored_predictions": 294
+          },
+          "0.7": {
+            "ap": 0.012920074090606477,
+            "recall": 0.1746031746031746,
+            "precision": 0.044,
+            "true_positive": 11,
+            "scored_predictions": 250,
+            "actual_events": 63,
+            "censored_predictions": 294
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 1069,
+        "mean_fragment_count": 1.746031746031746,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.08188486669635091,
+            "recall": 0.6031746031746031,
+            "precision": 0.076,
+            "true_positive": 38,
+            "scored_predictions": 500,
+            "actual_events": 63,
+            "censored_predictions": 569
+          },
+          "0.5": {
+            "ap": 0.03869206970830064,
+            "recall": 0.4126984126984127,
+            "precision": 0.052,
+            "true_positive": 26,
+            "scored_predictions": 500,
+            "actual_events": 63,
+            "censored_predictions": 569
+          },
+          "0.7": {
+            "ap": 0.022209917558754767,
+            "recall": 0.30158730158730157,
+            "precision": 0.038,
+            "true_positive": 19,
+            "scored_predictions": 500,
+            "actual_events": 63,
+            "censored_predictions": 569
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 70,
+        "mean_fragment_count": 0.20634920634920634,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.012025012025012025,
+            "recall": 0.07936507936507936,
+            "precision": 0.14285714285714285,
+            "true_positive": 5,
+            "scored_predictions": 35,
+            "actual_events": 63,
+            "censored_predictions": 35
+          },
+          "0.5": {
+            "ap": 0.001924001924001924,
+            "recall": 0.031746031746031744,
+            "precision": 0.05714285714285714,
+            "true_positive": 2,
+            "scored_predictions": 35,
+            "actual_events": 63,
+            "censored_predictions": 35
+          },
+          "0.7": {
+            "ap": 0.0007215007215007215,
+            "recall": 0.015873015873015872,
+            "precision": 0.02857142857142857,
+            "true_positive": 1,
+            "scored_predictions": 35,
+            "actual_events": 63,
+            "censored_predictions": 35
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 140,
+        "mean_fragment_count": 0.4444444444444444,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.02593678722710981,
+            "recall": 0.15873015873015872,
+            "precision": 0.14285714285714285,
+            "true_positive": 10,
+            "scored_predictions": 70,
+            "actual_events": 63,
+            "censored_predictions": 70
+          },
+          "0.5": {
+            "ap": 0.009472606246799796,
+            "recall": 0.09523809523809523,
+            "precision": 0.08571428571428572,
+            "true_positive": 6,
+            "scored_predictions": 70,
+            "actual_events": 63,
+            "censored_predictions": 70
+          },
+          "0.7": {
+            "ap": 0.002857142857142857,
+            "recall": 0.047619047619047616,
+            "precision": 0.04285714285714286,
+            "true_positive": 3,
+            "scored_predictions": 70,
+            "actual_events": 63,
+            "censored_predictions": 70
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 301,
+        "mean_fragment_count": 1.0634920634920635,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.053564260088369904,
+            "recall": 0.36507936507936506,
+            "precision": 0.14285714285714285,
+            "true_positive": 23,
+            "scored_predictions": 161,
+            "actual_events": 63,
+            "censored_predictions": 140
+          },
+          "0.5": {
+            "ap": 0.028492556442867006,
+            "recall": 0.2698412698412698,
+            "precision": 0.10559006211180125,
+            "true_positive": 17,
+            "scored_predictions": 161,
+            "actual_events": 63,
+            "censored_predictions": 140
+          },
+          "0.7": {
+            "ap": 0.012920074090606477,
+            "recall": 0.1746031746031746,
+            "precision": 0.06832298136645963,
+            "true_positive": 11,
+            "scored_predictions": 161,
+            "actual_events": 63,
+            "censored_predictions": 140
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 486,
+        "mean_fragment_count": 1.6349206349206349,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.07851690294438386,
+            "recall": 0.5714285714285714,
+            "precision": 0.13740458015267176,
+            "true_positive": 36,
+            "scored_predictions": 262,
+            "actual_events": 63,
+            "censored_predictions": 224
+          },
+          "0.5": {
+            "ap": 0.037865018781049316,
+            "recall": 0.3968253968253968,
+            "precision": 0.09541984732824428,
+            "true_positive": 25,
+            "scored_predictions": 262,
+            "actual_events": 63,
+            "censored_predictions": 224
+          },
+          "0.7": {
+            "ap": 0.022209917558754767,
+            "recall": 0.30158730158730157,
+            "precision": 0.07251908396946564,
+            "true_positive": 19,
+            "scored_predictions": 262,
+            "actual_events": 63,
+            "censored_predictions": 224
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2152545523228711,
+        "candidates": 140,
+        "mean_fragment_count": 1.1223021582733812,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.1182642509134257,
+            "recall": 0.17266187050359713,
+            "precision": 0.32,
+            "true_positive": 24,
+            "scored_predictions": 75,
+            "actual_events": 139,
+            "censored_predictions": 65
+          },
+          "0.5": {
+            "ap": 0.021693228481209862,
+            "recall": 0.06474820143884892,
+            "precision": 0.12,
+            "true_positive": 9,
+            "scored_predictions": 75,
+            "actual_events": 139,
+            "censored_predictions": 65
+          },
+          "0.7": {
+            "ap": 0.008167583580194667,
+            "recall": 0.02877697841726619,
+            "precision": 0.05333333333333334,
+            "true_positive": 4,
+            "scored_predictions": 75,
+            "actual_events": 139,
+            "censored_predictions": 65
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 14.822074956699737,
+        "time_false_alarm_rate": 0.17049933110466445,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 5,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2152545523228711,
+        "candidates": 280,
+        "mean_fragment_count": 1.9568345323741008,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.17593841670158947,
+            "recall": 0.26618705035971224,
+            "precision": 0.24666666666666667,
+            "true_positive": 37,
+            "scored_predictions": 150,
+            "actual_events": 139,
+            "censored_predictions": 130
+          },
+          "0.5": {
+            "ap": 0.04444564395703701,
+            "recall": 0.12949640287769784,
+            "precision": 0.12,
+            "true_positive": 18,
+            "scored_predictions": 150,
+            "actual_events": 139,
+            "censored_predictions": 130
+          },
+          "0.7": {
+            "ap": 0.012733272028993346,
+            "recall": 0.050359712230215826,
+            "precision": 0.04666666666666667,
+            "true_positive": 7,
+            "scored_predictions": 150,
+            "actual_events": 139,
+            "censored_predictions": 130
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 19.405816544268724,
+        "time_false_alarm_rate": 0.22322642072742252,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 8,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2152545523228711,
+        "candidates": 700,
+        "mean_fragment_count": 4.136690647482014,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2723037588761159,
+            "recall": 0.45323741007194246,
+            "precision": 0.168,
+            "true_positive": 63,
+            "scored_predictions": 375,
+            "actual_events": 139,
+            "censored_predictions": 325
+          },
+          "0.5": {
+            "ap": 0.0917104987308435,
+            "recall": 0.2517985611510791,
+            "precision": 0.09333333333333334,
+            "true_positive": 35,
+            "scored_predictions": 375,
+            "actual_events": 139,
+            "censored_predictions": 325
+          },
+          "0.7": {
+            "ap": 0.017055061794347817,
+            "recall": 0.07913669064748201,
+            "precision": 0.029333333333333333,
+            "true_positive": 11,
+            "scored_predictions": 375,
+            "actual_events": 139,
+            "censored_predictions": 325
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 25.805646949759605,
+        "time_false_alarm_rate": 0.29684410290128505,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 13,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2152545523228711,
+        "candidates": 1388,
+        "mean_fragment_count": 7.633093525179856,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.35159629858395874,
+            "recall": 0.6330935251798561,
+            "precision": 0.11924119241192412,
+            "true_positive": 88,
+            "scored_predictions": 738,
+            "actual_events": 139,
+            "censored_predictions": 650
+          },
+          "0.5": {
+            "ap": 0.13710249358532425,
+            "recall": 0.41007194244604317,
+            "precision": 0.07723577235772358,
+            "true_positive": 57,
+            "scored_predictions": 738,
+            "actual_events": 139,
+            "censored_predictions": 650
+          },
+          "0.7": {
+            "ap": 0.02697044422824594,
+            "recall": 0.16546762589928057,
+            "precision": 0.03116531165311653,
+            "true_positive": 23,
+            "scored_predictions": 738,
+            "actual_events": 139,
+            "censored_predictions": 650
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 74.18645788461882,
+        "time_false_alarm_rate": 0.8533718445833727,
+        "fully_contained_false_alarm_events": 3,
+        "censored_crossing_events": 27,
+        "events_per_reviewed_hour": 124.23313073977181
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1952357951931676,
+        "candidates": 96,
+        "mean_fragment_count": 1.1079136690647482,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.11549550572222503,
+            "recall": 0.16546762589928057,
+            "precision": 0.3709677419354839,
+            "true_positive": 23,
+            "scored_predictions": 62,
+            "actual_events": 139,
+            "censored_predictions": 34
+          },
+          "0.5": {
+            "ap": 0.021693228481209862,
+            "recall": 0.06474820143884892,
+            "precision": 0.14516129032258066,
+            "true_positive": 9,
+            "scored_predictions": 62,
+            "actual_events": 139,
+            "censored_predictions": 34
+          },
+          "0.7": {
+            "ap": 0.008167583580194667,
+            "recall": 0.02877697841726619,
+            "precision": 0.06451612903225806,
+            "true_positive": 4,
+            "scored_predictions": 62,
+            "actual_events": 139,
+            "censored_predictions": 34
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1952357951931676,
+        "candidates": 186,
+        "mean_fragment_count": 1.9136690647482015,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.17176931862780798,
+            "recall": 0.2517985611510791,
+            "precision": 0.28688524590163933,
+            "true_positive": 35,
+            "scored_predictions": 122,
+            "actual_events": 139,
+            "censored_predictions": 64
+          },
+          "0.5": {
+            "ap": 0.04444564395703701,
+            "recall": 0.12949640287769784,
+            "precision": 0.14754098360655737,
+            "true_positive": 18,
+            "scored_predictions": 122,
+            "actual_events": 139,
+            "censored_predictions": 64
+          },
+          "0.7": {
+            "ap": 0.012733272028993346,
+            "recall": 0.050359712230215826,
+            "precision": 0.05737704918032787,
+            "true_positive": 7,
+            "scored_predictions": 122,
+            "actual_events": 139,
+            "censored_predictions": 64
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1952357951931676,
+        "candidates": 456,
+        "mean_fragment_count": 4.057553956834532,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2668112994932688,
+            "recall": 0.4244604316546763,
+            "precision": 0.19536423841059603,
+            "true_positive": 59,
+            "scored_predictions": 302,
+            "actual_events": 139,
+            "censored_predictions": 154
+          },
+          "0.5": {
+            "ap": 0.09091113821925277,
+            "recall": 0.2446043165467626,
+            "precision": 0.11258278145695365,
+            "true_positive": 34,
+            "scored_predictions": 302,
+            "actual_events": 139,
+            "censored_predictions": 154
+          },
+          "0.7": {
+            "ap": 0.017055061794347817,
+            "recall": 0.07913669064748201,
+            "precision": 0.03642384105960265,
+            "true_positive": 11,
+            "scored_predictions": 302,
+            "actual_events": 139,
+            "censored_predictions": 154
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.1952357951931676,
+        "candidates": 893,
+        "mean_fragment_count": 7.503597122302159,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.34758563877642784,
+            "recall": 0.60431654676259,
+            "precision": 0.14261460101867574,
+            "true_positive": 84,
+            "scored_predictions": 589,
+            "actual_events": 139,
+            "censored_predictions": 304
+          },
+          "0.5": {
+            "ap": 0.13573412321307682,
+            "recall": 0.39568345323741005,
+            "precision": 0.0933786078098472,
+            "true_positive": 55,
+            "scored_predictions": 589,
+            "actual_events": 139,
+            "censored_predictions": 304
+          },
+          "0.7": {
+            "ap": 0.026682029592870842,
+            "recall": 0.15827338129496402,
+            "precision": 0.03735144312393888,
+            "true_positive": 22,
+            "scored_predictions": 589,
+            "actual_events": 139,
+            "censored_predictions": 304
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 110,
+        "mean_fragment_count": 0.3333333333333333,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.047499800472293824,
+            "recall": 0.15873015873015872,
+            "precision": 0.2,
+            "true_positive": 10,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 60
+          },
+          "0.5": {
+            "ap": 0.021458511254429623,
+            "recall": 0.09523809523809523,
+            "precision": 0.12,
+            "true_positive": 6,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 60
+          },
+          "0.7": {
+            "ap": 0.012746512746512745,
+            "recall": 0.047619047619047616,
+            "precision": 0.06,
+            "true_positive": 3,
+            "scored_predictions": 50,
+            "actual_events": 63,
+            "censored_predictions": 60
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 215,
+        "mean_fragment_count": 0.3968253968253968,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.04755023707991233,
+            "recall": 0.19047619047619047,
+            "precision": 0.12,
+            "true_positive": 12,
+            "scored_predictions": 100,
+            "actual_events": 63,
+            "censored_predictions": 115
+          },
+          "0.5": {
+            "ap": 0.021382011369495725,
+            "recall": 0.1111111111111111,
+            "precision": 0.07,
+            "true_positive": 7,
+            "scored_predictions": 100,
+            "actual_events": 63,
+            "censored_predictions": 115
+          },
+          "0.7": {
+            "ap": 0.014282139282139282,
+            "recall": 0.06349206349206349,
+            "precision": 0.04,
+            "true_positive": 4,
+            "scored_predictions": 100,
+            "actual_events": 63,
+            "censored_predictions": 115
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 530,
+        "mean_fragment_count": 0.5555555555555556,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.06250001910228768,
+            "recall": 0.2857142857142857,
+            "precision": 0.072,
+            "true_positive": 18,
+            "scored_predictions": 250,
+            "actual_events": 63,
+            "censored_predictions": 280
+          },
+          "0.5": {
+            "ap": 0.024941940933468642,
+            "recall": 0.15873015873015872,
+            "precision": 0.04,
+            "true_positive": 10,
+            "scored_predictions": 250,
+            "actual_events": 63,
+            "censored_predictions": 280
+          },
+          "0.7": {
+            "ap": 0.0147731073954009,
+            "recall": 0.07936507936507936,
+            "precision": 0.02,
+            "true_positive": 5,
+            "scored_predictions": 250,
+            "actual_events": 63,
+            "censored_predictions": 280
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.5,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 932,
+        "mean_fragment_count": 0.6666666666666666,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.061288820692032286,
+            "recall": 0.31746031746031744,
+            "precision": 0.046189376443418015,
+            "true_positive": 20,
+            "scored_predictions": 433,
+            "actual_events": 63,
+            "censored_predictions": 499
+          },
+          "0.5": {
+            "ap": 0.026087718627544967,
+            "recall": 0.19047619047619047,
+            "precision": 0.02771362586605081,
+            "true_positive": 12,
+            "scored_predictions": 433,
+            "actual_events": 63,
+            "censored_predictions": 499
+          },
+          "0.7": {
+            "ap": 0.015705618854228148,
+            "recall": 0.09523809523809523,
+            "precision": 0.013856812933025405,
+            "true_positive": 6,
+            "scored_predictions": 433,
+            "actual_events": 63,
+            "censored_predictions": 499
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 65,
+        "mean_fragment_count": 0.30158730158730157,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.044260409477800786,
+            "recall": 0.14285714285714285,
+            "precision": 0.2727272727272727,
+            "true_positive": 9,
+            "scored_predictions": 33,
+            "actual_events": 63,
+            "censored_predictions": 32
+          },
+          "0.5": {
+            "ap": 0.0195148766577338,
+            "recall": 0.07936507936507936,
+            "precision": 0.15151515151515152,
+            "true_positive": 5,
+            "scored_predictions": 33,
+            "actual_events": 63,
+            "censored_predictions": 32
+          },
+          "0.7": {
+            "ap": 0.012746512746512745,
+            "recall": 0.047619047619047616,
+            "precision": 0.09090909090909091,
+            "true_positive": 3,
+            "scored_predictions": 33,
+            "actual_events": 63,
+            "censored_predictions": 32
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 106,
+        "mean_fragment_count": 0.36507936507936506,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.045523894628037964,
+            "recall": 0.1746031746031746,
+            "precision": 0.2,
+            "true_positive": 11,
+            "scored_predictions": 55,
+            "actual_events": 63,
+            "censored_predictions": 51
+          },
+          "0.5": {
+            "ap": 0.02019997827256901,
+            "recall": 0.09523809523809523,
+            "precision": 0.10909090909090909,
+            "true_positive": 6,
+            "scored_predictions": 55,
+            "actual_events": 63,
+            "censored_predictions": 51
+          },
+          "0.7": {
+            "ap": 0.014282139282139282,
+            "recall": 0.06349206349206349,
+            "precision": 0.07272727272727272,
+            "true_positive": 4,
+            "scored_predictions": 55,
+            "actual_events": 63,
+            "censored_predictions": 51
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 202,
+        "mean_fragment_count": 0.47619047619047616,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.05304514849051574,
+            "recall": 0.23809523809523808,
+            "precision": 0.14150943396226415,
+            "true_positive": 15,
+            "scored_predictions": 106,
+            "actual_events": 63,
+            "censored_predictions": 96
+          },
+          "0.5": {
+            "ap": 0.020095588221386382,
+            "recall": 0.1111111111111111,
+            "precision": 0.0660377358490566,
+            "true_positive": 7,
+            "scored_predictions": 106,
+            "actual_events": 63,
+            "censored_predictions": 96
+          },
+          "0.7": {
+            "ap": 0.014787799190914613,
+            "recall": 0.07936507936507936,
+            "precision": 0.04716981132075472,
+            "true_positive": 5,
+            "scored_predictions": 106,
+            "actual_events": 63,
+            "censored_predictions": 96
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 1,
+        "mean_top_iou": 0.07640215843295224,
+        "candidates": 308,
+        "mean_fragment_count": 0.5079365079365079,
+        "missed_top_queries": 9,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.05188779159129601,
+            "recall": 0.25396825396825395,
+            "precision": 0.1095890410958904,
+            "true_positive": 16,
+            "scored_predictions": 146,
+            "actual_events": 63,
+            "censored_predictions": 162
+          },
+          "0.5": {
+            "ap": 0.020831733838797873,
+            "recall": 0.12698412698412698,
+            "precision": 0.0547945205479452,
+            "true_positive": 8,
+            "scored_predictions": 146,
+            "actual_events": 63,
+            "censored_predictions": 162
+          },
+          "0.7": {
+            "ap": 0.015726948774774194,
+            "recall": 0.09523809523809523,
+            "precision": 0.0410958904109589,
+            "true_positive": 6,
+            "scored_predictions": 146,
+            "actual_events": 63,
+            "censored_predictions": 162
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.8,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.9,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 63,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.18184512649096368,
+        "candidates": 140,
+        "mean_fragment_count": 1.0935251798561152,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.1278055755806026,
+            "recall": 0.17985611510791366,
+            "precision": 0.3333333333333333,
+            "true_positive": 25,
+            "scored_predictions": 75,
+            "actual_events": 139,
+            "censored_predictions": 65
+          },
+          "0.5": {
+            "ap": 0.02872744511230456,
+            "recall": 0.07913669064748201,
+            "precision": 0.14666666666666667,
+            "true_positive": 11,
+            "scored_predictions": 75,
+            "actual_events": 139,
+            "censored_predictions": 65
+          },
+          "0.7": {
+            "ap": 0.011772400261608893,
+            "recall": 0.04316546762589928,
+            "precision": 0.08,
+            "true_positive": 6,
+            "scored_predictions": 75,
+            "actual_events": 139,
+            "censored_predictions": 65
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 11.698441531638395,
+        "time_false_alarm_rate": 0.13456796446774158,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 4,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.18184512649096368,
+        "candidates": 280,
+        "mean_fragment_count": 1.7985611510791366,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.14519209282371978,
+            "recall": 0.2805755395683453,
+            "precision": 0.26,
+            "true_positive": 39,
+            "scored_predictions": 150,
+            "actual_events": 139,
+            "censored_predictions": 130
+          },
+          "0.5": {
+            "ap": 0.031081059832547532,
+            "recall": 0.1223021582733813,
+            "precision": 0.11333333333333333,
+            "true_positive": 17,
+            "scored_predictions": 150,
+            "actual_events": 139,
+            "censored_predictions": 130
+          },
+          "0.7": {
+            "ap": 0.007808755163812295,
+            "recall": 0.050359712230215826,
+            "precision": 0.04666666666666667,
+            "true_positive": 7,
+            "scored_predictions": 150,
+            "actual_events": 139,
+            "censored_predictions": 130
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 14.053822128561329,
+        "time_false_alarm_rate": 0.1616620668417646,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 6,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.18184512649096368,
+        "candidates": 700,
+        "mean_fragment_count": 3.79136690647482,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.23015812448959963,
+            "recall": 0.4676258992805755,
+            "precision": 0.17333333333333334,
+            "true_positive": 65,
+            "scored_predictions": 375,
+            "actual_events": 139,
+            "censored_predictions": 325
+          },
+          "0.5": {
+            "ap": 0.07005382290376834,
+            "recall": 0.2446043165467626,
+            "precision": 0.09066666666666667,
+            "true_positive": 34,
+            "scored_predictions": 375,
+            "actual_events": 139,
+            "censored_predictions": 325
+          },
+          "0.7": {
+            "ap": 0.01491622838734804,
+            "recall": 0.09352517985611511,
+            "precision": 0.034666666666666665,
+            "true_positive": 13,
+            "scored_predictions": 375,
+            "actual_events": 139,
+            "censored_predictions": 325
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 44.80115475790349,
+        "time_false_alarm_rate": 0.5153507144751273,
+        "fully_contained_false_alarm_events": 2,
+        "censored_crossing_events": 14,
+        "events_per_reviewed_hour": 82.82208715984787
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.5,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.18184512649096368,
+        "candidates": 1057,
+        "mean_fragment_count": 5.611510791366906,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.29448649938925753,
+            "recall": 0.60431654676259,
+            "precision": 0.16,
+            "true_positive": 84,
+            "scored_predictions": 525,
+            "actual_events": 139,
+            "censored_predictions": 532
+          },
+          "0.5": {
+            "ap": 0.09017473008648924,
+            "recall": 0.33093525179856115,
+            "precision": 0.08761904761904762,
+            "true_positive": 46,
+            "scored_predictions": 525,
+            "actual_events": 139,
+            "censored_predictions": 532
+          },
+          "0.7": {
+            "ap": 0.02118056854527548,
+            "recall": 0.14388489208633093,
+            "precision": 0.0380952380952381,
+            "true_positive": 20,
+            "scored_predictions": 525,
+            "actual_events": 139,
+            "censored_predictions": 532
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 79.7259978317535,
+        "time_false_alarm_rate": 0.9170935474065738,
+        "fully_contained_false_alarm_events": 4,
+        "censored_crossing_events": 27,
+        "events_per_reviewed_hour": 165.64417431969574
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.1618263693612602,
+        "candidates": 95,
+        "mean_fragment_count": 1.0719424460431655,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.12495071661063573,
+            "recall": 0.17266187050359713,
+            "precision": 0.3870967741935484,
+            "true_positive": 24,
+            "scored_predictions": 62,
+            "actual_events": 139,
+            "censored_predictions": 33
+          },
+          "0.5": {
+            "ap": 0.02872744511230456,
+            "recall": 0.07913669064748201,
+            "precision": 0.1774193548387097,
+            "true_positive": 11,
+            "scored_predictions": 62,
+            "actual_events": 139,
+            "censored_predictions": 33
+          },
+          "0.7": {
+            "ap": 0.011772400261608893,
+            "recall": 0.04316546762589928,
+            "precision": 0.0967741935483871,
+            "true_positive": 6,
+            "scored_predictions": 62,
+            "actual_events": 139,
+            "censored_predictions": 33
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.1618263693612602,
+        "candidates": 185,
+        "mean_fragment_count": 1.7553956834532374,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.13904198011234764,
+            "recall": 0.2589928057553957,
+            "precision": 0.29508196721311475,
+            "true_positive": 36,
+            "scored_predictions": 122,
+            "actual_events": 139,
+            "censored_predictions": 63
+          },
+          "0.5": {
+            "ap": 0.031081059832547532,
+            "recall": 0.1223021582733813,
+            "precision": 0.13934426229508196,
+            "true_positive": 17,
+            "scored_predictions": 122,
+            "actual_events": 139,
+            "censored_predictions": 63
+          },
+          "0.7": {
+            "ap": 0.007808755163812295,
+            "recall": 0.050359712230215826,
+            "precision": 0.05737704918032787,
+            "true_positive": 7,
+            "scored_predictions": 122,
+            "actual_events": 139,
+            "censored_predictions": 63
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.1618263693612602,
+        "candidates": 455,
+        "mean_fragment_count": 3.7338129496402876,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.22447804014738962,
+            "recall": 0.43884892086330934,
+            "precision": 0.20198675496688742,
+            "true_positive": 61,
+            "scored_predictions": 302,
+            "actual_events": 139,
+            "censored_predictions": 153
+          },
+          "0.5": {
+            "ap": 0.06928703821239919,
+            "recall": 0.23741007194244604,
+            "precision": 0.10927152317880795,
+            "true_positive": 33,
+            "scored_predictions": 302,
+            "actual_events": 139,
+            "censored_predictions": 153
+          },
+          "0.7": {
+            "ap": 0.01491622838734804,
+            "recall": 0.09352517985611511,
+            "precision": 0.04304635761589404,
+            "true_positive": 13,
+            "scored_predictions": 302,
+            "actual_events": 139,
+            "censored_predictions": 153
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 2,
+        "mean_top_iou": 0.1618263693612602,
+        "candidates": 653,
+        "mean_fragment_count": 5.532374100719425,
+        "missed_top_queries": 13,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2891986674216116,
+            "recall": 0.5755395683453237,
+            "precision": 0.18779342723004694,
+            "true_positive": 80,
+            "scored_predictions": 426,
+            "actual_events": 139,
+            "censored_predictions": 227
+          },
+          "0.5": {
+            "ap": 0.08881358488462428,
+            "recall": 0.31654676258992803,
+            "precision": 0.10328638497652583,
+            "true_positive": 44,
+            "scored_predictions": 426,
+            "actual_events": 139,
+            "censored_predictions": 227
+          },
+          "0.7": {
+            "ap": 0.020906502084158656,
+            "recall": 0.1366906474820144,
+            "precision": 0.04460093896713615,
+            "true_positive": 19,
+            "scored_predictions": 426,
+            "actual_events": 139,
+            "censored_predictions": 227
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.8,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 5,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 10,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    {
+      "method": "B-peak-boundary",
+      "label": "person_talks_to_person",
+      "threshold": 0.9,
+      "cap": 50,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 0,
+        "mean_fragment_count": 0.0,
+        "missed_top_queries": 15,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.5": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          },
+          "0.7": {
+            "ap": 0.0,
+            "recall": 0.0,
+            "precision": 0.0,
+            "true_positive": 0,
+            "scored_predictions": 0,
+            "actual_events": 139,
+            "censored_predictions": 0
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    }
+  ],
+  "exploratory_feasible_profile": {
+    "person_enters_scene_through_structure": {
+      "method": "B-NMS",
+      "label": "person_enters_scene_through_structure",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 10,
+        "top_iou50": 0,
+        "mean_top_iou": 0.0,
+        "candidates": 301,
+        "mean_fragment_count": 1.0634920634920635,
+        "missed_top_queries": 10,
+        "reported_truth_censored": 0,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.053564260088369904,
+            "recall": 0.36507936507936506,
+            "precision": 0.14285714285714285,
+            "true_positive": 23,
+            "scored_predictions": 161,
+            "actual_events": 63,
+            "censored_predictions": 140
+          },
+          "0.5": {
+            "ap": 0.028492556442867006,
+            "recall": 0.2698412698412698,
+            "precision": 0.10559006211180125,
+            "true_positive": 17,
+            "scored_predictions": 161,
+            "actual_events": 63,
+            "censored_predictions": 140
+          },
+          "0.7": {
+            "ap": 0.012920074090606477,
+            "recall": 0.1746031746031746,
+            "precision": 0.06832298136645963,
+            "true_positive": 11,
+            "scored_predictions": 161,
+            "actual_events": 63,
+            "censored_predictions": 140
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0,
+        "time_false_alarm_rate": 0.0,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 0,
+        "events_per_reviewed_hour": 0.0
+      }
+    },
+    "person_talks_to_person": {
+      "method": "A-NMS",
+      "label": "person_talks_to_person",
+      "threshold": 0.65,
+      "cap": 25,
+      "metrics": {
+        "positive_queries": 15,
+        "top_iou50": 3,
+        "mean_top_iou": 0.2431167855750334,
+        "candidates": 369,
+        "mean_fragment_count": 3.9928057553956835,
+        "missed_top_queries": 12,
+        "reported_truth_censored": 1,
+        "provider_label_metrics": {
+          "0.3": {
+            "ap": 0.2938646065316225,
+            "recall": 0.4316546762589928,
+            "precision": 0.23529411764705882,
+            "true_positive": 60,
+            "scored_predictions": 255,
+            "actual_events": 139,
+            "censored_predictions": 114
+          },
+          "0.5": {
+            "ap": 0.15032403978703665,
+            "recall": 0.2589928057553957,
+            "precision": 0.1411764705882353,
+            "true_positive": 36,
+            "scored_predictions": 255,
+            "actual_events": 139,
+            "censored_predictions": 114
+          },
+          "0.7": {
+            "ap": 0.018283286742052544,
+            "recall": 0.08633093525179857,
+            "precision": 0.047058823529411764,
+            "true_positive": 12,
+            "scored_predictions": 255,
+            "actual_events": 139,
+            "censored_predictions": 114
+          }
+        },
+        "verified_absence_seconds": 86.93333200000009,
+        "false_alarm_seconds": 0.8773396354438887,
+        "time_false_alarm_rate": 0.010092097188267072,
+        "fully_contained_false_alarm_events": 0,
+        "censored_crossing_events": 1,
+        "events_per_reviewed_hour": 0.0
+      }
+    }
+  },
+  "peak_rss_kib": 913280,
+  "freeze": {
+    "status": "nested calibration only; held and March9 excluded from new training/scoring",
+    "manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+    "encoder_sha256": "a80dc024028d5c89d8bcf5582476c8c744a63b44606cd5a1a293ff57ec170856",
+    "prior_review_sha256": "8e6461e8c26b0302583ac4ec25fc43802039f4e2a540c1ebed8d66b4819b6471",
+    "new_review_sha256": "2a58a38bb7f4f7f655a518e262bf6b05d0591b3357d8e4b068831ecb8384948e",
+    "protocol_sha256": "769503f3fad55ffb1afa82c6aa6517a480902cefd40ab3b472335f4f43f80ff6",
+    "train": [
+      {
+        "clip": "2018-03-05.13-10-00.13-15-00.bus.G340",
+        "group": "2018-03-05/G340",
+        "source_sha256": "6c369788c1da0d8d76440ad1185ca34d3063190b1ecd384c6ee3392f5be45853",
+        "cache_sha256": "52736682ce8209c8bfeb0b44bc8fb65e6f71708a51e3cc8fdf9bb274679045b8"
+      },
+      {
+        "clip": "2018-03-05.13-15-00.13-20-00.school.G330",
+        "group": "2018-03-05/G330",
+        "source_sha256": "bf7c4ccfd249c36cd3d9ee0e4bc5702d80b75f724f9f209773dac51ffad33c44",
+        "cache_sha256": "f07654c575b0e8f9bf709bc84a8a9c255375e5f7ef9b63e07442c6269a626de5"
+      },
+      {
+        "clip": "2018-03-05.13-15-01.13-20-01.bus.G331",
+        "group": "2018-03-05/G331",
+        "source_sha256": "cd22be693020c5d72405a8ff71af83fa929bc67de43e15d807e0954e7cbb044c",
+        "cache_sha256": "4af811f97dd7704672c2432bec4c44fae66ab89b001469c74ea89a55a11fe07b"
+      },
+      {
+        "clip": "2018-03-05.13-20-00.13-25-00.hospital.G301",
+        "group": "2018-03-05/G301",
+        "source_sha256": "2eff75a0387768be919413740e6a2c2ac8d920872e3200da3faa7db534c84916",
+        "cache_sha256": "f4bf8959be7b76c9edb24329b0c50e7cf6d4f0156743f263fa792f1eb57125bc"
+      },
+      {
+        "clip": "2018-03-05.13-20-00.13-25-00.school.G300",
+        "group": "2018-03-05/G300",
+        "source_sha256": "54ad5d78b148f1e0313bc25c1c5544103437e2c883d557f68d6cd50ad65f4b3e",
+        "cache_sha256": "024684fdba3fb83e6fcba1d7c6333ac8e12c22d34ce0437bf5c011ac00598fff"
+      },
+      {
+        "clip": "2018-03-05.13-20-01.13-25-00.bus.G505",
+        "group": "2018-03-05/G505",
+        "source_sha256": "9db1f1989fd44c9bf782fcd571f4703533cab63299d5cf95851a04c0eec04f4d",
+        "cache_sha256": "2e42ea00558abcf33c8864406ff533219221000e215341f3ff7ee8273e9150fd"
+      },
+      {
+        "clip": "2018-03-05.14-00-00.14-05-00.admin.G329",
+        "group": "2018-03-05/G329",
+        "source_sha256": "19f894354f9d3848dce94940d3052d8ea84cc5f5ab87b33b59e22b11f0f466a9",
+        "cache_sha256": "230bd8033d56b85898e4c37fad56dd444cdc09d708a7de79317330f4e1a93a55"
+      },
+      {
+        "clip": "2018-03-05.14-00-00.14-05-00.school.G421",
+        "group": "2018-03-05/G421",
+        "source_sha256": "dad32a9a55ed154e90263963dbb7e8f3257354dedd0104fd9cad32125633189b",
+        "cache_sha256": "1123dbd52957014ac80a00815718fc285b34ab44032f098cedbeafc481cbbb60"
+      },
+      {
+        "clip": "2018-03-05.14-05-00.14-10-00.bus.G340",
+        "group": "2018-03-05/G340",
+        "source_sha256": "88300d30ea1e6079a04e83dda97528dd14b3b356a096c37231d592e33cfd862c",
+        "cache_sha256": "80759704d688d108f5c4ff9981875e5647b940bef582eda94a85c0f11a67c1df"
+      },
+      {
+        "clip": "2018-03-05.14-05-01.14-10-01.school.G419",
+        "group": "2018-03-05/G419",
+        "source_sha256": "a951fae6e6f3debfb16e4b43194b82f6eb32ea85ffa0f3b5507ab8526cf44159",
+        "cache_sha256": "bf892e4a544d6e9f557032b926e6439193a3e1c637303ec8033c08e8dde576fe"
+      },
+      {
+        "clip": "2018-03-05.14-10-00.14-15-00.school.G299",
+        "group": "2018-03-05/G299",
+        "source_sha256": "40390c45da5a4e9e6510ffdcfd68c3daff817511c91417b0ca682fdc87b7414d",
+        "cache_sha256": "ffd07f4789ef2294bd3517dcf11facbb59a51295e93e8e27981fb248427db26f"
+      },
+      {
+        "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+        "group": "2018-03-05/G331",
+        "source_sha256": "9f2c07027730921c1484cddbce488446aa98c1a9cb9c24dad0ea517f126dc93e",
+        "cache_sha256": "8c482da79e4eee0f82e5d54443d7234d5fc0dcbacb1825200977853260c528b9"
+      },
+      {
+        "clip": "2018-03-05.14-10-01.14-15-01.school.G419",
+        "group": "2018-03-05/G419",
+        "source_sha256": "9579345c13936cfa3f3c29cc63ae2e30d13e07f835916297791b9878501fa614",
+        "cache_sha256": "c0beec47b31ac8d6ae034c7d882023fa9bb7517f9d3a764e9b1035215e600585"
+      },
+      {
+        "clip": "2018-03-11.11-20-00.11-25-00.admin.G329",
+        "group": "2018-03-11/G329",
+        "source_sha256": "547dac0f1c903ee9adf077f317e41b2ddfa9de6e7bca69e6284174949a3299d9",
+        "cache_sha256": "a0d9ef691a6fdeb910c6ef93c6814098fc2718b8fa4a23ce0a17b81934abc29d"
+      },
+      {
+        "clip": "2018-03-11.11-25-00.11-30-00.school.G419",
+        "group": "2018-03-11/G419",
+        "source_sha256": "d6e4bd7fa80c79038e801518f7a1665791a3c3777b6cada5522dfd795fd4c8b6",
+        "cache_sha256": "31feb66bbe4e74deb1a58778a394df0c36fe1c645b223617ee497fd7a2256b08"
+      },
+      {
+        "clip": "2018-03-11.11-30-01.11-35-01.bus.G505",
+        "group": "2018-03-11/G505",
+        "source_sha256": "6e2bcf0069cac4502f5c9d54a2cecf4ac40165debb5e6deba9f80e7813d8b419",
+        "cache_sha256": "3466de358909aa184030d24c9680ec4bde1b828fb825d8e10695a0f0d663af77"
+      },
+      {
+        "clip": "2018-03-11.11-30-08.11-35-08.bus.G340",
+        "group": "2018-03-11/G340",
+        "source_sha256": "4b243a07dfb35272e5a9f43e4ca876f7482ecaac0ff53ccbd9eb9450e1495323",
+        "cache_sha256": "846514b7edf7b51c8184dc0555ded74bd0f5480215a3c7dc4d6aec781ae88a2c"
+      },
+      {
+        "clip": "2018-03-11.11-35-01.11-40-01.bus.G505",
+        "group": "2018-03-11/G505",
+        "source_sha256": "8bb2f45f783c9b834093ef2701a8b43ec4a74e79093a056243b906d4c8eb0ea2",
+        "cache_sha256": "648d279474f724e48eb60b8c863b2fa3ed3dc8618f5a8e6cdbbe66759ff67c80"
+      },
+      {
+        "clip": "2018-03-11.11-40-01.11-45-01.school.G421",
+        "group": "2018-03-11/G421",
+        "source_sha256": "6da7880d1f420d96285ab7ba41cd02c9ea6f90ce4b42547ae33ba23c3e4d3bb7",
+        "cache_sha256": "2683a46d5bb186c74f3994d09f0cdeec62cea7056df1304f8ec1cce6f79e8e28"
+      },
+      {
+        "clip": "2018-03-11.11-50-00.11-55-00.school.G330",
+        "group": "2018-03-11/G330",
+        "source_sha256": "6cefbe6ffaee3c404d329e8d6d6d879a46473729494c74c79b4944c7d21f020a",
+        "cache_sha256": "8d3b979e746e40af1e72d233330fcf47035f2ba630dbdffd682e8e235d838b0f"
+      },
+      {
+        "clip": "2018-03-11.11-55-08.12-00-08.hospital.G301",
+        "group": "2018-03-11/G301",
+        "source_sha256": "c190e0a416078d9ba49d64165cc351d29ff8f7afd6d8a98fca8a665cbdde66a5",
+        "cache_sha256": "e71d813d8d81f31d7551ab363be7fbf1468057fd16b3e5d7fff275cd34f01b46"
+      },
+      {
+        "clip": "2018-03-11.13-50-00.13-54-59.school.G330",
+        "group": "2018-03-11/G330",
+        "source_sha256": "77c5b842ce81a19553c4abfda482fdcb85d595faee68fe7b5ea38e5350bb681d",
+        "cache_sha256": "7de9fe8df250e321f08618bd5dd5862befad320889df43101eb0558da9e35687"
+      },
+      {
+        "clip": "2018-03-11.13-50-00.13-55-00.school.G638",
+        "group": "2018-03-11/G638",
+        "source_sha256": "1b939ffbb0782378768e3955feb52285383ea8b6b6ef031bfbcf8704a07ce22d",
+        "cache_sha256": "93ce6f77fe283a7b7a869ecaa82e28c723a5b1d6df38d6530d0d5894c3bed8d2"
+      },
+      {
+        "clip": "2018-03-11.13-50-01.13-55-01.admin.G329",
+        "group": "2018-03-11/G329",
+        "source_sha256": "75f460c46e21ae862c14f5df500da64fdead7a47af13549c07b71fb283c1719f",
+        "cache_sha256": "b089094a34be358f8af0faedd5993ab2fc84af374e6edf2ab473f73ff9c2387a"
+      },
+      {
+        "clip": "2018-03-11.13-50-01.13-55-01.bus.G505",
+        "group": "2018-03-11/G505",
+        "source_sha256": "a8c8e033511b1304aa2003c1face55418e2da7174c440d8c22a52e225eac6c82",
+        "cache_sha256": "24c741489890a20dcc9fc6eeaef4690b9caa9c43cf4a89e66346fb5b8a0c9935"
+      },
+      {
+        "clip": "2018-03-11.13-55-00.14-00-00.school.G299",
+        "group": "2018-03-11/G299",
+        "source_sha256": "6a29d0d3863288d3ed908639d849724deec7f1ed795511e972142bad9761d495",
+        "cache_sha256": "1f02de6d86be7ce5b9d36dd06ab62cf91f1d6570a4dc0eb85d0cc073ebbcc64d"
+      },
+      {
+        "clip": "2018-03-11.13-55-01.14-00-01.bus.G505",
+        "group": "2018-03-11/G505",
+        "source_sha256": "c34193069fdcec012c567cd11c2c2570cb534891052022fcaa403ed37b1347b0",
+        "cache_sha256": "a40f625e8315e2a07fecbd5ad3cdc9bd51ec1c379d95f07a6612885d79a08f5f"
+      },
+      {
+        "clip": "2018-03-11.13-55-01.14-00-01.school.G421",
+        "group": "2018-03-11/G421",
+        "source_sha256": "19664b87727b70c19a7143d9e6a6a6269892ec5385f0659de79b0401c57fb07f",
+        "cache_sha256": "9b837a7b094523e21bfa8c79eb83c0b1631124d333a1f145606c5ccd1edea518"
+      },
+      {
+        "clip": "2018-03-11.14-00-00.14-05-00.school.G299",
+        "group": "2018-03-11/G299",
+        "source_sha256": "d2ccfe678761e0acb11a29ca84f6a9cced67d49d8a26f838f9240d4352eecb5d",
+        "cache_sha256": "2b4bf5dcb0a18687ebb4979820eca3dae5d2d3e75c5178b99807d4aaeb36df00"
+      },
+      {
+        "clip": "2018-03-11.14-10-01.14-15-01.school.G639",
+        "group": "2018-03-11/G639",
+        "source_sha256": "e44202b48d48316889074f327be73472bc5ee49219ffd0261b841228f87ebab2",
+        "cache_sha256": "6ea280d373fcc600fc6c836b6a6df50e56c6ace29f393876b260afcc10fb97fb"
+      },
+      {
+        "clip": "2018-03-11.14-10-04.14-15-04.school.G300",
+        "group": "2018-03-11/G300",
+        "source_sha256": "9c1ffccbbcf419ba837915a55c640b17a3342b2f9346ef66adcf2bb248dda3d5",
+        "cache_sha256": "b78a15321fe06d69e7349ca15aafd36db79fadc66d2d714be04faf2efdb13e6c"
+      },
+      {
+        "clip": "2018-03-11.14-10-08.14-15-08.hospital.G301",
+        "group": "2018-03-11/G301",
+        "source_sha256": "649dd7aa553c5b01bfe2a362d4f23559e17fa1a1fa58ac563f091735278fd7d8",
+        "cache_sha256": "13007faa46c21e732e685ccc444988aa5191f9d675a0508aa19e8104a29a927c"
+      },
+      {
+        "clip": "2018-03-11.14-20-00.14-25-00.school.G638",
+        "group": "2018-03-11/G638",
+        "source_sha256": "b8b777ec1c5c9811a4378e8850afc51e3424c7620b1c49b23bcb0a6a3a21288c",
+        "cache_sha256": "fdc4d07163cf9d25d79eb0ea521c1962abf4b32831514d45e5c3af1b2641d0ca"
+      },
+      {
+        "clip": "2018-03-11.16-15-00.16-20-00.school.G639",
+        "group": "2018-03-11/G639",
+        "source_sha256": "7aabb8a38fef64db6da66f10a5a6a3a34eed0f3a0cef66560b4dc0664360b82f",
+        "cache_sha256": "41358544a554aecc9db69c0a03053a03a19f574dbcea4b0f4cbf83ed80d81cbe"
+      },
+      {
+        "clip": "2018-03-11.16-35-00.16-40-00.school.G639",
+        "group": "2018-03-11/G639",
+        "source_sha256": "24caca00faa5542c11dbe13673c3a2604411b88264f26c454c145624a989dcef",
+        "cache_sha256": "be78a58607827e76e8899a4b687a8aa7f4e9cca746f8b60d4f84d029d2fc18d3"
+      },
+      {
+        "clip": "2018-03-11.17-10-00.17-15-00.school.G299",
+        "group": "2018-03-11/G299",
+        "source_sha256": "4107be8ac2bf90b009c332ece60b094de52590968dfc47cf608c22d4925ebba3",
+        "cache_sha256": "6c63988744632b2f4fdab4497cc77c6564d51092487740b36ad9346de493bce5"
+      },
+      {
+        "clip": "2018-03-11.17-10-01.17-15-01.school.G638",
+        "group": "2018-03-11/G638",
+        "source_sha256": "3f1e0e8996c687f5f4f2da190c3f2f37af774d43f74cf2c7e610bcbea09823f9",
+        "cache_sha256": "4f26b179519a389e2f16a9605770066c8ae008fbce5089db1140a8190fbfbea6"
+      },
+      {
+        "clip": "2018-03-11.17-10-04.17-15-04.school.G300",
+        "group": "2018-03-11/G300",
+        "source_sha256": "95377fd72f36f09d184e3c0ee1746433d6a7a839d0b7cf4f54f52a8930f9713b",
+        "cache_sha256": "a200bfe516b3fc0d73d6cc5eeea170e76b8d0261ded386cfb885681bc3b7ce2c"
+      },
+      {
+        "clip": "2018-03-11.17-10-08.17-15-08.bus.G340",
+        "group": "2018-03-11/G340",
+        "source_sha256": "d6e3fdf6d85fee544fd5806ad0de79f002a4879fbeb534392ec4102cb8f288c9",
+        "cache_sha256": "23b1d2bf3b172182d8cdbdaed49d88d89ea96f99d1a443b1841de61e60914519"
+      },
+      {
+        "clip": "2018-03-11.17-15-00.17-20-00.bus.G331",
+        "group": "2018-03-11/G331",
+        "source_sha256": "0cad176b299a1070d54baaf96d44e60467567b2168bf6897c2d3f53f445fd173",
+        "cache_sha256": "691506e4b47fb1bd60304b87860b6aa4c1464868698912f196a0b53cc1470466"
+      },
+      {
+        "clip": "2018-03-11.17-15-00.17-20-00.school.G330",
+        "group": "2018-03-11/G330",
+        "source_sha256": "9f78fb18dd528f173acd72ece4d26d9c8a3380bfa644bf4e62a2d75d46e50288",
+        "cache_sha256": "c295d3f42ff0895887653b3591e3854209899b5ce72c0841564d89d3af954fdf"
+      },
+      {
+        "clip": "2018-03-11.17-15-00.17-20-00.school.G639",
+        "group": "2018-03-11/G639",
+        "source_sha256": "2c466989431d8375a927500ee71887db326c1233280d2493ddb3f48f00b29dfe",
+        "cache_sha256": "66571ca6965843a3a3f7c792f3714ee6ce313eaa385333659fd55fb3a98af5e4"
+      },
+      {
+        "clip": "2018-03-11.17-15-01.17-20-01.school.G419",
+        "group": "2018-03-11/G419",
+        "source_sha256": "45f3f855e98170d558b667a2b1029ab1f5413460ec11a447dc897cd37f79e682",
+        "cache_sha256": "be8bbe78a7ee4b6252d2925c8d816d12ce4b0635328819d32ba7f549c680d2ce"
+      },
+      {
+        "clip": "2018-03-11.17-20-00.17-25-00.bus.G331",
+        "group": "2018-03-11/G331",
+        "source_sha256": "a14c0dad55a7427695166adc26f9be9ec5df49b4d2974d25ce412b78cb1faa54",
+        "cache_sha256": "98d1b37c96820f577719f0ef11e9c3e95855b18568696949b76888535ab1becc"
+      },
+      {
+        "clip": "2018-03-11.17-25-01.17-30-01.admin.G329",
+        "group": "2018-03-11/G329",
+        "source_sha256": "68c901d31d95bb0ab2520e01d6f5569aea5e1c902335014d4950358735c72290",
+        "cache_sha256": "97fe7c614409b88fa7343a4d0135f9050893645110f8f4b74d12fcb0ecadd6d3"
+      }
+    ],
+    "calibration": [
+      {
+        "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+        "group": "2018-03-12/G638",
+        "source_sha256": "13cb0ab4fd2abb9a7f14346bf931863bd912dfb9d85de84e992b2bafe2b6fbbc",
+        "cache_sha256": "4a5afdf2aaf258832e2efcfbd21482c46ac0a19fa99550c3f8c2f5043c8f141a"
+      },
+      {
+        "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+        "group": "2018-03-12/G639",
+        "source_sha256": "321ae898cc7c0d3bfb042ce45672df2091697fb94ea16650b22fb01726ddcade",
+        "cache_sha256": "00bba679d100b669b616e2efa62491912fd6d26f64c9a8dabf8a81f15bae6633"
+      },
+      {
+        "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+        "group": "2018-03-12/G505",
+        "source_sha256": "2944bdc3eb71bd97c6818654f80560ffe636ecba580ae757d2b787306a0c0ccd",
+        "cache_sha256": "2a87cd99431b006465a54020f03efe5dce9b04772328016f3ce975d65e2be54a"
+      },
+      {
+        "clip": "2018-03-12.10-05-01.10-10-01.school.G419",
+        "group": "2018-03-12/G419",
+        "source_sha256": "966efc50a4e3e762b4d75c095065b035a5c6a4b41447d74af496f69de2de7132",
+        "cache_sha256": "7d6f3e5673844c33548e7bab10a96d7c2271d042be75cb8380e3623dcb388e09"
+      },
+      {
+        "clip": "2018-03-12.10-05-01.10-10-01.school.G638",
+        "group": "2018-03-12/G638",
+        "source_sha256": "e670375d0830085141c4706254ee443125b498ee9ffa787ed38a31cf8d2598ea",
+        "cache_sha256": "b3024366a854687ad17a37244ea278d0edc9b28f11e694d15041b9874585bec9"
+      },
+      {
+        "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+        "group": "2018-03-12/G330",
+        "source_sha256": "562f09e2fe07883d6d82d07cf41eeb00bb8d19ef9aa1f2737d4d068a819328cf",
+        "cache_sha256": "72a50743bcdc98b266088c53b866da57ad421a3c47457d8749f2ed65871c4db1"
+      },
+      {
+        "clip": "2018-03-12.10-15-00.10-20-00.school.G421",
+        "group": "2018-03-12/G421",
+        "source_sha256": "b535c3caab1c034cde5bb100304460d903a9c0931a49fd0b65ae496ea5723fce",
+        "cache_sha256": "6cba577824b4e15b5ae84b3aff3871443e6bb4b0a0da1ff413e4ffdb5651befc"
+      },
+      {
+        "clip": "2018-03-12.10-20-00.10-25-00.bus.G331",
+        "group": "2018-03-12/G331",
+        "source_sha256": "76d0b784fed84b4a9b5643d8c8da3e1083244c0a18e1759375abd4ed4efd6761",
+        "cache_sha256": "18c916008dfa5e7312180a011e516c915bb350d9d063791ec307220be6bd505b"
+      },
+      {
+        "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+        "group": "2018-03-12/G419",
+        "source_sha256": "acd74d17885a867a53ae2e1519c3825666bd637a1a4b4ce4bfe2d1fbd550c481",
+        "cache_sha256": "0740f17c74c7456fc3120bf40b7b7aeee961d2b07ac58203d56fea01f9c1eef7"
+      },
+      {
+        "clip": "2018-03-12.10-25-00.10-30-00.bus.G331",
+        "group": "2018-03-12/G331",
+        "source_sha256": "89af8ebb81a91a742b6ed47d4ee009e24a95979acaf90c3dc433ffe1d010429b",
+        "cache_sha256": "3e0f664cdf63fd73a3a8d1c2893933edf318f7904f7b8a0e760940cd159ad1c9"
+      },
+      {
+        "clip": "2018-03-12.10-25-00.10-30-00.school.G330",
+        "group": "2018-03-12/G330",
+        "source_sha256": "f5f2f7c6fa7631e07447d5d6cf62f4d98b1a564e6dd12656a4e54bfe98ed8c8e",
+        "cache_sha256": "dfb9cdbaa19862605ba89d9edbe8076ab10be38ec9b199bd9aff6e9a30156aed"
+      },
+      {
+        "clip": "2018-03-12.10-25-01.10-30-01.admin.G329",
+        "group": "2018-03-12/G329",
+        "source_sha256": "c06b41c4d78f1b98a44e73207e35cc9443c1baf030a1feac189b65b11fbb6ab0",
+        "cache_sha256": "874479c014423c85ffa54fcaf98194878c30154f9fc0c2f1b1f4d2a1269d3665"
+      },
+      {
+        "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+        "group": "2018-03-12/G638",
+        "source_sha256": "03bda6b2ca832ac0eba7719ed6238664033819b6d1a6092a4b1fdf4871b59cb5",
+        "cache_sha256": "eb222da6fc64fc83b077d12cb7bbff92b267b6e1ca4f756f94e1f64a51e1e6aa"
+      },
+      {
+        "clip": "2018-03-12.10-30-01.10-35-01.school.G639",
+        "group": "2018-03-12/G639",
+        "source_sha256": "e90186aa4123211dea447d44c29a6a0a59169567cb693d1a9165647ef0b200d4",
+        "cache_sha256": "05d912fb91e9cb90bc27af8c52c59e385a58b93315fb0979fb11f7d48f2412c1"
+      },
+      {
+        "clip": "2018-03-12.10-40-01.10-45-01.school.G639",
+        "group": "2018-03-12/G639",
+        "source_sha256": "2e0991cdae0c024abae13fff47ee5e6d0e58c5f9f179861671c05b1efe1eefdb",
+        "cache_sha256": "05a26d0d95823df6c84b36b2b7e2ad695c6e9c8f026b754f78d7250dac0f97d8"
+      },
+      {
+        "clip": "2018-03-12.10-45-00.10-50-00.school.G638",
+        "group": "2018-03-12/G638",
+        "source_sha256": "0a882ac18f107dd20895612318fb464c8b0b534649127b0a89c6c2d4d072679a",
+        "cache_sha256": "e7deaee7a5e4ac2aae1200580af27b1dfd25c1d47a62c7e908c79de98ccbec1b"
+      },
+      {
+        "clip": "2018-03-12.10-50-00.10-55-00.school.G638",
+        "group": "2018-03-12/G638",
+        "source_sha256": "4af8daebd74249f15e78e6374393ffb2ff94d1d3d9f6870e096ea523acf1edc7",
+        "cache_sha256": "bebd6ea59412fc23e581b004f8b6d44c51016cd9377cb079df43f9ac8f5aa3b0"
+      },
+      {
+        "clip": "2018-03-12.10-55-00.11-00-00.bus.G340",
+        "group": "2018-03-12/G340",
+        "source_sha256": "749156df2bda15b3f5b65fad2a3a7ba3a2e523d3c5fdeeded59df4b3b1aaf5e7",
+        "cache_sha256": "0d47f35dda918ebfa30f8a34c80ab9df19a5c082465cf7103349a93528a238ea"
+      },
+      {
+        "clip": "2018-03-12.10-55-00.11-00-00.hospital.G301",
+        "group": "2018-03-12/G301",
+        "source_sha256": "78dbfc385e50a17f625976c39057082d192990c647f37140525ef475f9f2bf8a",
+        "cache_sha256": "c43b9dae636c7e80e0b42f5161369c04405c55ffbe6d264a8efa8c681dcc8fac"
+      },
+      {
+        "clip": "2018-03-12.11-00-00.11-05-00.bus.G505",
+        "group": "2018-03-12/G505",
+        "source_sha256": "9b68f28513625eec340b65962882351121af6c14379aa3bb6989c8dd07bac79e",
+        "cache_sha256": "4e83956564127678e37d6991e24059e983fbbeed0d835d45a82ac09b438a101c"
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+        "group": "2018-03-12/G340",
+        "source_sha256": "8823980cf68a2f2f9574ccb883aab9de0bf7b52a52ba67265a30b9ad35eeb97a",
+        "cache_sha256": "ec27bc8a6480c5adfc9ebd246101015be75d5cb068e78a82318cf924b6780d32"
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.hospital.G301",
+        "group": "2018-03-12/G301",
+        "source_sha256": "09c95f120ef09220b68b6f05c00a72d895bbff67bd68c5070104f06147a1c79e",
+        "cache_sha256": "4404cca60784cbda49f50d78bb3674a6ebc610677479e3348ce7bb6a1a94f58d"
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+        "group": "2018-03-12/G299",
+        "source_sha256": "3a93389d23a82512c442c34bd75ab84cf2a72bf020c397ad79fabd7d5222356f",
+        "cache_sha256": "9c4597c9e234d3578146115f14ac406d4fefb7c1574bc04db2abdcc66fca16fc"
+      },
+      {
+        "clip": "2018-03-12.11-05-05.11-10-05.school.G300",
+        "group": "2018-03-12/G300",
+        "source_sha256": "38821d41967387db9c00850579969a941a249d1ca608067a720620b032eca281",
+        "cache_sha256": "db1dc383f57932bbfeab076e67e1f5ea279c72a9f499b06310513a944751ef80"
+      },
+      {
+        "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+        "group": "2018-03-12/G505",
+        "source_sha256": "66b9a1f3c7fbacfd87ebf1efd545e6ecfc6e090df39bd44acf6f9a74b83c6934",
+        "cache_sha256": "3d0578e3e4b185303521e39a7a0c9f000549e0e2348b3cd669cf6b0c54435292"
+      },
+      {
+        "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+        "group": "2018-03-12/G421",
+        "source_sha256": "58cfab040b9b5523f86bdc143533582b6cae9d7900aad2b2768187622fa3c9c9",
+        "cache_sha256": "41138e86e55dd5d346818785f452e38e8f3afabf8f193c6f82cf8baecc002ad4"
+      },
+      {
+        "clip": "2018-03-12.11-10-01.11-15-01.admin.G329",
+        "group": "2018-03-12/G329",
+        "source_sha256": "b316ddcc0f38608578e1797bb4c0510e408524cc43389dde43b3a16a9da56694",
+        "cache_sha256": "878cd0d2132af363c84313766056301979c33bc1a785545238dce175dbbd3f67"
+      },
+      {
+        "clip": "2018-03-12.11-10-05.11-15-05.school.G300",
+        "group": "2018-03-12/G300",
+        "source_sha256": "44dca89fbd83df30505eff9baf497c03348fc41eeca729b96de9380fe2d538f5",
+        "cache_sha256": "9df28db943534848207067a1aa3b1f937aef2f363256d52002b53a6c9cd7de4a"
+      }
+    ],
+    "counts": {
+      "train": {
+        "clips": 45,
+        "groups": 22,
+        "native_frames": 405173,
+        "actual_sample_pts": 50646,
+        "actual_anchors": 13365,
+        "source_bytes": 6398216418,
+        "cache_bytes": 240970844,
+        "per_class": {
+          "person_closes_vehicle_door": {
+            "provider_intervals": 8,
+            "observed_intervals": 8,
+            "positive_groups": 4,
+            "positive_anchors": 16,
+            "reviewed_negative_anchors": 50,
+            "reviewed_negative_groups": 5,
+            "provisional_support": false
+          },
+          "person_enters_scene_through_structure": {
+            "provider_intervals": 156,
+            "observed_intervals": 155,
+            "positive_groups": 13,
+            "positive_anchors": 292,
+            "reviewed_negative_anchors": 50,
+            "reviewed_negative_groups": 5,
+            "provisional_support": true
+          },
+          "person_enters_vehicle": {
+            "provider_intervals": 4,
+            "observed_intervals": 4,
+            "positive_groups": 2,
+            "positive_anchors": 24,
+            "reviewed_negative_anchors": 50,
+            "reviewed_negative_groups": 5,
+            "provisional_support": false
+          },
+          "person_opens_vehicle_door": {
+            "provider_intervals": 12,
+            "observed_intervals": 12,
+            "positive_groups": 4,
+            "positive_anchors": 31,
+            "reviewed_negative_anchors": 50,
+            "reviewed_negative_groups": 5,
+            "provisional_support": false
+          },
+          "person_talks_to_person": {
+            "provider_intervals": 274,
+            "observed_intervals": 274,
+            "positive_groups": 13,
+            "positive_anchors": 2243,
+            "reviewed_negative_anchors": 50,
+            "reviewed_negative_groups": 5,
+            "provisional_support": true
+          },
+          "vehicle_turns_right": {
+            "provider_intervals": 21,
+            "observed_intervals": 21,
+            "positive_groups": 5,
+            "positive_anchors": 74,
+            "reviewed_negative_anchors": 50,
+            "reviewed_negative_groups": 5,
+            "provisional_support": false
+          }
+        }
+      },
+      "calibration": {
+        "clips": 28,
+        "groups": 12,
+        "native_frames": 252053,
+        "actual_sample_pts": 31506,
+        "actual_anchors": 8316,
+        "source_bytes": 3657835092,
+        "cache_bytes": 148182943,
+        "per_class": {
+          "person_closes_vehicle_door": {
+            "provider_intervals": 11,
+            "observed_intervals": 11,
+            "positive_groups": 4,
+            "positive_anchors": 19,
+            "reviewed_negative_anchors": 25,
+            "reviewed_negative_groups": 3,
+            "provisional_support": false
+          },
+          "person_enters_scene_through_structure": {
+            "provider_intervals": 63,
+            "observed_intervals": 63,
+            "positive_groups": 6,
+            "positive_anchors": 100,
+            "reviewed_negative_anchors": 25,
+            "reviewed_negative_groups": 3,
+            "provisional_support": false
+          },
+          "person_enters_vehicle": {
+            "provider_intervals": 2,
+            "observed_intervals": 2,
+            "positive_groups": 2,
+            "positive_anchors": 11,
+            "reviewed_negative_anchors": 25,
+            "reviewed_negative_groups": 3,
+            "provisional_support": false
+          },
+          "person_opens_vehicle_door": {
+            "provider_intervals": 12,
+            "observed_intervals": 12,
+            "positive_groups": 4,
+            "positive_anchors": 34,
+            "reviewed_negative_anchors": 25,
+            "reviewed_negative_groups": 3,
+            "provisional_support": false
+          },
+          "person_talks_to_person": {
+            "provider_intervals": 140,
+            "observed_intervals": 139,
+            "positive_groups": 7,
+            "positive_anchors": 1215,
+            "reviewed_negative_anchors": 25,
+            "reviewed_negative_groups": 3,
+            "provisional_support": false
+          },
+          "vehicle_turns_right": {
+            "provider_intervals": 26,
+            "observed_intervals": 25,
+            "positive_groups": 4,
+            "positive_anchors": 97,
+            "reviewed_negative_anchors": 25,
+            "reviewed_negative_groups": 3,
+            "provisional_support": false
+          }
+        }
+      }
+    },
+    "excluded_march9_count": 23,
+    "held_opened": 0,
+    "epochs": 8,
+    "seed": 2702
+  }
+}
