@@ -1,0 +1,13 @@
+{
+ "status":"frozen_development_protocol_before_video_model_scoring",
+ "manifest_sha256":"75c2727bd77da56b62843a85c62c5ed90ee667979e24c4bd063f6cd57d2c8068",
+ "model":"official Google MoViNet-A0-Stream Kinetics-600 TensorFlow Lite int8 (float32 external states), v1",
+ "model_sha256":"6125b36e2485eeb5cc1fd6206cf5e5d70235593fbc84610d1dce97fe3aa9c2ac",
+ "data":"all eleven consumed sources, eight provisional script/original groups; no independent tests",
+ "sampling":"same exact fixed4 source PTS per prior experiment; 2-second nonoverlap bins, retain final partial bin only if >=2 source observations; no synthesized frames. Window candidates bounded to actual sample-cell support, no output outside source.",
+ "preprocessing":"same 320x180 RGB letterbox frames from clip_index.frames(.25), resize to 172x172 preserving source aspect with square pad; float32 0..1, official state runner, initialize zero external states each independent 2s window; last logits; forward and reverse order separately; fixed model weights",
+ "text_bridge":"600 official labels encoded with pinned CLIP TextEncoder, same raw label/query text, L2-normalized; MoViNet softmax logit vector dot all label-query cosine affinities. No human-picked labels or top-k tuning. CLIP baseline mean normalized image-query dot over exact window frames. Reverse compares reversed video order, not changed text or sample grid.",
+ "calibration":"for each method raw window scores; group-held-out development fold logistic regression C=1 class_weight balanced, standardized using train data only, each query equal total sample weight, logistic threshold 0.5; fusion learned on two raw scores same train fold only. Window label if overlap >= half of min(window support, annotated interval duration). Adjacent positive windows merge only if actual gap <=0.3s. Candidates never assertions.",
+ "ranking":"raw per-query score top1/top3 IoU>=0.30 hits on positive queries, per-query best event IoU on merged calibrated candidates, false candidate count on reviewed negatives, macro group mean best event IoU. No threshold selection on held groups. Fixed methods forward, reversed, CLIP, CLIP+forward.",
+ "gates":"No production promotion on this development set. No claim of open-vocabulary video-text alignment: model Kinetics-600 human action taxonomy is closed; animal/mechanical and abstract queries may be unsupported. Report explicit candidate-only. Reserved independent footage untouched."
+}

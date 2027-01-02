@@ -1,0 +1,1024 @@
+{
+  "status": "fresh V21 within-training-partition dev, same facility; closed action labels only; never official test",
+  "fit_source_count": 6,
+  "dev_source_count": 3,
+  "plan_sha256": "e36da93e8a950ebbcd4cd55f57bd9b4598ee9e5330e3875dc41aa3588b9572c7",
+  "eligible_action_classes": [
+    "person_closes_vehicle_door",
+    "person_enters_scene_through_structure",
+    "person_enters_vehicle",
+    "person_opens_vehicle_door",
+    "person_talks_to_person",
+    "vehicle_turns_right"
+  ],
+  "unsupported_queries": [
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "hand_interacts_with_person"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_carries_heavy_object"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_closes_facility_door"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_exits_scene_through_structure"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_exits_vehicle"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_opens_facility_door"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_picks_up_object"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_puts_down_object"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_texts_on_phone"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_transfers_object"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "vehicle_drops_off_person"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "vehicle_makes_u_turn"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "vehicle_reverses"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "vehicle_starts"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "vehicle_stops"
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "vehicle_turns_left"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_embraces_person"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_exits_scene_through_structure"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_exits_vehicle"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_opens_facility_door"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_talks_on_phone"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_texts_on_phone"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "vehicle_reverses"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "vehicle_starts"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "vehicle_stops"
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "vehicle_turns_left"
+    }
+  ],
+  "thresholds": {
+    "saliency": 0.5,
+    "presence": 0.8
+  },
+  "metrics": {
+    "global": {
+      "trained_classes": [
+        "person_closes_vehicle_door",
+        "person_enters_scene_through_structure",
+        "person_enters_vehicle",
+        "person_opens_vehicle_door",
+        "person_talks_to_person",
+        "vehicle_turns_right"
+      ],
+      "oof_gate_rows": 24,
+      "positive_queries": 12,
+      "positive_top1_points": 3,
+      "ungated_iou50": 0,
+      "gated_iou50": 0,
+      "positive_candidates": 0,
+      "provider_empty_queries": 6,
+      "provider_empty_candidates": 0
+    },
+    "proposal": {
+      "trained_classes": [
+        "person_closes_vehicle_door",
+        "person_enters_scene_through_structure",
+        "person_enters_vehicle",
+        "person_opens_vehicle_door",
+        "person_talks_to_person",
+        "vehicle_turns_right"
+      ],
+      "oof_gate_rows": 24,
+      "positive_queries": 12,
+      "positive_top1_points": 1,
+      "ungated_iou50": 0,
+      "gated_iou50": 0,
+      "positive_candidates": 2,
+      "provider_empty_queries": 6,
+      "provider_empty_candidates": 0
+    },
+    "teacher": {
+      "trained_classes": [
+        "person_closes_vehicle_door",
+        "person_enters_scene_through_structure",
+        "person_enters_vehicle",
+        "person_opens_vehicle_door",
+        "person_talks_to_person",
+        "vehicle_turns_right"
+      ],
+      "oof_gate_rows": 24,
+      "positive_queries": 12,
+      "positive_top1_points": 3,
+      "ungated_iou50": 0,
+      "gated_iou50": 0,
+      "positive_candidates": 2,
+      "provider_empty_queries": 6,
+      "provider_empty_candidates": 0
+    }
+  },
+  "per_query": [
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_closes_vehicle_door",
+      "expected": [
+        [
+          103.266667,
+          105.366667
+        ],
+        [
+          167.0,
+          169.0
+        ],
+        [
+          195.666667,
+          197.5
+        ],
+        [
+          229.6,
+          232.766667
+        ],
+        [
+          285.966667,
+          290.533333
+        ],
+        [
+          8.6,
+          10.5
+        ],
+        [
+          114.766667,
+          118.966667
+        ],
+        [
+          133.8,
+          135.7
+        ],
+        [
+          265.0,
+          266.9
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 141.1166665,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.434006834924759,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 130.01666649999999,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.424020241515293,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 131.1166665,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.3365814907181753,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_enters_scene_through_structure",
+      "expected": [
+        [
+          271.733333,
+          274.566667
+        ],
+        [
+          274.166667,
+          276.866667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 128.05,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4458852426386274,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 116.05,
+        "point_hit": false,
+        "segment": [
+          115.1,
+          119.13333300000001
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.7373785566496371,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 116.05,
+        "point_hit": false,
+        "segment": [
+          115.1,
+          119.13333300000001
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.6865597941376894,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_enters_vehicle",
+      "expected": [
+        [
+          154.766667,
+          169.0
+        ],
+        [
+          286.6,
+          290.533333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 105.1333335,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.43785651391169816,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 130.01666649999999,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4565420391478116,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 131.1166665,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.3714630217714446,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_opens_vehicle_door",
+      "expected": [
+        [
+          97.8,
+          100.8
+        ],
+        [
+          154.766667,
+          157.566667
+        ],
+        [
+          182.8,
+          184.6
+        ],
+        [
+          226.333333,
+          228.833333
+        ],
+        [
+          276.9,
+          279.566667
+        ],
+        [
+          3.966667,
+          6.766667
+        ],
+        [
+          104.433333,
+          106.133333
+        ],
+        [
+          117.1,
+          118.066667
+        ],
+        [
+          184.033333,
+          189.833333
+        ],
+        [
+          259.0,
+          263.0
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 108.1333335,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.44444443655273475,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 20.049999999999997,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4275285414411148,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 99.1333335,
+        "point_hit": true,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.35421205217934204,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "person_talks_to_person",
+      "expected": [
+        [
+          238.533333,
+          244.5
+        ],
+        [
+          114.3,
+          219.4
+        ],
+        [
+          162.933333,
+          200.233333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 146.01666649999999,
+        "point_hit": true,
+        "segment": [
+          145.033333,
+          147.0
+        ],
+        "ungated_iou": 0.01871234062797337,
+        "presence_probability": 0.7027510100144078,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 32.066666500000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5729182571573872,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 177.1166665,
+        "point_hit": true,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5018342018933117,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.16-50-06.16-55-06.school.G336",
+      "action": "vehicle_turns_right",
+      "expected": [
+        [
+          49.233333,
+          52.7
+        ],
+        [
+          65.733333,
+          69.8
+        ],
+        [
+          91.1,
+          94.833333
+        ],
+        [
+          96.0,
+          100.833333
+        ],
+        [
+          230.066667,
+          234.133333
+        ],
+        [
+          244.5,
+          250.666667
+        ],
+        [
+          47.033333,
+          50.6
+        ],
+        [
+          51.266667,
+          55.166667
+        ],
+        [
+          60.233333,
+          64.066667
+        ],
+        [
+          187.7,
+          192.6
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 263.1,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.48282822443306306,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 84.1333335,
+        "point_hit": false,
+        "segment": [
+          82.133333,
+          85.10000000000001
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.9066422429219773,
+        "candidate": true
+      },
+      "teacher": {
+        "supported": true,
+        "point": 84.1333335,
+        "point_hit": false,
+        "segment": [
+          82.133333,
+          85.10000000000001
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.9416818622691138,
+        "candidate": true
+      }
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_closes_vehicle_door",
+      "expected": [
+        [
+          222.9,
+          225.1
+        ],
+        [
+          128.3,
+          131.733333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 257.1,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5223512510085292,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 9.083333499999998,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4267562709084516,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 90.1333335,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.37874616125472904,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_enters_scene_through_structure",
+      "expected": [
+        [
+          139.633333,
+          140.933333
+        ],
+        [
+          279.8,
+          284.0
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 90.1333335,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.43715031778704244,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 22.049999999999997,
+        "point_hit": false,
+        "segment": [
+          21.066667,
+          23.033333
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.7270949759868875,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 22.049999999999997,
+        "point_hit": false,
+        "segment": [
+          21.066667,
+          23.033333
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.67194506897988,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_enters_vehicle",
+      "expected": [
+        [
+          223.166667,
+          225.1
+        ],
+        [
+          128.3,
+          131.733333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 24.049999999999997,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5255631396583581,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 243.08333349999998,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4130684410095647,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 243.08333349999998,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.33888213185260396,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_opens_vehicle_door",
+      "expected": [
+        [
+          96.5,
+          98.766667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 253.08333349999998,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5562434093362819,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 243.08333349999998,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.48239955752322244,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 243.08333349999998,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.39014550027375217,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "person_talks_to_person",
+      "expected": [
+        [
+          0.066667,
+          106.633333
+        ],
+        [
+          0.066667,
+          25.4
+        ],
+        [
+          0.066667,
+          271.2
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 45.166666500000005,
+        "point_hit": true,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.6135803332450595,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 247.08333349999998,
+        "point_hit": true,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5237828697022594,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 247.08333349999998,
+        "point_hit": true,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5111207428499688,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-00-01.17-05-01.school.G328",
+      "action": "vehicle_turns_right",
+      "expected": [
+        [
+          51.933333,
+          57.766667
+        ],
+        [
+          71.433333,
+          76.033333
+        ],
+        [
+          77.7,
+          82.4
+        ],
+        [
+          239.766667,
+          246.333333
+        ],
+        [
+          250.1,
+          253.466667
+        ],
+        [
+          7.566667,
+          10.266667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "global": {
+        "supported": true,
+        "point": 9.083333499999998,
+        "point_hit": true,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5429389527038707,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 263.1,
+        "point_hit": false,
+        "segment": [
+          260.1,
+          275.0
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.9165973298561442,
+        "candidate": true
+      },
+      "teacher": {
+        "supported": true,
+        "point": 263.1,
+        "point_hit": false,
+        "segment": [
+          260.1,
+          275.0
+        ],
+        "ungated_iou": 0.0,
+        "presence_probability": 0.9573632171711284,
+        "candidate": true
+      }
+    },
+    {
+      "clip": "2018-03-07.17-25-01.17-30-01.school.G420",
+      "action": "person_closes_vehicle_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "global": {
+        "supported": true,
+        "point": 294.01666650000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.44537840716296323,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 281.1,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.45402851379360776,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 281.1,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4321795882147224,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-25-01.17-30-01.school.G420",
+      "action": "person_enters_scene_through_structure",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "global": {
+        "supported": true,
+        "point": 154.01666649999999,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.5044054264536002,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 53.066666500000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.3669636829157232,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 216.0,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.3252314212541699,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-25-01.17-30-01.school.G420",
+      "action": "person_enters_vehicle",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "global": {
+        "supported": true,
+        "point": 294.01666650000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.44509026485487413,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 281.1,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.3993246980283167,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 281.1,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.3634955274142289,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-25-01.17-30-01.school.G420",
+      "action": "person_opens_vehicle_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "global": {
+        "supported": true,
+        "point": 180.01666649999999,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.43502766165441653,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 282.01666650000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.37926023781764456,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 282.01666650000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.3283490766885927,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-25-01.17-30-01.school.G420",
+      "action": "person_talks_to_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "global": {
+        "supported": true,
+        "point": 290.01666650000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.45305368802923923,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 226.0,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4320018365762366,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 281.1,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.30214622338876007,
+        "candidate": false
+      }
+    },
+    {
+      "clip": "2018-03-07.17-25-01.17-30-01.school.G420",
+      "action": "vehicle_turns_right",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "global": {
+        "supported": true,
+        "point": 79.08333300000001,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.4246373308335158,
+        "candidate": false
+      },
+      "proposal": {
+        "supported": true,
+        "point": 282.01666650000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.2970871012155912,
+        "candidate": false
+      },
+      "teacher": {
+        "supported": true,
+        "point": 282.01666650000004,
+        "point_hit": false,
+        "segment": null,
+        "ungated_iou": 0.0,
+        "presence_probability": 0.2440936015370183,
+        "candidate": false
+      }
+    }
+  ],
+  "note": "All inference on actual proposals with no dev annotation boxes. Teacher features from fit geometry only. Unsupported actions explicitly abstain; no broad open-vocab claim. Provider-empty contrasts weak, not certified absence; no threshold shopping."
+}

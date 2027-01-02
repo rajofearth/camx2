@@ -1,0 +1,506 @@
+{
+  "annotation_method": "Manual visual inspection of complete source contact sheets sampled at nominal 2s cadence, before inference; approximate boundaries +/-2s. NASA crop is same physical region as prior pre-inference reviewed 1s/0.5s annotations. Train/holdout split is by complete source video, never overlapping frames. Negatives are visibly absent objects, not assertions of complete absence. V1 held-out clips moved into development TRAIN for V2 after V1 evaluation. The two new held-out source files below were never scored with any model at annotation time. No change after held-out scoring. V2 heldout is now V3 training. V3 hyperparameters selected by leave-one-source-out folds restricted to six development sources. The new candy and robot sources were manually annotated before any model scoring. Approximate 2s sampling and boundary uncertainty; robot high-resolution contact sheet additionally reviewed.",
+  "train": [
+    {
+      "file": "chocolate.webm",
+      "source_sha256": "18df0fceed8ca408d30f94e45f8d4558d7f9142f71e2d5a61e810eb6befa62c1",
+      "source": "https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm",
+      "credit": "Brigitte Norman, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "queries": [
+        {
+          "text": "worker pouring a substance into the top of an industrial steel machine with a yellow triangular warning label",
+          "intervals": [
+            [
+              7,
+              21
+            ]
+          ]
+        },
+        {
+          "text": "rows of rectangular chocolate bars resting on a white conveyor belt",
+          "intervals": [
+            [
+              27,
+              51
+            ]
+          ]
+        },
+        {
+          "text": "stream of liquid chocolate pouring from a pipe into a rectangular metal basin",
+          "intervals": [
+            [
+              55,
+              63
+            ]
+          ]
+        },
+        {
+          "text": "chocolate bars on a yellow industrial conveyor belt",
+          "intervals": [
+            [
+              65,
+              71
+            ]
+          ]
+        },
+        {
+          "text": "open brown cardboard boxes by a conveyor",
+          "intervals": [
+            [
+              103,
+              111
+            ]
+          ]
+        },
+        {
+          "text": "a tray of brightly colored individually wrapped candies",
+          "intervals": [
+            [
+              111,
+              113
+            ],
+            [
+              121,
+              125
+            ]
+          ]
+        },
+        {
+          "text": "a group of visitors standing in a crowded chocolate shop",
+          "intervals": [
+            [
+              127,
+              143
+            ]
+          ]
+        },
+        {
+          "text": "an orange excavator digging in a field",
+          "intervals": []
+        },
+        {
+          "text": "a horse galloping on grass",
+          "intervals": []
+        },
+        {
+          "text": "a helicopter hovering over rocky ground",
+          "intervals": []
+        }
+      ],
+      "indexed_sha256": "d8270dfa1c8586ded97f6d46400fda2db868836a2f4abb31acd928c7e11a6553"
+    },
+    {
+      "file": "nasa.mp4",
+      "source_sha256": "6b0a43cfc89cd37aaf46225b6dde9dfca18f81c7da7db30b0b99459672b843d0",
+      "source": "https://science.nasa.gov/photojournal/perseverances-mastcam-z-video-of-ingenuitys-first-full-flight/",
+      "credit": "NASA/JPL-Caltech/ASU/MSSS",
+      "transform": "400x400 crop at x440 y300, silent h264, source timeline retained",
+      "queries": [
+        {
+          "text": "a helicopter hovering above rocky surface after lift-off",
+          "intervals": [
+            [
+              18,
+              37.75
+            ]
+          ]
+        },
+        {
+          "text": "a helicopter standing on rocky ground after landing",
+          "intervals": [
+            [
+              39.75,
+              50.033
+            ]
+          ]
+        },
+        {
+          "text": "two dogs fighting on grass",
+          "intervals": []
+        },
+        {
+          "text": "a red cup under an espresso machine",
+          "intervals": []
+        },
+        {
+          "text": "a factory conveyor carrying chocolate",
+          "intervals": []
+        }
+      ],
+      "indexed_sha256": "d4cd9f4ba4215871c639db89670255771042f4a9b7b683f0533f80e888eb3384"
+    },
+    {
+      "file": "dogs.ogv",
+      "source_sha256": "415f4b733b12b7976365a4dc8a747b55af054a145a85440b670c667b113d6606",
+      "source": "https://commons.wikimedia.org/wiki/File:Two_poodles_playing.ogv",
+      "credit": "Living in Monrovia (A W), CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/",
+      "queries": [
+        {
+          "text": "two black dogs standing still facing each other on a lawn",
+          "intervals": [
+            [
+              13,
+              23
+            ]
+          ]
+        },
+        {
+          "text": "two dogs wrestling and rearing up on grass",
+          "intervals": [
+            [
+              0,
+              12
+            ],
+            [
+              24,
+              30.5
+            ]
+          ]
+        },
+        {
+          "text": "a helicopter hovering over a rocky desert",
+          "intervals": []
+        },
+        {
+          "text": "a metal espresso machine pouring coffee",
+          "intervals": []
+        },
+        {
+          "text": "a bicycle being ridden along a road",
+          "intervals": []
+        }
+      ],
+      "indexed_sha256": "29a12b26a61a806108bef3f27e1b67761129c17e06685897d4f8ccba90db311e"
+    },
+    {
+      "file": "espresso.webm",
+      "source_sha256": "945a0693350f6f9379fadf9ec6d5e65630aa755e018fd3e897e18240a191bd95",
+      "source": "https://commons.wikimedia.org/wiki/File:Morning_Espresso_Routine_(abridged_version).webm",
+      "credit": "Scott Schiller, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/",
+      "queries": [
+        {
+          "text": "close view of coffee pouring from the espresso portafilter into a cup",
+          "intervals": [
+            [
+              7,
+              34
+            ]
+          ]
+        },
+        {
+          "text": "red cup filled with espresso sitting on the machine drip tray",
+          "intervals": [
+            [
+              37,
+              43.1
+            ]
+          ]
+        },
+        {
+          "text": "a hand covering the camera near the espresso machine",
+          "intervals": [
+            [
+              3,
+              6
+            ]
+          ]
+        },
+        {
+          "text": "two black poodles playing on grass",
+          "intervals": []
+        },
+        {
+          "text": "open cardboard boxes beside a conveyor belt",
+          "intervals": []
+        },
+        {
+          "text": "an airplane flying over the sea",
+          "intervals": []
+        }
+      ],
+      "indexed_sha256": "006eae2f0b947a6870f2edb844b679f21a270680fe708365220a734c82e6b454"
+    },
+    {
+      "file": "drill.webm",
+      "source_sha256": "63b2e65cd1ad5398978fa3599aefe207045539fefb58872e7d8c224d73bea697",
+      "indexed_sha256": "2e353d6c1e9bac464a1c44d991bf70768d8f88d4a86dc03987f5bdf35f08bc1b",
+      "source": "https://commons.wikimedia.org/wiki/File:Deep_foundation_drilling_-_cut_simple.webm",
+      "credit": "User:Drall, CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "queries": [
+        {
+          "text": "a vertical drill shaft sunk into the opening of a round foundation casing",
+          "intervals": [
+            [
+              0,
+              43
+            ],
+            [
+              100,
+              103.3
+            ]
+          ]
+        },
+        {
+          "text": "large cylindrical drilling bucket raised directly above the ground casing",
+          "intervals": [
+            [
+              45,
+              53
+            ],
+            [
+              94,
+              99
+            ]
+          ]
+        },
+        {
+          "text": "soil falling from an elevated cylindrical drilling bucket onto the dirt mound",
+          "intervals": [
+            [
+              70,
+              79
+            ]
+          ]
+        },
+        {
+          "text": "an espresso machine brewing coffee",
+          "intervals": []
+        },
+        {
+          "text": "two dogs wrestling on grass",
+          "intervals": []
+        },
+        {
+          "text": "an airplane taking off",
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "file": "drink.webm",
+      "source_sha256": "9b91e901f5b3d73b9b8bb487530ecec2023712de5d299372fbcb56d3fe2374ca",
+      "indexed_sha256": "6bf917363f61bc16119f3537bc11985cd588d506d8f2db35c0f30b4dec220e38",
+      "source": "https://commons.wikimedia.org/wiki/File:Drinking_Chocolate.webm",
+      "credit": "Blackfootin, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/",
+      "queries": [
+        {
+          "text": "white liquid being poured from a glass measuring cup into a black saucepan",
+          "intervals": [
+            [
+              3,
+              11
+            ]
+          ]
+        },
+        {
+          "text": "small blue bowls containing chocolate pieces and a glass bowl of white ingredients on a counter",
+          "intervals": [
+            [
+              0,
+              3
+            ],
+            [
+              20,
+              29
+            ]
+          ]
+        },
+        {
+          "text": "a person stirring milk in a saucepan on an electric coil stove",
+          "intervals": [
+            [
+              31,
+              40
+            ],
+            [
+              63,
+              69
+            ],
+            [
+              71,
+              77
+            ],
+            [
+              81,
+              84
+            ]
+          ]
+        },
+        {
+          "text": "hot chocolate being served into blue mugs on a countertop",
+          "intervals": [
+            [
+              87,
+              96
+            ]
+          ]
+        },
+        {
+          "text": "a bulldozer digging soil at a construction site",
+          "intervals": []
+        },
+        {
+          "text": "a dog swimming in a pool",
+          "intervals": []
+        },
+        {
+          "text": "a helicopter flying over the desert",
+          "intervals": []
+        }
+      ]
+    }
+  ],
+  "holdout": [
+    {
+      "file": "candy.webm",
+      "source_sha256": "0c94906514c8279965f875afe97acb8e19ccac0852da0d80868242978fb9caef",
+      "indexed_sha256": "f482b1367843db6c4ad1f679f6b3eb624130bbdbf679473e4487c6c3f3a52890",
+      "source": "https://commons.wikimedia.org/wiki/File:Svaneke_Bolcher.webm",
+      "credit": "Aconcagua, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/",
+      "queries": [
+        {
+          "text": "two candy makers stretch a long yellow ribbon of candy by hand",
+          "intervals": [
+            [
+              33,
+              41
+            ]
+          ]
+        },
+        {
+          "text": "a candy maker kneading a large yellow mass on a table",
+          "intervals": [
+            [
+              41,
+              55
+            ]
+          ]
+        },
+        {
+          "text": "a candy maker rolling and shaping a thick red cylinder of candy",
+          "intervals": [
+            [
+              55,
+              67
+            ]
+          ]
+        },
+        {
+          "text": "a maker pulls a long thin red rope of candy across the work surface",
+          "intervals": [
+            [
+              67,
+              83
+            ]
+          ]
+        },
+        {
+          "text": "two workers in dark shirts standing around the candy-making worktable",
+          "intervals": [
+            [
+              0,
+              33
+            ]
+          ]
+        },
+        {
+          "text": "an excavator drilling a foundation borehole",
+          "intervals": []
+        },
+        {
+          "text": "a helicopter hovering over a desert",
+          "intervals": []
+        },
+        {
+          "text": "a humanoid robot moving its arms",
+          "intervals": []
+        }
+      ]
+    },
+    {
+      "file": "humanoid.webm",
+      "source_sha256": "4b9edad7dbdf80330a7461a09548f2c7ec456e04aa272123c635b49c416da16e",
+      "indexed_sha256": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199",
+      "source": "https://commons.wikimedia.org/wiki/File:Robot_Humanoide,_Robotics_Creators_Bolivia.webm",
+      "credit": "SilvEsth, CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "queries": [
+        {
+          "text": "a black and blue humanoid robot standing with both arms lowered beside its body",
+          "intervals": [
+            [
+              2,
+              11
+            ],
+            [
+              15,
+              19
+            ],
+            [
+              27,
+              31
+            ],
+            [
+              37,
+              43
+            ],
+            [
+              59,
+              61.4
+            ]
+          ]
+        },
+        {
+          "text": "a humanoid robot raises and extends one arm outward",
+          "intervals": [
+            [
+              11,
+              15
+            ],
+            [
+              19,
+              27
+            ],
+            [
+              33,
+              37
+            ],
+            [
+              47,
+              51
+            ]
+          ]
+        },
+        {
+          "text": "a black humanoid robot extending both arms out to its sides",
+          "intervals": [
+            [
+              51,
+              57
+            ]
+          ]
+        },
+        {
+          "text": "full-body view of a humanoid robot standing on a wheeled base",
+          "intervals": [
+            [
+              0,
+              31
+            ]
+          ]
+        },
+        {
+          "text": "a dog running around on grass",
+          "intervals": []
+        },
+        {
+          "text": "a worker pouring liquid chocolate into a machine",
+          "intervals": []
+        },
+        {
+          "text": "a construction excavator lifting soil outdoors",
+          "intervals": []
+        }
+      ]
+    }
+  ]
+}

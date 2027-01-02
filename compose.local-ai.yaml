@@ -1,0 +1,59 @@
+# Explicit opt-in overlay: docker compose -f compose.yaml -f compose.local-ai.yaml up --build -d
+services:
+  camx2:
+    environment:
+      CAMX2_LOCAL_AI: "1"
+      CAMX2_VLM_URL: http://vlm:8080
+      CAMX2_EMBED_URL: http://embedding:8080
+    # Separate cache so old LM Studio embeddings/jobs cannot be reused under another model.
+    volumes:
+      - camx2-local-ai-data:/app/tmp
+    depends_on:
+      vlm:
+        condition: service_healthy
+      embedding:
+        condition: service_healthy
+    networks: [default, local-inference]
+  vlm:
+    build:
+      context: .
+      dockerfile: Dockerfile.local-ai
+      target: vlm
+    init: true
+    read_only: true
+    tmpfs: [/tmp:rw,nosuid,nodev,size=64m]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [local-inference]
+    mem_limit: 3g
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      interval: 15s
+      timeout: 5s
+      start_period: 60s
+      retries: 10
+    restart: unless-stopped
+  embedding:
+    build:
+      context: .
+      dockerfile: Dockerfile.local-ai
+      target: embedding
+    init: true
+    read_only: true
+    tmpfs: [/tmp:rw,nosuid,nodev,size=64m]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    networks: [local-inference]
+    mem_limit: 1g
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/health"]
+      interval: 15s
+      timeout: 5s
+      start_period: 60s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  camx2-local-ai-data:
+networks:
+  local-inference:
+    internal: true

@@ -1,0 +1,204 @@
+{
+  "status": "optimization smoke only, not accuracy or validation; no test data accessed",
+  "source_clips": 8,
+  "annotated_event_count": 90,
+  "events_containing_at_least_one_2Hz_sample": 87,
+  "queries": [
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_carries_heavy_object",
+      "positives": 2,
+      "weak_temporal_contrasts": 590
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_enters_scene_through_structure",
+      "positives": 4,
+      "weak_temporal_contrasts": 589
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_picks_up_object",
+      "positives": 2,
+      "weak_temporal_contrasts": 582
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_puts_down_object",
+      "positives": 5,
+      "weak_temporal_contrasts": 571
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_reads_document",
+      "positives": 100,
+      "weak_temporal_contrasts": 485
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_sits_down",
+      "positives": 18,
+      "weak_temporal_contrasts": 543
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_stands_up",
+      "positives": 4,
+      "weak_temporal_contrasts": 580
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_talks_to_person",
+      "positives": 161,
+      "weak_temporal_contrasts": 424
+    },
+    {
+      "source": "2018-03-05.13-10-01.13-15-01.bus.G331",
+      "query": "person_texts_on_phone",
+      "positives": 199,
+      "weak_temporal_contrasts": 394
+    },
+    {
+      "source": "2018-03-07.10-55-00.10-59-59.admin.G329",
+      "query": "person_closes_facility_door",
+      "positives": 3,
+      "weak_temporal_contrasts": 581
+    },
+    {
+      "source": "2018-03-07.10-55-00.10-59-59.admin.G329",
+      "query": "person_enters_scene_through_structure",
+      "positives": 17,
+      "weak_temporal_contrasts": 558
+    },
+    {
+      "source": "2018-03-07.10-55-00.10-59-59.admin.G329",
+      "query": "person_talks_to_person",
+      "positives": 23,
+      "weak_temporal_contrasts": 569
+    },
+    {
+      "source": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "query": "person_enters_scene_through_structure",
+      "positives": 103,
+      "weak_temporal_contrasts": 407
+    },
+    {
+      "source": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "query": "person_opens_facility_door",
+      "positives": 46,
+      "weak_temporal_contrasts": 467
+    },
+    {
+      "source": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "query": "person_talks_to_person",
+      "positives": 65,
+      "weak_temporal_contrasts": 505
+    },
+    {
+      "source": "otw-00321",
+      "query": "carrying (small)",
+      "positives": 18,
+      "weak_temporal_contrasts": 104
+    },
+    {
+      "source": "otw-00321",
+      "query": "unloading vehicle",
+      "positives": 5,
+      "weak_temporal_contrasts": 122
+    },
+    {
+      "source": "otw-00321",
+      "query": "loading vehicle",
+      "positives": 5,
+      "weak_temporal_contrasts": 123
+    },
+    {
+      "source": "otw-00321",
+      "query": "opening door",
+      "positives": 12,
+      "weak_temporal_contrasts": 93
+    },
+    {
+      "source": "otw-00321",
+      "query": "talking on phone",
+      "positives": 29,
+      "weak_temporal_contrasts": 91
+    },
+    {
+      "source": "otw-00321",
+      "query": "texting on phone",
+      "positives": 12,
+      "weak_temporal_contrasts": 102
+    },
+    {
+      "source": "otw-00321",
+      "query": "exiting",
+      "positives": 2,
+      "weak_temporal_contrasts": 126
+    },
+    {
+      "source": "otw-00321",
+      "query": "entering",
+      "positives": 4,
+      "weak_temporal_contrasts": 124
+    },
+    {
+      "source": "otw-00321",
+      "query": "closing door",
+      "positives": 9,
+      "weak_temporal_contrasts": 97
+    },
+    {
+      "source": "otw-00064",
+      "query": "dismounting bike",
+      "positives": 8,
+      "weak_temporal_contrasts": 86
+    },
+    {
+      "source": "otw-00064",
+      "query": "riding bike",
+      "positives": 13,
+      "weak_temporal_contrasts": 73
+    },
+    {
+      "source": "otw-00077",
+      "query": "dismounting bike",
+      "positives": 13,
+      "weak_temporal_contrasts": 72
+    },
+    {
+      "source": "otw-00077",
+      "query": "mounting bike",
+      "positives": 10,
+      "weak_temporal_contrasts": 72
+    },
+    {
+      "source": "otw-00077",
+      "query": "riding bike",
+      "positives": 10,
+      "weak_temporal_contrasts": 64
+    },
+    {
+      "source": "otw-00094",
+      "query": "riding bike",
+      "positives": 10,
+      "weak_temporal_contrasts": 27
+    }
+  ],
+  "total_rows": 10133,
+  "positive_rows": 912,
+  "weak_temporal_contrast_rows": 9221,
+  "center_only": {
+    "parameters": 49,
+    "initial_weighted_train_bce": 0.6965802207746584,
+    "final_weighted_train_bce": 0.49973255638955644,
+    "fit_wall_s": 1.1250574619998588
+  },
+  "temporal_shared": {
+    "parameters": 193,
+    "initial_weighted_train_bce": 0.7102017261273723,
+    "final_weighted_train_bce": 0.46540034754972565,
+    "fit_wall_s": 1.08057470499989
+  },
+  "note": "No identity, no deployed weights. Trained only on current-eight sources; absence outside annotations is weak training contrast; no cross-family label merging; annotation completeness not assumed. No sealed MEVA or prior V15/V16 challenge accessed."
+}

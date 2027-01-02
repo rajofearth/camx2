@@ -1,0 +1,223 @@
+{
+  "status": "fit-only pilot, not eligible for held evaluation or release",
+  "manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+  "encoder_sha256": "a80dc024028d5c89d8bcf5582476c8c744a63b44606cd5a1a293ff57ec170856",
+  "weights_sha256": "0d598cad4b41137fc9921add36ce3f8d52a7e7ea6c6f5192ebe460c2fcbeab9c",
+  "weights_bytes": 114798,
+  "parameters": 26271,
+  "wall_s": 6.043604393998976,
+  "peak_rss_kib": 433476,
+  "counts": {
+    "clips": 8,
+    "groups": 8,
+    "native_frames": 72015,
+    "actual_sample_pts": 9001,
+    "actual_anchors": 2376,
+    "source_bytes": 1123564288,
+    "cache_bytes": 41873103,
+    "per_class": {
+      "person_closes_vehicle_door": {
+        "provider_intervals": 17,
+        "observed_intervals": 17,
+        "positive_groups": 7,
+        "positive_anchors": 35,
+        "reviewed_negative_anchors": 10,
+        "reviewed_negative_groups": 1,
+        "provisional_support": false
+      },
+      "person_enters_scene_through_structure": {
+        "provider_intervals": 68,
+        "observed_intervals": 67,
+        "positive_groups": 4,
+        "positive_anchors": 95,
+        "reviewed_negative_anchors": 10,
+        "reviewed_negative_groups": 1,
+        "provisional_support": false
+      },
+      "person_enters_vehicle": {
+        "provider_intervals": 15,
+        "observed_intervals": 15,
+        "positive_groups": 6,
+        "positive_anchors": 80,
+        "reviewed_negative_anchors": 10,
+        "reviewed_negative_groups": 1,
+        "provisional_support": false
+      },
+      "person_opens_vehicle_door": {
+        "provider_intervals": 16,
+        "observed_intervals": 16,
+        "positive_groups": 7,
+        "positive_anchors": 35,
+        "reviewed_negative_anchors": 10,
+        "reviewed_negative_groups": 1,
+        "provisional_support": false
+      },
+      "person_talks_to_person": {
+        "provider_intervals": 22,
+        "observed_intervals": 22,
+        "positive_groups": 6,
+        "positive_anchors": 274,
+        "reviewed_negative_anchors": 10,
+        "reviewed_negative_groups": 1,
+        "provisional_support": false
+      },
+      "vehicle_turns_right": {
+        "provider_intervals": 4,
+        "observed_intervals": 4,
+        "positive_groups": 3,
+        "positive_anchors": 19,
+        "reviewed_negative_anchors": 10,
+        "reviewed_negative_groups": 1,
+        "provisional_support": false
+      }
+    }
+  },
+  "metrics": [
+    {
+      "epoch": 1,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.9477631598711014,
+      "parts": {
+        "presence": 0.7577528357505798,
+        "endpoints": 0.9784953594207764,
+        "direct": 0.9028461091220379,
+        "overlap": 0.5635777935385704,
+        "spatial": 5.010249197483063,
+        "clip": 0.5616695955395699
+      }
+    },
+    {
+      "epoch": 2,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.7043778896331787,
+      "parts": {
+        "presence": 0.6886354610323906,
+        "endpoints": 0.8315828740596771,
+        "direct": 0.7638315558433533,
+        "overlap": 0.5292766056954861,
+        "spatial": 4.9764832854270935,
+        "clip": 0.4677955433726311
+      }
+    },
+    {
+      "epoch": 3,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.6349721401929855,
+      "parts": {
+        "presence": 0.7042062282562256,
+        "endpoints": 0.7422892116010189,
+        "direct": 0.7203371189534664,
+        "overlap": 0.5241220481693745,
+        "spatial": 4.939289629459381,
+        "clip": 0.42130613699555397
+      }
+    },
+    {
+      "epoch": 4,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.5765850841999054,
+      "parts": {
+        "presence": 0.6961511448025703,
+        "endpoints": 0.6942217200994492,
+        "direct": 0.7009032107889652,
+        "overlap": 0.519524622708559,
+        "spatial": 4.896725535392761,
+        "clip": 0.3925309870392084
+      }
+    },
+    {
+      "epoch": 5,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.544332653284073,
+      "parts": {
+        "presence": 0.6835905835032463,
+        "endpoints": 0.6654573306441307,
+        "direct": 0.7092589437961578,
+        "overlap": 0.516792893409729,
+        "spatial": 4.871213436126709,
+        "clip": 0.38343073800206184
+      }
+    },
+    {
+      "epoch": 6,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.4926529228687286,
+      "parts": {
+        "presence": 0.6704462245106697,
+        "endpoints": 0.6427287645637989,
+        "direct": 0.6782116405665874,
+        "overlap": 0.5044145695865154,
+        "spatial": 4.832464396953583,
+        "clip": 0.3724679462611675
+      }
+    },
+    {
+      "epoch": 7,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.458903968334198,
+      "parts": {
+        "presence": 0.6601776257157326,
+        "endpoints": 0.6317150145769119,
+        "direct": 0.6491768918931484,
+        "overlap": 0.4935157783329487,
+        "spatial": 4.809610903263092,
+        "clip": 0.3774038143455982
+      }
+    },
+    {
+      "epoch": 8,
+      "optimizer_steps": 8,
+      "mean_fit_loss": 2.39798840880394,
+      "parts": {
+        "presence": 0.6338807716965675,
+        "endpoints": 0.6344572342932224,
+        "direct": 0.5916064977645874,
+        "overlap": 0.4732218310236931,
+        "spatial": 4.774489164352417,
+        "clip": 0.37790660932660103
+      }
+    }
+  ],
+  "source_cache_ids": [
+    {
+      "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+      "source_sha256": "9f2c07027730921c1484cddbce488446aa98c1a9cb9c24dad0ea517f126dc93e",
+      "cache_sha256": "8c482da79e4eee0f82e5d54443d7234d5fc0dcbacb1825200977853260c528b9"
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.bus.G340",
+      "source_sha256": "7819a74a6c4e089dcf80d834de58366fefd779105f327538df3dc691fc06cba8",
+      "cache_sha256": "51d908df6125ee26f3bf4e70c818c2ddf5375c190ff96cfa81ff61a4fc549756"
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G638",
+      "source_sha256": "efd1a3fbbf948b1f1b41ef56254c854ec9a95f383ce3a0de6bd4a93fcebec735",
+      "cache_sha256": "7103a475af948c6c7fd48e0aebc8f491d154381f823669c5675d64e27f3754a0"
+    },
+    {
+      "clip": "2018-03-11.14-20-00.14-25-00.school.G638",
+      "source_sha256": "b8b777ec1c5c9811a4378e8850afc51e3424c7620b1c49b23bcb0a6a3a21288c",
+      "cache_sha256": "fdc4d07163cf9d25d79eb0ea521c1962abf4b32831514d45e5c3af1b2641d0ca"
+    },
+    {
+      "clip": "2018-03-11.16-35-00.16-40-00.school.G639",
+      "source_sha256": "24caca00faa5542c11dbe13673c3a2604411b88264f26c454c145624a989dcef",
+      "cache_sha256": "be78a58607827e76e8899a4b687a8aa7f4e9cca746f8b60d4f84d029d2fc18d3"
+    },
+    {
+      "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+      "source_sha256": "03bda6b2ca832ac0eba7719ed6238664033819b6d1a6092a4b1fdf4871b59cb5",
+      "cache_sha256": "eb222da6fc64fc83b077d12cb7bbff92b267b6e1ca4f756f94e1f64a51e1e6aa"
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+      "source_sha256": "8823980cf68a2f2f9574ccb883aab9de0bf7b52a52ba67265a30b9ad35eeb97a",
+      "cache_sha256": "ec27bc8a6480c5adfc9ebd246101015be75d5cb068e78a82318cf924b6780d32"
+    },
+    {
+      "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+      "source_sha256": "58cfab040b9b5523f86bdc143533582b6cae9d7900aad2b2768187622fa3c9c9",
+      "cache_sha256": "41138e86e55dd5d346818785f452e38e8f3afabf8f193c6f82cf8baecc002ad4"
+    }
+  ]
+}

@@ -1,0 +1,2421 @@
+{
+  "status": "development_only_cross_dataset_known_window_pair_ranking",
+  "requested_sources": 20,
+  "actual_sources": 20,
+  "train_pairs": 92,
+  "reviewed_absence_pairs": 92,
+  "train_action_types": 87,
+  "training_family": "Perception Test only; actor/session metadata absent",
+  "evaluation_family_groups": [
+    "commons-fiver-rabbit",
+    "commons-hummingbird-feeding",
+    "commons-schertzer-bicycle-drivetrain",
+    "habit-shared-lab-conservative",
+    "nvidia-human1m-sample-shared-vendor"
+  ],
+  "ridge_lambda": 2.0,
+  "residual_weight": 0.5,
+  "prep_seconds": 65.92536638899946,
+  "fit_seconds": 0.7123399219999555,
+  "peak_rss_kib": 282232,
+  "protocol_sha256": "d2d61c8557c1d5769ac67526b0328457a2503a225ab65e29fbf3e902b38ba918",
+  "external": {
+    "raw": {
+      "pairs": 10,
+      "ranking_correct": 7,
+      "mean_margin": 0.0162369504570961
+    },
+    "adapted": {
+      "pairs": 10,
+      "ranking_correct": 7,
+      "mean_margin": 0.012578621506690979
+    }
+  },
+  "training_schema": [
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 6,
+      "interval": [
+        10.118055,
+        15.177082
+      ],
+      "pts": [
+        10.118156,
+        11.71576,
+        13.313363,
+        14.910967
+      ],
+      "positive": "Unplugging something from something involving wire, socket",
+      "temporal_contrast": "Hitting something against/with something involving pen, table",
+      "contrast_publisher_interval": [
+        3.328307,
+        4.526498
+      ],
+      "reviewed_absent": "person removes the lampshade from the table lamp",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 8,
+      "interval": [
+        16.841236,
+        21.567432
+      ],
+      "pts": [
+        17.041105,
+        18.638709,
+        19.703778,
+        21.301381
+      ],
+      "positive": "Browsing through something involving book",
+      "temporal_contrast": "Opening something involving book",
+      "contrast_publisher_interval": [
+        32.084884,
+        34.31485
+      ],
+      "reviewed_absent": "person moves the potted plant onto the glass table",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 5,
+      "interval": [
+        5.558273,
+        8.620316
+      ],
+      "pts": [
+        5.85788,
+        6.922949,
+        7.455483,
+        8.520553
+      ],
+      "positive": "Lifting something and placing it back down involving knife",
+      "temporal_contrast": "Hitting something against/with something involving pen, table",
+      "contrast_publisher_interval": [
+        3.328307,
+        4.526498
+      ],
+      "reviewed_absent": "person waters the potted plant from the drinking glass",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 15,
+      "interval": [
+        32.084884,
+        34.31485
+      ],
+      "pts": [
+        32.484606,
+        33.017141,
+        33.549675,
+        34.08221
+      ],
+      "positive": "Opening something involving book",
+      "temporal_contrast": "Browsing through something involving book",
+      "contrast_publisher_interval": [
+        16.841236,
+        21.567432
+      ],
+      "reviewed_absent": "person ties a shoelace",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_4838",
+      "source_sha": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "index_sha": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "event_id": 11,
+      "interval": [
+        27.591669,
+        29.022841
+      ],
+      "pts": [
+        27.691796,
+        28.22433,
+        28.756865
+      ],
+      "positive": "Turning something on involving lamp, lamp switch",
+      "temporal_contrast": "Turning something off involving lamp, lamp switch",
+      "contrast_publisher_interval": [
+        30.254315,
+        31.552355
+      ],
+      "reviewed_absent": "person pours a drink into a cup",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10690",
+      "source_sha": "b331dfeb2734c21dea7fdebc631c1f8fe3eef8fdc920cd2dae1c0600102f1c77",
+      "index_sha": "d2d4054efb64d39e7d8d5d2706aff7630461d032aad65318057afc0393aff272",
+      "event_id": 4,
+      "interval": [
+        7.311225,
+        12.670585
+      ],
+      "pts": [
+        7.410593,
+        8.998577,
+        10.586562,
+        12.174546
+      ],
+      "positive": "Pretending to pour from something into something involving kettle, cup",
+      "temporal_contrast": "Putting something into something involving cup sugar, jar, cup, spoon",
+      "contrast_publisher_interval": [
+        21.04045,
+        22.859985
+      ],
+      "reviewed_absent": "person cuts the bread bun into two halves",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10690",
+      "source_sha": "b331dfeb2734c21dea7fdebc631c1f8fe3eef8fdc920cd2dae1c0600102f1c77",
+      "index_sha": "d2d4054efb64d39e7d8d5d2706aff7630461d032aad65318057afc0393aff272",
+      "event_id": 11,
+      "interval": [
+        26.168232,
+        30.865943
+      ],
+      "pts": [
+        26.466404,
+        28.054388,
+        29.113045,
+        30.701029
+      ],
+      "positive": "Covering something with something involving jar, jar lid",
+      "temporal_contrast": "Opening something involving jar, jar lid",
+      "contrast_publisher_interval": [
+        16.905141,
+        20.24647
+      ],
+      "reviewed_absent": "person types on the laptop keyboard",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10690",
+      "source_sha": "b331dfeb2734c21dea7fdebc631c1f8fe3eef8fdc920cd2dae1c0600102f1c77",
+      "index_sha": "d2d4054efb64d39e7d8d5d2706aff7630461d032aad65318057afc0393aff272",
+      "event_id": 6,
+      "interval": [
+        12.935245,
+        16.475069
+      ],
+      "pts": [
+        13.233202,
+        14.291858,
+        15.350514,
+        16.409171
+      ],
+      "positive": "Pretending to mix involving spoon",
+      "temporal_contrast": "Putting something into something involving cup sugar, jar, cup, spoon",
+      "contrast_publisher_interval": [
+        21.04045,
+        22.859985
+      ],
+      "reviewed_absent": "person fills the kettle under a sink tap",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10690",
+      "source_sha": "b331dfeb2734c21dea7fdebc631c1f8fe3eef8fdc920cd2dae1c0600102f1c77",
+      "index_sha": "d2d4054efb64d39e7d8d5d2706aff7630461d032aad65318057afc0393aff272",
+      "event_id": 7,
+      "interval": [
+        16.905141,
+        20.24647
+      ],
+      "pts": [
+        16.938499,
+        17.997155,
+        19.055811,
+        20.114467
+      ],
+      "positive": "Opening something involving jar, jar lid",
+      "temporal_contrast": "Covering something with something involving jar, jar lid",
+      "contrast_publisher_interval": [
+        26.168232,
+        30.865943
+      ],
+      "reviewed_absent": "person drops the mug onto the floor",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10690",
+      "source_sha": "b331dfeb2734c21dea7fdebc631c1f8fe3eef8fdc920cd2dae1c0600102f1c77",
+      "index_sha": "d2d4054efb64d39e7d8d5d2706aff7630461d032aad65318057afc0393aff272",
+      "event_id": 12,
+      "interval": [
+        31.163685,
+        33.51254
+      ],
+      "pts": [
+        31.230357,
+        31.759685,
+        32.818341,
+        33.347669
+      ],
+      "positive": "Mixing something with something involving cup sugar, spoon",
+      "temporal_contrast": "Putting something into something involving cup sugar, jar, cup, spoon",
+      "contrast_publisher_interval": [
+        21.04045,
+        22.859985
+      ],
+      "reviewed_absent": "person peels a banana",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3835",
+      "source_sha": "e68c56455c695824be5ac4e5ff43a1d7d4a584580421798655457a93f01e2f9d",
+      "index_sha": "92f55650c59fff1d600b727a28c4d24f26c2145afccbd8ebaa2d9f9c3d585c28",
+      "event_id": 3,
+      "interval": [
+        9.010055,
+        11.958198
+      ],
+      "pts": [
+        9.010203,
+        10.070227,
+        10.600239,
+        11.660262
+      ],
+      "positive": "Rotating something involving cup",
+      "temporal_contrast": "Putting something into something involving apple, cup",
+      "contrast_publisher_interval": [
+        4.803154,
+        6.823791
+      ],
+      "reviewed_absent": "person removes the pillow from the bed",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3835",
+      "source_sha": "e68c56455c695824be5ac4e5ff43a1d7d4a584580421798655457a93f01e2f9d",
+      "index_sha": "92f55650c59fff1d600b727a28c4d24f26c2145afccbd8ebaa2d9f9c3d585c28",
+      "event_id": 5,
+      "interval": [
+        15.701345,
+        18.185735
+      ],
+      "pts": [
+        15.900358,
+        16.43037,
+        17.490394,
+        18.020405
+      ],
+      "positive": "Pretending to unplug something from something involving switch, switch board",
+      "temporal_contrast": "Turning something on involving lamp, button",
+      "contrast_publisher_interval": [
+        1.65626,
+        2.881892
+      ],
+      "reviewed_absent": "person pulls the white bedding off the bed",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3835",
+      "source_sha": "e68c56455c695824be5ac4e5ff43a1d7d4a584580421798655457a93f01e2f9d",
+      "index_sha": "92f55650c59fff1d600b727a28c4d24f26c2145afccbd8ebaa2d9f9c3d585c28",
+      "event_id": 1,
+      "interval": [
+        4.803154,
+        6.823791
+      ],
+      "pts": [
+        5.300119,
+        5.830131,
+        6.360143
+      ],
+      "positive": "Putting something into something involving apple, cup",
+      "temporal_contrast": "Taking something out of something involving apple, cup",
+      "contrast_publisher_interval": [
+        6.890042,
+        8.413801
+      ],
+      "reviewed_absent": "person eats a banana",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3835",
+      "source_sha": "e68c56455c695824be5ac4e5ff43a1d7d4a584580421798655457a93f01e2f9d",
+      "index_sha": "92f55650c59fff1d600b727a28c4d24f26c2145afccbd8ebaa2d9f9c3d585c28",
+      "event_id": 2,
+      "interval": [
+        6.890042,
+        8.413801
+      ],
+      "pts": [
+        6.890155,
+        7.420167,
+        7.950179
+      ],
+      "positive": "Taking something out of something involving apple, cup",
+      "temporal_contrast": "Putting something into something involving apple, cup",
+      "contrast_publisher_interval": [
+        4.803154,
+        6.823791
+      ],
+      "reviewed_absent": "person cuts an orange into slices",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3835",
+      "source_sha": "e68c56455c695824be5ac4e5ff43a1d7d4a584580421798655457a93f01e2f9d",
+      "index_sha": "92f55650c59fff1d600b727a28c4d24f26c2145afccbd8ebaa2d9f9c3d585c28",
+      "event_id": 8,
+      "interval": [
+        24.612024,
+        25.837657
+      ],
+      "pts": [
+        24.91056,
+        25.440572
+      ],
+      "positive": "Putting something on top of something involving apple, cup",
+      "temporal_contrast": "Putting something into something involving apple, cup",
+      "contrast_publisher_interval": [
+        4.803154,
+        6.823791
+      ],
+      "reviewed_absent": "person places the bedside lamp on the bed",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6633",
+      "source_sha": "adbe422644e1f6f025ec5c55a9f89f3ebe4ebf20705292e9867f2ba1551ef980",
+      "index_sha": "c460e856eb3999ed865be7bbafeed8490766444e1e3cae38af06705c833a3e19",
+      "event_id": 5,
+      "interval": [
+        17.197856,
+        20.230811
+      ],
+      "pts": [
+        17.597654,
+        18.130916,
+        19.19744,
+        19.730703
+      ],
+      "positive": "Opening something involving door",
+      "temporal_contrast": "Trying to close something but something prevents that involving door, bag",
+      "contrast_publisher_interval": [
+        23.463742,
+        26.36338
+      ],
+      "reviewed_absent": "person opens the suitcase zipper and takes clothes out",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6633",
+      "source_sha": "adbe422644e1f6f025ec5c55a9f89f3ebe4ebf20705292e9867f2ba1551ef980",
+      "index_sha": "c460e856eb3999ed865be7bbafeed8490766444e1e3cae38af06705c833a3e19",
+      "event_id": 7,
+      "interval": [
+        23.463742,
+        26.36338
+      ],
+      "pts": [
+        23.9968,
+        24.530063,
+        25.596587,
+        26.129849
+      ],
+      "positive": "Trying to close something but something prevents that involving door, bag",
+      "temporal_contrast": "Putting something on top of something involving bag, floor",
+      "contrast_publisher_interval": [
+        21.530649,
+        22.930475
+      ],
+      "reviewed_absent": "person lifts the patterned suitcase onto the cabinet",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6633",
+      "source_sha": "adbe422644e1f6f025ec5c55a9f89f3ebe4ebf20705292e9867f2ba1551ef980",
+      "index_sha": "c460e856eb3999ed865be7bbafeed8490766444e1e3cae38af06705c833a3e19",
+      "event_id": 1,
+      "interval": [
+        4.332793,
+        6.765823
+      ],
+      "pts": [
+        4.79936,
+        5.332622,
+        5.865885,
+        6.399147
+      ],
+      "positive": "Closing something involving door",
+      "temporal_contrast": "Trying to close something but something prevents that involving door, bag",
+      "contrast_publisher_interval": [
+        23.463742,
+        26.36338
+      ],
+      "reviewed_absent": "person puts the pink sandal on a foot",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6633",
+      "source_sha": "adbe422644e1f6f025ec5c55a9f89f3ebe4ebf20705292e9867f2ba1551ef980",
+      "index_sha": "c460e856eb3999ed865be7bbafeed8490766444e1e3cae38af06705c833a3e19",
+      "event_id": 6,
+      "interval": [
+        21.530649,
+        22.930475
+      ],
+      "pts": [
+        21.863751,
+        22.397014,
+        22.930276
+      ],
+      "positive": "Putting something on top of something involving bag, floor",
+      "temporal_contrast": "Dropping something on top of something involving slipper, floor",
+      "contrast_publisher_interval": [
+        2.03308,
+        3.166272
+      ],
+      "reviewed_absent": "person fills the bottle under a sink tap",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6633",
+      "source_sha": "adbe422644e1f6f025ec5c55a9f89f3ebe4ebf20705292e9867f2ba1551ef980",
+      "index_sha": "c460e856eb3999ed865be7bbafeed8490766444e1e3cae38af06705c833a3e19",
+      "event_id": 0,
+      "interval": [
+        2.03308,
+        3.166272
+      ],
+      "pts": [
+        2.133049,
+        2.666311
+      ],
+      "positive": "Dropping something on top of something involving slipper, floor",
+      "temporal_contrast": "Putting something on top of something involving glass, floor",
+      "contrast_publisher_interval": [
+        12.365125,
+        13.631634
+      ],
+      "reviewed_absent": "person sweeps the tiled floor with a broom",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6589",
+      "source_sha": "7f702ddaa2d91f95948e4c5df12bf59557fafc3e26ff6b376876bdc9b299a8b7",
+      "index_sha": "a4f0260b69928930638fdb54a1fe243b280df07624dfb448063d3fe5466942b0",
+      "event_id": 13,
+      "interval": [
+        21.0,
+        33.533333
+      ],
+      "pts": [
+        21.0,
+        25.0,
+        29.5,
+        33.5
+      ],
+      "positive": "Turning something on involving hairdryer, power button",
+      "temporal_contrast": "Turning something off involving hairdryer, power button",
+      "contrast_publisher_interval": [
+        33.633333,
+        34.966667
+      ],
+      "reviewed_absent": "person dries their wet hair with the hairdryer",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6589",
+      "source_sha": "7f702ddaa2d91f95948e4c5df12bf59557fafc3e26ff6b376876bdc9b299a8b7",
+      "index_sha": "a4f0260b69928930638fdb54a1fe243b280df07624dfb448063d3fe5466942b0",
+      "event_id": 3,
+      "interval": [
+        3.1,
+        6.066667
+      ],
+      "pts": [
+        3.5,
+        4.5,
+        5.0,
+        6.0
+      ],
+      "positive": "Putting something on top of something involving book",
+      "temporal_contrast": "Plugging something into something involving plug, socket",
+      "contrast_publisher_interval": [
+        6.6,
+        9.1
+      ],
+      "reviewed_absent": "person pours hot water from the kettle into the mug",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6589",
+      "source_sha": "7f702ddaa2d91f95948e4c5df12bf59557fafc3e26ff6b376876bdc9b299a8b7",
+      "index_sha": "a4f0260b69928930638fdb54a1fe243b280df07624dfb448063d3fe5466942b0",
+      "event_id": 4,
+      "interval": [
+        6.6,
+        9.1
+      ],
+      "pts": [
+        7.0,
+        7.5,
+        8.5,
+        9.0
+      ],
+      "positive": "Plugging something into something involving plug, socket",
+      "temporal_contrast": "Putting something on top of something involving book, platform",
+      "contrast_publisher_interval": [
+        0.366667,
+        1.6
+      ],
+      "reviewed_absent": "person puts the mug in a sink",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6589",
+      "source_sha": "7f702ddaa2d91f95948e4c5df12bf59557fafc3e26ff6b376876bdc9b299a8b7",
+      "index_sha": "a4f0260b69928930638fdb54a1fe243b280df07624dfb448063d3fe5466942b0",
+      "event_id": 10,
+      "interval": [
+        16.3,
+        17.766667
+      ],
+      "pts": [
+        16.5,
+        17.0,
+        17.5
+      ],
+      "positive": "Pretending to open something involving box",
+      "temporal_contrast": "Putting something on top of something involving book, platform",
+      "contrast_publisher_interval": [
+        0.366667,
+        1.6
+      ],
+      "reviewed_absent": "person tears a page out of the book",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6589",
+      "source_sha": "7f702ddaa2d91f95948e4c5df12bf59557fafc3e26ff6b376876bdc9b299a8b7",
+      "index_sha": "a4f0260b69928930638fdb54a1fe243b280df07624dfb448063d3fe5466942b0",
+      "event_id": 14,
+      "interval": [
+        33.633333,
+        34.966667
+      ],
+      "pts": [
+        34.0,
+        34.5
+      ],
+      "positive": "Turning something off involving hairdryer, power button",
+      "temporal_contrast": "Turning something on involving hairdryer, power button",
+      "contrast_publisher_interval": [
+        21.0,
+        33.533333
+      ],
+      "reviewed_absent": "person waters the potted plant",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5736",
+      "source_sha": "1dd07dbb84995112bf7c5981bf2348f64c5ab7b17efac3144a9abdb411944f73",
+      "index_sha": "0e203b9db547ba72e6da10cfc95aed223db62096bb032d1d90ea0e128b5c4ce1",
+      "event_id": 1,
+      "interval": [
+        8.057362,
+        21.180323
+      ],
+      "pts": [
+        8.15938,
+        12.23907,
+        16.828721,
+        20.908411
+      ],
+      "positive": "Cutting something with something involving knife, lettuce leaves, salad",
+      "temporal_contrast": "Pouring something from something into something involving oil  flow, bottle, salad",
+      "contrast_publisher_interval": [
+        28.081777,
+        31.07354
+      ],
+      "reviewed_absent": "person puts the plate into the oven behind the table",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5736",
+      "source_sha": "1dd07dbb84995112bf7c5981bf2348f64c5ab7b17efac3144a9abdb411944f73",
+      "index_sha": "0e203b9db547ba72e6da10cfc95aed223db62096bb032d1d90ea0e128b5c4ce1",
+      "event_id": 0,
+      "interval": [
+        1.291898,
+        7.411413
+      ],
+      "pts": [
+        1.529884,
+        3.569729,
+        5.099612,
+        7.139457
+      ],
+      "positive": "Shuffling objects involving letter d, letter o, letter g",
+      "temporal_contrast": "Cutting something with something involving knife, lettuce leaves, salad",
+      "contrast_publisher_interval": [
+        8.057362,
+        21.180323
+      ],
+      "reviewed_absent": "person washes a plate under a running sink tap",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5736",
+      "source_sha": "1dd07dbb84995112bf7c5981bf2348f64c5ab7b17efac3144a9abdb411944f73",
+      "index_sha": "0e203b9db547ba72e6da10cfc95aed223db62096bb032d1d90ea0e128b5c4ce1",
+      "event_id": 2,
+      "interval": [
+        21.792275,
+        26.925868
+      ],
+      "pts": [
+        21.928333,
+        23.458217,
+        24.988101,
+        26.517985
+      ],
+      "positive": "Putting something into something involving vegetable pieces, plate, fork",
+      "temporal_contrast": "Mixing something with something involving salad, fork",
+      "contrast_publisher_interval": [
+        30.359597,
+        34.779247
+      ],
+      "reviewed_absent": "person drinks from the green bottle",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5736",
+      "source_sha": "1dd07dbb84995112bf7c5981bf2348f64c5ab7b17efac3144a9abdb411944f73",
+      "index_sha": "0e203b9db547ba72e6da10cfc95aed223db62096bb032d1d90ea0e128b5c4ce1",
+      "event_id": 5,
+      "interval": [
+        30.359597,
+        34.779247
+      ],
+      "pts": [
+        30.597675,
+        32.127558,
+        33.147481,
+        34.677365
+      ],
+      "positive": "Mixing something with something involving salad, fork",
+      "temporal_contrast": "Cutting something with something involving knife, lettuce leaves, salad",
+      "contrast_publisher_interval": [
+        8.057362,
+        21.180323
+      ],
+      "reviewed_absent": "person peels a banana",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5736",
+      "source_sha": "1dd07dbb84995112bf7c5981bf2348f64c5ab7b17efac3144a9abdb411944f73",
+      "index_sha": "0e203b9db547ba72e6da10cfc95aed223db62096bb032d1d90ea0e128b5c4ce1",
+      "event_id": 4,
+      "interval": [
+        28.081777,
+        31.07354
+      ],
+      "pts": [
+        28.55783,
+        29.067791,
+        30.087713,
+        30.597675
+      ],
+      "positive": "Pouring something from something into something involving oil  flow, bottle, salad",
+      "temporal_contrast": "Cutting something with something involving knife, lettuce leaves, salad",
+      "contrast_publisher_interval": [
+        8.057362,
+        21.180323
+      ],
+      "reviewed_absent": "person blends vegetables in an electric blender",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9274",
+      "source_sha": "131817a4179da24ed2c9c265bea7c0ae830726df38a9b039a895ad4504390606",
+      "index_sha": "14147cd94f8c73dd5b0d7e4e4dc90867eca3f8812096c41f118c31315221d48f",
+      "event_id": 6,
+      "interval": [
+        11.473906,
+        18.51168
+      ],
+      "pts": [
+        11.507288,
+        13.508555,
+        16.01014,
+        18.011407
+      ],
+      "positive": "Breaking something involving egg, bowl, egg shell",
+      "temporal_contrast": "Putting something into something involving bowl  egg white yolk, egg shell, bowl",
+      "contrast_publisher_interval": [
+        18.545035,
+        23.481483
+      ],
+      "reviewed_absent": "person puts the amber bowl inside a microwave",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9274",
+      "source_sha": "131817a4179da24ed2c9c265bea7c0ae830726df38a9b039a895ad4504390606",
+      "index_sha": "14147cd94f8c73dd5b0d7e4e4dc90867eca3f8812096c41f118c31315221d48f",
+      "event_id": 9,
+      "interval": [
+        18.545035,
+        23.481483
+      ],
+      "pts": [
+        19.012041,
+        20.512992,
+        21.513625,
+        23.014576
+      ],
+      "positive": "Putting something into something involving bowl  egg white yolk, egg shell, bowl",
+      "temporal_contrast": "Breaking something involving egg, bowl, egg shell",
+      "contrast_publisher_interval": [
+        11.473906,
+        18.51168
+      ],
+      "reviewed_absent": "person rolls out dough with a rolling pin",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9274",
+      "source_sha": "131817a4179da24ed2c9c265bea7c0ae830726df38a9b039a895ad4504390606",
+      "index_sha": "14147cd94f8c73dd5b0d7e4e4dc90867eca3f8812096c41f118c31315221d48f",
+      "event_id": 5,
+      "interval": [
+        31.119635,
+        34.922034
+      ],
+      "pts": [
+        31.519963,
+        32.520596,
+        33.52123,
+        34.521864
+      ],
+      "positive": "Mixing something with something involving bowl  egg white yolk, fork",
+      "temporal_contrast": "Putting something into something involving bowl  egg white yolk, egg shell, bowl",
+      "contrast_publisher_interval": [
+        18.545035,
+        23.481483
+      ],
+      "reviewed_absent": "person rinses an egg under a running sink tap",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9274",
+      "source_sha": "131817a4179da24ed2c9c265bea7c0ae830726df38a9b039a895ad4504390606",
+      "index_sha": "14147cd94f8c73dd5b0d7e4e4dc90867eca3f8812096c41f118c31315221d48f",
+      "event_id": 0,
+      "interval": [
+        1.06734,
+        3.368792
+      ],
+      "pts": [
+        1.500951,
+        2.001267,
+        2.501584,
+        3.001901
+      ],
+      "positive": "Opening something involving box",
+      "temporal_contrast": "Taking something out of something involving tea bag, box",
+      "contrast_publisher_interval": [
+        5.837016,
+        7.037774
+      ],
+      "reviewed_absent": "person eats from the amber bowl with a spoon",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9274",
+      "source_sha": "131817a4179da24ed2c9c265bea7c0ae830726df38a9b039a895ad4504390606",
+      "index_sha": "14147cd94f8c73dd5b0d7e4e4dc90867eca3f8812096c41f118c31315221d48f",
+      "event_id": 3,
+      "interval": [
+        9.305872,
+        11.040299
+      ],
+      "pts": [
+        9.50602,
+        10.006337,
+        10.506654,
+        11.006971
+      ],
+      "positive": "Closing something involving box",
+      "temporal_contrast": "Taking something out of something involving tea bag, box",
+      "contrast_publisher_interval": [
+        5.837016,
+        7.037774
+      ],
+      "reviewed_absent": "person chops an onion with a kitchen knife",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_979",
+      "source_sha": "65ec0c101cb7daccf721107677ea3c77cba466b7e21dad561bb321decf512922",
+      "index_sha": "0560ccb35ae61d64911b65f68e84b916616562e28e082b724c7b9c9045e34e68",
+      "event_id": 1,
+      "interval": [
+        4.833333,
+        11.433333
+      ],
+      "pts": [
+        5.0,
+        7.0,
+        9.0,
+        11.0
+      ],
+      "positive": "Writing or drawing something on a piece of paper involving pen, paper",
+      "temporal_contrast": "Opening something involving pen, pen cap",
+      "contrast_publisher_interval": [
+        0.566667,
+        3.766667
+      ],
+      "reviewed_absent": "person closes the laptop lid",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_979",
+      "source_sha": "65ec0c101cb7daccf721107677ea3c77cba466b7e21dad561bb321decf512922",
+      "index_sha": "0560ccb35ae61d64911b65f68e84b916616562e28e082b724c7b9c9045e34e68",
+      "event_id": 2,
+      "interval": [
+        12.066667,
+        18.533333
+      ],
+      "pts": [
+        12.5,
+        14.5,
+        16.5,
+        18.5
+      ],
+      "positive": "Showing something to the camera involving paper",
+      "temporal_contrast": "Writing or drawing something on a piece of paper involving pen, paper",
+      "contrast_publisher_interval": [
+        4.833333,
+        11.433333
+      ],
+      "reviewed_absent": "person types on the laptop keyboard",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_979",
+      "source_sha": "65ec0c101cb7daccf721107677ea3c77cba466b7e21dad561bb321decf512922",
+      "index_sha": "0560ccb35ae61d64911b65f68e84b916616562e28e082b724c7b9c9045e34e68",
+      "event_id": 3,
+      "interval": [
+        19.0,
+        25.433333
+      ],
+      "pts": [
+        19.0,
+        21.0,
+        23.0,
+        25.0
+      ],
+      "positive": "Shuffling objects involving letter n, letter m, letter i, letter e",
+      "temporal_contrast": "Opening something involving pen, pen cap",
+      "contrast_publisher_interval": [
+        0.566667,
+        3.766667
+      ],
+      "reviewed_absent": "person drinks from the metal travel cup",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_979",
+      "source_sha": "65ec0c101cb7daccf721107677ea3c77cba466b7e21dad561bb321decf512922",
+      "index_sha": "0560ccb35ae61d64911b65f68e84b916616562e28e082b724c7b9c9045e34e68",
+      "event_id": 0,
+      "interval": [
+        0.566667,
+        3.766667
+      ],
+      "pts": [
+        1.0,
+        2.0,
+        2.5,
+        3.5
+      ],
+      "positive": "Opening something involving pen, pen cap",
+      "temporal_contrast": "Writing or drawing something on a piece of paper involving pen, paper",
+      "contrast_publisher_interval": [
+        4.833333,
+        11.433333
+      ],
+      "reviewed_absent": "person cuts the white paper with scissors",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9584",
+      "source_sha": "8c1a1615aa6071b3acde37f490b6af71107191f873dc13627a70e9b460a1a28d",
+      "index_sha": "64dd9c4f60b426807aa6faf4b80352228cdb99162de81ea76d8ae27ffe7bdfcc",
+      "event_id": 3,
+      "interval": [
+        19.730659,
+        29.162714
+      ],
+      "pts": [
+        19.730703,
+        22.930276,
+        25.596587,
+        28.796161
+      ],
+      "positive": "Drinking something from something involving water cup, cup",
+      "temporal_contrast": "Pouring something from something into something involving bottle water, water bottle, cup",
+      "contrast_publisher_interval": [
+        11.231811,
+        19.530686
+      ],
+      "reviewed_absent": "person cuts their hair with the scissors",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9584",
+      "source_sha": "8c1a1615aa6071b3acde37f490b6af71107191f873dc13627a70e9b460a1a28d",
+      "index_sha": "64dd9c4f60b426807aa6faf4b80352228cdb99162de81ea76d8ae27ffe7bdfcc",
+      "event_id": 1,
+      "interval": [
+        11.231811,
+        19.530686
+      ],
+      "pts": [
+        11.731769,
+        14.39808,
+        16.531129,
+        19.19744
+      ],
+      "positive": "Pouring something from something into something involving bottle water, water bottle, cup",
+      "temporal_contrast": "Opening something involving water bottle, bottle cap",
+      "contrast_publisher_interval": [
+        8.465519,
+        10.865194
+      ],
+      "reviewed_absent": "person kicks the green cup across the room",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9584",
+      "source_sha": "8c1a1615aa6071b3acde37f490b6af71107191f873dc13627a70e9b460a1a28d",
+      "index_sha": "64dd9c4f60b426807aa6faf4b80352228cdb99162de81ea76d8ae27ffe7bdfcc",
+      "event_id": 4,
+      "interval": [
+        29.56266,
+        33.728762
+      ],
+      "pts": [
+        29.862685,
+        30.929209,
+        32.528996,
+        33.595521
+      ],
+      "positive": "Covering something with something involving water bottle, bottle cap",
+      "temporal_contrast": "Opening something involving water bottle, bottle cap",
+      "contrast_publisher_interval": [
+        8.465519,
+        10.865194
+      ],
+      "reviewed_absent": "person pours water onto the floor",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9584",
+      "source_sha": "8c1a1615aa6071b3acde37f490b6af71107191f873dc13627a70e9b460a1a28d",
+      "index_sha": "64dd9c4f60b426807aa6faf4b80352228cdb99162de81ea76d8ae27ffe7bdfcc",
+      "event_id": 0,
+      "interval": [
+        8.465519,
+        10.865194
+      ],
+      "pts": [
+        8.532196,
+        9.065458,
+        10.131982,
+        10.665245
+      ],
+      "positive": "Opening something involving water bottle, bottle cap",
+      "temporal_contrast": "Covering something with something involving water bottle, bottle cap",
+      "contrast_publisher_interval": [
+        29.56266,
+        33.728762
+      ],
+      "reviewed_absent": "person ties their shoelaces",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10246",
+      "source_sha": "08359f9d623a0b9c967e551a24ea33b4de9ba237a2d7bcb45553682bc5ad0f51",
+      "index_sha": "22ff95f0495347301f333849ab52594387f79995d07d9ec52cf3733642de3f33",
+      "event_id": 7,
+      "interval": [
+        23.476976,
+        28.746628
+      ],
+      "pts": [
+        23.815154,
+        25.33527,
+        26.855386,
+        28.375502
+      ],
+      "positive": "Putting something into something involving wallet, pants",
+      "temporal_contrast": "Opening something involving wallet",
+      "contrast_publisher_interval": [
+        3.377982,
+        5.877689
+      ],
+      "reviewed_absent": "person swipes a card through a card payment reader",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10246",
+      "source_sha": "08359f9d623a0b9c967e551a24ea33b4de9ba237a2d7bcb45553682bc5ad0f51",
+      "index_sha": "22ff95f0495347301f333849ab52594387f79995d07d9ec52cf3733642de3f33",
+      "event_id": 0,
+      "interval": [
+        3.377982,
+        5.877689
+      ],
+      "pts": [
+        3.546938,
+        4.053643,
+        5.067054,
+        5.573759
+      ],
+      "positive": "Opening something involving wallet",
+      "temporal_contrast": "Putting something into something involving money bill, wallet",
+      "contrast_publisher_interval": [
+        8.850313,
+        12.667433
+      ],
+      "reviewed_absent": "person cuts a card in half with scissors",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10246",
+      "source_sha": "08359f9d623a0b9c967e551a24ea33b4de9ba237a2d7bcb45553682bc5ad0f51",
+      "index_sha": "22ff95f0495347301f333849ab52594387f79995d07d9ec52cf3733642de3f33",
+      "event_id": 3,
+      "interval": [
+        13.039011,
+        15.0658
+      ],
+      "pts": [
+        13.17434,
+        13.681046,
+        14.187751,
+        14.694457
+      ],
+      "positive": "Hitting something against/with something involving paper, table",
+      "temporal_contrast": "Putting something into something involving paper, wallet",
+      "contrast_publisher_interval": [
+        15.0658,
+        19.085599
+      ],
+      "reviewed_absent": "person puts the wallet into a backpack",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10246",
+      "source_sha": "08359f9d623a0b9c967e551a24ea33b4de9ba237a2d7bcb45553682bc5ad0f51",
+      "index_sha": "22ff95f0495347301f333849ab52594387f79995d07d9ec52cf3733642de3f33",
+      "event_id": 1,
+      "interval": [
+        6.958643,
+        8.850313
+      ],
+      "pts": [
+        7.093876,
+        7.600581,
+        8.107286,
+        8.613992
+      ],
+      "positive": "Folding something involving money bill",
+      "temporal_contrast": "Putting something into something involving money bill, wallet",
+      "contrast_publisher_interval": [
+        8.850313,
+        12.667433
+      ],
+      "reviewed_absent": "person writes on a piece of paper with a pen",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_10246",
+      "source_sha": "08359f9d623a0b9c967e551a24ea33b4de9ba237a2d7bcb45553682bc5ad0f51",
+      "index_sha": "22ff95f0495347301f333849ab52594387f79995d07d9ec52cf3733642de3f33",
+      "event_id": 6,
+      "interval": [
+        22.193343,
+        23.476976
+      ],
+      "pts": [
+        22.295038,
+        22.801743,
+        23.308448
+      ],
+      "positive": "Closing something involving wallet",
+      "temporal_contrast": "Putting something into something involving money bill, wallet",
+      "contrast_publisher_interval": [
+        8.850313,
+        12.667433
+      ],
+      "reviewed_absent": "person hands cash to another person",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_8888",
+      "source_sha": "c7b12562e5d6c52793ab3d32372980b460d0bcab55beef28212dfc89e24991b9",
+      "index_sha": "551bb97224a7cbe65cd2338d9fc50adc7b2d7bc17d7893458b28c2e7b3ee11a6",
+      "event_id": 3,
+      "interval": [
+        15.938786,
+        25.342003
+      ],
+      "pts": [
+        16.005335,
+        19.006335,
+        22.007336,
+        25.008336
+      ],
+      "positive": "Mixing something with something involving salad, fork",
+      "temporal_contrast": "Pretending to pour from something into something involving oil bottle, plate",
+      "contrast_publisher_interval": [
+        8.636288,
+        15.738718
+      ],
+      "reviewed_absent": "person puts the blue plate into an oven",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_8888",
+      "source_sha": "c7b12562e5d6c52793ab3d32372980b460d0bcab55beef28212dfc89e24991b9",
+      "index_sha": "551bb97224a7cbe65cd2338d9fc50adc7b2d7bc17d7893458b28c2e7b3ee11a6",
+      "event_id": 2,
+      "interval": [
+        8.636288,
+        15.738718
+      ],
+      "pts": [
+        9.003001,
+        11.003668,
+        13.504502,
+        15.505168
+      ],
+      "positive": "Pretending to pour from something into something involving oil bottle, plate",
+      "temporal_contrast": "Mixing something with something involving salad, fork",
+      "contrast_publisher_interval": [
+        15.938786,
+        25.342003
+      ],
+      "reviewed_absent": "person pours oil into a frying pan",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_8888",
+      "source_sha": "c7b12562e5d6c52793ab3d32372980b460d0bcab55beef28212dfc89e24991b9",
+      "index_sha": "551bb97224a7cbe65cd2338d9fc50adc7b2d7bc17d7893458b28c2e7b3ee11a6",
+      "event_id": 0,
+      "interval": [
+        1.667237,
+        4.401506
+      ],
+      "pts": [
+        2.000667,
+        2.500834,
+        3.501167,
+        4.001334
+      ],
+      "positive": "Tearing something into pieces involving vegetable leaf",
+      "temporal_contrast": "Lifting something and placing it back down involving vegetable leaf",
+      "contrast_publisher_interval": [
+        6.068743,
+        7.469222
+      ],
+      "reviewed_absent": "person drinks from the oil bottle",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_8888",
+      "source_sha": "c7b12562e5d6c52793ab3d32372980b460d0bcab55beef28212dfc89e24991b9",
+      "index_sha": "551bb97224a7cbe65cd2338d9fc50adc7b2d7bc17d7893458b28c2e7b3ee11a6",
+      "event_id": 1,
+      "interval": [
+        6.068743,
+        7.469222
+      ],
+      "pts": [
+        6.502167,
+        7.002334
+      ],
+      "positive": "Lifting something and placing it back down involving vegetable leaf",
+      "temporal_contrast": "Tearing something into pieces involving vegetable leaf",
+      "contrast_publisher_interval": [
+        1.667237,
+        4.401506
+      ],
+      "reviewed_absent": "person chops a cucumber on a cutting board",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1830",
+      "source_sha": "c30b1804a6475f473a82c16858eccd4ae9e75c21658d94fddf4a319818aab6f1",
+      "index_sha": "1231cbaba33156f3969f57329a6c5fcf518d979403e924288316f542f6984923",
+      "event_id": 7,
+      "interval": [
+        25.195624,
+        35.027249
+      ],
+      "pts": [
+        25.595734,
+        28.795201,
+        31.461423,
+        34.66089
+      ],
+      "positive": "Shuffling objects involving letter r, letter e, letter f",
+      "temporal_contrast": "Putting something into something involving jar jam, jar, bread slice, knife",
+      "contrast_publisher_interval": [
+        0.199965,
+        7.59868
+      ],
+      "reviewed_absent": "person rolls out dough on the red counter using a rolling pin",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1830",
+      "source_sha": "c30b1804a6475f473a82c16858eccd4ae9e75c21658d94fddf4a319818aab6f1",
+      "index_sha": "1231cbaba33156f3969f57329a6c5fcf518d979403e924288316f542f6984923",
+      "event_id": 0,
+      "interval": [
+        0.199965,
+        7.59868
+      ],
+      "pts": [
+        0.533244,
+        2.666222,
+        5.332445,
+        7.465422
+      ],
+      "positive": "Putting something into something involving jar jam, jar, bread slice, knife",
+      "temporal_contrast": "Spreading something involving knife, bread slice",
+      "contrast_publisher_interval": [
+        7.998611,
+        13.764276
+      ],
+      "reviewed_absent": "person wipes the red countertop with a sponge",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1830",
+      "source_sha": "c30b1804a6475f473a82c16858eccd4ae9e75c21658d94fddf4a319818aab6f1",
+      "index_sha": "1231cbaba33156f3969f57329a6c5fcf518d979403e924288316f542f6984923",
+      "event_id": 8,
+      "interval": [
+        7.998611,
+        13.764276
+      ],
+      "pts": [
+        7.998667,
+        9.5984,
+        11.731378,
+        13.331111
+      ],
+      "positive": "Spreading something involving knife, bread slice",
+      "temporal_contrast": "Putting something into something involving jar jam, jar, bread slice, knife",
+      "contrast_publisher_interval": [
+        0.199965,
+        7.59868
+      ],
+      "reviewed_absent": "person drinks from the white mug",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1830",
+      "source_sha": "c30b1804a6475f473a82c16858eccd4ae9e75c21658d94fddf4a319818aab6f1",
+      "index_sha": "1231cbaba33156f3969f57329a6c5fcf518d979403e924288316f542f6984923",
+      "event_id": 1,
+      "interval": [
+        14.66412,
+        16.297169
+      ],
+      "pts": [
+        14.930845,
+        15.464089,
+        15.997334
+      ],
+      "positive": "Putting something on top of something involving tomato piece, bread slice",
+      "temporal_contrast": "Putting something into something involving jar jam, jar, bread slice, knife",
+      "contrast_publisher_interval": [
+        0.199965,
+        7.59868
+      ],
+      "reviewed_absent": "person puts the plate in a microwave",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6169",
+      "source_sha": "a332af6d565fa9e5d35f1195c6b72b6df4178ca60f305c409f16738ae3d6d9ee",
+      "index_sha": "f062593ed4a90bc0dd8adb63dae0245a07ccd5433dbf049ff7ecbc67feff993e",
+      "event_id": 2,
+      "interval": [
+        2.531396,
+        7.194493
+      ],
+      "pts": [
+        2.664624,
+        4.263398,
+        5.329248,
+        6.928022
+      ],
+      "positive": "Writing or drawing something on a piece of paper involving marker, paper",
+      "temporal_contrast": "Covering something with something involving marker, cap",
+      "contrast_publisher_interval": [
+        15.155066,
+        16.920381
+      ],
+      "reviewed_absent": "person tears the sheet of white paper into two pieces",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6169",
+      "source_sha": "a332af6d565fa9e5d35f1195c6b72b6df4178ca60f305c409f16738ae3d6d9ee",
+      "index_sha": "f062593ed4a90bc0dd8adb63dae0245a07ccd5433dbf049ff7ecbc67feff993e",
+      "event_id": 6,
+      "interval": [
+        16.653919,
+        21.183785
+      ],
+      "pts": [
+        17.053592,
+        18.119442,
+        19.718216,
+        20.784066
+      ],
+      "positive": "Showing something to the camera involving paper",
+      "temporal_contrast": "Writing or drawing something on a piece of paper involving marker, paper",
+      "contrast_publisher_interval": [
+        2.531396,
+        7.194493
+      ],
+      "reviewed_absent": "person cuts a triangle out of the paper with scissors",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6169",
+      "source_sha": "a332af6d565fa9e5d35f1195c6b72b6df4178ca60f305c409f16738ae3d6d9ee",
+      "index_sha": "f062593ed4a90bc0dd8adb63dae0245a07ccd5433dbf049ff7ecbc67feff993e",
+      "event_id": 8,
+      "interval": [
+        22.782561,
+        25.180725
+      ],
+      "pts": [
+        22.915765,
+        23.448689,
+        24.514539,
+        25.047464
+      ],
+      "positive": "Putting something on top of something involving plastic rectangle shape, geometry scale",
+      "temporal_contrast": "Taking something out of something involving plastic triangle shape, plastic rectangle shape, hoodie",
+      "contrast_publisher_interval": [
+        21.317016,
+        22.749253
+      ],
+      "reviewed_absent": "person packs the colored shape pieces into a cardboard box",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6169",
+      "source_sha": "a332af6d565fa9e5d35f1195c6b72b6df4178ca60f305c409f16738ae3d6d9ee",
+      "index_sha": "f062593ed4a90bc0dd8adb63dae0245a07ccd5433dbf049ff7ecbc67feff993e",
+      "event_id": 5,
+      "interval": [
+        15.155066,
+        16.920381
+      ],
+      "pts": [
+        15.454818,
+        15.987743,
+        16.520667
+      ],
+      "positive": "Covering something with something involving marker, cap",
+      "temporal_contrast": "Writing or drawing something on a piece of paper involving marker, paper",
+      "contrast_publisher_interval": [
+        2.531396,
+        7.194493
+      ],
+      "reviewed_absent": "person wipes the table with a cloth",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_6169",
+      "source_sha": "a332af6d565fa9e5d35f1195c6b72b6df4178ca60f305c409f16738ae3d6d9ee",
+      "index_sha": "f062593ed4a90bc0dd8adb63dae0245a07ccd5433dbf049ff7ecbc67feff993e",
+      "event_id": 7,
+      "interval": [
+        21.317016,
+        22.749253
+      ],
+      "pts": [
+        21.849915,
+        22.38284
+      ],
+      "positive": "Taking something out of something involving plastic triangle shape, plastic rectangle shape, hoodie",
+      "temporal_contrast": "Putting something on top of something involving plastic rectangle shape, geometry scale",
+      "contrast_publisher_interval": [
+        22.782561,
+        25.180725
+      ],
+      "reviewed_absent": "person lights a candle",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5439",
+      "source_sha": "a1e29dc9e5b7839ac9e4a1ba24f2bea3069d89447a572c986bda681ca26e780a",
+      "index_sha": "fa1de445be88851d662b36834cdb421377bc6a15d133f0c9b8580288e847d1a8",
+      "event_id": 0,
+      "interval": [
+        1.7017,
+        6.4064
+      ],
+      "pts": [
+        2.002002,
+        3.503504,
+        4.504505,
+        6.006006
+      ],
+      "positive": "Turning something on involving lamp, lamp switch",
+      "temporal_contrast": "Turning something off involving lamp, lamp switch",
+      "contrast_publisher_interval": [
+        14.9149,
+        16.7167
+      ],
+      "reviewed_absent": "person opens the window shutters",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5439",
+      "source_sha": "a1e29dc9e5b7839ac9e4a1ba24f2bea3069d89447a572c986bda681ca26e780a",
+      "index_sha": "fa1de445be88851d662b36834cdb421377bc6a15d133f0c9b8580288e847d1a8",
+      "event_id": 12,
+      "interval": [
+        23.1231,
+        26.793433
+      ],
+      "pts": [
+        23.523524,
+        24.524525,
+        25.525526,
+        26.526527
+      ],
+      "positive": "Browsing through something involving book",
+      "temporal_contrast": "Opening something involving book",
+      "contrast_publisher_interval": [
+        7.007,
+        8.1081
+      ],
+      "reviewed_absent": "person removes the lampshade from the table lamp",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5439",
+      "source_sha": "a1e29dc9e5b7839ac9e4a1ba24f2bea3069d89447a572c986bda681ca26e780a",
+      "index_sha": "fa1de445be88851d662b36834cdb421377bc6a15d133f0c9b8580288e847d1a8",
+      "event_id": 11,
+      "interval": [
+        18.018,
+        20.687333
+      ],
+      "pts": [
+        18.018018,
+        19.019019,
+        19.51952,
+        20.520521
+      ],
+      "positive": "Pretending to unplug something from something involving wire, socket",
+      "temporal_contrast": "Turning something on involving lamp, lamp switch",
+      "contrast_publisher_interval": [
+        1.7017,
+        6.4064
+      ],
+      "reviewed_absent": "person puts the table lamp on the floor",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5439",
+      "source_sha": "a1e29dc9e5b7839ac9e4a1ba24f2bea3069d89447a572c986bda681ca26e780a",
+      "index_sha": "fa1de445be88851d662b36834cdb421377bc6a15d133f0c9b8580288e847d1a8",
+      "event_id": 10,
+      "interval": [
+        14.9149,
+        16.7167
+      ],
+      "pts": [
+        15.015015,
+        15.515516,
+        16.016016,
+        16.516517
+      ],
+      "positive": "Turning something off involving lamp, lamp switch",
+      "temporal_contrast": "Turning something on involving lamp, lamp switch",
+      "contrast_publisher_interval": [
+        1.7017,
+        6.4064
+      ],
+      "reviewed_absent": "person tears a page out of the book",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5439",
+      "source_sha": "a1e29dc9e5b7839ac9e4a1ba24f2bea3069d89447a572c986bda681ca26e780a",
+      "index_sha": "fa1de445be88851d662b36834cdb421377bc6a15d133f0c9b8580288e847d1a8",
+      "event_id": 19,
+      "interval": [
+        28.4284,
+        29.562867
+      ],
+      "pts": [
+        28.528529,
+        29.029029,
+        29.52953
+      ],
+      "positive": "Rotating something involving pen",
+      "temporal_contrast": "Hitting something against/with something involving pen, table",
+      "contrast_publisher_interval": [
+        13.4134,
+        14.481133
+      ],
+      "reviewed_absent": "person draws on the window shutters with a pen",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5121",
+      "source_sha": "2a06b948b8e25ffe35c332d1104737ccf5936fc8ece19600b228fafcf9e47875",
+      "index_sha": "9b030602086ba04fbd397477938cb6713e6310bed1b0f7426123b01a4390587b",
+      "event_id": 8,
+      "interval": [
+        28.227425,
+        34.882944
+      ],
+      "pts": [
+        28.595318,
+        30.602007,
+        32.608696,
+        34.615385
+      ],
+      "positive": "Mixing something with something involving egg white yolk, spoon",
+      "temporal_contrast": "Putting something into something involving salt flow, salt bottle, bowl, spoon",
+      "contrast_publisher_interval": [
+        21.371237,
+        24.414716
+      ],
+      "reviewed_absent": "person pours boiling water from the kettle into a drinking cup",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5121",
+      "source_sha": "2a06b948b8e25ffe35c332d1104737ccf5936fc8ece19600b228fafcf9e47875",
+      "index_sha": "9b030602086ba04fbd397477938cb6713e6310bed1b0f7426123b01a4390587b",
+      "event_id": 4,
+      "interval": [
+        13.913043,
+        18.829431
+      ],
+      "pts": [
+        14.046823,
+        15.551839,
+        17.056856,
+        18.561873
+      ],
+      "positive": "Putting something into something involving egg white yolk, bowl",
+      "temporal_contrast": "Breaking something involving egg, bowl",
+      "contrast_publisher_interval": [
+        9.09699,
+        12.341137
+      ],
+      "reviewed_absent": "person fries the egg in a frying pan on a stove",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5121",
+      "source_sha": "2a06b948b8e25ffe35c332d1104737ccf5936fc8ece19600b228fafcf9e47875",
+      "index_sha": "9b030602086ba04fbd397477938cb6713e6310bed1b0f7426123b01a4390587b",
+      "event_id": 7,
+      "interval": [
+        24.548495,
+        27.892977
+      ],
+      "pts": [
+        24.58194,
+        25.585284,
+        26.588629,
+        27.591973
+      ],
+      "positive": "Covering something with something involving salt bottle, lid",
+      "temporal_contrast": "Opening something involving salt bottle, lid",
+      "contrast_publisher_interval": [
+        18.862876,
+        20.234114
+      ],
+      "reviewed_absent": "person chops an onion with a knife",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5121",
+      "source_sha": "2a06b948b8e25ffe35c332d1104737ccf5936fc8ece19600b228fafcf9e47875",
+      "index_sha": "9b030602086ba04fbd397477938cb6713e6310bed1b0f7426123b01a4390587b",
+      "event_id": 3,
+      "interval": [
+        9.09699,
+        12.341137
+      ],
+      "pts": [
+        9.531773,
+        10.535117,
+        11.036789,
+        12.040134
+      ],
+      "positive": "Breaking something involving egg, bowl",
+      "temporal_contrast": "Putting something into something involving salt flow, salt bottle, bowl, spoon",
+      "contrast_publisher_interval": [
+        21.371237,
+        24.414716
+      ],
+      "reviewed_absent": "person wipes the tabletop clean with a cloth",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_5121",
+      "source_sha": "2a06b948b8e25ffe35c332d1104737ccf5936fc8ece19600b228fafcf9e47875",
+      "index_sha": "9b030602086ba04fbd397477938cb6713e6310bed1b0f7426123b01a4390587b",
+      "event_id": 1,
+      "interval": [
+        5.785953,
+        7.324415
+      ],
+      "pts": [
+        6.020067,
+        6.521739,
+        7.023411
+      ],
+      "positive": "Clapping hands",
+      "temporal_contrast": "Putting something into something involving salt flow, salt bottle, bowl, spoon",
+      "contrast_publisher_interval": [
+        21.371237,
+        24.414716
+      ],
+      "reviewed_absent": "person drinks from the clear glass",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_11388",
+      "source_sha": "71ee5ac7c4eef7e9449208d37540bfb0b1cc0c9f827e7978297b220e7874dad2",
+      "index_sha": "cc542ef3526d2e89b92642efa42a972926f45b1add83806656e9a778138ecaed",
+      "event_id": 1,
+      "interval": [
+        24.251058,
+        28.587561
+      ],
+      "pts": [
+        24.51798,
+        26.019081,
+        27.019815,
+        28.520915
+      ],
+      "positive": "Turning something off involving lamp, switch",
+      "temporal_contrast": "Turning something on involving lamp, switch",
+      "contrast_publisher_interval": [
+        4.169714,
+        8.439502
+      ],
+      "reviewed_absent": "person removes the decorative shade from the lamp",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_11388",
+      "source_sha": "71ee5ac7c4eef7e9449208d37540bfb0b1cc0c9f827e7978297b220e7874dad2",
+      "index_sha": "cc542ef3526d2e89b92642efa42a972926f45b1add83806656e9a778138ecaed",
+      "event_id": 0,
+      "interval": [
+        4.169714,
+        8.439502
+      ],
+      "pts": [
+        4.503302,
+        5.504036,
+        7.005137,
+        8.005871
+      ],
+      "positive": "Turning something on involving lamp, switch",
+      "temporal_contrast": "Turning something off involving lamp, switch",
+      "contrast_publisher_interval": [
+        24.251058,
+        28.587561
+      ],
+      "reviewed_absent": "person pours water into the blue container",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_11388",
+      "source_sha": "71ee5ac7c4eef7e9449208d37540bfb0b1cc0c9f827e7978297b220e7874dad2",
+      "index_sha": "cc542ef3526d2e89b92642efa42a972926f45b1add83806656e9a778138ecaed",
+      "event_id": 3,
+      "interval": [
+        12.976151,
+        16.912361
+      ],
+      "pts": [
+        13.00954,
+        14.010274,
+        15.511375,
+        16.512109
+      ],
+      "positive": "Putting something into something involving brush, glass",
+      "temporal_contrast": "Pretending to mix involving brush",
+      "contrast_publisher_interval": [
+        9.440233,
+        12.876078
+      ],
+      "reviewed_absent": "person removes the wall socket plate from the wall",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_11388",
+      "source_sha": "71ee5ac7c4eef7e9449208d37540bfb0b1cc0c9f827e7978297b220e7874dad2",
+      "index_sha": "cc542ef3526d2e89b92642efa42a972926f45b1add83806656e9a778138ecaed",
+      "event_id": 2,
+      "interval": [
+        9.440233,
+        12.876078
+      ],
+      "pts": [
+        9.506972,
+        10.507706,
+        11.50844,
+        12.509173
+      ],
+      "positive": "Pretending to mix involving brush",
+      "temporal_contrast": "Putting something into something involving brush, glass",
+      "contrast_publisher_interval": [
+        12.976151,
+        16.912361
+      ],
+      "reviewed_absent": "person lifts the lamp onto a different table",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_301",
+      "source_sha": "6603122ef9e504c640f45090bbbaf22f2911fd56a6b579ec15bc0162653b40ab",
+      "index_sha": "336e5a075819d521bce9097100a1f1d3275e8ce0ad4de35f98a4dfbaeb1db16f",
+      "event_id": 2,
+      "interval": [
+        9.239108,
+        14.502823
+      ],
+      "pts": [
+        9.27596,
+        10.821953,
+        12.883278,
+        14.429271
+      ],
+      "positive": "Pouring something from something into something involving bottle water, bottle, glass",
+      "temporal_contrast": "Covering something with something involving bottle, bottle cap",
+      "contrast_publisher_interval": [
+        14.576442,
+        16.637757
+      ],
+      "reviewed_absent": "person sits down on the pink chair",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_301",
+      "source_sha": "6603122ef9e504c640f45090bbbaf22f2911fd56a6b579ec15bc0162653b40ab",
+      "index_sha": "336e5a075819d521bce9097100a1f1d3275e8ce0ad4de35f98a4dfbaeb1db16f",
+      "event_id": 5,
+      "interval": [
+        20.392295,
+        24.404497
+      ],
+      "pts": [
+        20.613244,
+        21.643906,
+        23.1899,
+        24.220562
+      ],
+      "positive": "Pretending to unplug something from something involving plug, socket",
+      "temporal_contrast": "Pouring something from something into something involving bottle water, bottle, glass",
+      "contrast_publisher_interval": [
+        9.239108,
+        14.502823
+      ],
+      "reviewed_absent": "person removes the lampshade",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_301",
+      "source_sha": "6603122ef9e504c640f45090bbbaf22f2911fd56a6b579ec15bc0162653b40ab",
+      "index_sha": "336e5a075819d521bce9097100a1f1d3275e8ce0ad4de35f98a4dfbaeb1db16f",
+      "event_id": 0,
+      "interval": [
+        4.343485,
+        7.840359
+      ],
+      "pts": [
+        4.63798,
+        5.668642,
+        6.699304,
+        7.729967
+      ],
+      "positive": "Turning something on involving light, switch",
+      "temporal_contrast": "Turning something off involving light, switch",
+      "contrast_publisher_interval": [
+        17.116276,
+        19.876966
+      ],
+      "reviewed_absent": "person carries the pink chair out of the room",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_301",
+      "source_sha": "6603122ef9e504c640f45090bbbaf22f2911fd56a6b579ec15bc0162653b40ab",
+      "index_sha": "336e5a075819d521bce9097100a1f1d3275e8ce0ad4de35f98a4dfbaeb1db16f",
+      "event_id": 4,
+      "interval": [
+        17.116276,
+        19.876966
+      ],
+      "pts": [
+        17.521257,
+        18.036589,
+        19.067251,
+        19.582582
+      ],
+      "positive": "Turning something off involving light, switch",
+      "temporal_contrast": "Turning something on involving light, switch",
+      "contrast_publisher_interval": [
+        4.343485,
+        7.840359
+      ],
+      "reviewed_absent": "person places the lamp on a high shelf",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_301",
+      "source_sha": "6603122ef9e504c640f45090bbbaf22f2911fd56a6b579ec15bc0162653b40ab",
+      "index_sha": "336e5a075819d521bce9097100a1f1d3275e8ce0ad4de35f98a4dfbaeb1db16f",
+      "event_id": 3,
+      "interval": [
+        14.576442,
+        16.637757
+      ],
+      "pts": [
+        14.944602,
+        15.459933,
+        15.975264,
+        16.490595
+      ],
+      "positive": "Covering something with something involving bottle, bottle cap",
+      "temporal_contrast": "Pouring something from something into something involving bottle water, bottle, glass",
+      "contrast_publisher_interval": [
+        9.239108,
+        14.502823
+      ],
+      "reviewed_absent": "person writes on the floor with a marker",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3318",
+      "source_sha": "e4ac6f6aebf0dc7c7de1faef45332b10b1957b73a9a03ff3ab769b6b55a237f7",
+      "index_sha": "3c701fc47c49a207a9a09965e952fd01dd4c55e2748a98c1232df5acce797fb4",
+      "event_id": 0,
+      "interval": [
+        3.006412,
+        12.599904
+      ],
+      "pts": [
+        3.040232,
+        6.080465,
+        9.120697,
+        12.16093
+      ],
+      "positive": "Pretending to break something involving egg",
+      "temporal_contrast": "Mixing something with something involving egg, salt, fork",
+      "contrast_publisher_interval": [
+        23.510814,
+        28.138661
+      ],
+      "reviewed_absent": "person types on the laptop keyboard",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3318",
+      "source_sha": "e4ac6f6aebf0dc7c7de1faef45332b10b1957b73a9a03ff3ab769b6b55a237f7",
+      "index_sha": "3c701fc47c49a207a9a09965e952fd01dd4c55e2748a98c1232df5acce797fb4",
+      "event_id": 6,
+      "interval": [
+        17.295311,
+        22.767656
+      ],
+      "pts": [
+        17.734689,
+        19.254805,
+        20.774921,
+        22.295038
+      ],
+      "positive": "Putting something into something involving salt, box, cup, spoon",
+      "temporal_contrast": "Mixing something with something involving egg, salt, fork",
+      "contrast_publisher_interval": [
+        23.510814,
+        28.138661
+      ],
+      "reviewed_absent": "person throws an orange across the room",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3318",
+      "source_sha": "e4ac6f6aebf0dc7c7de1faef45332b10b1957b73a9a03ff3ab769b6b55a237f7",
+      "index_sha": "3c701fc47c49a207a9a09965e952fd01dd4c55e2748a98c1232df5acce797fb4",
+      "event_id": 5,
+      "interval": [
+        23.510814,
+        28.138661
+      ],
+      "pts": [
+        23.815154,
+        25.33527,
+        26.348681,
+        27.868797
+      ],
+      "positive": "Mixing something with something involving egg, salt, fork",
+      "temporal_contrast": "Putting something into something involving salt, box, cup, spoon",
+      "contrast_publisher_interval": [
+        17.295311,
+        22.767656
+      ],
+      "reviewed_absent": "person puts the bowl into a microwave",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_3318",
+      "source_sha": "e4ac6f6aebf0dc7c7de1faef45332b10b1957b73a9a03ff3ab769b6b55a237f7",
+      "index_sha": "3c701fc47c49a207a9a09965e952fd01dd4c55e2748a98c1232df5acce797fb4",
+      "event_id": 2,
+      "interval": [
+        15.707656,
+        16.721053
+      ],
+      "pts": [
+        15.707867,
+        16.214573
+      ],
+      "positive": "Opening something involving box, box lid",
+      "temporal_contrast": "Putting something into something involving salt, box, cup, spoon",
+      "contrast_publisher_interval": [
+        17.295311,
+        22.767656
+      ],
+      "reviewed_absent": "person washes a mug under a running sink tap",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9865",
+      "source_sha": "7bb50afbc4542c94e9e22053adbecb44613b589ee27331df1049a3587a94f61a",
+      "index_sha": "f44e8ce3ba6fef1bebbb2bd75a9aa25a8c7af2904477b49b708d2e3f86362aa2",
+      "event_id": 7,
+      "interval": [
+        26.866667,
+        28.9
+      ],
+      "pts": [
+        27.0,
+        27.5,
+        28.0,
+        28.5
+      ],
+      "positive": "Putting something into something involving fork, bottle",
+      "temporal_contrast": "Putting something on top of something involving fork, table",
+      "contrast_publisher_interval": [
+        13.3,
+        14.366667
+      ],
+      "reviewed_absent": "person drinks from the green bottle",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9865",
+      "source_sha": "7bb50afbc4542c94e9e22053adbecb44613b589ee27331df1049a3587a94f61a",
+      "index_sha": "f44e8ce3ba6fef1bebbb2bd75a9aa25a8c7af2904477b49b708d2e3f86362aa2",
+      "event_id": 0,
+      "interval": [
+        0.7,
+        2.666667
+      ],
+      "pts": [
+        1.0,
+        1.5,
+        2.0,
+        2.5
+      ],
+      "positive": "Putting something on top of something involving book, table",
+      "temporal_contrast": "Dropping something on top of something involving charger cable, book",
+      "contrast_publisher_interval": [
+        8.6,
+        10.266667
+      ],
+      "reviewed_absent": "person sprays perfume into the air",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9865",
+      "source_sha": "7bb50afbc4542c94e9e22053adbecb44613b589ee27331df1049a3587a94f61a",
+      "index_sha": "f44e8ce3ba6fef1bebbb2bd75a9aa25a8c7af2904477b49b708d2e3f86362aa2",
+      "event_id": 2,
+      "interval": [
+        8.6,
+        10.266667
+      ],
+      "pts": [
+        9.0,
+        9.5,
+        10.0
+      ],
+      "positive": "Dropping something on top of something involving charger cable, book",
+      "temporal_contrast": "Putting something on top of something involving book, table",
+      "contrast_publisher_interval": [
+        0.7,
+        2.666667
+      ],
+      "reviewed_absent": "person opens the blue book and reads it",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_9865",
+      "source_sha": "7bb50afbc4542c94e9e22053adbecb44613b589ee27331df1049a3587a94f61a",
+      "index_sha": "f44e8ce3ba6fef1bebbb2bd75a9aa25a8c7af2904477b49b708d2e3f86362aa2",
+      "event_id": 6,
+      "interval": [
+        24.4,
+        25.633333
+      ],
+      "pts": [
+        24.5,
+        25.0,
+        25.5
+      ],
+      "positive": "Lifting something and placing it back down involving fork",
+      "temporal_contrast": "Putting something on top of something involving fork, table",
+      "contrast_publisher_interval": [
+        13.3,
+        14.366667
+      ],
+      "reviewed_absent": "person plugs the charging cable into a wall socket",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1454",
+      "source_sha": "9d111d352aadd06e4a6ae4b5d2e9234b49e2b887e279c7a00c31667e23e31a74",
+      "index_sha": "881af222b70776c51287418a7db3f1b0deb2a8b9abb89880cddd88038c483bd3",
+      "event_id": 1,
+      "interval": [
+        7.231417,
+        13.596396
+      ],
+      "pts": [
+        7.464676,
+        9.597441,
+        11.197014,
+        13.329779
+      ],
+      "positive": "Browsing through something involving book",
+      "temporal_contrast": "Putting something on top of something involving book, box lid",
+      "contrast_publisher_interval": [
+        16.795548,
+        18.528422
+      ],
+      "reviewed_absent": "person lifts the blue plastic storage bin lid",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1454",
+      "source_sha": "9d111d352aadd06e4a6ae4b5d2e9234b49e2b887e279c7a00c31667e23e31a74",
+      "index_sha": "881af222b70776c51287418a7db3f1b0deb2a8b9abb89880cddd88038c483bd3",
+      "event_id": 5,
+      "interval": [
+        22.893932,
+        25.393269
+      ],
+      "pts": [
+        22.927219,
+        23.460411,
+        24.526793,
+        25.059984
+      ],
+      "positive": "Putting something on top of something involving book, box lid",
+      "temporal_contrast": "Browsing through something involving book",
+      "contrast_publisher_interval": [
+        7.231417,
+        13.596396
+      ],
+      "reviewed_absent": "person removes the lampshade from the lamp",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1454",
+      "source_sha": "9d111d352aadd06e4a6ae4b5d2e9234b49e2b887e279c7a00c31667e23e31a74",
+      "index_sha": "881af222b70776c51287418a7db3f1b0deb2a8b9abb89880cddd88038c483bd3",
+      "event_id": 2,
+      "interval": [
+        13.663045,
+        15.32927
+      ],
+      "pts": [
+        13.86297,
+        14.396161,
+        14.929352
+      ],
+      "positive": "Closing something involving book",
+      "temporal_contrast": "Browsing through something involving book",
+      "contrast_publisher_interval": [
+        7.231417,
+        13.596396
+      ],
+      "reviewed_absent": "person tears a page out of the book",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    },
+    {
+      "source": "video_1454",
+      "source_sha": "9d111d352aadd06e4a6ae4b5d2e9234b49e2b887e279c7a00c31667e23e31a74",
+      "index_sha": "881af222b70776c51287418a7db3f1b0deb2a8b9abb89880cddd88038c483bd3",
+      "event_id": 0,
+      "interval": [
+        0.866437,
+        2.432689
+      ],
+      "pts": [
+        1.066382,
+        1.599573,
+        2.132765
+      ],
+      "positive": "Turning something on involving table lamp, switch",
+      "temporal_contrast": "Browsing through something involving book",
+      "contrast_publisher_interval": [
+        7.231417,
+        13.596396
+      ],
+      "reviewed_absent": "person drinks from the small carton",
+      "review_scope": "sampled visible scene, not exhaustive absence"
+    }
+  ],
+  "external_rows": [
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "positive": "Human places organizing basket into cardboard box",
+      "negative": "Robot lifts a printed circuit board",
+      "pts": [
+        19.2,
+        20.1,
+        21.0,
+        21.9
+      ],
+      "raw": [
+        0.2568233013153076,
+        0.2766408324241638
+      ],
+      "adapted": [
+        0.18820247054100037,
+        0.16924917697906494
+      ]
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "positive": "Robot lifts green printed circuit board and carries it toward the human",
+      "negative": "Human hands a beverage can to the robot",
+      "pts": [
+        11.1,
+        13.2,
+        15.6,
+        17.7
+      ],
+      "raw": [
+        0.24418585002422333,
+        0.2457038015127182
+      ],
+      "adapted": [
+        0.16573747992515564,
+        0.15568478405475616
+      ]
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "positive": "Close-up of bicycle front chainring and rotating pedal",
+      "negative": "Cyclist riding bicycle outdoors",
+      "pts": [
+        60.5,
+        70.5,
+        80.25,
+        90.25
+      ],
+      "raw": [
+        0.31063953042030334,
+        0.2650647759437561
+      ],
+      "adapted": [
+        0.226114422082901,
+        0.17855128645896912
+      ]
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "positive": "Wide side view of bicycle rear wheel and rotating pedals",
+      "negative": "Cyclist riding bicycle outdoors",
+      "pts": [
+        0.0,
+        8.0,
+        16.25,
+        24.25
+      ],
+      "raw": [
+        0.2895803153514862,
+        0.2444087117910385
+      ],
+      "adapted": [
+        0.1890038251876831,
+        0.15088261663913727
+      ]
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "positive": "Rabbit lifts a piece of food from the bowl",
+      "negative": "A second rabbit enters the enclosure",
+      "pts": [
+        43.12,
+        43.4,
+        43.96,
+        44.24
+      ],
+      "raw": [
+        0.3040602207183838,
+        0.26981160044670105
+      ],
+      "adapted": [
+        0.21914583444595337,
+        0.22251765429973602
+      ]
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "positive": "Rabbit putting its muzzle into a food bowl",
+      "negative": "A second rabbit enters the enclosure",
+      "pts": [
+        38.64,
+        40.32,
+        41.72,
+        43.4
+      ],
+      "raw": [
+        0.2982829809188843,
+        0.26893186569213867
+      ],
+      "adapted": [
+        0.23716586828231812,
+        0.22164970636367798
+      ]
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "positive": "Hummingbird hovering in front of red feeder, beak away from feeder",
+      "negative": "Butterfly landing on red feeder",
+      "pts": [
+        0.0,
+        9.066,
+        18.4,
+        27.466
+      ],
+      "raw": [
+        0.31963109970092773,
+        0.28705519437789917
+      ],
+      "adapted": [
+        0.2027064859867096,
+        0.20625364780426025
+      ]
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "positive": "Hummingbird flying upward and away from feeder",
+      "negative": "Butterfly landing on red feeder",
+      "pts": [
+        52.0,
+        54.933,
+        58.133,
+        61.066
+      ],
+      "raw": [
+        0.3062114119529724,
+        0.28964918851852417
+      ],
+      "adapted": [
+        0.22454392910003662,
+        0.21436668932437897
+      ]
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "positive": "Handling black glasses pouch in both hands",
+      "negative": "Tightening a screw in the desk organizer",
+      "pts": [
+        22.133333,
+        23.466667,
+        24.533333,
+        25.866667
+      ],
+      "raw": [
+        0.230362206697464,
+        0.25250664353370667
+      ],
+      "adapted": [
+        0.1932840794324875,
+        0.20448899269104004
+      ]
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "positive": "Standing beside the motorcycle holding the handlebar",
+      "negative": "Inflating the tire with an air hose",
+      "pts": [
+        34.133333,
+        38.4,
+        42.666667,
+        46.933333
+      ],
+      "raw": [
+        0.2533586621284485,
+        0.2509934604167938
+      ],
+      "adapted": [
+        0.20024988055229187,
+        0.19672350585460663
+      ]
+    }
+  ],
+  "note": "No claim of whole-video absence, localization, or model promotion. External dev pairs reused from prior research, untouched challenge not read."
+}

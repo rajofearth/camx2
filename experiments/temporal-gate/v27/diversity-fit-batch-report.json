@@ -1,0 +1,230 @@
+{
+  "status": "fit-only source preparation, no new optimization or held evaluation",
+  "manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+  "selection": "diversity-and-supported-classes",
+  "planned": [
+    {
+      "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+      "source_bytes": 70239386,
+      "group": "2018-03-12/G419",
+      "provider_empty": true
+    },
+    {
+      "clip": "2018-03-11.17-10-04.17-15-04.school.G300",
+      "source_bytes": 140001374,
+      "group": "2018-03-11/G300",
+      "provider_empty": false
+    },
+    {
+      "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+      "source_bytes": 176796218,
+      "group": "2018-03-12/G505",
+      "provider_empty": false
+    },
+    {
+      "clip": "2018-03-11.14-00-00.14-05-00.school.G299",
+      "source_bytes": 158891766,
+      "group": "2018-03-11/G299",
+      "provider_empty": false
+    },
+    {
+      "clip": "2018-03-11.17-15-00.17-20-00.school.G330",
+      "source_bytes": 177051948,
+      "group": "2018-03-11/G330",
+      "provider_empty": false
+    }
+  ],
+  "completed": [
+    {
+      "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+      "group": "2018-03-12/G419",
+      "source_bytes": 70239386,
+      "decoded_native_frames": 9001,
+      "actual_sample_pts": 1125,
+      "valid_anchors": 297,
+      "cache_bytes": 5568220,
+      "source_sha256": "acd74d17885a867a53ae2e1519c3825666bd637a1a4b4ce4bfe2d1fbd550c481",
+      "cache_sha256": "0740f17c74c7456fc3120bf40b7b7aeee961d2b07ac58203d56fea01f9c1eef7"
+    },
+    {
+      "clip": "2018-03-11.17-10-04.17-15-04.school.G300",
+      "group": "2018-03-11/G300",
+      "source_bytes": 140001374,
+      "decoded_native_frames": 9000,
+      "actual_sample_pts": 1125,
+      "valid_anchors": 297,
+      "cache_bytes": 5620305,
+      "source_sha256": "95377fd72f36f09d184e3c0ee1746433d6a7a839d0b7cf4f54f52a8930f9713b",
+      "cache_sha256": "a200bfe516b3fc0d73d6cc5eeea170e76b8d0261ded386cfb885681bc3b7ce2c"
+    },
+    {
+      "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+      "group": "2018-03-12/G505",
+      "source_bytes": 176796218,
+      "decoded_native_frames": 9000,
+      "actual_sample_pts": 1125,
+      "valid_anchors": 297,
+      "cache_bytes": 5629950,
+      "source_sha256": "2944bdc3eb71bd97c6818654f80560ffe636ecba580ae757d2b787306a0c0ccd",
+      "cache_sha256": "2a87cd99431b006465a54020f03efe5dce9b04772328016f3ce975d65e2be54a"
+    },
+    {
+      "clip": "2018-03-11.14-00-00.14-05-00.school.G299",
+      "group": "2018-03-11/G299",
+      "source_bytes": 158891766,
+      "decoded_native_frames": 9007,
+      "actual_sample_pts": 1126,
+      "valid_anchors": 297,
+      "cache_bytes": 5663623,
+      "source_sha256": "d2ccfe678761e0acb11a29ca84f6a9cced67d49d8a26f838f9240d4352eecb5d",
+      "cache_sha256": "2b4bf5dcb0a18687ebb4979820eca3dae5d2d3e75c5178b99807d4aaeb36df00"
+    },
+    {
+      "clip": "2018-03-11.17-15-00.17-20-00.school.G330",
+      "group": "2018-03-11/G330",
+      "source_bytes": 177051948,
+      "decoded_native_frames": 9006,
+      "actual_sample_pts": 1126,
+      "valid_anchors": 297,
+      "cache_bytes": 5602743,
+      "source_sha256": "9f78fb18dd528f173acd72ece4d26d9c8a3380bfa644bf4e62a2d75d46e50288",
+      "cache_sha256": "c295d3f42ff0895887653b3591e3854209899b5ce72c0841564d89d3af954fdf"
+    }
+  ],
+  "counts": {
+    "clips": 13,
+    "groups": 13,
+    "native_frames": 117029,
+    "actual_sample_pts": 14628,
+    "actual_anchors": 3861,
+    "source_bytes": 1846544980,
+    "cache_bytes": 69957944,
+    "per_class": {
+      "person_closes_vehicle_door": {
+        "provider_intervals": 17,
+        "observed_intervals": 17,
+        "positive_groups": 7,
+        "positive_anchors": 35,
+        "reviewed_negative_anchors": 15,
+        "reviewed_negative_groups": 2,
+        "provisional_support": false
+      },
+      "person_enters_scene_through_structure": {
+        "provider_intervals": 82,
+        "observed_intervals": 81,
+        "positive_groups": 6,
+        "positive_anchors": 124,
+        "reviewed_negative_anchors": 15,
+        "reviewed_negative_groups": 2,
+        "provisional_support": false
+      },
+      "person_enters_vehicle": {
+        "provider_intervals": 15,
+        "observed_intervals": 15,
+        "positive_groups": 6,
+        "positive_anchors": 80,
+        "reviewed_negative_anchors": 15,
+        "reviewed_negative_groups": 2,
+        "provisional_support": false
+      },
+      "person_opens_vehicle_door": {
+        "provider_intervals": 16,
+        "observed_intervals": 16,
+        "positive_groups": 7,
+        "positive_anchors": 35,
+        "reviewed_negative_anchors": 15,
+        "reviewed_negative_groups": 2,
+        "provisional_support": false
+      },
+      "person_talks_to_person": {
+        "provider_intervals": 153,
+        "observed_intervals": 153,
+        "positive_groups": 9,
+        "positive_anchors": 854,
+        "reviewed_negative_anchors": 15,
+        "reviewed_negative_groups": 2,
+        "provisional_support": false
+      },
+      "vehicle_turns_right": {
+        "provider_intervals": 11,
+        "observed_intervals": 11,
+        "positive_groups": 5,
+        "positive_anchors": 45,
+        "reviewed_negative_anchors": 15,
+        "reviewed_negative_groups": 2,
+        "provisional_support": false
+      }
+    }
+  },
+  "distinct_cameras": 10,
+  "all_annotated_events": 838,
+  "remaining_fit": 83,
+  "raw_media_remaining": false,
+  "source_cache_ids": [
+    {
+      "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+      "source_sha256": "9f2c07027730921c1484cddbce488446aa98c1a9cb9c24dad0ea517f126dc93e",
+      "cache_sha256": "8c482da79e4eee0f82e5d54443d7234d5fc0dcbacb1825200977853260c528b9"
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.bus.G340",
+      "source_sha256": "7819a74a6c4e089dcf80d834de58366fefd779105f327538df3dc691fc06cba8",
+      "cache_sha256": "51d908df6125ee26f3bf4e70c818c2ddf5375c190ff96cfa81ff61a4fc549756"
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G638",
+      "source_sha256": "efd1a3fbbf948b1f1b41ef56254c854ec9a95f383ce3a0de6bd4a93fcebec735",
+      "cache_sha256": "7103a475af948c6c7fd48e0aebc8f491d154381f823669c5675d64e27f3754a0"
+    },
+    {
+      "clip": "2018-03-11.14-00-00.14-05-00.school.G299",
+      "source_sha256": "d2ccfe678761e0acb11a29ca84f6a9cced67d49d8a26f838f9240d4352eecb5d",
+      "cache_sha256": "2b4bf5dcb0a18687ebb4979820eca3dae5d2d3e75c5178b99807d4aaeb36df00"
+    },
+    {
+      "clip": "2018-03-11.14-20-00.14-25-00.school.G638",
+      "source_sha256": "b8b777ec1c5c9811a4378e8850afc51e3424c7620b1c49b23bcb0a6a3a21288c",
+      "cache_sha256": "fdc4d07163cf9d25d79eb0ea521c1962abf4b32831514d45e5c3af1b2641d0ca"
+    },
+    {
+      "clip": "2018-03-11.16-35-00.16-40-00.school.G639",
+      "source_sha256": "24caca00faa5542c11dbe13673c3a2604411b88264f26c454c145624a989dcef",
+      "cache_sha256": "be78a58607827e76e8899a4b687a8aa7f4e9cca746f8b60d4f84d029d2fc18d3"
+    },
+    {
+      "clip": "2018-03-11.17-10-04.17-15-04.school.G300",
+      "source_sha256": "95377fd72f36f09d184e3c0ee1746433d6a7a839d0b7cf4f54f52a8930f9713b",
+      "cache_sha256": "a200bfe516b3fc0d73d6cc5eeea170e76b8d0261ded386cfb885681bc3b7ce2c"
+    },
+    {
+      "clip": "2018-03-11.17-15-00.17-20-00.school.G330",
+      "source_sha256": "9f78fb18dd528f173acd72ece4d26d9c8a3380bfa644bf4e62a2d75d46e50288",
+      "cache_sha256": "c295d3f42ff0895887653b3591e3854209899b5ce72c0841564d89d3af954fdf"
+    },
+    {
+      "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+      "source_sha256": "2944bdc3eb71bd97c6818654f80560ffe636ecba580ae757d2b787306a0c0ccd",
+      "cache_sha256": "2a87cd99431b006465a54020f03efe5dce9b04772328016f3ce975d65e2be54a"
+    },
+    {
+      "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+      "source_sha256": "acd74d17885a867a53ae2e1519c3825666bd637a1a4b4ce4bfe2d1fbd550c481",
+      "cache_sha256": "0740f17c74c7456fc3120bf40b7b7aeee961d2b07ac58203d56fea01f9c1eef7"
+    },
+    {
+      "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+      "source_sha256": "03bda6b2ca832ac0eba7719ed6238664033819b6d1a6092a4b1fdf4871b59cb5",
+      "cache_sha256": "eb222da6fc64fc83b077d12cb7bbff92b267b6e1ca4f756f94e1f64a51e1e6aa"
+    },
+    {
+      "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+      "source_sha256": "8823980cf68a2f2f9574ccb883aab9de0bf7b52a52ba67265a30b9ad35eeb97a",
+      "cache_sha256": "ec27bc8a6480c5adfc9ebd246101015be75d5cb068e78a82318cf924b6780d32"
+    },
+    {
+      "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+      "source_sha256": "58cfab040b9b5523f86bdc143533582b6cae9d7900aad2b2768187622fa3c9c9",
+      "cache_sha256": "41138e86e55dd5d346818785f452e38e8f3afabf8f193c6f82cf8baecc002ad4"
+    }
+  ]
+}

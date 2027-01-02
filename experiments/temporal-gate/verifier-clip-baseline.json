@@ -1,0 +1,660 @@
+{
+  "protocol_sha256": "d2d61c8557c1d5769ac67526b0328457a2503a225ab65e29fbf3e902b38ba918",
+  "model": "CLIP fixed4 embeddings, mean cosine across 4 real frames",
+  "classifier": "one feature logistic trained only on development_train C1 fixed .5",
+  "coef": [
+    [
+      -0.08851491454856997
+    ]
+  ],
+  "intercept": [
+    0.022592463326266795
+  ],
+  "metrics": {
+    "development_train": {
+      "pairs": 20,
+      "pair_consistency": 9,
+      "pos_correct": 15,
+      "neg_correct": 12
+    },
+    "heldout_development": {
+      "pairs": 10,
+      "pair_consistency": 5,
+      "pos_correct": 5,
+      "neg_correct": 3
+    }
+  },
+  "wall_s": 3.0511239659999774,
+  "rows": [
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000000.mp4",
+      "source_sha256": "5fc2ff4b058564a4abff19c2cd1a62b31e8d841256086dc6c200f683abee533e",
+      "split": "heldout_development",
+      "positive": "Human places organizing basket into cardboard box",
+      "negative": "Robot lifts a printed circuit board",
+      "interval": [
+        19.0,
+        22.0
+      ],
+      "pts": [
+        19.2,
+        20.1,
+        21.0,
+        21.9
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2568233013153076,
+      "score_negative": 0.2766408324241638
+    },
+    {
+      "group": "habit-shared-lab-conservative",
+      "file": "habit_000030.mp4",
+      "source_sha256": "3c37095e0269b6e42a027607c5c6711321d859a8ae6730b57c3d19a21b11770d",
+      "split": "heldout_development",
+      "positive": "Robot lifts green printed circuit board and carries it toward the human",
+      "negative": "Human hands a beverage can to the robot",
+      "interval": [
+        11.0,
+        18.0
+      ],
+      "pts": [
+        11.1,
+        13.2,
+        15.6,
+        17.7
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24418586492538452,
+      "score_negative": 0.2457038164138794
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "file": "video_7351.mp4",
+      "source_sha256": "875e54a9295a0918061eacc1c7c477f200420c8000269e07ebc6781d716c08c3",
+      "split": "heldout_development",
+      "positive": "Shuffling objects",
+      "negative": "Cutting an orange with a knife",
+      "interval": [
+        14.797782,
+        19.997003
+      ],
+      "pts": [
+        14.931342,
+        16.531129,
+        18.130916,
+        19.730703
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.27042651176452637,
+      "score_negative": 0.2847450375556946
+    },
+    {
+      "group": "perception-break-egg-and-mix",
+      "file": "video_7351.mp4",
+      "source_sha256": "875e54a9295a0918061eacc1c7c477f200420c8000269e07ebc6781d716c08c3",
+      "split": "heldout_development",
+      "positive": "Putting something into something",
+      "negative": "Placing the bowl into an oven",
+      "interval": [
+        10.498427,
+        14.297857
+      ],
+      "pts": [
+        10.665245,
+        11.731769,
+        13.064925,
+        14.131449
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24165014922618866,
+      "score_negative": 0.25210386514663696
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "source_sha256": "f4cd7555ee3afe6cbdbab1e4f25ffc189600b134a3d30342d2d7e6f1c4f730e3",
+      "split": "heldout_development",
+      "positive": "Close-up of bicycle front chainring and rotating pedal",
+      "negative": "Cyclist riding bicycle outdoors",
+      "interval": [
+        60.5,
+        90.4
+      ],
+      "pts": [
+        60.5,
+        70.5,
+        80.25,
+        90.25
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.31063956022262573,
+      "score_negative": 0.2650648355484009
+    },
+    {
+      "group": "commons-schertzer-bicycle-drivetrain",
+      "file": "derailleur.ogv",
+      "source_sha256": "f4cd7555ee3afe6cbdbab1e4f25ffc189600b134a3d30342d2d7e6f1c4f730e3",
+      "split": "heldout_development",
+      "positive": "Wide side view of bicycle rear wheel and rotating pedals",
+      "negative": "Cyclist riding bicycle outdoors",
+      "interval": [
+        0,
+        24.5
+      ],
+      "pts": [
+        0.0,
+        8.0,
+        16.25,
+        24.25
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.28958022594451904,
+      "score_negative": 0.24440868198871613
+    },
+    {
+      "group": "perception-juggle-tear",
+      "file": "video_6677.mp4",
+      "source_sha256": "cd41109acd0af945e50213b843400835a44146c13a1d5fcd9309f588df53668e",
+      "split": "heldout_development",
+      "positive": "Tearing something into pieces",
+      "negative": "Using a hair dryer",
+      "interval": [
+        6.9069,
+        16.082733
+      ],
+      "pts": [
+        6.940274,
+        9.876543,
+        13.079746,
+        16.016016
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.23289203643798828,
+      "score_negative": 0.21137377619743347
+    },
+    {
+      "group": "perception-juggle-tear",
+      "file": "video_6677.mp4",
+      "source_sha256": "cd41109acd0af945e50213b843400835a44146c13a1d5fcd9309f588df53668e",
+      "split": "heldout_development",
+      "positive": "Juggling something",
+      "negative": "Using a hair dryer",
+      "interval": [
+        2.335667,
+        6.539867
+      ],
+      "pts": [
+        2.402402,
+        3.73707,
+        5.071738,
+        6.406406
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2561250329017639,
+      "score_negative": 0.21892784535884857
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "file": "video_5461.mp4",
+      "source_sha256": "b63104a9748bb49059d0a8b1c6ab01d99d9cf154ca80f15d4759f1fcf560433f",
+      "split": "heldout_development",
+      "positive": "Unplugging something from something",
+      "negative": "Juggling an orange",
+      "interval": [
+        12.600687,
+        13.575141
+      ],
+      "pts": [
+        12.634409,
+        12.903226,
+        13.172043,
+        13.44086
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2174050360918045,
+      "score_negative": 0.22623440623283386
+    },
+    {
+      "group": "perception-appliance-toggle",
+      "file": "video_5461.mp4",
+      "source_sha256": "b63104a9748bb49059d0a8b1c6ab01d99d9cf154ca80f15d4759f1fcf560433f",
+      "split": "heldout_development",
+      "positive": "Turning something on",
+      "negative": "Pouring liquid from a kettle into a mug",
+      "interval": [
+        18.649017,
+        21.26996
+      ],
+      "pts": [
+        18.817204,
+        19.623656,
+        20.430108,
+        21.236559
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.23277318477630615,
+      "score_negative": 0.22439011931419373
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "source_sha256": "32e385f82b5da669da2d49cbc74ebc0d2fca670110ef0ea880945a6bd83cf3b7",
+      "split": "development_train",
+      "positive": "Rabbit lifts a piece of food from the bowl",
+      "negative": "A second rabbit enters the enclosure",
+      "interval": [
+        43,
+        44.5
+      ],
+      "pts": [
+        43.12,
+        43.4,
+        43.96,
+        44.24
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.3040602207183838,
+      "score_negative": 0.26981163024902344
+    },
+    {
+      "group": "commons-fiver-rabbit",
+      "file": "rabbit.webm",
+      "source_sha256": "32e385f82b5da669da2d49cbc74ebc0d2fca670110ef0ea880945a6bd83cf3b7",
+      "split": "development_train",
+      "positive": "Rabbit putting its muzzle into a food bowl",
+      "negative": "A second rabbit enters the enclosure",
+      "interval": [
+        38.5,
+        43.5
+      ],
+      "pts": [
+        38.64,
+        40.32,
+        41.72,
+        43.4
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2982829511165619,
+      "score_negative": 0.2689318358898163
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "file": "video_11430.mp4",
+      "source_sha256": "9ff302072eddb3b94c282dbe6d2049c1ed03396a45ec718ad044056643d9bf0d",
+      "split": "development_train",
+      "positive": "Hitting something against/with something",
+      "negative": "Pouring liquid from a kettle into a mug",
+      "interval": [
+        11.1,
+        12.033333
+      ],
+      "pts": [
+        11.2,
+        11.466667,
+        11.733333,
+        12.0
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2140367329120636,
+      "score_negative": 0.19747406244277954
+    },
+    {
+      "group": "perception-paper-fold-clap",
+      "file": "video_11430.mp4",
+      "source_sha256": "9ff302072eddb3b94c282dbe6d2049c1ed03396a45ec718ad044056643d9bf0d",
+      "split": "development_train",
+      "positive": "Folding something",
+      "negative": "Juggling an orange",
+      "interval": [
+        18.8,
+        32.066667
+      ],
+      "pts": [
+        18.933333,
+        23.2,
+        27.733333,
+        32.0
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24208073318004608,
+      "score_negative": 0.23334775865077972
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "file": "video_7882.mp4",
+      "source_sha256": "6159ed76122f1d42d56422c0fb04ec67ff268f705b9bcae3912050e8fa262e09",
+      "split": "development_train",
+      "positive": "Tying something",
+      "negative": "Putting shoes inside a box",
+      "interval": [
+        14.503267,
+        20.699812
+      ],
+      "pts": [
+        14.7379,
+        16.613633,
+        18.757327,
+        20.63306
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24082618951797485,
+      "score_negative": 0.27411794662475586
+    },
+    {
+      "group": "perception-shoelace-tying",
+      "file": "video_7882.mp4",
+      "source_sha256": "6159ed76122f1d42d56422c0fb04ec67ff268f705b9bcae3912050e8fa262e09",
+      "split": "development_train",
+      "positive": "Pulling something",
+      "negative": "Removing a shoe from the foot",
+      "interval": [
+        21.570678,
+        23.814833
+      ],
+      "pts": [
+        21.704907,
+        22.240831,
+        23.044716,
+        23.58064
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.23050786554813385,
+      "score_negative": 0.27556419372558594
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "file": "video_9924.mp4",
+      "source_sha256": "265b55df9640b556a4fdf5d6371efa4c252eef7c7384b7e9a6532063a169b34d",
+      "split": "development_train",
+      "positive": "Pouring something from something into something",
+      "negative": "Stirring the glass with a spoon",
+      "interval": [
+        19.263083,
+        24.604665
+      ],
+      "pts": [
+        19.496561,
+        21.099018,
+        22.968552,
+        24.571009
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2400730848312378,
+      "score_negative": 0.2698083519935608
+    },
+    {
+      "group": "perception-test-script-hot-drink",
+      "file": "video_874.mp4",
+      "source_sha256": "886ebf346c66df12138b071c3d101be43f3f71470f361111af33b6535eb9ab12",
+      "split": "development_train",
+      "positive": "Lifting something and placing it back down",
+      "negative": "A car driving through the kitchen",
+      "interval": [
+        8.477618,
+        10.50414
+      ],
+      "pts": [
+        8.646604,
+        9.187017,
+        9.727429,
+        10.267842
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.22025619447231293,
+      "score_negative": 0.22226476669311523
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "source_sha256": "97de194c19e1a706e1a37137999ed0ed34bfa1e105920b30bcf2855218cea193",
+      "split": "development_train",
+      "positive": "Hummingbird hovering in front of red feeder, beak away from feeder",
+      "negative": "Butterfly landing on red feeder",
+      "interval": [
+        0,
+        27.5
+      ],
+      "pts": [
+        0.0,
+        9.066,
+        18.4,
+        27.466
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.3196311295032501,
+      "score_negative": 0.2870551645755768
+    },
+    {
+      "group": "commons-hummingbird-feeding",
+      "file": "hummingbird.webm",
+      "source_sha256": "97de194c19e1a706e1a37137999ed0ed34bfa1e105920b30bcf2855218cea193",
+      "split": "development_train",
+      "positive": "Hummingbird flying upward and away from feeder",
+      "negative": "Butterfly landing on red feeder",
+      "interval": [
+        52,
+        61.2
+      ],
+      "pts": [
+        52.0,
+        54.933,
+        58.133,
+        61.066
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.30621138215065,
+      "score_negative": 0.28964918851852417
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "file": "video_4091.mp4",
+      "source_sha256": "6450a7d6d68fbb933fb91f16fb924c2f7e18f5e5842d5d3e0de6667e357ce976",
+      "split": "development_train",
+      "positive": "Moving object(s) around",
+      "negative": "Drinking from a glass",
+      "interval": [
+        18.985633,
+        20.587233
+      ],
+      "pts": [
+        19.219219,
+        19.753086,
+        20.02002,
+        20.553887
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24429112672805786,
+      "score_negative": 0.29125553369522095
+    },
+    {
+      "group": "perception-table-object-arrangement",
+      "file": "video_4091.mp4",
+      "source_sha256": "6450a7d6d68fbb933fb91f16fb924c2f7e18f5e5842d5d3e0de6667e357ce976",
+      "split": "development_train",
+      "positive": "Holding something in a state",
+      "negative": "Drinking from a glass",
+      "interval": [
+        12.2122,
+        13.246567
+      ],
+      "pts": [
+        12.278946,
+        12.545879,
+        12.812813,
+        13.079746
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.23058904707431793,
+      "score_negative": 0.28704988956451416
+    },
+    {
+      "group": "perception-clothing-folding",
+      "file": "video_8514.mp4",
+      "source_sha256": "fdf2e842e60e0b14f0b4b5762cf298b4bb8af1accb1ac8caf9b01005dee88bc7",
+      "split": "development_train",
+      "positive": "Lifting something and placing it back down",
+      "negative": "Putting the folded shirts into a bag",
+      "interval": [
+        28.065107,
+        32.031194
+      ],
+      "pts": [
+        28.233396,
+        29.577844,
+        30.653401,
+        31.997849
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.22595751285552979,
+      "score_negative": 0.2712792158126831
+    },
+    {
+      "group": "perception-clothing-folding",
+      "file": "video_8514.mp4",
+      "source_sha256": "fdf2e842e60e0b14f0b4b5762cf298b4bb8af1accb1ac8caf9b01005dee88bc7",
+      "split": "development_train",
+      "positive": "Folding something",
+      "negative": "Cutting a shirt with scissors",
+      "interval": [
+        18.822108,
+        27.863442
+      ],
+      "pts": [
+        18.822264,
+        21.780048,
+        24.737833,
+        27.695617
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24007155001163483,
+      "score_negative": 0.27808085083961487
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_desk_wrist.mp4",
+      "source_sha256": "02dd52113d24070c4e1c3a7fd5b22f27632efe49086666bd57c1fd4b4c1bb75e",
+      "split": "development_train",
+      "positive": "Handling black glasses pouch in both hands",
+      "negative": "Tightening a screw in the desk organizer",
+      "interval": [
+        22.0,
+        26.0
+      ],
+      "pts": [
+        22.133333,
+        23.466667,
+        24.533333,
+        25.866667
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.23036223649978638,
+      "score_negative": 0.25250664353370667
+    },
+    {
+      "group": "nvidia-human1m-sample-shared-vendor",
+      "file": "stereo_repair.mp4",
+      "source_sha256": "694793f4a1f4426cb2be68a92ac720de11eb2cd81f3e3d422c0280a4719cc989",
+      "split": "development_train",
+      "positive": "Standing beside the motorcycle holding the handlebar",
+      "negative": "Inflating the tire with an air hose",
+      "interval": [
+        34.0,
+        47.0
+      ],
+      "pts": [
+        34.133333,
+        38.4,
+        42.666667,
+        46.933333
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2533586025238037,
+      "score_negative": 0.2509934902191162
+    },
+    {
+      "group": "perception-writing-paper",
+      "file": "video_8969.mp4",
+      "source_sha256": "f7f938d4f15daa157ef1650f1632e2cd802690418e13797954ea7bd548cc2f14",
+      "split": "development_train",
+      "positive": "Writing or drawing something on a piece of paper",
+      "negative": "Juggling an orange",
+      "interval": [
+        0.0,
+        4.830777
+      ],
+      "pts": [
+        0.0,
+        1.599147,
+        3.198294,
+        4.797441
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.2774199843406677,
+      "score_negative": 0.2383028268814087
+    },
+    {
+      "group": "perception-writing-paper",
+      "file": "video_6418.mp4",
+      "source_sha256": "045d794357e473c332f1ec56b741b3101d2f892791d831ebc290c0bb7bceea77",
+      "split": "development_train",
+      "positive": "Opening something",
+      "negative": "Cutting paper with scissors",
+      "interval": [
+        2.199448,
+        4.532196
+      ],
+      "pts": [
+        2.39936,
+        3.199147,
+        3.732338,
+        4.532125
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24769632518291473,
+      "score_negative": 0.2872212827205658
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "file": "video_10243.mp4",
+      "source_sha256": "a6505d41ea7f2d0167e35703c47632899e63255f2aeb0ffbde3de3ba67a05073",
+      "split": "development_train",
+      "positive": "Opening something",
+      "negative": "Wrapping the carton with tape",
+      "interval": [
+        1.635325,
+        3.170527
+      ],
+      "pts": [
+        1.868972,
+        2.135968,
+        2.66996,
+        2.936956
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.20785970985889435,
+      "score_negative": 0.19756950438022614
+    },
+    {
+      "group": "perception-box-packing-failed-close",
+      "file": "video_10243.mp4",
+      "source_sha256": "a6505d41ea7f2d0167e35703c47632899e63255f2aeb0ffbde3de3ba67a05073",
+      "split": "development_train",
+      "positive": "Putting something into something",
+      "negative": "Wrapping the carton with tape",
+      "interval": [
+        14.851418,
+        18.455807
+      ],
+      "pts": [
+        14.951774,
+        16.019758,
+        17.354738,
+        18.422721
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "score_positive": 0.24188347160816193,
+      "score_negative": 0.2518293559551239
+    }
+  ]
+}

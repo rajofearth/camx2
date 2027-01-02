@@ -1,0 +1,123 @@
+{
+  "derailleur.ogv.json": {
+    "source_duration_s": 90.416667,
+    "samples": 362,
+    "windows": 46,
+    "max_buffered_frames": 8,
+    "wall_s": 10.473085299999639,
+    "peak_rss_kib": 82712,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 27758
+  },
+  "hummingbird.webm.json": {
+    "source_duration_s": 61.299,
+    "samples": 230,
+    "windows": 31,
+    "max_buffered_frames": 8,
+    "wall_s": 6.147849449000205,
+    "peak_rss_kib": 82640,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 17389
+  },
+  "rabbit.webm.json": {
+    "source_duration_s": 86.603,
+    "samples": 310,
+    "windows": 44,
+    "max_buffered_frames": 8,
+    "wall_s": 7.753820195000117,
+    "peak_rss_kib": 82760,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 20056
+  },
+  "video_10993.mp4.json": {
+    "source_duration_s": 33.707106,
+    "samples": 125,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "wall_s": 42.22662226800003,
+    "peak_rss_kib": 82472,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 11832
+  },
+  "video_11430.mp4.json": {
+    "source_duration_s": 32.1,
+    "samples": 121,
+    "windows": 16,
+    "max_buffered_frames": 8,
+    "wall_s": 11.388122518000273,
+    "peak_rss_kib": 82732,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 9122
+  },
+  "video_2564.mp4.json": {
+    "source_duration_s": 31.753982,
+    "samples": 119,
+    "windows": 16,
+    "max_buffered_frames": 8,
+    "wall_s": 36.3868086829998,
+    "peak_rss_kib": 82800,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 11812
+  },
+  "video_3501.mp4.json": {
+    "source_duration_s": 34.95618,
+    "samples": 132,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "wall_s": 49.024160376000054,
+    "peak_rss_kib": 82564,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 11185
+  },
+  "video_5461.mp4.json": {
+    "source_duration_s": 31.754032,
+    "samples": 119,
+    "windows": 16,
+    "max_buffered_frames": 8,
+    "wall_s": 15.07011141799967,
+    "peak_rss_kib": 82720,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 10695
+  },
+  "video_6677.mp4.json": {
+    "source_duration_s": 30.263597,
+    "samples": 114,
+    "windows": 15,
+    "max_buffered_frames": 8,
+    "wall_s": 15.887539840000045,
+    "peak_rss_kib": 82472,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 9464
+  },
+  "video_874.mp4.json": {
+    "source_duration_s": 35.059277,
+    "samples": 130,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "wall_s": 25.413790215000063,
+    "peak_rss_kib": 82996,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 10940
+  },
+  "video_8969.mp4.json": {
+    "source_duration_s": 33.748667,
+    "samples": 127,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "wall_s": 16.36983873700001,
+    "peak_rss_kib": 82624,
+    "exact_prior_logits_pts": true,
+    "feature_dimension": 480,
+    "bytes": 10436
+  }
+}

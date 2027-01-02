@@ -1,0 +1,10 @@
+{
+  "status": "frozen_before_scoring",
+  "manifest_sha256": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "scope": "25 already consumed licensed development source clips, 15 conservative groups, one front viewpoint per HABIT episode; no independent holdout. Same model/features/thresholds as V9.",
+  "proposals": "for every actual fixed4 sample PTS as start, target length in [.5,1,2,4,8,16,32]s; end at first observed PTS at/after start+target or exact playback duration, retain if end-start>=.75*target and at least 1 observed frame. Deduplicate exact endpoints; query-independent. Oracle best IoU is coverage diagnostic only.",
+  "features": "fixed CLIP frame cosine mean/max/min/std, first/last, inside/outside boundary contrast (<=1s outside, use inside mean when missing), visual consecutive-feature change, log1p(duration), duration fraction, mean squared score. 12-dimensional fixed features; no supervision during extraction. Raw baseline mean cosine ranked with same proposals.",
+  "fit": "pointwise fold-only weighted standardization, regularized logistic C=.1, class balanced; positive label max IoU>=.5, negative max IoU<=.1, ignore ambiguous middle; per query weight equal. Raw mean cosine baseline likewise fold calibrated single scalar; threshold .5 fixed; candidate matches never assert verified presence.",
+  "ranking": "stable descending raw or learned score, temporal NMS IoU>.5, select top 3 ranked spans; candidate list at .5 threshold NMS, cap 10. Each repeated ground truth interval matched independently. Top1/top3 any IoU>=.3, mean per-event best IoU for thresholded candidates, macro group, false candidates on sampled absence, oracle ceiling, runtime, proposal counts. Compare matched source original 2-second baseline metrics, acknowledge different proposal coverage; no threshold search.",
+  "promotion": "development only; reject if independent gate unavailable, no default change, no claims of verified absence"
+}

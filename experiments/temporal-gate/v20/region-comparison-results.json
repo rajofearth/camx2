@@ -1,0 +1,1499 @@
+{
+  "status": "iterative inner development comparison only; no official holdout or external challenge",
+  "plan_sha256": "cb511478e7c6a152686675ac95bfab7107b6ceec267525028ddfe4c3cbfec116",
+  "fit_clips": 5,
+  "dev_clips": 5,
+  "fit_queries": 58,
+  "fit_positives": 586,
+  "hard_directional_contrast_rows": 189,
+  "metrics": {
+    "raw": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16
+    },
+    "region": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16
+    },
+    "detector": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16
+    },
+    "motion_roi": {
+      "positive_top1_point_hits": 0,
+      "positive_queries": 16
+    },
+    "scene": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16,
+      "ungated_iou50": 0,
+      "gated_iou50": 0,
+      "positive_candidates": 0,
+      "provider_empty_candidates": 0,
+      "provider_empty_queries": 15,
+      "oof_gate_rows": 58
+    },
+    "local": {
+      "positive_top1_point_hits": 1,
+      "positive_queries": 16,
+      "ungated_iou50": 0,
+      "gated_iou50": 0,
+      "positive_candidates": 0,
+      "provider_empty_candidates": 0,
+      "provider_empty_queries": 15,
+      "oof_gate_rows": 58
+    }
+  },
+  "per_query": [
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.school.G330",
+      "query": "person_talks_to_person",
+      "expected": [
+        [
+          0.066667,
+          17.1
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 8.633333,
+        "point_hit": true
+      },
+      "region": {
+        "top_pts": 130.2,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 23.633333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 130.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 8.633333,
+        "point_hit": true,
+        "segment": null,
+        "gate_probability": 0.4357783972422613,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 22.633333,
+        "point_hit": false,
+        "segment": [
+          22.633333,
+          23.133333
+        ],
+        "gate_probability": 0.4585407775941318,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "person_closes_vehicle_door",
+      "expected": [
+        [
+          13.933333,
+          16.1
+        ],
+        [
+          17.933333,
+          19.5
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 48.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 32.633333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          34.633333
+        ],
+        "gate_probability": 0.6203094709136441,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 0.566667,
+        "point_hit": false,
+        "segment": [
+          0.566667,
+          2.066667
+        ],
+        "gate_probability": 0.3853209608762823,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "person_exits_vehicle",
+      "expected": [
+        [
+          8.433333,
+          14.266667
+        ],
+        [
+          10.866667,
+          18.1
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 125.666667,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 125.666667,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 33.133333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          33.633333
+        ],
+        "gate_probability": 0.7616733185863478,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 0.566667,
+        "point_hit": false,
+        "segment": [
+          0.566667,
+          1.566667
+        ],
+        "gate_probability": 0.3943229734262713,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "person_opens_vehicle_door",
+      "expected": [
+        [
+          8.433333,
+          12.766667
+        ],
+        [
+          10.866667,
+          12.766667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 48.133333,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 48.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 32.633333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          34.633333
+        ],
+        "gate_probability": 0.6666535748117902,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 0.566667,
+        "point_hit": false,
+        "segment": [
+          0.566667,
+          2.066667
+        ],
+        "gate_probability": 0.39450801410216574,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_drops_off_person",
+      "expected": [
+        [
+          0.066667,
+          23.166667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 125.666667,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 33.133333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          34.633333
+        ],
+        "gate_probability": 0.5843760935892375,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 0.566667,
+        "point_hit": true,
+        "segment": [
+          0.566667,
+          2.066667
+        ],
+        "gate_probability": 0.4512003804232886,
+        "candidate": false,
+        "iou": 0.06493506493506492
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_starts",
+      "expected": [
+        [
+          22.266667,
+          24.933333
+        ],
+        [
+          43.366667,
+          46.3
+        ],
+        [
+          243.7,
+          245.766667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 49.133333,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 49.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 33.133333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          33.633333
+        ],
+        "gate_probability": 0.7694825654754515,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 19.133333,
+        "point_hit": false,
+        "segment": [
+          18.633333,
+          20.133333
+        ],
+        "gate_probability": 0.38117266716286474,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_stops",
+      "expected": [
+        [
+          39.7,
+          43.266667
+        ],
+        [
+          241.633333,
+          243.6
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 125.666667,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 125.666667,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 244.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 33.133333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          33.633333
+        ],
+        "gate_probability": 0.5912116113125296,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 19.133333,
+        "point_hit": false,
+        "segment": [
+          17.633333,
+          20.133333
+        ],
+        "gate_probability": 0.4287286935033669,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_turns_left",
+      "expected": [
+        [
+          25.733333,
+          30.033333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 49.133333,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 49.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 244.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 33.133333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          33.633333
+        ],
+        "gate_probability": 0.5486249180107142,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 19.133333,
+        "point_hit": false,
+        "segment": [
+          17.633333,
+          20.133333
+        ],
+        "gate_probability": 0.4134227772803859,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "query": "vehicle_turns_right",
+      "expected": [
+        [
+          44.4,
+          49.166667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 32.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 49.133333,
+        "point_hit": true
+      },
+      "detector": {
+        "top_pts": 49.133333,
+        "point_hit": true
+      },
+      "motion_roi": {
+        "top_pts": 239.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 33.133333,
+        "point_hit": false,
+        "segment": [
+          31.133333,
+          33.633333
+        ],
+        "gate_probability": 0.5205917032980779,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 19.133333,
+        "point_hit": false,
+        "segment": [
+          17.633333,
+          20.133333
+        ],
+        "gate_probability": 0.4321392916786894,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "hand_interacts_with_person",
+      "expected": [
+        [
+          154.066667,
+          156.0
+        ],
+        [
+          152.466667,
+          154.4
+        ],
+        [
+          129.833333,
+          131.1
+        ],
+        [
+          129.833333,
+          131.6
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 48.133333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 138.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 58.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 138.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 254.7,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.2979920386198693,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 149.7,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.21412091790763474,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_embraces_person",
+      "expected": [
+        [
+          220.933333,
+          244.633333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 254.2,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 219.2,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 282.7,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 219.2,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 254.2,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.4548774105273141,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 149.7,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.18782642209710237,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_enters_scene_through_structure",
+      "expected": [
+        [
+          102.666667,
+          104.7
+        ],
+        [
+          159.666667,
+          161.4
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 170.7,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 169.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 282.7,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 169.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 282.2,
+        "point_hit": false,
+        "segment": [
+          281.7,
+          282.7
+        ],
+        "gate_probability": 0.20812169942313238,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 149.7,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.1612638145856822,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_exits_scene_through_structure",
+      "expected": [
+        [
+          110.566667,
+          112.366667
+        ],
+        [
+          174.366667,
+          176.466667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 47.633333,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 41.633333,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 282.7,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 41.633333,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 254.2,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.26393332358898147,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 149.7,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.1686898676318453,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_opens_facility_door",
+      "expected": [
+        [
+          101.6,
+          102.966667
+        ],
+        [
+          110.566667,
+          112.366667
+        ],
+        [
+          174.366667,
+          176.333333
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 254.2,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 61.133333,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 58.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 61.133333,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 254.2,
+        "point_hit": false,
+        "segment": [
+          253.2,
+          255.7
+        ],
+        "gate_probability": 0.22377690679692236,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 58.133333,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.15132147074966273,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "query": "person_puts_down_object",
+      "expected": [
+        [
+          166.3,
+          167.266667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 80.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 107.666667,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 149.7,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 107.666667,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 254.2,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.36730843030754773,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 149.7,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.19861460628740127,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.bus.G506",
+      "query": "person_talks_to_person",
+      "expected": [
+        [
+          13.733333,
+          33.966667
+        ]
+      ],
+      "provider_empty_contrast": false,
+      "raw": {
+        "top_pts": 299.2,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 98.666667,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 244.2,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 98.666667,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 298.2,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.3756613421234864,
+        "candidate": false,
+        "iou": 0.0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7301998182938473,
+        "candidate": false,
+        "iou": 0.0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "hand_interacts_with_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 2.1,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.5488182841967357,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7895417098492498,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_closes_vehicle_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 195.2,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 195.2,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          107.166667,
+          110.166667
+        ],
+        "gate_probability": 0.5709770053158717,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7893616125683934,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_embraces_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 48.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.6555216953768,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7896874475800376,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_enters_scene_through_structure",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 166.2,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 227.7,
+        "point_hit": false,
+        "segment": [
+          227.2,
+          230.7
+        ],
+        "gate_probability": 0.49996467159224284,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7896337092071523,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_exits_scene_through_structure",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 15.633333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          108.666667,
+          109.666667
+        ],
+        "gate_probability": 0.38024859242584363,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7899720499784753,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_exits_vehicle",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.166667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 15.633333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 107.666667,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.4157946487580471,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7892661046872258,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_opens_facility_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 195.2,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 195.2,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          106.666667,
+          110.166667
+        ],
+        "gate_probability": 0.42138992913247514,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7892533568639662,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_opens_vehicle_door",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 195.2,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 195.2,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 130.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          107.166667,
+          110.166667
+        ],
+        "gate_probability": 0.6073496311117914,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7893812507009458,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_puts_down_object",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 231.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 231.7,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 93.166667,
+        "point_hit": false,
+        "segment": [
+          93.166667,
+          93.666667
+        ],
+        "gate_probability": 0.5301582789597156,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7891669938018565,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "person_talks_to_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 230.7,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.51476907006778,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7898308564565744,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_drops_off_person",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 82.666667,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 82.666667,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          107.666667,
+          109.666667
+        ],
+        "gate_probability": 0.5118294885089767,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7896799583378754,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_starts",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 15.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": null,
+        "gate_probability": 0.5629957224297567,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7891369818485315,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_stops",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 216.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 216.7,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          107.666667,
+          110.166667
+        ],
+        "gate_probability": 0.6794133542862546,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7890921444962078,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_turns_left",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 15.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          108.666667,
+          109.666667
+        ],
+        "gate_probability": 0.717400971637609,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7896700424994602,
+        "candidate": false,
+        "iou": 0
+      }
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "query": "vehicle_turns_right",
+      "expected": [],
+      "provider_empty_contrast": true,
+      "raw": {
+        "top_pts": 108.666667,
+        "point_hit": false
+      },
+      "region": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "detector": {
+        "top_pts": 15.133333,
+        "point_hit": false
+      },
+      "motion_roi": {
+        "top_pts": 251.7,
+        "point_hit": false
+      },
+      "scene": {
+        "top_pts": 108.666667,
+        "point_hit": false,
+        "segment": [
+          108.666667,
+          109.666667
+        ],
+        "gate_probability": 0.6396274738580386,
+        "candidate": false,
+        "iou": 0
+      },
+      "local": {
+        "top_pts": 0.0666667,
+        "point_hit": false,
+        "segment": [
+          0.0666667,
+          0.5666667
+        ],
+        "gate_probability": 0.7896120680151478,
+        "candidate": false,
+        "iou": 0
+      }
+    }
+  ],
+  "thresholds": {
+    "saliency": 0.5,
+    "presence": 0.8
+  },
+  "note": "Matched same source and PTS across scene and ROI. OOF calibration by clip with provider-empty weak negatives, directional contrasting annotated actions where present. Same facility/actor pool; prior dev used for iterative comparison, not unbiased final accuracy. No identity and no production weights."
+}

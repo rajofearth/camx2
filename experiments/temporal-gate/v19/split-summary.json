@@ -1,0 +1,31 @@
+{
+  "revision": "421841a75577b697c314e952e585aecbb1b99e17",
+  "reserved_date": "2018-03-15",
+  "reserved_cameras": [
+    "G326",
+    "G339",
+    "G341",
+    "G509"
+  ],
+  "split_counts": {
+    "quarantine-overlap": 414,
+    "training-eligible": 995,
+    "sealed-meva-internal": 34
+  },
+  "split_bytes": {
+    "quarantine-overlap": 61753794274,
+    "training-eligible": 133697666520,
+    "sealed-meva-internal": 5521925186
+  },
+  "nominal_seconds": {
+    "quarantine-overlap": 124186.0,
+    "training-eligible": 298449.0,
+    "sealed-meva-internal": 10200.0
+  },
+  "nominal_2Hz_frames": {
+    "quarantine-overlap": 248372.0,
+    "training-eligible": 596898.0,
+    "sealed-meva-internal": 20400.0
+  },
+  "warning": "nominal filename durations only; actual PTS and decoded/encoded samples counted separately. Camera/day disjoint, same facility and actors may overlap. No external generalization claim."
+}

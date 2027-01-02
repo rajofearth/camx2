@@ -1,0 +1,440 @@
+{
+  "status": "FROZEN before similarity scoring; train families pottery/rail/fish/robot; heldout families EVA and basketball",
+  "annotation_limit": "single-reviewer sampled visual labels, approximately ±1sec; no inference of fine motion or event occurrence between samples",
+  "sources": [
+    {
+      "file": "pottery.webm.npz",
+      "id": "pottery",
+      "group": "pottery-Ganesh Mohan T",
+      "split": "train",
+      "source_sha256": "e572629532b0ee1a7058e3198992fdbd30a3422a43913f683fd3c9cb64fe2a98",
+      "indexed_sha256": "e572629532b0ee1a7058e3198992fdbd30a3422a43913f683fd3c9cb64fe2a98",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Pottery_01.webm",
+      "license": "CC BY-SA 4.0",
+      "review": "portrait crop of sampled 1Hz source frames, 0-30s. Clay vessel stays on central wheel; hands intermittently enter and withdraw from upper left. No assertion of wheel-speed or exact hand contact.",
+      "queries": [
+        {
+          "text": "Hands appear to the left of a small clay vessel on a pottery wheel",
+          "intervals": [
+            [
+              0.0,
+              5.501
+            ],
+            [
+              13.003,
+              22.005
+            ],
+            [
+              24.006,
+              30.508
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The small clay vessel is visible on the central round pottery platform",
+          "intervals": [
+            [
+              0.0,
+              30.508
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The clay vessel is visible without hands in the frame",
+          "intervals": [
+            [
+              6.001,
+              12.503
+            ],
+            [
+              22.005,
+              24.006
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "A person lifts the completed clay vessel off the wheel",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A person paints the clay vessel with a paintbrush",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A person places the clay vessel inside a kiln",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        }
+      ]
+    },
+    {
+      "file": "rail.webm.npz",
+      "id": "rail",
+      "group": "rail-bpluke01",
+      "split": "train",
+      "source_sha256": "65a1504f1f3d88dfd1cfd55e5f4c4d82568f515618b836a42f2db48cbbb98f43",
+      "indexed_sha256": "65a1504f1f3d88dfd1cfd55e5f4c4d82568f515618b836a42f2db48cbbb98f43",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Amtrak_train_51_arriving_at_Thurmond.webm",
+      "license": "CC BY-SA 4.0",
+      "review": "fixed outdoor platform camera, all sampled frames. A distant headlight approaches, blue-and-silver locomotive front passes camera, locomotives then passenger car windows pass. No train-stop claim.",
+      "queries": [
+        {
+          "text": "A train headlight approaches from the distant railway tracks",
+          "intervals": [
+            [
+              6.6,
+              16.633
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The front of a blue and silver locomotive passes close to the platform",
+          "intervals": [
+            [
+              15.633000000000001,
+              18.133
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "Silver passenger coaches with rows of windows pass the platform",
+          "intervals": [
+            [
+              26.133,
+              30.133
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "A passenger boards the train through an open door",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "The train stops completely beside the platform",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A person crosses the railway tracks in front of the train",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        }
+      ]
+    },
+    {
+      "file": "fish.webm.npz",
+      "id": "fish",
+      "group": "fish-Earthwave Society",
+      "split": "train",
+      "source_sha256": "bf623603fb30635e60475269fabc1fc62752f0e3287b6aef94994280df940bfd",
+      "indexed_sha256": "bf623603fb30635e60475269fabc1fc62752f0e3287b6aef94994280df940bfd",
+      "source_page": "https://commons.wikimedia.org/wiki/File:American_paddlefish_filter_feeding.webm",
+      "license": "CC BY-SA 3.0",
+      "review": "aquarium footage, sampled facing and profile views. Mouth opening is visible but food capture not independently resolved. Repeated frontal views, lateral profiles and a wider shot at end. No inferred fish count.",
+      "queries": [
+        {
+          "text": "The paddlefish faces toward the camera with its open mouth visible",
+          "intervals": [
+            [
+              2.002,
+              3.504
+            ],
+            [
+              6.507,
+              8.509
+            ],
+            [
+              11.011,
+              13.013
+            ],
+            [
+              15.015,
+              16.517
+            ],
+            [
+              19.019,
+              21.021
+            ],
+            [
+              23.023,
+              24.525
+            ],
+            [
+              27.027,
+              28.529
+            ],
+            [
+              31.031,
+              32.533
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The paddlefish swims across the frame in side profile",
+          "intervals": [
+            [
+              0.0,
+              2.002
+            ],
+            [
+              4.004,
+              6.006
+            ],
+            [
+              9.009,
+              11.011
+            ],
+            [
+              13.013,
+              15.015
+            ],
+            [
+              17.017,
+              19.019
+            ],
+            [
+              21.021,
+              23.023
+            ],
+            [
+              25.025,
+              27.027
+            ],
+            [
+              29.029,
+              30.531
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The paddlefish is seen from farther away with most of its body visible",
+          "intervals": [
+            [
+              33.033,
+              35.035
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "A fish leaps out of the water",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A diver swims alongside the paddlefish",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A person reaches into the aquarium with a fishing net",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        }
+      ]
+    },
+    {
+      "file": "robot.webm.npz",
+      "id": "robot",
+      "group": "robot-MargoM",
+      "split": "train",
+      "source_sha256": "08abb220a534160536d41a30da7ccc86287352dde66205da576b7d5e7636aa97",
+      "indexed_sha256": "08abb220a534160536d41a30da7ccc86287352dde66205da576b7d5e7636aa97",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Lindirobot.webm",
+      "license": "CC BY-SA 4.0",
+      "review": "fixed tape library aisle; robotic carrier intermittently moves toward/away from camera, remains close foreground for several seconds. No claim of unseen tape grasp/identity.",
+      "queries": [
+        {
+          "text": "A robotic carrier approaches the camera between shelves of tape cartridges",
+          "intervals": [
+            [
+              13.514,
+              15.516
+            ],
+            [
+              27.528,
+              29.53
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The robotic carrier fills the foreground of the tape library aisle",
+          "intervals": [
+            [
+              15.015,
+              21.021
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The robotic carrier retreats away from the camera along the aisle",
+          "intervals": [
+            [
+              21.021,
+              24.024
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "A person walks down the tape library aisle",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A worker removes a tape cartridge by hand",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A robotic gripper puts a fruit into a bowl",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        }
+      ]
+    },
+    {
+      "file": "eva.webm.npz",
+      "id": "eva",
+      "group": "eva-NASA",
+      "split": "heldout",
+      "source_sha256": "93d5cef8c2b1fe7282052fa35dc6c5fdd254f10243bf3944cbb2e19d60ea5402",
+      "indexed_sha256": "93d5cef8c2b1fe7282052fa35dc6c5fdd254f10243bf3944cbb2e19d60ea5402",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Third_STS-128_Spacewalk.ogv",
+      "license": "US Gov NASA public domain",
+      "review": "NASA archival edited visual montage; three shots, all sampled frames. Approximate actions and shot boundaries in playback time, not live mission time; avoid identifying individual crew or inferred tool use.",
+      "queries": [
+        {
+          "text": "A white-suited astronaut moves along a triangular space station truss",
+          "intervals": [
+            [
+              1.001,
+              56.5565
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "An astronaut's white boots and bent legs fill the foreground",
+          "intervals": [
+            [
+              43.5435,
+              52.5525
+            ],
+            [
+              54.5545,
+              56.5565
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "A wide view shows space station structure against the blue Earth",
+          "intervals": [
+            [
+              57.057,
+              84.5845
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "A white-suited astronaut moves around a large circular station opening",
+          "intervals": [
+            [
+              85.5855,
+              137.137
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "An astronaut climbs a ladder on the surface of the Moon",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A spacecraft launches from a ground launchpad",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "An astronaut carries a flag across a sandy terrestrial landscape",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        }
+      ]
+    },
+    {
+      "file": "basketball.webm.npz",
+      "id": "basketball",
+      "group": "basketball-Benoît Prieur",
+      "split": "heldout",
+      "source_sha256": "482c639bf539dce8873b2e3e83f821d4b1b46c421742391b7c3c0164fc55fdb6",
+      "indexed_sha256": "482c639bf539dce8873b2e3e83f821d4b1b46c421742391b7c3c0164fc55fdb6",
+      "source_page": "https://commons.wikimedia.org/wiki/File:Ain_Star_Game_2019_-_ASVEL_-_%C3%89lan_sportif_chalonnais_-_2.webm",
+      "license": "CC0",
+      "review": "wide live basketball warmup, camera pans to opposite hoop. Players visible moving in red and white uniforms; ball trajectory and scoring not reliably resolved, no shot result labels.",
+      "queries": [
+        {
+          "text": "Basketball players in red and white gather near the left hoop",
+          "intervals": [
+            [
+              1.502,
+              15.549
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The camera pans across the court toward the opposite hoop",
+          "intervals": [
+            [
+              15.048,
+              19.052
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "Players cluster near the right hoop after the camera pans",
+          "intervals": [
+            [
+              19.052,
+              30.564
+            ]
+          ],
+          "label_type": "visually reviewed positive, approximate ±1s"
+        },
+        {
+          "text": "The basketball court is completely empty of players",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A player climbs a ladder to adjust the hoop",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        },
+        {
+          "text": "A soccer player kicks a ball into a goal",
+          "intervals": [],
+          "label_type": "sampled visual-scene absence only, not exhaustive"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "status": "posthoc_development_only_combination_not_confirmatory",
+  "note": "Same source group folds, independent head learned per fold. Architecture selection after V11 scores; not an independent quality test or promotion.",
+  "summary": {
+    "0.5": {
+      "positive_queries": 116,
+      "top1_hits": 20,
+      "top3_hits": 45,
+      "merged_positive_hits": 45,
+      "mean_best_event_iou": 0.2513295802852566,
+      "macro_group_mean_iou": 0.2902723218969064,
+      "negative_queries": 75,
+      "negative_candidates": 13
+    },
+    "0.8": {
+      "positive_queries": 116,
+      "top1_hits": 20,
+      "top3_hits": 45,
+      "merged_positive_hits": 36,
+      "mean_best_event_iou": 0.19698853560608393,
+      "macro_group_mean_iou": 0.24329124584134496,
+      "negative_queries": 75,
+      "negative_candidates": 5
+    },
+    "0.95": {
+      "positive_queries": 116,
+      "top1_hits": 20,
+      "top3_hits": 45,
+      "merged_positive_hits": 26,
+      "mean_best_event_iou": 0.14285735577393918,
+      "macro_group_mean_iou": 0.156075723279395,
+      "negative_queries": 75,
+      "negative_candidates": 2
+    }
+  }
+}

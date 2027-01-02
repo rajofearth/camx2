@@ -1,0 +1,282 @@
+{
+  "revision": "421841a75577b697c314e952e585aecbb1b99e17",
+  "status": "stratified train-only batch, ranked provider annotation support before decoding",
+  "sources": [
+    {
+      "clip": "2018-03-12.10-30-00.10-35-00.school.G299",
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-30-00.10-35-00.school.G299.r13.avi",
+      "size": 137926138,
+      "blob": "905f2a3fc3b1a0c7b2d9a938f2373a4fe4d806cb",
+      "etag": "d2981a5addddd33dd0d91a6ce747afca-17",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G299",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "hand_interacts_with_person": 1,
+        "person_picks_up_object": 1,
+        "person_talks_to_person": 3,
+        "person_transfers_object": 3
+      },
+      "provider_good_count": 8
+    },
+    {
+      "clip": "2018-03-12.11-05-05.11-10-05.school.G300",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-05-05.11-10-05.school.G300.r13.avi",
+      "size": 102455124,
+      "blob": "705c67e127ad33984853fc55315f03b9c210afaf",
+      "etag": "656c9b486e4597e110ca3c6419eee395-13",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G300",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_talks_on_phone": 2,
+        "person_talks_to_person": 1,
+        "person_texts_on_phone": 2
+      },
+      "provider_good_count": 5
+    },
+    {
+      "clip": "2018-03-12.10-30-01.10-35-01.school.G328",
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-30-01.10-35-01.school.G328.r13.avi",
+      "size": 133466658,
+      "blob": "599a1e8984f2da440748b387bce2e7b43ec417e1",
+      "etag": "8c2f5784a048387e650684f6a8824179-16",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G328",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_exits_scene_through_structure": 1,
+        "person_opens_facility_door": 2,
+        "person_talks_to_person": 3,
+        "person_texts_on_phone": 1,
+        "vehicle_reverses": 2,
+        "vehicle_starts": 5,
+        "vehicle_stops": 4,
+        "vehicle_turns_left": 2,
+        "vehicle_turns_right": 1
+      },
+      "provider_good_count": 21
+    },
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.school.G330",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-40-00.17-45-00.school.G330.r13.avi",
+      "size": 132299940,
+      "blob": "b22ea07cbb2d2cb1776cde155115560ad2f1064f",
+      "etag": "22b09965537ab2cecb733d191237ed01-16",
+      "date": "2018-03-13",
+      "building": "school",
+      "camera": "G330",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_talks_to_person": 1
+      },
+      "provider_good_count": 1
+    },
+    {
+      "clip": "2018-03-12.11-05-02.11-10-02.school.G336",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-05-02.11-10-02.school.G336.r13.avi",
+      "size": 153104112,
+      "blob": "13c6227915fabf3c9da732b9d7439dee1e6e04eb",
+      "etag": "2fbd63867962b98ef65bc13c198331e5-19",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G336",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_talks_to_person": 1,
+        "vehicle_starts": 1,
+        "vehicle_stops": 1,
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 2
+      },
+      "provider_good_count": 6
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-15-05.17-20-05.bus.G340.r13.avi",
+      "size": 133606430,
+      "blob": "3ead577a25cfd3b3a26109b573a54c62fc9c4076",
+      "etag": "3b5f572894607c149ee3aa9715f980f0-16",
+      "date": "2018-03-13",
+      "building": "bus",
+      "camera": "G340",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_closes_vehicle_door": 2,
+        "person_exits_vehicle": 2,
+        "person_opens_vehicle_door": 2,
+        "vehicle_drops_off_person": 1,
+        "vehicle_starts": 3,
+        "vehicle_stops": 2,
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 1
+      },
+      "provider_good_count": 14
+    },
+    {
+      "clip": "2018-03-12.11-00-00.11-04-59.school.G420",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-00-00.11-04-59.school.G420.r13.avi",
+      "size": 60148946,
+      "blob": "5058fc7bff24213711a4004301cfd9a7e46f0f10",
+      "etag": "284d43c17099d7d27e4c71a3f559407f-8",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G420",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_talks_on_phone": 1
+      },
+      "provider_good_count": 1
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "key": "drops-123-r13/2018-03-13/16/2018-03-13.16-10-00.16-15-00.school.G421.r13.avi",
+      "size": 101339578,
+      "blob": "28d91e483afa791994a7c43622b17f17f8f22f7f",
+      "etag": "1af7b73f5f0aa30c7a215ed05f2f85ad-13",
+      "date": "2018-03-13",
+      "building": "school",
+      "camera": "G421",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "hand_interacts_with_person": 4,
+        "person_embraces_person": 1,
+        "person_enters_scene_through_structure": 2,
+        "person_exits_scene_through_structure": 2,
+        "person_opens_facility_door": 3,
+        "person_puts_down_object": 1
+      },
+      "provider_good_count": 13
+    },
+    {
+      "clip": "2018-03-12.10-55-01.11-00-01.school.G423",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.10-55-01.11-00-01.school.G423.r13.avi",
+      "size": 68550554,
+      "blob": "fad6c35f694ee5d6ddaea95a881e5ced8a9f53ea",
+      "etag": "593ad0f094d4b6c414480fe83cd03106-9",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G423",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_enters_scene_through_structure": 9,
+        "person_exits_scene_through_structure": 11,
+        "person_picks_up_object": 8,
+        "person_purchases": 1,
+        "person_puts_down_object": 6,
+        "person_sits_down": 2,
+        "person_stands_up": 2,
+        "person_talks_on_phone": 3,
+        "person_talks_to_person": 3,
+        "person_texts_on_phone": 3,
+        "person_transfers_object": 2
+      },
+      "provider_good_count": 50
+    },
+    {
+      "clip": "2018-03-12.11-05-04.11-10-04.school.G424",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-05-04.11-10-04.school.G424.r13.avi",
+      "size": 89191758,
+      "blob": "809d37f9535a79ee4f6ff3952a49491c50c2fb17",
+      "etag": "2bb9011d9532ef7ee83eae0dc19351b4-11",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G424",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_closes_vehicle_door": 3,
+        "person_enters_vehicle": 4,
+        "person_opens_vehicle_door": 4,
+        "vehicle_reverses": 3,
+        "vehicle_starts": 5,
+        "vehicle_stops": 4,
+        "vehicle_turns_left": 2,
+        "vehicle_turns_right": 4
+      },
+      "provider_good_count": 29
+    },
+    {
+      "clip": "2018-03-11.17-15-08.17-20-08.hospital.G436",
+      "key": "drops-123-r13/2018-03-11/17/2018-03-11.17-15-08.17-20-08.hospital.G436.r13.avi",
+      "size": 131553220,
+      "blob": "5269dbe72afeea322bd1cc4b29838ef51d8599b4",
+      "etag": "13e7f496596c995ff8e070547be7e903-16",
+      "date": "2018-03-11",
+      "building": "hospital",
+      "camera": "G436",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_closes_vehicle_door": 1,
+        "person_exits_vehicle": 1,
+        "person_opens_vehicle_door": 1,
+        "vehicle_starts": 1,
+        "vehicle_stops": 2,
+        "vehicle_turns_right": 3
+      },
+      "provider_good_count": 9
+    },
+    {
+      "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-05-00.10-10-00.bus.G505.r13.avi",
+      "size": 176796218,
+      "blob": "771da1ae04d8f410108afe5893711fe6ca513844",
+      "etag": "43f6ad47b765e6190fab8aaf508fdbb6-22",
+      "date": "2018-03-12",
+      "building": "bus",
+      "camera": "G505",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 5
+      },
+      "provider_good_count": 6
+    },
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.bus.G506",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-40-00.17-45-00.bus.G506.r13.avi",
+      "size": 130764164,
+      "blob": "be354b505a8a9b1ed0838495a2e935dd062ed00c",
+      "etag": "7411340d6db781bd33d55e8d04e99280-16",
+      "date": "2018-03-13",
+      "building": "bus",
+      "camera": "G506",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_talks_to_person": 1
+      },
+      "provider_good_count": 1
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-05-00.17-10-00.bus.G508.r13.avi",
+      "size": 97345222,
+      "blob": "7005dc4436d91aaeea66ed8ac4f1f9e147998cf0",
+      "etag": "17516aa150fd4b592bc190e2eef57fc4-12",
+      "date": "2018-03-13",
+      "building": "bus",
+      "camera": "G508",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {},
+      "provider_good_count": 0
+    },
+    {
+      "clip": "2018-03-12.10-10-01.10-15-01.school.G638",
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-10-01.10-15-01.school.G638.r13.avi",
+      "size": 110138340,
+      "blob": "f42a1169f065b95fe03d76949c837fa6ef5b2851",
+      "etag": "44c7999a53bcc5856c618a79c527a392-14",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G638",
+      "split": "train-ingestion-only",
+      "provider_good_label_counts": {
+        "person_exits_scene_through_structure": 3,
+        "person_talks_to_person": 1
+      },
+      "provider_good_count": 4
+    }
+  ]
+}

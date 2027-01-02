@@ -1,0 +1,6 @@
+__pycache__/
+models/
+*.npz
+*.mp4
+*.webm
+*.ogv

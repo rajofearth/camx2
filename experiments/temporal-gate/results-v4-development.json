@@ -1,0 +1,4220 @@
+{
+  "status": "development_cv_only_no_independent_test",
+  "elapsed_train_cv_s": 2.9133614070001386,
+  "folds": [
+    {
+      "held_source": "candy.webm",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.6450280552506447
+        },
+        {
+          "epoch": 70,
+          "objective": 0.3587164158821106
+        }
+      ],
+      "v4": {
+        "positive_queries": 5,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 4,
+        "mean_best_event_iou": 0.39894530510954507,
+        "negative_queries_with_candidates": 1,
+        "median_head_wall_ms": 0.674810999953479,
+        "queries": [
+          {
+            "file": "candy.webm",
+            "query": "two candy makers stretch a long yellow ribbon of candy by hand",
+            "expected": [
+              [
+                33,
+                41
+              ]
+            ],
+            "candidates": [
+              [
+                33.533500000000004,
+                39.539500000000004
+              ],
+              [
+                47.5475,
+                49.549499999999995
+              ],
+              [
+                54.554500000000004,
+                56.5565
+              ]
+            ],
+            "best_iou": [
+              0.75075
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.3904090001233271
+          },
+          {
+            "file": "candy.webm",
+            "query": "a candy maker kneading a large yellow mass on a table",
+            "expected": [
+              [
+                41,
+                55
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                3.5035
+              ],
+              [
+                4.5045,
+                28.5285
+              ],
+              [
+                31.531499999999998,
+                38.5385
+              ],
+              [
+                39.539500000000004,
+                41.5415
+              ],
+              [
+                43.543499999999995,
+                64.5645
+              ],
+              [
+                67.5675,
+                69.5695
+              ],
+              [
+                82.5825,
+                86.5865
+              ]
+            ],
+            "best_iou": [
+              0.4861762396825737
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.8015700000214565
+          },
+          {
+            "file": "candy.webm",
+            "query": "a candy maker rolling and shaping a thick red cylinder of candy",
+            "expected": [
+              [
+                55,
+                67
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                25.5255
+              ],
+              [
+                26.5265,
+                28.5285
+              ],
+              [
+                31.531499999999998,
+                38.5385
+              ],
+              [
+                39.539500000000004,
+                64.5645
+              ],
+              [
+                66.56649999999999,
+                70.5705
+              ],
+              [
+                73.5735,
+                76.5765
+              ],
+              [
+                80.5805,
+                85.5855
+              ]
+            ],
+            "best_iou": [
+              0.34830028586515166
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.8215170000767102
+          },
+          {
+            "file": "candy.webm",
+            "query": "a maker pulls a long thin red rope of candy across the work surface",
+            "expected": [
+              [
+                67,
+                83
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 3.1280200000765035
+          },
+          {
+            "file": "candy.webm",
+            "query": "two workers in dark shirts standing around the candy-making worktable",
+            "expected": [
+              [
+                0,
+                33
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                13.5135
+              ],
+              [
+                14.5145,
+                20.5205
+              ],
+              [
+                22.5225,
+                33.533500000000004
+              ],
+              [
+                34.534499999999994,
+                38.5385
+              ],
+              [
+                39.539500000000004,
+                50.5505
+              ],
+              [
+                51.551500000000004,
+                64.5645
+              ],
+              [
+                67.5675,
+                69.5695
+              ],
+              [
+                73.5735,
+                77.5775
+              ],
+              [
+                80.5805,
+                82.5825
+              ]
+            ],
+            "best_iou": [
+              0.40950000000000003
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5480519998855016
+          },
+          {
+            "file": "candy.webm",
+            "query": "an excavator drilling a foundation borehole",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.24322699982803897
+          },
+          {
+            "file": "candy.webm",
+            "query": "a helicopter hovering over a desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.19829300026685814
+          },
+          {
+            "file": "candy.webm",
+            "query": "a humanoid robot moving its arms",
+            "expected": [],
+            "candidates": [
+              [
+                0.0,
+                28.5285
+              ],
+              [
+                34.534499999999994,
+                38.5385
+              ],
+              [
+                49.549499999999995,
+                54.554500000000004
+              ],
+              [
+                55.555499999999995,
+                63.5635
+              ],
+              [
+                79.5795,
+                86.5865
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3941919999306265
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 5,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.3730907727666344,
+        "negative_queries_with_candidates": 1,
+        "median_head_wall_ms": 3.246578000016598,
+        "queries": [
+          {
+            "file": "candy.webm",
+            "query": "two candy makers stretch a long yellow ribbon of candy by hand",
+            "expected": [
+              [
+                33,
+                41
+              ]
+            ],
+            "candidates": [
+              [
+                33.533500000000004,
+                40.540499999999994
+              ],
+              [
+                49.549499999999995,
+                52.552499999999995
+              ]
+            ],
+            "best_iou": [
+              0.8758749999999988
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 2.9324519996407616
+          },
+          {
+            "file": "candy.webm",
+            "query": "a candy maker kneading a large yellow mass on a table",
+            "expected": [
+              [
+                41,
+                55
+              ]
+            ],
+            "candidates": [
+              [
+                36.536500000000004,
+                38.5385
+              ],
+              [
+                48.548500000000004,
+                53.5535
+              ]
+            ],
+            "best_iou": [
+              0.35749999999999965
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.3826800004135293
+          },
+          {
+            "file": "candy.webm",
+            "query": "a candy maker rolling and shaping a thick red cylinder of candy",
+            "expected": [
+              [
+                55,
+                67
+              ]
+            ],
+            "candidates": [
+              [
+                47.5475,
+                53.5535
+              ],
+              [
+                54.554500000000004,
+                58.558499999999995
+              ],
+              [
+                60.560500000000005,
+                63.5635
+              ],
+              [
+                66.56649999999999,
+                71.5715
+              ],
+              [
+                80.5805,
+                85.5855
+              ]
+            ],
+            "best_iou": [
+              0.28592664015105834
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 3.6509050000859133
+          },
+          {
+            "file": "candy.webm",
+            "query": "a maker pulls a long thin red rope of candy across the work surface",
+            "expected": [
+              [
+                67,
+                83
+              ]
+            ],
+            "candidates": [
+              [
+                50.5505,
+                52.552499999999995
+              ],
+              [
+                79.5795,
+                82.5825
+              ]
+            ],
+            "best_iou": [
+              0.1876875
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 3.234280000015133
+          },
+          {
+            "file": "candy.webm",
+            "query": "two workers in dark shirts standing around the candy-making worktable",
+            "expected": [
+              [
+                0,
+                33
+              ]
+            ],
+            "candidates": [
+              [
+                27.5275,
+                34.534499999999994
+              ],
+              [
+                40.540499999999994,
+                53.5535
+              ],
+              [
+                74.5745,
+                76.5765
+              ]
+            ],
+            "best_iou": [
+              0.158464723682115
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 3.9994710000428313
+          },
+          {
+            "file": "candy.webm",
+            "query": "an excavator drilling a foundation borehole",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2383890000601241
+          },
+          {
+            "file": "candy.webm",
+            "query": "a helicopter hovering over a desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.24640400033604237
+          },
+          {
+            "file": "candy.webm",
+            "query": "a humanoid robot moving its arms",
+            "expected": [],
+            "candidates": [
+              [
+                81.5815,
+                87.087
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 3.2588760000180628
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 5,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 3,
+        "mean_best_event_iou": 0.34688696750495873,
+        "negative_queries_with_candidates": 1,
+        "median_head_wall_ms": 0.03845250012091128,
+        "queries": [
+          {
+            "file": "candy.webm",
+            "query": "two candy makers stretch a long yellow ribbon of candy by hand",
+            "expected": [
+              [
+                33,
+                41
+              ]
+            ],
+            "candidates": [
+              [
+                33.533500000000004,
+                39.539500000000004
+              ],
+              [
+                47.5475,
+                49.549499999999995
+              ],
+              [
+                50.5505,
+                52.552499999999995
+              ]
+            ],
+            "best_iou": [
+              0.75075
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.0538220001544687
+          },
+          {
+            "file": "candy.webm",
+            "query": "a candy maker kneading a large yellow mass on a table",
+            "expected": [
+              [
+                41,
+                55
+              ]
+            ],
+            "candidates": [
+              [
+                33.533500000000004,
+                39.539500000000004
+              ],
+              [
+                47.5475,
+                57.557500000000005
+              ]
+            ],
+            "best_iou": [
+              0.4500981428355729
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.04100700016351766
+          },
+          {
+            "file": "candy.webm",
+            "query": "a candy maker rolling and shaping a thick red cylinder of candy",
+            "expected": [
+              [
+                55,
+                67
+              ]
+            ],
+            "candidates": [
+              [
+                35.5355,
+                39.539500000000004
+              ],
+              [
+                40.540499999999994,
+                42.542500000000004
+              ],
+              [
+                43.543499999999995,
+                64.5645
+              ],
+              [
+                66.56649999999999,
+                72.57249999999999
+              ],
+              [
+                76.5765,
+                78.57849999999999
+              ],
+              [
+                82.5825,
+                87.087
+              ]
+            ],
+            "best_iou": [
+              0.4077547801249118
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.07288699998753145
+          },
+          {
+            "file": "candy.webm",
+            "query": "a maker pulls a long thin red rope of candy across the work surface",
+            "expected": [
+              [
+                67,
+                83
+              ]
+            ],
+            "candidates": [
+              [
+                50.5505,
+                52.552499999999995
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.035898000078304904
+          },
+          {
+            "file": "candy.webm",
+            "query": "two workers in dark shirts standing around the candy-making worktable",
+            "expected": [
+              [
+                0,
+                33
+              ]
+            ],
+            "candidates": [
+              [
+                3.5035,
+                6.5065
+              ],
+              [
+                25.5255,
+                27.5275
+              ],
+              [
+                28.5285,
+                35.5355
+              ],
+              [
+                36.536500000000004,
+                39.539500000000004
+              ],
+              [
+                41.5415,
+                53.5535
+              ],
+              [
+                54.554500000000004,
+                58.558499999999995
+              ],
+              [
+                59.5595,
+                61.561499999999995
+              ],
+              [
+                74.5745,
+                77.5775
+              ]
+            ],
+            "best_iou": [
+              0.1258319145643089
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.05038400013290811
+          },
+          {
+            "file": "candy.webm",
+            "query": "an excavator drilling a foundation borehole",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.029316000109247398
+          },
+          {
+            "file": "candy.webm",
+            "query": "a helicopter hovering over a desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.028563999876496382
+          },
+          {
+            "file": "candy.webm",
+            "query": "a humanoid robot moving its arms",
+            "expected": [],
+            "candidates": [
+              [
+                70.5705,
+                72.57249999999999
+              ],
+              [
+                82.5825,
+                86.5865
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.03199999991920777
+          }
+        ]
+      }
+    },
+    {
+      "held_source": "chocolate.webm",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.6819111114144325
+        },
+        {
+          "epoch": 70,
+          "objective": 0.38854097414016725
+        }
+      ],
+      "v4": {
+        "positive_queries": 7,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 3,
+        "mean_best_event_iou": 0.2797157034993193,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.5083420001028571,
+        "queries": [
+          {
+            "file": "chocolate.webm",
+            "query": "worker pouring a substance into the top of an industrial steel machine with a yellow triangular warning label",
+            "expected": [
+              [
+                7,
+                21
+              ]
+            ],
+            "candidates": [
+              [
+                12.5125,
+                14.5145
+              ],
+              [
+                22.5225,
+                26.5265
+              ],
+              [
+                54.554500000000004,
+                57.557500000000005
+              ]
+            ],
+            "best_iou": [
+              0.14300000000000002
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.6768049997845083
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "rows of rectangular chocolate bars resting on a white conveyor belt",
+            "expected": [
+              [
+                27,
+                51
+              ]
+            ],
+            "candidates": [
+              [
+                27.5275,
+                30.5305
+              ],
+              [
+                32.5325,
+                36.536500000000004
+              ],
+              [
+                49.549499999999995,
+                62.5625
+              ],
+              [
+                70.5705,
+                72.57249999999999
+              ],
+              [
+                78.57849999999999,
+                80.5805
+              ]
+            ],
+            "best_iou": [
+              0.16683333333333353
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.6165310001051694
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "stream of liquid chocolate pouring from a pipe into a rectangular metal basin",
+            "expected": [
+              [
+                55,
+                63
+              ]
+            ],
+            "candidates": [
+              [
+                12.5125,
+                14.5145
+              ],
+              [
+                17.5175,
+                21.5215
+              ],
+              [
+                28.5285,
+                30.5305
+              ],
+              [
+                52.552499999999995,
+                62.5625
+              ]
+            ],
+            "best_iou": [
+              0.7238573821488391
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.510251000378048
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "chocolate bars on a yellow industrial conveyor belt",
+            "expected": [
+              [
+                65,
+                71
+              ]
+            ],
+            "candidates": [
+              [
+                12.5125,
+                14.5145
+              ],
+              [
+                17.5175,
+                21.5215
+              ],
+              [
+                23.5235,
+                25.5255
+              ],
+              [
+                27.5275,
+                30.5305
+              ],
+              [
+                32.5325,
+                36.536500000000004
+              ],
+              [
+                49.549499999999995,
+                62.5625
+              ],
+              [
+                67.5675,
+                72.57249999999999
+              ]
+            ],
+            "best_iou": [
+              0.45328491251238145
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5064329998276662
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "open brown cardboard boxes by a conveyor",
+            "expected": [
+              [
+                103,
+                111
+              ]
+            ],
+            "candidates": [
+              [
+                58.558499999999995,
+                62.5625
+              ],
+              [
+                104.6045,
+                110.6105
+              ]
+            ],
+            "best_iou": [
+              0.75075
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.464283999917825
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a tray of brightly colored individually wrapped candies",
+            "expected": [
+              [
+                111,
+                113
+              ],
+              [
+                121,
+                125
+              ]
+            ],
+            "candidates": [
+              [
+                54.554500000000004,
+                57.557500000000005
+              ]
+            ],
+            "best_iou": [
+              0.0,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 2.138616000138427
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a group of visitors standing in a crowded chocolate shop",
+            "expected": [
+              [
+                127,
+                143
+              ]
+            ],
+            "candidates": [
+              [
+                18.5185,
+                20.5205
+              ],
+              [
+                53.5535,
+                62.5625
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.6936459999451472
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "an orange excavator digging in a field",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2316459999747167
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a horse galloping on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.20898399998259265
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a helicopter hovering over rocky ground",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4099410002709192
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 7,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 6,
+        "mean_best_event_iou": 0.5044057065672616,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 4.278336000197669,
+        "queries": [
+          {
+            "file": "chocolate.webm",
+            "query": "worker pouring a substance into the top of an industrial steel machine with a yellow triangular warning label",
+            "expected": [
+              [
+                7,
+                21
+              ]
+            ],
+            "candidates": [
+              [
+                7.507499999999999,
+                14.5145
+              ],
+              [
+                21.5215,
+                26.5265
+              ],
+              [
+                38.5385,
+                40.540499999999994
+              ],
+              [
+                54.554500000000004,
+                59.5595
+              ],
+              [
+                67.5675,
+                69.5695
+              ]
+            ],
+            "best_iou": [
+              0.5005000000000001
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 4.924563000258786
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "rows of rectangular chocolate bars resting on a white conveyor belt",
+            "expected": [
+              [
+                27,
+                51
+              ]
+            ],
+            "candidates": [
+              [
+                28.5285,
+                36.536500000000004
+              ],
+              [
+                38.5385,
+                61.561499999999995
+              ],
+              [
+                65.5655,
+                79.5795
+              ]
+            ],
+            "best_iou": [
+              0.36056016087264736
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 4.369618000055198
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "stream of liquid chocolate pouring from a pipe into a rectangular metal basin",
+            "expected": [
+              [
+                55,
+                63
+              ]
+            ],
+            "candidates": [
+              [
+                8.5085,
+                14.5145
+              ],
+              [
+                28.5285,
+                33.533500000000004
+              ],
+              [
+                39.539500000000004,
+                44.5445
+              ],
+              [
+                46.546499999999995,
+                63.5635
+              ]
+            ],
+            "best_iou": [
+              0.47011811717694063
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 4.587477999848488
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "chocolate bars on a yellow industrial conveyor belt",
+            "expected": [
+              [
+                65,
+                71
+              ]
+            ],
+            "candidates": [
+              [
+                8.5085,
+                10.5105
+              ],
+              [
+                11.5115,
+                14.5145
+              ],
+              [
+                29.5295,
+                35.5355
+              ],
+              [
+                38.5385,
+                42.542500000000004
+              ],
+              [
+                47.5475,
+                61.561499999999995
+              ],
+              [
+                65.5655,
+                74.5745
+              ]
+            ],
+            "best_iou": [
+              0.5676014413285289
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.8820690001557523
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "open brown cardboard boxes by a conveyor",
+            "expected": [
+              [
+                103,
+                111
+              ]
+            ],
+            "candidates": [
+              [
+                44.5445,
+                53.5535
+              ],
+              [
+                66.56649999999999,
+                68.5685
+              ],
+              [
+                104.6045,
+                111.6115
+              ]
+            ],
+            "best_iou": [
+              0.7426696858851528
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 4.18705400034014
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a tray of brightly colored individually wrapped candies",
+            "expected": [
+              [
+                111,
+                113
+              ],
+              [
+                121,
+                125
+              ]
+            ],
+            "candidates": [
+              [
+                111.6115,
+                113.6135
+              ],
+              [
+                121.6215,
+                126.6265
+              ]
+            ],
+            "best_iou": [
+              0.5312798928639726,
+              0.6004620989958245
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 7.639092999852437
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a group of visitors standing in a crowded chocolate shop",
+            "expected": [
+              [
+                127,
+                143
+              ]
+            ],
+            "candidates": [
+              [
+                50.5505,
+                52.552499999999995
+              ],
+              [
+                56.5565,
+                60.560500000000005
+              ],
+              [
+                66.56649999999999,
+                69.5695
+              ],
+              [
+                70.5705,
+                72.57249999999999
+              ],
+              [
+                133.6335,
+                137.6375
+              ],
+              [
+                138.63850000000002,
+                143.64350000000002
+              ]
+            ],
+            "best_iou": [
+              0.2620542554150253
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 6.389340000168886
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "an orange excavator digging in a field",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.5764950001321267
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a horse galloping on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3273059996899974
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a helicopter hovering over rocky ground",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.25126299988187384
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 7,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 6,
+        "mean_best_event_iou": 0.44235911179842213,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.07177500015131955,
+        "queries": [
+          {
+            "file": "chocolate.webm",
+            "query": "worker pouring a substance into the top of an industrial steel machine with a yellow triangular warning label",
+            "expected": [
+              [
+                7,
+                21
+              ]
+            ],
+            "candidates": [
+              [
+                7.507499999999999,
+                15.5155
+              ],
+              [
+                21.5215,
+                26.5265
+              ],
+              [
+                27.5275,
+                29.5295
+              ],
+              [
+                38.5385,
+                40.540499999999994
+              ],
+              [
+                54.554500000000004,
+                62.5625
+              ],
+              [
+                67.5675,
+                69.5695
+              ]
+            ],
+            "best_iou": [
+              0.572
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.08246500010500313
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "rows of rectangular chocolate bars resting on a white conveyor belt",
+            "expected": [
+              [
+                27,
+                51
+              ]
+            ],
+            "candidates": [
+              [
+                28.5285,
+                36.536500000000004
+              ],
+              [
+                39.539500000000004,
+                62.5625
+              ],
+              [
+                65.5655,
+                80.5805
+              ]
+            ],
+            "best_iou": [
+              0.3336666666666668
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.06020299997544498
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "stream of liquid chocolate pouring from a pipe into a rectangular metal basin",
+            "expected": [
+              [
+                55,
+                63
+              ]
+            ],
+            "candidates": [
+              [
+                7.507499999999999,
+                15.5155
+              ],
+              [
+                18.5185,
+                22.5225
+              ],
+              [
+                28.5285,
+                38.5385
+              ],
+              [
+                39.539500000000004,
+                63.5635
+              ],
+              [
+                66.56649999999999,
+                72.57249999999999
+              ]
+            ],
+            "best_iou": [
+              0.3330003330003331
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.061085000197635964
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "chocolate bars on a yellow industrial conveyor belt",
+            "expected": [
+              [
+                65,
+                71
+              ]
+            ],
+            "candidates": [
+              [
+                7.507499999999999,
+                15.5155
+              ],
+              [
+                18.5185,
+                25.5255
+              ],
+              [
+                28.5285,
+                62.5625
+              ],
+              [
+                65.5655,
+                80.5805
+              ],
+              [
+                81.5815,
+                83.5835
+              ],
+              [
+                111.6115,
+                113.6135
+              ]
+            ],
+            "best_iou": [
+              0.34880138634832
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.10200199994869763
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "open brown cardboard boxes by a conveyor",
+            "expected": [
+              [
+                103,
+                111
+              ]
+            ],
+            "candidates": [
+              [
+                44.5445,
+                48.548500000000004
+              ],
+              [
+                66.56649999999999,
+                68.5685
+              ],
+              [
+                104.6045,
+                111.6115
+              ]
+            ],
+            "best_iou": [
+              0.7426696858851528
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.058198999795422424
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a tray of brightly colored individually wrapped candies",
+            "expected": [
+              [
+                111,
+                113
+              ],
+              [
+                121,
+                125
+              ]
+            ],
+            "candidates": [
+              [
+                111.6115,
+                113.6135
+              ],
+              [
+                121.6215,
+                126.6265
+              ]
+            ],
+            "best_iou": [
+              0.5312798928639726,
+              0.6004620989958245
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.05449299987958511
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a group of visitors standing in a crowded chocolate shop",
+            "expected": [
+              [
+                127,
+                143
+              ]
+            ],
+            "candidates": [
+              [
+                49.549499999999995,
+                52.552499999999995
+              ],
+              [
+                56.5565,
+                60.560500000000005
+              ],
+              [
+                65.5655,
+                69.5695
+              ],
+              [
+                141.6415,
+                144.6445
+              ]
+            ],
+            "best_iou": [
+              0.07699283062710718
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.27614999999059364
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "an orange excavator digging in a field",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.16490999996676692
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a horse galloping on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.41134499997497187
+          },
+          {
+            "file": "chocolate.webm",
+            "query": "a helicopter hovering over rocky ground",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.05431199997474323
+          }
+        ]
+      }
+    },
+    {
+      "held_source": "dogs.ogv",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.6358103757500648
+        },
+        {
+          "epoch": 70,
+          "objective": 0.3687807812690735
+        }
+      ],
+      "v4": {
+        "positive_queries": 2,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.31010188354450646,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.4240079997543944,
+        "queries": [
+          {
+            "file": "dogs.ogv",
+            "query": "two black dogs standing still facing each other on a lawn",
+            "expected": [
+              [
+                13,
+                23
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                30.03
+              ]
+            ],
+            "best_iou": [
+              0.333000333000333
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5934269997851516
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "two dogs wrestling and rearing up on grass",
+            "expected": [
+              [
+                0,
+                12
+              ],
+              [
+                24,
+                30.5
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                30.03
+              ]
+            ],
+            "best_iou": [
+              0.39960039960039956,
+              0.19770491803278692
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4240079997543944
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a helicopter hovering over a rocky desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.48963200015350594
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a metal espresso machine pouring coffee",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.32019399986893404
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a bicycle being ridden along a road",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.17318599975624238
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 2,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.564801364087817,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.2297519999956421,
+        "queries": [
+          {
+            "file": "dogs.ogv",
+            "query": "two black dogs standing still facing each other on a lawn",
+            "expected": [
+              [
+                13,
+                23
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                27.5275
+              ],
+              [
+                28.5285,
+                30.03
+              ]
+            ],
+            "best_iou": [
+              0.3632730905458178
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.932016999944608
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "two dogs wrestling and rearing up on grass",
+            "expected": [
+              [
+                0,
+                12
+              ],
+              [
+                24,
+                30.5
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                14.5145
+              ],
+              [
+                21.5215,
+                28.5285
+              ]
+            ],
+            "best_iou": [
+              0.8267594474491027,
+              0.5043715542685305
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.9732360001398774
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a helicopter hovering over a rocky desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2137020001100609
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a metal espresso machine pouring coffee",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2297519999956421
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a bicycle being ridden along a road",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1584990000083053
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 2,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.3201928027263347,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.01245300018126727,
+        "queries": [
+          {
+            "file": "dogs.ogv",
+            "query": "two black dogs standing still facing each other on a lawn",
+            "expected": [
+              [
+                13,
+                23
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                27.5275
+              ],
+              [
+                28.5285,
+                30.03
+              ]
+            ],
+            "best_iou": [
+              0.3632730905458178
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.02849300017260248
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "two dogs wrestling and rearing up on grass",
+            "expected": [
+              [
+                0,
+                12
+              ],
+              [
+                24,
+                30.5
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                30.03
+              ]
+            ],
+            "best_iou": [
+              0.39960039960039956,
+              0.19770491803278692
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.019345999589859275
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a helicopter hovering over a rocky desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.01245300018126727
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a metal espresso machine pouring coffee",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.011791999895649496
+          },
+          {
+            "file": "dogs.ogv",
+            "query": "a bicycle being ridden along a road",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.011211000128241722
+          }
+        ]
+      }
+    },
+    {
+      "held_source": "drill.webm",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.6099346881508827
+        },
+        {
+          "epoch": 70,
+          "objective": 0.35651342844963074
+        }
+      ],
+      "v4": {
+        "positive_queries": 3,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.1673525607719754,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.3910165003162547,
+        "queries": [
+          {
+            "file": "drill.webm",
+            "query": "a vertical drill shaft sunk into the opening of a round foundation casing",
+            "expected": [
+              [
+                0,
+                43
+              ],
+              [
+                100,
+                103.3
+              ]
+            ],
+            "candidates": [
+              [
+                29.5295,
+                31.531499999999998
+              ],
+              [
+                35.5355,
+                38.5385
+              ],
+              [
+                45.545500000000004,
+                55.555499999999995
+              ],
+              [
+                59.5595,
+                67.5675
+              ],
+              [
+                70.5705,
+                76.5765
+              ],
+              [
+                84.58449999999999,
+                86.5865
+              ],
+              [
+                98.5985,
+                102.60249999999999
+              ]
+            ],
+            "best_iou": [
+              0.06983720930232558,
+              0.5535467404019981
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.0960539998450258
+          },
+          {
+            "file": "drill.webm",
+            "query": "large cylindrical drilling bucket raised directly above the ground casing",
+            "expected": [
+              [
+                45,
+                53
+              ],
+              [
+                94,
+                99
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                103.103
+              ]
+            ],
+            "best_iou": [
+              0.07759231060201935,
+              0.04849519412626209
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 1.3935739998487406
+          },
+          {
+            "file": "drill.webm",
+            "query": "soil falling from an elevated cylindrical drilling bucket onto the dirt mound",
+            "expected": [
+              [
+                70,
+                79
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                103.103
+              ]
+            ],
+            "best_iou": [
+              0.08729134942727176
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.49133600032291724
+          },
+          {
+            "file": "drill.webm",
+            "query": "an espresso machine brewing coffee",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2906970003095921
+          },
+          {
+            "file": "drill.webm",
+            "query": "two dogs wrestling on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.19361499971637386
+          },
+          {
+            "file": "drill.webm",
+            "query": "an airplane taking off",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.17883700002130354
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 3,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.1794240209168395,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 1.9903929999145475,
+        "queries": [
+          {
+            "file": "drill.webm",
+            "query": "a vertical drill shaft sunk into the opening of a round foundation casing",
+            "expected": [
+              [
+                0,
+                43
+              ],
+              [
+                100,
+                103.3
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                8.5085
+              ],
+              [
+                12.5125,
+                33.533500000000004
+              ],
+              [
+                35.5355,
+                40.540499999999994
+              ],
+              [
+                41.5415,
+                50.5505
+              ],
+              [
+                54.554500000000004,
+                60.560500000000005
+              ],
+              [
+                61.561499999999995,
+                65.5655
+              ],
+              [
+                66.56649999999999,
+                78.57849999999999
+              ]
+            ],
+            "best_iou": [
+              0.4888604651162792,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.1937439998728223
+          },
+          {
+            "file": "drill.webm",
+            "query": "large cylindrical drilling bucket raised directly above the ground casing",
+            "expected": [
+              [
+                45,
+                53
+              ],
+              [
+                94,
+                99
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                52.552499999999995
+              ],
+              [
+                53.5535,
+                80.5805
+              ],
+              [
+                81.5815,
+                84.58449999999999
+              ],
+              [
+                89.5895,
+                93.5935
+              ],
+              [
+                97.5975,
+                103.103
+              ]
+            ],
+            "best_iou": [
+              0.1424999999999999,
+              0.15407008678457698
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 4.8573670001133
+          },
+          {
+            "file": "drill.webm",
+            "query": "soil falling from an elevated cylindrical drilling bucket onto the dirt mound",
+            "expected": [
+              [
+                70,
+                79
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                80.5805
+              ],
+              [
+                81.5815,
+                84.58449999999999
+              ],
+              [
+                85.5855,
+                95.5955
+              ],
+              [
+                97.5975,
+                103.103
+              ]
+            ],
+            "best_iou": [
+              0.1116895526833415
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 4.311989000143512
+          },
+          {
+            "file": "drill.webm",
+            "query": "an espresso machine brewing coffee",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.24811699995552772
+          },
+          {
+            "file": "drill.webm",
+            "query": "two dogs wrestling on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.7870419999562728
+          },
+          {
+            "file": "drill.webm",
+            "query": "an airplane taking off",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.26937700022244826
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 3,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.14325668004816855,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.03671400008897763,
+        "queries": [
+          {
+            "file": "drill.webm",
+            "query": "a vertical drill shaft sunk into the opening of a round foundation casing",
+            "expected": [
+              [
+                0,
+                43
+              ],
+              [
+                100,
+                103.3
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                3.5035
+              ],
+              [
+                4.5045,
+                7.507499999999999
+              ],
+              [
+                18.5185,
+                28.5285
+              ],
+              [
+                30.5305,
+                32.5325
+              ],
+              [
+                36.536500000000004,
+                39.539500000000004
+              ],
+              [
+                42.542500000000004,
+                44.5445
+              ],
+              [
+                45.545500000000004,
+                47.5475
+              ],
+              [
+                54.554500000000004,
+                59.5595
+              ],
+              [
+                62.5625,
+                64.5645
+              ],
+              [
+                67.5675,
+                69.5695
+              ],
+              [
+                70.5705,
+                79.5795
+              ]
+            ],
+            "best_iou": [
+              0.23279069767441865,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.09104099990508985
+          },
+          {
+            "file": "drill.webm",
+            "query": "large cylindrical drilling bucket raised directly above the ground casing",
+            "expected": [
+              [
+                45,
+                53
+              ],
+              [
+                94,
+                99
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                85.5855
+              ],
+              [
+                86.5865,
+                103.103
+              ]
+            ],
+            "best_iou": [
+              0.09347377768430401,
+              0.3027275754548483
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.049943999783863546
+          },
+          {
+            "file": "drill.webm",
+            "query": "soil falling from an elevated cylindrical drilling bucket onto the dirt mound",
+            "expected": [
+              [
+                70,
+                79
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                103.103
+              ]
+            ],
+            "best_iou": [
+              0.08729134942727176
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.03926399995179963
+          },
+          {
+            "file": "drill.webm",
+            "query": "an espresso machine brewing coffee",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.03416400022615562
+          },
+          {
+            "file": "drill.webm",
+            "query": "two dogs wrestling on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.03314300010970328
+          },
+          {
+            "file": "drill.webm",
+            "query": "an airplane taking off",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.03294199996162206
+          }
+        ]
+      }
+    },
+    {
+      "held_source": "drink.webm",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.6631143694519996
+        },
+        {
+          "epoch": 70,
+          "objective": 0.36847420358657834
+        }
+      ],
+      "v4": {
+        "positive_queries": 4,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.21893272856517634,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.49605399999563815,
+        "queries": [
+          {
+            "file": "drink.webm",
+            "query": "white liquid being poured from a glass measuring cup into a black saucepan",
+            "expected": [
+              [
+                3,
+                11
+              ]
+            ],
+            "candidates": [
+              [
+                0.5005,
+                18.5185
+              ],
+              [
+                20.5205,
+                23.5235
+              ],
+              [
+                28.5285,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.444000444000444
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.7492009999623406
+          },
+          {
+            "file": "drink.webm",
+            "query": "small blue bowls containing chocolate pieces and a glass bowl of white ingredients on a counter",
+            "expected": [
+              [
+                0,
+                3
+              ],
+              [
+                20,
+                29
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                10.5105
+              ],
+              [
+                11.5115,
+                84.58449999999999
+              ],
+              [
+                85.5855,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.28542885685742825,
+              0.12316450672615058
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.49605399999563815
+          },
+          {
+            "file": "drink.webm",
+            "query": "a person stirring milk in a saucepan on an electric coil stove",
+            "expected": [
+              [
+                31,
+                40
+              ],
+              [
+                63,
+                69
+              ],
+              [
+                71,
+                77
+              ],
+              [
+                81,
+                84
+              ]
+            ],
+            "candidates": [
+              [
+                3.5035,
+                10.5105
+              ],
+              [
+                11.5115,
+                20.5205
+              ],
+              [
+                28.5285,
+                48.548500000000004
+              ],
+              [
+                49.549499999999995,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.4495504495504495,
+              0.1317363954726592,
+              0.1317363954726592,
+              0.0658681977363296
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.0391470000286063
+          },
+          {
+            "file": "drink.webm",
+            "query": "hot chocolate being served into blue mugs on a countertop",
+            "expected": [
+              [
+                87,
+                96
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                10.5105
+              ],
+              [
+                11.5115,
+                27.5275
+              ],
+              [
+                28.5285,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.11997658270529038
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.6660239996563178
+          },
+          {
+            "file": "drink.webm",
+            "query": "a bulldozer digging soil at a construction site",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.35487800005284953
+          },
+          {
+            "file": "drink.webm",
+            "query": "a dog swimming in a pool",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2521149999665795
+          },
+          {
+            "file": "drink.webm",
+            "query": "a helicopter flying over the desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1936250000653672
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 4,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 3,
+        "mean_best_event_iou": 0.3795044871947872,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 3.0686680001963396,
+        "queries": [
+          {
+            "file": "drink.webm",
+            "query": "white liquid being poured from a glass measuring cup into a black saucepan",
+            "expected": [
+              [
+                3,
+                11
+              ]
+            ],
+            "candidates": [
+              [
+                3.5035,
+                19.5195
+              ],
+              [
+                31.531499999999998,
+                34.534499999999994
+              ],
+              [
+                50.5505,
+                84.58449999999999
+              ],
+              [
+                91.5915,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.4537970277550773
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.9856749999671592
+          },
+          {
+            "file": "drink.webm",
+            "query": "small blue bowls containing chocolate pieces and a glass bowl of white ingredients on a counter",
+            "expected": [
+              [
+                0,
+                3
+              ],
+              [
+                20,
+                29
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                5.5055
+              ],
+              [
+                18.5185,
+                30.5305
+              ]
+            ],
+            "best_iou": [
+              0.5449096358187268,
+              0.7492507492507492
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.0686680001963396
+          },
+          {
+            "file": "drink.webm",
+            "query": "a person stirring milk in a saucepan on an electric coil stove",
+            "expected": [
+              [
+                31,
+                40
+              ],
+              [
+                63,
+                69
+              ],
+              [
+                71,
+                77
+              ],
+              [
+                81,
+                84
+              ]
+            ],
+            "candidates": [
+              [
+                3.5035,
+                20.5205
+              ],
+              [
+                30.5305,
+                86.5865
+              ]
+            ],
+            "best_iou": [
+              0.1605537319823034,
+              0.1070358213215356,
+              0.1070358213215356,
+              0.0535179106607678
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 3.684668000005331
+          },
+          {
+            "file": "drink.webm",
+            "query": "hot chocolate being served into blue mugs on a countertop",
+            "expected": [
+              [
+                87,
+                96
+              ]
+            ],
+            "candidates": [
+              [
+                10.5105,
+                21.5215
+              ],
+              [
+                62.5625,
+                65.5655
+              ],
+              [
+                66.56649999999999,
+                70.5705
+              ],
+              [
+                76.5765,
+                81.5815
+              ],
+              [
+                86.5865,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.8599351994476018
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.949447000195505
+          },
+          {
+            "file": "drink.webm",
+            "query": "a bulldozer digging soil at a construction site",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.23281799985852558
+          },
+          {
+            "file": "drink.webm",
+            "query": "a dog swimming in a pool",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.21105800033183186
+          },
+          {
+            "file": "drink.webm",
+            "query": "a helicopter flying over the desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.19951600006606895
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 4,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 4,
+        "mean_best_event_iou": 0.46042812644050546,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.06496200012406916,
+        "queries": [
+          {
+            "file": "drink.webm",
+            "query": "white liquid being poured from a glass measuring cup into a black saucepan",
+            "expected": [
+              [
+                3,
+                11
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                2.5025
+              ],
+              [
+                3.5035,
+                20.5205
+              ],
+              [
+                27.5275,
+                29.5295
+              ],
+              [
+                31.531499999999998,
+                34.534499999999994
+              ],
+              [
+                38.5385,
+                40.540499999999994
+              ],
+              [
+                42.542500000000004,
+                48.548500000000004
+              ],
+              [
+                49.549499999999995,
+                51.551500000000004
+              ],
+              [
+                52.552499999999995,
+                78.57849999999999
+              ],
+              [
+                79.5795,
+                83.5835
+              ],
+              [
+                87.5875,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.4278702091835279
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.09443800036024186
+          },
+          {
+            "file": "drink.webm",
+            "query": "small blue bowls containing chocolate pieces and a glass bowl of white ingredients on a counter",
+            "expected": [
+              [
+                0,
+                3
+              ],
+              [
+                20,
+                29
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                4.5045
+              ],
+              [
+                19.5195,
+                29.5295
+              ]
+            ],
+            "best_iou": [
+              0.666000666000666,
+              0.8991008991008993
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.04578600010063383
+          },
+          {
+            "file": "drink.webm",
+            "query": "a person stirring milk in a saucepan on an electric coil stove",
+            "expected": [
+              [
+                31,
+                40
+              ],
+              [
+                63,
+                69
+              ],
+              [
+                71,
+                77
+              ],
+              [
+                81,
+                84
+              ]
+            ],
+            "candidates": [
+              [
+                3.5035,
+                19.5195
+              ],
+              [
+                29.5295,
+                78.57849999999999
+              ],
+              [
+                79.5795,
+                86.5865
+              ],
+              [
+                89.5895,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.18348997940834677,
+              0.12232665293889786,
+              0.12232665293889786,
+              0.42814328528614215
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.2513429999453365
+          },
+          {
+            "file": "drink.webm",
+            "query": "hot chocolate being served into blue mugs on a countertop",
+            "expected": [
+              [
+                87,
+                96
+              ]
+            ],
+            "candidates": [
+              [
+                3.5035,
+                5.5055
+              ],
+              [
+                11.5115,
+                23.5235
+              ],
+              [
+                24.5245,
+                29.5295
+              ],
+              [
+                49.549499999999995,
+                51.551500000000004
+              ],
+              [
+                53.5535,
+                59.5595
+              ],
+              [
+                60.560500000000005,
+                72.57249999999999
+              ],
+              [
+                76.5765,
+                78.57849999999999
+              ],
+              [
+                79.5795,
+                83.5835
+              ],
+              [
+                87.5875,
+                95.095
+              ]
+            ],
+            "best_iou": [
+              0.834166666666666
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.06496200012406916
+          },
+          {
+            "file": "drink.webm",
+            "query": "a bulldozer digging soil at a construction site",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.032181000278797
+          },
+          {
+            "file": "drink.webm",
+            "query": "a dog swimming in a pool",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.030747999971936224
+          },
+          {
+            "file": "drink.webm",
+            "query": "a helicopter flying over the desert",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.20018700024593272
+          }
+        ]
+      }
+    },
+    {
+      "held_source": "espresso.webm",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.6171267037987709
+        },
+        {
+          "epoch": 70,
+          "objective": 0.3743732900619507
+        }
+      ],
+      "v4": {
+        "positive_queries": 3,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.1482962962962963,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.5442100000436767,
+        "queries": [
+          {
+            "file": "espresso.webm",
+            "query": "close view of coffee pouring from the espresso portafilter into a cup",
+            "expected": [
+              [
+                7,
+                34
+              ]
+            ],
+            "candidates": [
+              [
+                4.5045,
+                8.5085
+              ],
+              [
+                9.5095,
+                12.5125
+              ],
+              [
+                13.5135,
+                25.5255
+              ],
+              [
+                26.5265,
+                28.5285
+              ]
+            ],
+            "best_iou": [
+              0.4448888888888889
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.624375999905169
+          },
+          {
+            "file": "espresso.webm",
+            "query": "red cup filled with espresso sitting on the machine drip tray",
+            "expected": [
+              [
+                37,
+                43.1
+              ]
+            ],
+            "candidates": [
+              [
+                4.5045,
+                30.5305
+              ],
+              [
+                31.531499999999998,
+                35.5355
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 1.0824989999491663
+          },
+          {
+            "file": "espresso.webm",
+            "query": "a hand covering the camera near the espresso machine",
+            "expected": [
+              [
+                3,
+                6
+              ]
+            ],
+            "candidates": [
+              [
+                6.5065,
+                8.5085
+              ],
+              [
+                9.5095,
+                11.5115
+              ],
+              [
+                13.5135,
+                18.5185
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.7948470001792884
+          },
+          {
+            "file": "espresso.webm",
+            "query": "two black poodles playing on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4640440001821844
+          },
+          {
+            "file": "espresso.webm",
+            "query": "open cardboard boxes beside a conveyor belt",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.35817500020129955
+          },
+          {
+            "file": "espresso.webm",
+            "query": "an airplane flying over the sea",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1781360001587018
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 3,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.38430358713122614,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 1.350142500086804,
+        "queries": [
+          {
+            "file": "espresso.webm",
+            "query": "close view of coffee pouring from the espresso portafilter into a cup",
+            "expected": [
+              [
+                7,
+                34
+              ]
+            ],
+            "candidates": [
+              [
+                19.5195,
+                23.5235
+              ],
+              [
+                25.5255,
+                28.5285
+              ],
+              [
+                32.5325,
+                35.5355
+              ],
+              [
+                36.536500000000004,
+                43.043
+              ]
+            ],
+            "best_iou": [
+              0.1482962962962962
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 4.636312000002363
+          },
+          {
+            "file": "espresso.webm",
+            "query": "red cup filled with espresso sitting on the machine drip tray",
+            "expected": [
+              [
+                37,
+                43.1
+              ]
+            ],
+            "candidates": [
+              [
+                6.5065,
+                35.5355
+              ],
+              [
+                36.536500000000004,
+                43.043
+              ]
+            ],
+            "best_iou": [
+              0.9206977984307155
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 2.1839430000909488
+          },
+          {
+            "file": "espresso.webm",
+            "query": "a hand covering the camera near the espresso machine",
+            "expected": [
+              [
+                3,
+                6
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                3.5035
+              ],
+              [
+                5.5055,
+                13.5135
+              ],
+              [
+                14.5145,
+                43.043
+              ]
+            ],
+            "best_iou": [
+              0.08391666666666664
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 3.424449999783974
+          },
+          {
+            "file": "espresso.webm",
+            "query": "two black poodles playing on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.20529699986582273
+          },
+          {
+            "file": "espresso.webm",
+            "query": "open cardboard boxes beside a conveyor belt",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.5163420000826591
+          },
+          {
+            "file": "espresso.webm",
+            "query": "an airplane flying over the sea",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.35435800009508966
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 3,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.2677422983865945,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.019166000129189342,
+        "queries": [
+          {
+            "file": "espresso.webm",
+            "query": "close view of coffee pouring from the espresso portafilter into a cup",
+            "expected": [
+              [
+                7,
+                34
+              ]
+            ],
+            "candidates": [
+              [
+                1.5014999999999998,
+                12.5125
+              ],
+              [
+                13.5135,
+                43.043
+              ]
+            ],
+            "best_iou": [
+              0.5683905335293954
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.03546700008882908
+          },
+          {
+            "file": "espresso.webm",
+            "query": "red cup filled with espresso sitting on the machine drip tray",
+            "expected": [
+              [
+                37,
+                43.1
+              ]
+            ],
+            "candidates": [
+              [
+                6.5065,
+                43.043
+              ]
+            ],
+            "best_iou": [
+              0.16513861751403935
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.024416000087512657
+          },
+          {
+            "file": "espresso.webm",
+            "query": "a hand covering the camera near the espresso machine",
+            "expected": [
+              [
+                3,
+                6
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                43.043
+              ]
+            ],
+            "best_iou": [
+              0.06969774411634877
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.021841000034328317
+          },
+          {
+            "file": "espresso.webm",
+            "query": "two black poodles playing on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.016491000224050367
+          },
+          {
+            "file": "espresso.webm",
+            "query": "open cardboard boxes beside a conveyor belt",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.015588999758620048
+          },
+          {
+            "file": "espresso.webm",
+            "query": "an airplane flying over the sea",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.015609000001859386
+          }
+        ]
+      }
+    },
+    {
+      "held_source": "humanoid.webm",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.6422469621300697
+        },
+        {
+          "epoch": 70,
+          "objective": 0.3624869842529297
+        }
+      ],
+      "v4": {
+        "positive_queries": 4,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.148701843764242,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 1.1919650000891124,
+        "queries": [
+          {
+            "file": "humanoid.webm",
+            "query": "a black and blue humanoid robot standing with both arms lowered beside its body",
+            "expected": [
+              [
+                2,
+                11
+              ],
+              [
+                15,
+                19
+              ],
+              [
+                27,
+                31
+              ],
+              [
+                37,
+                43
+              ],
+              [
+                59,
+                61.4
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                48.5
+              ],
+              [
+                49.5,
+                58.5
+              ]
+            ],
+            "best_iou": [
+              0.18556701030927836,
+              0.08247422680412371,
+              0.08247422680412371,
+              0.12371134020618557,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 1.2567670000862563
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a humanoid robot raises and extends one arm outward",
+            "expected": [
+              [
+                11,
+                15
+              ],
+              [
+                19,
+                27
+              ],
+              [
+                33,
+                37
+              ],
+              [
+                47,
+                51
+              ]
+            ],
+            "candidates": [
+              [
+                10.5,
+                29.5
+              ]
+            ],
+            "best_iou": [
+              0.21052631578947367,
+              0.42105263157894735,
+              0.0,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.7259200003536534
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a black humanoid robot extending both arms out to its sides",
+            "expected": [
+              [
+                51,
+                57
+              ]
+            ],
+            "candidates": [
+              [
+                10.5,
+                29.5
+              ],
+              [
+                37.5,
+                40.5
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 1.5042639997773222
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "full-body view of a humanoid robot standing on a wheeled base",
+            "expected": [
+              [
+                0,
+                31
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                58.5
+              ]
+            ],
+            "best_iou": [
+              0.5299145299145299
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.1919650000891124
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a dog running around on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.25551099997755955
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a worker pouring liquid chocolate into a machine",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.18325500013816054
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a construction excavator lifting soil outdoors",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.5872359997738386
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 4,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 3,
+        "mean_best_event_iou": 0.2785404268169361,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 3.0978340000729077,
+        "queries": [
+          {
+            "file": "humanoid.webm",
+            "query": "a black and blue humanoid robot standing with both arms lowered beside its body",
+            "expected": [
+              [
+                2,
+                11
+              ],
+              [
+                15,
+                19
+              ],
+              [
+                27,
+                31
+              ],
+              [
+                37,
+                43
+              ],
+              [
+                59,
+                61.4
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                6.5
+              ],
+              [
+                7.5,
+                10.5
+              ],
+              [
+                15.5,
+                17.5
+              ],
+              [
+                18.5,
+                28.5
+              ],
+              [
+                29.5,
+                48.5
+              ],
+              [
+                51.5,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.4090909090909091,
+              0.5,
+              0.12,
+              0.3157894736842105,
+              0.20202020202020204
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.0978340000729077
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a humanoid robot raises and extends one arm outward",
+            "expected": [
+              [
+                11,
+                15
+              ],
+              [
+                19,
+                27
+              ],
+              [
+                33,
+                37
+              ],
+              [
+                47,
+                51
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.06557377049180328,
+              0.13114754098360656,
+              0.06557377049180328,
+              0.06557377049180328
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 4.553307000151108
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a black humanoid robot extending both arms out to its sides",
+            "expected": [
+              [
+                51,
+                57
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                10.5
+              ],
+              [
+                13.5,
+                15.5
+              ],
+              [
+                18.5,
+                50.5
+              ],
+              [
+                51.5,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.55
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 4.218414999741071
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "full-body view of a humanoid robot standing on a wheeled base",
+            "expected": [
+              [
+                0,
+                31
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                48.5
+              ],
+              [
+                52.5,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.6391752577319587
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.8054579999879934
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a dog running around on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2528560003156599
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a worker pouring liquid chocolate into a machine",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.17738399992595077
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a construction excavator lifting soil outdoors",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.9768899999471614
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 4,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.1851721758659806,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.03639800024757278,
+        "queries": [
+          {
+            "file": "humanoid.webm",
+            "query": "a black and blue humanoid robot standing with both arms lowered beside its body",
+            "expected": [
+              [
+                2,
+                11
+              ],
+              [
+                15,
+                19
+              ],
+              [
+                27,
+                31
+              ],
+              [
+                37,
+                43
+              ],
+              [
+                59,
+                61.4
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.14754098360655737,
+              0.06557377049180328,
+              0.06557377049180328,
+              0.09836065573770492,
+              0.03257328990228013
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.042379000205983175
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a humanoid robot raises and extends one arm outward",
+            "expected": [
+              [
+                11,
+                15
+              ],
+              [
+                19,
+                27
+              ],
+              [
+                33,
+                37
+              ],
+              [
+                47,
+                51
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                29.5
+              ],
+              [
+                30.5,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.13559322033898305,
+              0.2711864406779661,
+              0.13114754098360656,
+              0.13114754098360656
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.40593499988972326
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a black humanoid robot extending both arms out to its sides",
+            "expected": [
+              [
+                51,
+                57
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                29.5
+              ],
+              [
+                30.5,
+                48.5
+              ],
+              [
+                49.5,
+                51.5
+              ],
+              [
+                52.5,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.45
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.06719599969073897
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "full-body view of a humanoid robot standing on a wheeled base",
+            "expected": [
+              [
+                0,
+                31
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                61.0
+              ]
+            ],
+            "best_iou": [
+              0.5081967213114754
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.03639800024757278
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a dog running around on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.022031999833416194
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a worker pouring liquid chocolate into a machine",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.02139000025636051
+          },
+          {
+            "file": "humanoid.webm",
+            "query": "a construction excavator lifting soil outdoors",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.020398000287968898
+          }
+        ]
+      }
+    },
+    {
+      "held_source": "nasa.mp4",
+      "train_source_count": 7,
+      "training_objective": [
+        {
+          "epoch": 1,
+          "objective": 0.625346780359745
+        },
+        {
+          "epoch": 70,
+          "objective": 0.35153005409240723
+        }
+      ],
+      "v4": {
+        "positive_queries": 2,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 2,
+        "mean_best_event_iou": 0.57056303391243,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.4726000001937791,
+        "queries": [
+          {
+            "file": "nasa.mp4",
+            "query": "a helicopter hovering above rocky surface after lift-off",
+            "expected": [
+              [
+                18,
+                37.75
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                2.603306
+              ],
+              [
+                18.2231405,
+                31.7603305
+              ],
+              [
+                32.801653,
+                34.8842975
+              ]
+            ],
+            "best_iou": [
+              0.6854273417721519
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 1.0561389999566018
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a helicopter standing on rocky ground after landing",
+            "expected": [
+              [
+                39.75,
+                50.033
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                40.090908999999996
+              ],
+              [
+                45.297521,
+                49.983471
+              ]
+            ],
+            "best_iou": [
+              0.4556987260527081
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5990479999127274
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "two dogs fighting on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.263225000253442
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a red cup under an espresso machine",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.17750400002114475
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a factory conveyor carrying chocolate",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4726000001937791
+          }
+        ]
+      },
+      "v2": {
+        "positive_queries": 2,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.3397809791774664,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.23196700021799188,
+        "queries": [
+          {
+            "file": "nasa.mp4",
+            "query": "a helicopter hovering above rocky surface after lift-off",
+            "expected": [
+              [
+                18,
+                37.75
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                2.603306
+              ],
+              [
+                15.0991735,
+                32.801653
+              ],
+              [
+                36.966942,
+                40.090908999999996
+              ]
+            ],
+            "best_iou": [
+              0.6534707684949157
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 3.13227900005586
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a helicopter standing on rocky ground after landing",
+            "expected": [
+              [
+                39.75,
+                50.033
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                8.85124
+              ],
+              [
+                15.0991735,
+                35.925619999999995
+              ],
+              [
+                36.966942,
+                40.090908999999996
+              ]
+            ],
+            "best_iou": [
+              0.026091189860017183
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 4.30378600003678
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "two dogs fighting on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.23196700021799188
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a red cup under an espresso machine",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.18038999996861094
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a factory conveyor carrying chocolate",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2022510002461786
+          }
+        ]
+      },
+      "cosine": {
+        "positive_queries": 2,
+        "negative_queries": 3,
+        "positive_queries_iou_ge_0_3": 1,
+        "mean_best_event_iou": 0.4969558149049564,
+        "negative_queries_with_candidates": 0,
+        "median_head_wall_ms": 0.02734200006671017,
+        "queries": [
+          {
+            "file": "nasa.mp4",
+            "query": "a helicopter hovering above rocky surface after lift-off",
+            "expected": [
+              [
+                18,
+                37.75
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                2.603306
+              ],
+              [
+                3.644628,
+                7.8099175
+              ],
+              [
+                15.0991735,
+                34.8842975
+              ],
+              [
+                44.256198499999996,
+                48.4214875
+              ]
+            ],
+            "best_iou": [
+              0.7454163979402695
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.049593000312597724
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a helicopter standing on rocky ground after landing",
+            "expected": [
+              [
+                39.75,
+                50.033
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                7.8099175
+              ],
+              [
+                8.85124,
+                49.983471
+              ]
+            ],
+            "best_iou": [
+              0.24849523186964328
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.02734200006671017
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "two dogs fighting on grass",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.018475000160833588
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a red cup under an espresso machine",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.03809200006799074
+          },
+          {
+            "file": "nasa.mp4",
+            "query": "a factory conveyor carrying chocolate",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.019566999981179833
+          }
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "v4": {
+      "positive_queries": 30,
+      "positive_hits": 17,
+      "negative_queries": 24,
+      "negative_candidates": 1,
+      "mean_best_iou": 0.24383817054838886
+    },
+    "v2": {
+      "positive_queries": 30,
+      "positive_hits": 19,
+      "negative_queries": 24,
+      "negative_candidates": 1,
+      "mean_best_iou": 0.3649928227891582
+    },
+    "cosine": {
+      "positive_queries": 30,
+      "positive_hits": 20,
+      "negative_queries": 24,
+      "negative_candidates": 1,
+      "mean_best_iou": 0.32150282247447876
+    }
+  },
+  "trained_parameters": 2334,
+  "final_training_windows": 2698,
+  "final_objective": [
+    {
+      "epoch": 1,
+      "objective": 0.6358535295128822
+    },
+    {
+      "epoch": 70,
+      "objective": 0.3737435863018036
+    }
+  ]
+}

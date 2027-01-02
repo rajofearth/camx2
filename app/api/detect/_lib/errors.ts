@@ -63,6 +63,8 @@ export function toHttpStatus(errorCode: DetectErrorCode): number {
       return 400;
     case "UNSUPPORTED_MEDIA":
       return 415;
+    case "MODEL_ERROR":
+      return 503;
     default:
       return 500;
   }

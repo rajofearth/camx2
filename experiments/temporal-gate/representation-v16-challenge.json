@@ -1,0 +1,465 @@
+{
+  "status": "small_challenge_same_window_semantics_not_temporal_localization",
+  "development_sha256": "d2d61c8557c1d5769ac67526b0328457a2503a225ab65e29fbf3e902b38ba918",
+  "challenge_pair_sha256": "9e55072ddc5de34a27124c5551a8847f1d45f9674f71f582c490cf02b7cfc42e",
+  "development_pairs": 30,
+  "challenge_pairs": 9,
+  "development_groups": 15,
+  "challenge_groups": 3,
+  "prep_s": 9.315626300000076,
+  "fit_s": 0.07859332199950586,
+  "peak_rss_kib": 267440,
+  "summary": {
+    "clip": {
+      "pairs": 9,
+      "pair_consistency": 4,
+      "positive_correct": 2,
+      "negative_correct": 7,
+      "uncalibrated_pair_consistency": 4
+    },
+    "lfm": {
+      "pairs": 9,
+      "pair_consistency": 4,
+      "positive_correct": 0,
+      "negative_correct": 8,
+      "uncalibrated_pair_consistency": 4
+    },
+    "fusion": {
+      "pairs": 9,
+      "pair_consistency": 3,
+      "positive_correct": 1,
+      "negative_correct": 7
+    },
+    "clip_raw": {
+      "pairs": 9,
+      "pair_consistency": 7,
+      "note": "raw cosine rank only; frozen V10 includes separately fitted calibration"
+    }
+  },
+  "rows": [
+    {
+      "file": "aurora.mov",
+      "group": "commons-simgde-aurora-timelapse-20240511",
+      "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Brilliant vertical magenta curtains rising toward central dark sky",
+      "negative": "Bright circular moon disk visible above the roof",
+      "interval": [
+        10,
+        15.5
+      ],
+      "pts": [
+        10.2,
+        12.0,
+        13.5,
+        15.3
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.03694488440177773,
+          0.030047080943983336
+        ],
+        "lfm": [
+          0.04145985934871906,
+          0.03732924302395904
+        ],
+        "clip_raw": [
+          0.29861122369766235,
+          0.24540020525455475
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.2941617526005397,
+          0.2392433663840138
+        ],
+        "lfm": [
+          0.23648659284358178,
+          0.1968921539066161
+        ],
+        "fusion": [
+          0.26532417272206077,
+          0.21806776014531495
+        ]
+      }
+    },
+    {
+      "file": "aurora.mov",
+      "group": "commons-simgde-aurora-timelapse-20240511",
+      "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Dense visible cloud texture across central sky",
+      "negative": "Forked white lightning bolt crossing the sky",
+      "interval": [
+        1,
+        9.5
+      ],
+      "pts": [
+        1.2,
+        3.9,
+        6.6,
+        9.3
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.029791290892453602,
+          0.04029099182328181
+        ],
+        "lfm": [
+          0.035778891230086596,
+          0.050750100004780474
+        ],
+        "clip_raw": [
+          0.2818717360496521,
+          0.25328347086906433
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.23734810473112647,
+          0.3232962430418356
+        ],
+        "lfm": [
+          0.18338453397109458,
+          0.34384417973261167
+        ],
+        "fusion": [
+          0.21036631935111053,
+          0.33357021138722365
+        ]
+      }
+    },
+    {
+      "file": "aurora.mov",
+      "group": "commons-simgde-aurora-timelapse-20240511",
+      "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Purple glow along horizon beneath dark sky",
+      "negative": "Firework burst of separate sparks above the houses",
+      "interval": [
+        35,
+        41.05
+      ],
+      "pts": [
+        35.1,
+        36.9,
+        39.0,
+        40.8
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.04097418009688344,
+          0.042313211567410754
+        ],
+        "lfm": [
+          0.04124490580462155,
+          0.04282788468130213
+        ],
+        "clip_raw": [
+          0.31075888872146606,
+          0.24834710359573364
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.32942738713596303,
+          0.34161279377667425
+        ],
+        "lfm": [
+          0.2342968642479562,
+          0.2507514309617872
+        ],
+        "fusion": [
+          0.2818621256919596,
+          0.29618211236923075
+        ]
+      }
+    },
+    {
+      "file": "lynx.mov",
+      "group": "usfws-alaska-canada-lynx-trail-camera",
+      "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Lynx walking toward the camera through the snow",
+      "negative": "Lynx jumps over the creek",
+      "interval": [
+        14.2,
+        20
+      ],
+      "pts": [
+        14.4144,
+        16.282933,
+        17.884533,
+        19.753067
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.025860859432552105,
+          0.024553284599206346
+        ],
+        "lfm": [
+          0.04175604847335522,
+          0.04339146578315385
+        ],
+        "clip_raw": [
+          0.2834627628326416,
+          0.2684862017631531
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.20953702608384456,
+          0.20083319618206913
+        ],
+        "lfm": [
+          0.23952693767019057,
+          0.25679193749364615
+        ],
+        "fusion": [
+          0.22453198187701756,
+          0.22881256683785764
+        ]
+      }
+    },
+    {
+      "file": "lynx.mov",
+      "group": "usfws-alaska-canada-lynx-trail-camera",
+      "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Lynx crossing close to the lower left edge of the image",
+      "negative": "Two lynxes visible together in the same frame",
+      "interval": [
+        3.4,
+        5.8
+      ],
+      "pts": [
+        3.470133,
+        4.270933,
+        4.8048,
+        5.6056
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.041060028725938336,
+          0.061550209381567064
+        ],
+        "lfm": [
+          0.05943194150940152,
+          0.07558818317242164
+        ],
+        "clip_raw": [
+          0.2591456472873688,
+          0.22568240761756897
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.33020199656818694,
+          0.5322451953508289
+        ],
+        "lfm": [
+          0.46137318203290717,
+          0.6812735570612255
+        ],
+        "fusion": [
+          0.395787589300547,
+          0.6067593762060273
+        ]
+      }
+    },
+    {
+      "file": "lynx.mov",
+      "group": "usfws-alaska-canada-lynx-trail-camera",
+      "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Snowy creek bank visible with no lynx in the image",
+      "negative": "Lynx holds a captured animal in its mouth",
+      "interval": [
+        6.1,
+        13.8
+      ],
+      "pts": [
+        6.139467,
+        8.541867,
+        11.2112,
+        13.6136
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.029618960589863824,
+          0.03247024553661477
+        ],
+        "lfm": [
+          0.037472860905458795,
+          0.036563381781729576
+        ],
+        "clip_raw": [
+          0.2885441780090332,
+          0.23608821630477905
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.23607707721154084,
+          0.25770791697558243
+        ],
+        "lfm": [
+          0.1981806933941155,
+          0.190127678248947
+        ],
+        "fusion": [
+          0.21712888530282817,
+          0.2239177976122647
+        ]
+      }
+    },
+    {
+      "file": "tailor-silent.mov",
+      "group": "commons-dasupremo-tailor-measuring-ghana",
+      "source_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Long metal ruler lying across light patterned cloth",
+      "negative": "Sewing machine needle stitching the cloth",
+      "interval": [
+        13,
+        44.5
+      ],
+      "pts": [
+        13.066667,
+        23.466667,
+        33.866667,
+        44.266667
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.06312429886098185,
+          0.018295664710485642
+        ],
+        "lfm": [
+          0.038720420164501404,
+          0.008623039107446672
+        ],
+        "clip_raw": [
+          0.227194145321846,
+          0.23806317150592804
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.5482038435453473,
+          0.16293670163241622
+        ],
+        "lfm": [
+          0.20964079433944327,
+          0.04606202865833588
+        ],
+        "fusion": [
+          0.3789223189423953,
+          0.10449936514537606
+        ]
+      }
+    },
+    {
+      "file": "tailor-silent.mov",
+      "group": "commons-dasupremo-tailor-measuring-ghana",
+      "source_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Tailor holding a hand flat on white cloth next to a long ruler",
+      "negative": "Measuring tape wrapped around a person\u2019s body",
+      "interval": [
+        13.5,
+        40.5
+      ],
+      "pts": [
+        13.6,
+        22.4,
+        31.466667,
+        40.266667
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.05685909486868196,
+          0.07053012593895856
+        ],
+        "lfm": [
+          0.04869965130668521,
+          0.05894138766219663
+        ],
+        "clip_raw": [
+          0.25267213582992554,
+          0.25153809785842896
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.484420944880463,
+          0.6214553606703218
+        ],
+        "lfm": [
+          0.3181546025228775,
+          0.45448108213519983
+        ],
+        "fusion": [
+          0.40128777370167024,
+          0.5379682214027608
+        ]
+      }
+    },
+    {
+      "file": "tailor-silent.mov",
+      "group": "commons-dasupremo-tailor-measuring-ghana",
+      "source_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+      "split": "fresh_challenge_pair_heldout",
+      "positive": "Red marking pencil held beside the white cloth",
+      "negative": "Cutting blue fabric with scissors",
+      "interval": [
+        12,
+        40.5
+      ],
+      "pts": [
+        12.0,
+        21.333333,
+        30.933333,
+        40.266667
+      ],
+      "index_encoder": "583fd1110a514667812fee7d684952aaf82a99b959760c8d7dca7e0ab9839299",
+      "scores": {
+        "clip": [
+          0.06952548308465412,
+          0.0090181161468278
+        ],
+        "lfm": [
+          0.05825942554222323,
+          0.0224355053352927
+        ],
+        "clip_raw": [
+          0.25777196884155273,
+          0.25784480571746826
+        ]
+      },
+      "probs": {
+        "clip": [
+          0.6117607394442227,
+          0.11761025563370846
+        ],
+        "lfm": [
+          0.444929229184987,
+          0.09545117856191072
+        ],
+        "fusion": [
+          0.5283449843146049,
+          0.10653071709780959
+        ]
+      }
+    }
+  ],
+  "notes": "No challenge samples fit ridge or OOF calibration. Positive source interval supplied to all methods; not a timestamp retrieval test. 3 source groups, 9 matched pairs only, sampled absences approximate."
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "file": "aurora.mov",
+    "source_title": "Aurora-20240511-n2-rgb.webm",
+    "license": "CC BY-SA 4.0",
+    "author": "SimgDe",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8c/Aurora-20240511-n2-rgb.webm/Aurora-20240511-n2-rgb.webm.360p.mpeg4.mov",
+    "bytes": 4127212,
+    "source_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+    "indexed_sha256": "6b463c278fe64cb41e05f4012c37ddf6f88b3baaa5eb03b1e0a86fa62001b162",
+    "duration_s": 41.1,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 540,
+        "height": 360
+      }
+    ],
+    "split": "new_challenge_heldout_never_train",
+    "note": "verified video-only source"
+  },
+  {
+    "file": "lynx.mov",
+    "source_title": "Canada lynx trail camera.webm",
+    "license": "Public domain",
+    "author": "Alaska Region U.S. Fish & Wildlife Service",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f8/Canada_lynx_trail_camera.webm/Canada_lynx_trail_camera.webm.360p.mpeg4.mov",
+    "bytes": 3819551,
+    "source_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+    "indexed_sha256": "8a6bcebd0ba0e469a37b3a18a911a3c58fc1004d65085864fd04c8157217fcbe",
+    "duration_s": 30.096733,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "split": "new_challenge_heldout_never_train",
+    "note": "verified video-only source"
+  },
+  {
+    "file": "tailor-silent.mov",
+    "source_title": "Tailor 2.webm",
+    "license": "CC BY-SA 4.0",
+    "author": "daSupremo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/8/8e/Tailor_2.webm/Tailor_2.webm.360p.mpeg4.mov",
+    "bytes": 7732499,
+    "source_sha256": "34d371b1b5e61dad69e9559412762502587ac4d6b1223a32bf0007a83f0650a7",
+    "indexed_sha256": "58467b43976b47986d24aaac6f651a87d8ccb554539a2b17a38af096002d61a1",
+    "duration_s": 54.5,
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 202,
+        "height": 360
+      }
+    ],
+    "split": "new_challenge_heldout_never_train",
+    "note": "Publisher derivative metadata advertised mp4v only but unexpectedly included audio stream. Source video-only remux; no audio inspected or used."
+  }
+]

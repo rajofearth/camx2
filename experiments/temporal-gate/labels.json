@@ -1,0 +1,41 @@
+{
+  "annotation_method":"Manual visual inspection of complete source contact sheets sampled at nominal 2s cadence, before inference; approximate boundaries +/-2s. NASA crop is same physical region as prior pre-inference reviewed 1s/0.5s annotations. Train/holdout split is by complete source video, never overlapping frames. Negatives are visibly absent objects, not assertions of complete absence.",
+  "train":[
+    {"file":"chocolate.webm","source_sha256":"18df0fceed8ca408d30f94e45f8d4558d7f9142f71e2d5a61e810eb6befa62c1","source":"https://commons.wikimedia.org/wiki/File:Industrial_production_in_a_chocolate_factory.webm","credit":"Brigitte Norman, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/","queries":[
+      {"text":"worker pouring a substance into the top of an industrial steel machine with a yellow triangular warning label","intervals":[[7,21]]},
+      {"text":"rows of rectangular chocolate bars resting on a white conveyor belt","intervals":[[27,51]]},
+      {"text":"stream of liquid chocolate pouring from a pipe into a rectangular metal basin","intervals":[[55,63]]},
+      {"text":"chocolate bars on a yellow industrial conveyor belt","intervals":[[65,71]]},
+      {"text":"open brown cardboard boxes by a conveyor","intervals":[[103,111]]},
+      {"text":"a tray of brightly colored individually wrapped candies","intervals":[[111,113],[121,125]]},
+      {"text":"a group of visitors standing in a crowded chocolate shop","intervals":[[127,143]]},
+      {"text":"an orange excavator digging in a field","intervals":[]},
+      {"text":"a horse galloping on grass","intervals":[]},
+      {"text":"a helicopter hovering over rocky ground","intervals":[]}
+    ]},
+    {"file":"nasa.mp4","source_sha256":"6b0a43cfc89cd37aaf46225b6dde9dfca18f81c7da7db30b0b99459672b843d0","source":"https://science.nasa.gov/photojournal/perseverances-mastcam-z-video-of-ingenuitys-first-full-flight/","credit":"NASA/JPL-Caltech/ASU/MSSS","transform":"400x400 crop at x440 y300, silent h264, source timeline retained","queries":[
+      {"text":"a helicopter hovering above rocky surface after lift-off","intervals":[[18,37.75]]},
+      {"text":"a helicopter standing on rocky ground after landing","intervals":[[39.75,50.033]]},
+      {"text":"two dogs fighting on grass","intervals":[]},
+      {"text":"a red cup under an espresso machine","intervals":[]},
+      {"text":"a factory conveyor carrying chocolate","intervals":[]}
+    ]}
+  ],
+  "holdout":[
+    {"file":"dogs.ogv","source_sha256":"415f4b733b12b7976365a4dc8a747b55af054a145a85440b670c667b113d6606","source":"https://commons.wikimedia.org/wiki/File:Two_poodles_playing.ogv","credit":"Living in Monrovia (A W), CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/","queries":[
+      {"text":"two black dogs standing still facing each other on a lawn","intervals":[[13,23]]},
+      {"text":"two dogs wrestling and rearing up on grass","intervals":[[0,12],[24,30.5]]},
+      {"text":"a helicopter hovering over a rocky desert","intervals":[]},
+      {"text":"a metal espresso machine pouring coffee","intervals":[]},
+      {"text":"a bicycle being ridden along a road","intervals":[]}
+    ]},
+    {"file":"espresso.webm","source_sha256":"945a0693350f6f9379fadf9ec6d5e65630aa755e018fd3e897e18240a191bd95","source":"https://commons.wikimedia.org/wiki/File:Morning_Espresso_Routine_(abridged_version).webm","credit":"Scott Schiller, CC BY 2.0 https://creativecommons.org/licenses/by/2.0/","queries":[
+      {"text":"close view of coffee pouring from the espresso portafilter into a cup","intervals":[[7,34]]},
+      {"text":"red cup filled with espresso sitting on the machine drip tray","intervals":[[37,43.1]]},
+      {"text":"a hand covering the camera near the espresso machine","intervals":[[3,6]]},
+      {"text":"two black poodles playing on grass","intervals":[]},
+      {"text":"open cardboard boxes beside a conveyor belt","intervals":[]},
+      {"text":"an airplane flying over the sea","intervals":[]}
+    ]}
+  ]
+}

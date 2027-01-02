@@ -1,0 +1,18 @@
+[
+  {
+    "member": "otw/homes/video/00398.mp4",
+    "size": 340577040,
+    "sha256": "d345a96df7ecb0ec6e0f46b4a81ece397d4c16573241cc98e135021e628d28b9",
+    "duration_s": 160.287311,
+    "split": "new-family-ingestion-only",
+    "group": "OTW-prefix-conservative-single-group"
+  },
+  {
+    "member": "otw/homes/video/00150.mp4",
+    "size": 21456451,
+    "sha256": "94c8948a93a74855c62f8bf30048b6d6868038f1917932eec54fb89162ef4d06",
+    "duration_s": 104.637867,
+    "split": "new-family-ingestion-only",
+    "group": "OTW-prefix-conservative-single-group"
+  }
+]

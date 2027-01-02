@@ -1,0 +1,333 @@
+{
+  "status": "research_only_not_verified",
+  "query": "a humanoid robot extends one arm outward",
+  "wall_ms": 56.23491299957095,
+  "recordings": [
+    {
+      "recording": "candy.webm.npz",
+      "sha256": "f482b1367843db6c4ad1f679f6b3eb624130bbdbf679473e4487c6c3f3a52890",
+      "status": "insufficient_evidence",
+      "candidate_spans": [],
+      "samples_in_scope": 88,
+      "sample_citations": []
+    },
+    {
+      "recording": "humanoid.webm.npz",
+      "sha256": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199",
+      "status": "requires_visual_verification",
+      "candidate_spans": [
+        [
+          0.0,
+          48.5
+        ],
+        [
+          51.5,
+          61.0
+        ]
+      ],
+      "samples_in_scope": 62,
+      "sample_citations": [
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:0:0.000000",
+          "sample_pts_s": 0.0,
+          "cosine": 0.30808019638061523
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:1:1.000000",
+          "sample_pts_s": 1.0,
+          "cosine": 0.2970348596572876
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:2:2.000000",
+          "sample_pts_s": 2.0,
+          "cosine": 0.3113202154636383
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:3:3.000000",
+          "sample_pts_s": 3.0,
+          "cosine": 0.2999681532382965
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:4:4.000000",
+          "sample_pts_s": 4.0,
+          "cosine": 0.31258174777030945
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:5:5.000000",
+          "sample_pts_s": 5.0,
+          "cosine": 0.3032107949256897
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:6:6.000000",
+          "sample_pts_s": 6.0,
+          "cosine": 0.29854077100753784
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:7:7.000000",
+          "sample_pts_s": 7.0,
+          "cosine": 0.3102158010005951
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:8:8.000000",
+          "sample_pts_s": 8.0,
+          "cosine": 0.296358585357666
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:9:9.000000",
+          "sample_pts_s": 9.0,
+          "cosine": 0.3035147190093994
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:10:10.000000",
+          "sample_pts_s": 10.0,
+          "cosine": 0.2987253963947296
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:11:11.000000",
+          "sample_pts_s": 11.0,
+          "cosine": 0.3057398200035095
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:12:12.000000",
+          "sample_pts_s": 12.0,
+          "cosine": 0.2978286147117615
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:13:13.000000",
+          "sample_pts_s": 13.0,
+          "cosine": 0.3064168691635132
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:14:14.000000",
+          "sample_pts_s": 14.0,
+          "cosine": 0.303615927696228
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:15:15.000000",
+          "sample_pts_s": 15.0,
+          "cosine": 0.2966002821922302
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:16:16.000000",
+          "sample_pts_s": 16.0,
+          "cosine": 0.29437920451164246
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:17:17.000000",
+          "sample_pts_s": 17.0,
+          "cosine": 0.29348137974739075
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:18:18.000000",
+          "sample_pts_s": 18.0,
+          "cosine": 0.29411691427230835
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:19:19.000000",
+          "sample_pts_s": 19.0,
+          "cosine": 0.30188629031181335
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:20:20.000000",
+          "sample_pts_s": 20.0,
+          "cosine": 0.2967982590198517
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:21:21.000000",
+          "sample_pts_s": 21.0,
+          "cosine": 0.30327510833740234
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:22:22.000000",
+          "sample_pts_s": 22.0,
+          "cosine": 0.3172883689403534
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:23:23.000000",
+          "sample_pts_s": 23.0,
+          "cosine": 0.31153687834739685
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:24:24.000000",
+          "sample_pts_s": 24.0,
+          "cosine": 0.3128936290740967
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:25:25.000000",
+          "sample_pts_s": 25.0,
+          "cosine": 0.3164140284061432
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:26:26.000000",
+          "sample_pts_s": 26.0,
+          "cosine": 0.3117886185646057
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:27:27.000000",
+          "sample_pts_s": 27.0,
+          "cosine": 0.30131882429122925
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:28:28.000000",
+          "sample_pts_s": 28.0,
+          "cosine": 0.2969628870487213
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:29:29.000000",
+          "sample_pts_s": 29.0,
+          "cosine": 0.3089824616909027
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:30:30.000000",
+          "sample_pts_s": 30.0,
+          "cosine": 0.273725688457489
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:31:31.000000",
+          "sample_pts_s": 31.0,
+          "cosine": 0.29462742805480957
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:32:32.000000",
+          "sample_pts_s": 32.0,
+          "cosine": 0.27949047088623047
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:33:33.000000",
+          "sample_pts_s": 33.0,
+          "cosine": 0.2920386493206024
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:34:34.000000",
+          "sample_pts_s": 34.0,
+          "cosine": 0.29968035221099854
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:35:35.000000",
+          "sample_pts_s": 35.0,
+          "cosine": 0.29273971915245056
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:36:36.000000",
+          "sample_pts_s": 36.0,
+          "cosine": 0.29786935448646545
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:37:37.000000",
+          "sample_pts_s": 37.0,
+          "cosine": 0.29306504130363464
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:38:38.000000",
+          "sample_pts_s": 38.0,
+          "cosine": 0.31275227665901184
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:39:39.000000",
+          "sample_pts_s": 39.0,
+          "cosine": 0.280111700296402
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:40:40.000000",
+          "sample_pts_s": 40.0,
+          "cosine": 0.2907353639602661
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:41:41.000000",
+          "sample_pts_s": 41.0,
+          "cosine": 0.2903745770454407
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:42:42.000000",
+          "sample_pts_s": 42.0,
+          "cosine": 0.29580286145210266
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:43:43.000000",
+          "sample_pts_s": 43.0,
+          "cosine": 0.30391377210617065
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:44:44.000000",
+          "sample_pts_s": 44.0,
+          "cosine": 0.3046250343322754
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:45:45.000000",
+          "sample_pts_s": 45.0,
+          "cosine": 0.2933984398841858
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:46:46.000000",
+          "sample_pts_s": 46.0,
+          "cosine": 0.29148128628730774
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:47:47.000000",
+          "sample_pts_s": 47.0,
+          "cosine": 0.27814406156539917
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:48:48.000000",
+          "sample_pts_s": 48.0,
+          "cosine": 0.29246705770492554
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:50:50.000000",
+          "sample_pts_s": 50.0,
+          "cosine": 0.2880786955356598
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:52:52.000000",
+          "sample_pts_s": 52.0,
+          "cosine": 0.2770562469959259
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:53:53.000000",
+          "sample_pts_s": 53.0,
+          "cosine": 0.28803086280822754
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:54:54.000000",
+          "sample_pts_s": 54.0,
+          "cosine": 0.28812822699546814
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:55:55.000000",
+          "sample_pts_s": 55.0,
+          "cosine": 0.29603657126426697
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:56:56.000000",
+          "sample_pts_s": 56.0,
+          "cosine": 0.30422505736351013
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:57:57.000000",
+          "sample_pts_s": 57.0,
+          "cosine": 0.29379892349243164
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:58:58.000000",
+          "sample_pts_s": 58.0,
+          "cosine": 0.29384610056877136
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:59:59.000000",
+          "sample_pts_s": 59.0,
+          "cosine": 0.2919858694076538
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:60:60.000000",
+          "sample_pts_s": 60.0,
+          "cosine": 0.29719996452331543
+        },
+        {
+          "sample_id": "c1df5a9c84c5e86467695ad7975ac845dd8aa6ea6c28c4ad65bcbb271ad3e199:61:61.000000",
+          "sample_pts_s": 61.0,
+          "cosine": 0.3034605383872986
+        }
+      ]
+    }
+  ]
+}

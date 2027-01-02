@@ -1,0 +1,3747 @@
+{
+  "status": "train_candidate_only",
+  "dataset": "https://github.com/google-deepmind/perception_test",
+  "license": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+  "annotation_sha": "5b27beaa97df0a1ea258437b179ed17092981a93501a22a572d64dd46fb12575",
+  "archive_size": 28404087974,
+  "etag": "\"-CJXz5tD4nP8CEAE=\"",
+  "cap": 950000000,
+  "selected": [
+    {
+      "id": "video_4838",
+      "publisher_split": "train",
+      "nominal_duration": 34.91394493699401,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              16.841236,
+              21.567432
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              34.348133,
+              34.880662
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              3.328307,
+              4.526498
+            ],
+            [
+              4.559781,
+              4.726197
+            ],
+            [
+              4.75948,
+              5.292009
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              21.600716,
+              32.051601
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              5.558273,
+              8.620316
+            ],
+            [
+              16.34199,
+              17.673313
+            ],
+            [
+              23.464568,
+              24.89574
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              1.397889,
+              2.229966
+            ],
+            [
+              2.529514,
+              2.962194
+            ],
+            [
+              21.966829,
+              22.73234
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              32.084884,
+              34.31485
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              29.056124,
+              29.721786
+            ],
+            [
+              30.254315,
+              31.552355
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              27.591669,
+              29.022841
+            ],
+            [
+              29.755069,
+              30.221032
+            ]
+          ]
+        },
+        {
+          "text": "Unplugging something from something",
+          "intervals": [
+            [
+              10.118055,
+              15.177082
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4838.mp4",
+      "compressed_size": 15248469,
+      "eligible_labels": [
+        "Browsing through something",
+        "Hitting something against/with something",
+        "Lifting something and placing it back down",
+        "Opening something",
+        "Turning something off",
+        "Turning something on",
+        "Unplugging something from something"
+      ]
+    },
+    {
+      "id": "video_10690",
+      "publisher_split": "train",
+      "nominal_duration": 35.03433304238016,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              26.168232,
+              30.865943
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              5.193947,
+              6.417999
+            ],
+            [
+              7.37739,
+              12.670585
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              31.163685,
+              33.51254
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              33.64487,
+              34.372684
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.54735,
+              3.870649
+            ],
+            [
+              16.905141,
+              20.24647
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to mix",
+          "intervals": [
+            [
+              12.935245,
+              16.475069
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              7.311225,
+              12.670585
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              22.959233,
+              24.050954
+            ],
+            [
+              24.282531,
+              26.068985
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              3.936814,
+              5.127783
+            ],
+            [
+              21.04045,
+              22.859985
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              0.363907,
+              2.580432
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_10690.mp4",
+      "compressed_size": 19632189,
+      "eligible_labels": [
+        "Covering something with something",
+        "Mixing something with something",
+        "Opening something",
+        "Pretending to mix",
+        "Pretending to pour from something into something",
+        "Pretending to put something into something",
+        "Putting something into something",
+        "Putting something on top of something"
+      ]
+    },
+    {
+      "id": "video_3835",
+      "publisher_split": "train",
+      "nominal_duration": 31.50206659739468,
+      "queries": [
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              22.657638,
+              24.082021
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              15.701345,
+              18.185735
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.803154,
+              6.823791
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              24.612024,
+              25.837657
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              9.010055,
+              11.958198
+            ],
+            [
+              20.239498,
+              22.094509
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              6.890042,
+              8.413801
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              12.985079,
+              13.713833
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              1.65626,
+              2.881892
+            ],
+            [
+              27.891419,
+              28.719549
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3835.mp4",
+      "compressed_size": 12241062,
+      "eligible_labels": [
+        "Pretending to unplug something from something",
+        "Putting something into something",
+        "Putting something on top of something",
+        "Rotating something",
+        "Taking something out of something",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_6633",
+      "publisher_split": "train",
+      "nominal_duration": 30.829489604370487,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              4.332793,
+              6.765823
+            ],
+            [
+              14.498193,
+              16.831235
+            ]
+          ]
+        },
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              2.03308,
+              3.166272
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              6.865811,
+              9.632133
+            ],
+            [
+              17.197856,
+              20.230811
+            ],
+            [
+              26.430038,
+              28.529777
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              12.365125,
+              13.631634
+            ],
+            [
+              21.530649,
+              22.930475
+            ]
+          ]
+        },
+        {
+          "text": "Trying to close something but something prevents that",
+          "intervals": [
+            [
+              23.463742,
+              26.36338
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6633.mp4",
+      "compressed_size": 14600052,
+      "eligible_labels": [
+        "Closing something",
+        "Dropping something on top of something",
+        "Opening something",
+        "Putting something on top of something",
+        "Trying to close something but something prevents that"
+      ]
+    },
+    {
+      "id": "video_6589",
+      "publisher_split": "train",
+      "nominal_duration": 35.0,
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              9.2,
+              20.866667
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              17.8,
+              18.633333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              0.3,
+              0.8
+            ],
+            [
+              10.3,
+              12.166667
+            ],
+            [
+              12.733333,
+              13.633333
+            ],
+            [
+              14.8,
+              15.266667
+            ],
+            [
+              15.466667,
+              16.3
+            ],
+            [
+              18.933333,
+              19.466667
+            ]
+          ]
+        },
+        {
+          "text": "Plugging something into something",
+          "intervals": [
+            [
+              6.6,
+              9.1
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to open something",
+          "intervals": [
+            [
+              16.3,
+              17.766667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              0.366667,
+              1.6
+            ],
+            [
+              1.833333,
+              3.233333
+            ],
+            [
+              2.8,
+              5.033333
+            ],
+            [
+              3.1,
+              6.066667
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              13.833333,
+              14.433333
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              33.633333,
+              34.966667
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              21.0,
+              33.533333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6589.mp4",
+      "compressed_size": 9784965,
+      "eligible_labels": [
+        "Plugging something into something",
+        "Pretending to open something",
+        "Putting something on top of something",
+        "Turning something off",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_5736",
+      "publisher_split": "train",
+      "nominal_duration": 34.81324409316474,
+      "queries": [
+        {
+          "text": "Cutting something with something",
+          "intervals": [
+            [
+              8.057362,
+              21.180323
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              30.359597,
+              34.779247
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              28.081777,
+              31.07354
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              21.792275,
+              26.925868
+            ],
+            [
+              27.265842,
+              29.169691
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              1.291898,
+              7.411413
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5736.mp4",
+      "compressed_size": 16362804,
+      "eligible_labels": [
+        "Cutting something with something",
+        "Mixing something with something",
+        "Pouring something from something into something",
+        "Putting something into something",
+        "Shuffling objects"
+      ]
+    },
+    {
+      "id": "video_9274",
+      "publisher_split": "train",
+      "nominal_duration": 34.95538846811661,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              11.473906,
+              18.51168
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              9.305872,
+              11.040299
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              7.104483,
+              9.239163
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              7.871633,
+              8.905619
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              31.119635,
+              34.922034
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              29.485271,
+              30.252422
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.06734,
+              3.368792
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              18.545035,
+              23.481483
+            ],
+            [
+              24.215279,
+              28.417931
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              5.837016,
+              7.037774
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9274.mp4",
+      "compressed_size": 18768735,
+      "eligible_labels": [
+        "Breaking something",
+        "Closing something",
+        "Lifting something and placing it back down",
+        "Mixing something with something",
+        "Opening something",
+        "Putting something into something",
+        "Taking something out of something"
+      ]
+    },
+    {
+      "id": "video_979",
+      "publisher_split": "train",
+      "nominal_duration": 32.63333333333333,
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              4.833333,
+              32.6
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              25.666667,
+              27.233333
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.566667,
+              3.766667
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              12.066667,
+              18.533333
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              19.0,
+              25.433333
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              4.833333,
+              11.433333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_979.mp4",
+      "compressed_size": 10229393,
+      "eligible_labels": [
+        "Opening something",
+        "Showing something to the camera",
+        "Shuffling objects",
+        "Writing or drawing something on a piece of paper"
+      ]
+    },
+    {
+      "id": "video_9584",
+      "publisher_split": "train",
+      "nominal_duration": 34.9952564311529,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              29.56266,
+              33.728762
+            ]
+          ]
+        },
+        {
+          "text": "Drinking something from something",
+          "intervals": [
+            [
+              19.730659,
+              29.162714
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              19.564015,
+              29.462673
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              8.465519,
+              10.865194
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              11.231811,
+              19.530686
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9584.mp4",
+      "compressed_size": 6192033,
+      "eligible_labels": [
+        "Covering something with something",
+        "Drinking something from something",
+        "Opening something",
+        "Pouring something from something into something"
+      ]
+    },
+    {
+      "id": "video_10246",
+      "publisher_split": "train",
+      "nominal_duration": 33.036665701292044,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              22.193343,
+              23.476976
+            ]
+          ]
+        },
+        {
+          "text": "Folding something",
+          "intervals": [
+            [
+              6.958643,
+              8.850313
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              13.039011,
+              15.0658
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              3.377982,
+              5.877689
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.850313,
+              12.667433
+            ],
+            [
+              15.0658,
+              19.085599
+            ],
+            [
+              19.558517,
+              21.517746
+            ],
+            [
+              23.476976,
+              28.746628
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_10246.mp4",
+      "compressed_size": 8303655,
+      "eligible_labels": [
+        "Closing something",
+        "Folding something",
+        "Hitting something against/with something",
+        "Opening something",
+        "Putting something into something"
+      ]
+    },
+    {
+      "id": "video_8888",
+      "publisher_split": "train",
+      "nominal_duration": 35.011978114715276,
+      "queries": [
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              6.068743,
+              7.469222
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              15.938786,
+              25.342003
+            ],
+            [
+              30.87723,
+              34.978633
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              8.636288,
+              15.738718
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              1.667237,
+              4.401506
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_8888.mp4",
+      "compressed_size": 15668495,
+      "eligible_labels": [
+        "Lifting something and placing it back down",
+        "Mixing something with something",
+        "Pretending to pour from something into something",
+        "Tearing something into pieces"
+      ]
+    },
+    {
+      "id": "video_1830",
+      "publisher_split": "train",
+      "nominal_duration": 35.06057678885224,
+      "queries": [
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              22.462765,
+              24.029159
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              0.199965,
+              7.59868
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              14.66412,
+              16.297169
+            ],
+            [
+              16.663772,
+              17.963546
+            ],
+            [
+              18.46346,
+              19.229993
+            ],
+            [
+              19.629924,
+              20.529767
+            ],
+            [
+              21.162991,
+              22.296127
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              25.195624,
+              35.027249
+            ]
+          ]
+        },
+        {
+          "text": "Spreading something",
+          "intervals": [
+            [
+              7.998611,
+              13.764276
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1830.mp4",
+      "compressed_size": 15055701,
+      "eligible_labels": [
+        "Putting something into something",
+        "Putting something on top of something",
+        "Shuffling objects",
+        "Spreading something"
+      ]
+    },
+    {
+      "id": "video_6169",
+      "publisher_split": "train",
+      "nominal_duration": 33.10798974377219,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              15.155066,
+              16.920381
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              2.531396,
+              15.121758
+            ],
+            [
+              22.782561,
+              25.180725
+            ],
+            [
+              24.281413,
+              27.012656
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.598776,
+              2.498088
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              22.782561,
+              25.180725
+            ],
+            [
+              25.214033,
+              27.012656
+            ],
+            [
+              27.045964,
+              28.711356
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              16.653919,
+              21.183785
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              21.317016,
+              22.749253
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              2.531396,
+              7.194493
+            ],
+            [
+              7.227801,
+              10.491969
+            ],
+            [
+              10.525277,
+              15.08845
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6169.mp4",
+      "compressed_size": 3566495,
+      "eligible_labels": [
+        "Covering something with something",
+        "Putting something on top of something",
+        "Showing something to the camera",
+        "Taking something out of something",
+        "Writing or drawing something on a piece of paper"
+      ]
+    },
+    {
+      "id": "video_5439",
+      "publisher_split": "train",
+      "nominal_duration": 35.035000162604966,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              8.575233,
+              10.6106
+            ],
+            [
+              23.1231,
+              26.793433
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              11.5115,
+              11.644967
+            ],
+            [
+              11.8118,
+              11.945267
+            ],
+            [
+              12.045367,
+              12.245567
+            ],
+            [
+              12.379033,
+              12.545867
+            ],
+            [
+              12.645967,
+              12.8128
+            ],
+            [
+              12.946267,
+              13.1131
+            ],
+            [
+              13.4134,
+              14.481133
+            ],
+            [
+              26.659967,
+              27.1271
+            ],
+            [
+              27.1271,
+              27.394033
+            ],
+            [
+              27.961267,
+              28.1281
+            ],
+            [
+              28.161467,
+              28.395033
+            ],
+            [
+              29.562867,
+              29.8298
+            ],
+            [
+              29.863167,
+              30.096733
+            ],
+            [
+              30.1301,
+              30.363667
+            ],
+            [
+              30.397033,
+              31.398033
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              7.007,
+              8.1081
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              18.018,
+              20.687333
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              27.494133,
+              27.9279
+            ],
+            [
+              28.4284,
+              29.562867
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              14.9149,
+              16.7167
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              1.7017,
+              6.4064
+            ],
+            [
+              30.864167,
+              32.1321
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5439.mp4",
+      "compressed_size": 10593917,
+      "eligible_labels": [
+        "Browsing through something",
+        "Hitting something against/with something",
+        "Opening something",
+        "Pretending to unplug something from something",
+        "Rotating something",
+        "Turning something off",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_5121",
+      "publisher_split": "train",
+      "nominal_duration": 34.91638840533596,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              9.09699,
+              12.341137
+            ]
+          ]
+        },
+        {
+          "text": "Clapping hands",
+          "intervals": [
+            [
+              4.381271,
+              5.752508
+            ],
+            [
+              5.785953,
+              7.324415
+            ]
+          ]
+        },
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              24.548495,
+              27.892977
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              21.304348,
+              24.414716
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              28.227425,
+              34.882944
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              17.22408,
+              18.862876
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              8.026756,
+              8.795987
+            ],
+            [
+              18.862876,
+              20.234114
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              13.913043,
+              18.829431
+            ],
+            [
+              21.371237,
+              24.414716
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5121.mp4",
+      "compressed_size": 13825747,
+      "eligible_labels": [
+        "Breaking something",
+        "Clapping hands",
+        "Covering something with something",
+        "Mixing something with something",
+        "Opening something",
+        "Putting something into something"
+      ]
+    },
+    {
+      "id": "video_11388",
+      "publisher_split": "train",
+      "nominal_duration": 30.72245491929068,
+      "queries": [
+        {
+          "text": "Dunking something",
+          "intervals": [
+            [
+              22.449742,
+              23.417116
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              4.536649,
+              5.8376
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to mix",
+          "intervals": [
+            [
+              9.440233,
+              12.876078
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              12.976151,
+              16.912361
+            ],
+            [
+              17.07915,
+              18.546889
+            ],
+            [
+              19.314117,
+              22.082807
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              24.251058,
+              28.587561
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              4.169714,
+              8.439502
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_11388.mp4",
+      "compressed_size": 7014924,
+      "eligible_labels": [
+        "Pretending to mix",
+        "Putting something into something",
+        "Turning something off",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_301",
+      "publisher_split": "train",
+      "nominal_duration": 34.41659879311094,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              14.576442,
+              16.637757
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              9.239108,
+              14.502823
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              26.833904,
+              27.754134
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              8.68697,
+              9.202299
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              9.239108,
+              14.502823
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              20.392295,
+              24.404497
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              24.919826,
+              26.355385
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              17.116276,
+              19.876966
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              4.343485,
+              7.840359
+            ],
+            [
+              28.527127,
+              31.398244
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_301.mp4",
+      "compressed_size": 15389198,
+      "eligible_labels": [
+        "Covering something with something",
+        "Pouring something from something into something",
+        "Pretending to unplug something from something",
+        "Putting something on top of something",
+        "Turning something off",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_3318",
+      "publisher_split": "train",
+      "nominal_duration": 31.753110215919932,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              22.801436,
+              23.477034
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              16.754833,
+              22.767656
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              23.510814,
+              28.138661
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              15.707656,
+              16.721053
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to break something",
+          "intervals": [
+            [
+              3.006412,
+              12.599904
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              12.701244,
+              13.883541
+            ],
+            [
+              17.295311,
+              22.767656
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3318.mp4",
+      "compressed_size": 15813111,
+      "eligible_labels": [
+        "Mixing something with something",
+        "Opening something",
+        "Pretending to break something",
+        "Putting something into something"
+      ]
+    },
+    {
+      "id": "video_9865",
+      "publisher_split": "train",
+      "nominal_duration": 34.96666666666667,
+      "queries": [
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              8.6,
+              10.266667
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              24.4,
+              25.633333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              29.266667,
+              30.033333
+            ],
+            [
+              32.466667,
+              34.933333
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              26.866667,
+              28.9
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              0.7,
+              2.666667
+            ],
+            [
+              3.6,
+              5.133333
+            ],
+            [
+              13.3,
+              14.366667
+            ],
+            [
+              16.333333,
+              17.833333
+            ],
+            [
+              21.066667,
+              22.766667
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9865.mp4",
+      "compressed_size": 11707646,
+      "eligible_labels": [
+        "Dropping something on top of something",
+        "Lifting something and placing it back down",
+        "Putting something into something",
+        "Putting something on top of something"
+      ]
+    },
+    {
+      "id": "video_1454",
+      "publisher_split": "train",
+      "nominal_duration": 30.22532187354464,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              7.231417,
+              13.596396
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              13.663045,
+              15.32927
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              16.795548,
+              18.528422
+            ],
+            [
+              22.893932,
+              25.393269
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              15.629191,
+              16.36233
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              0.866437,
+              2.432689
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1454.mp4",
+      "compressed_size": 8311107,
+      "eligible_labels": [
+        "Browsing through something",
+        "Closing something",
+        "Putting something on top of something",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_4500",
+      "publisher_split": "train",
+      "nominal_duration": 31.366666666666667,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              3.733333,
+              4.466667
+            ],
+            [
+              5.566667,
+              6.166667
+            ],
+            [
+              6.9,
+              7.566667
+            ],
+            [
+              8.5,
+              9.1
+            ],
+            [
+              9.7,
+              11.433333
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              15.966667,
+              22.4
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              24.133333,
+              29.133333
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.2,
+              3.3
+            ],
+            [
+              4.7,
+              5.533333
+            ],
+            [
+              6.4,
+              6.533333
+            ],
+            [
+              7.733333,
+              8.466667
+            ],
+            [
+              9.133333,
+              9.666667
+            ]
+          ]
+        },
+        {
+          "text": "Plugging something into something",
+          "intervals": [
+            [
+              11.633333,
+              15.7
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              27.666667,
+              30.266667
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              22.666667,
+              24.1
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4500.mp4",
+      "compressed_size": 9637233,
+      "eligible_labels": [
+        "Covering something with something",
+        "Hitting something against/with something",
+        "Opening something",
+        "Plugging something into something",
+        "Turning something off",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_11567",
+      "publisher_split": "train",
+      "nominal_duration": 35.00000076366677,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              25.59104,
+              28.293614
+            ]
+          ]
+        },
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              19.318399,
+              19.51859
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              28.427074,
+              33.865587
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              33.598666,
+              34.93327
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.867493,
+              1.935176
+            ],
+            [
+              19.852241,
+              21.887512
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              9.876073,
+              18.350811
+            ],
+            [
+              21.920877,
+              25.557674
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.304099,
+              8.875119
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              2.102002,
+              2.93613
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              2.969495,
+              4.270734
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_11567.mp4",
+      "compressed_size": 10752264,
+      "eligible_labels": [
+        "Covering something with something",
+        "Hitting something against/with something",
+        "Mixing something with something",
+        "Opening something",
+        "Pouring something from something into something",
+        "Putting something into something",
+        "Tearing something into pieces"
+      ]
+    },
+    {
+      "id": "video_557",
+      "publisher_split": "train",
+      "nominal_duration": 35.010021618123204,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              20.067123,
+              33.952117
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              34.613307,
+              34.976962
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              20.067123,
+              23.406133
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to mix",
+          "intervals": [
+            [
+              27.571632,
+              29.323786
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              10.314567,
+              15.670208
+            ],
+            [
+              20.100182,
+              25.588061
+            ],
+            [
+              25.918656,
+              27.439393
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.248047,
+              9.223603
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_557.mp4",
+      "compressed_size": 19621202,
+      "eligible_labels": [
+        "Closing something",
+        "Opening something",
+        "Pretending to mix",
+        "Pretending to put something into something",
+        "Putting something into something"
+      ]
+    },
+    {
+      "id": "video_1912",
+      "publisher_split": "train",
+      "nominal_duration": 34.96666666666667,
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              27.866667,
+              34.933333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              9.0,
+              11.166667
+            ],
+            [
+              9.2,
+              9.766667
+            ],
+            [
+              15.6,
+              16.733333
+            ],
+            [
+              17.0,
+              17.433333
+            ],
+            [
+              17.633333,
+              19.066667
+            ],
+            [
+              19.366667,
+              20.266667
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.533333,
+              3.133333
+            ]
+          ]
+        },
+        {
+          "text": "Plugging something into something",
+          "intervals": [
+            [
+              9.866667,
+              14.833333
+            ]
+          ]
+        },
+        {
+          "text": "Pushing something",
+          "intervals": [
+            [
+              20.733333,
+              21.433333
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              3.266667,
+              5.066667
+            ],
+            [
+              5.233333,
+              6.4
+            ],
+            [
+              6.666667,
+              8.7
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              20.366667,
+              24.733333
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              26.5,
+              27.866667
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1912.mp4",
+      "compressed_size": 13803643,
+      "eligible_labels": [
+        "Opening something",
+        "Plugging something into something",
+        "Putting something on top of something",
+        "Rotating something",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_9112",
+      "publisher_split": "train",
+      "nominal_duration": 32.20036656044497,
+      "queries": [
+        {
+          "text": "Cutting something with something",
+          "intervals": [
+            [
+              0.0,
+              1.964655
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              25.707014,
+              30.402208
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              21.910901,
+              24.708037
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              8.224913,
+              11.42164
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.031254,
+              4.029208
+            ],
+            [
+              4.961587,
+              7.492329
+            ],
+            [
+              13.685988,
+              19.979545
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              11.055348,
+              12.420617
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9112.mp4",
+      "compressed_size": 16845358,
+      "eligible_labels": [
+        "Cutting something with something",
+        "Mixing something with something",
+        "Pretending to pour from something into something",
+        "Pretending to put something into something",
+        "Putting something into something",
+        "Putting something on top of something"
+      ]
+    },
+    {
+      "id": "video_7972",
+      "publisher_split": "train",
+      "nominal_duration": 35.00163349578344,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              23.8238,
+              24.758067
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              20.653967,
+              23.256567
+            ],
+            [
+              25.158467,
+              34.968267
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.535867,
+              3.336667
+            ],
+            [
+              18.351667,
+              19.085733
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              9.142467,
+              18.3183
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              7.474133,
+              8.5085
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              3.4034,
+              4.9049
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              4.971633,
+              7.4074
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_7972.mp4",
+      "compressed_size": 14012211,
+      "eligible_labels": [
+        "Mixing something with something",
+        "Pouring something from something into something",
+        "Putting something into something",
+        "Showing something to the camera",
+        "Taking something out of something"
+      ]
+    },
+    {
+      "id": "video_4097",
+      "publisher_split": "train",
+      "nominal_duration": 34.90838925139344,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              7.620611,
+              8.319445
+            ],
+            [
+              24.991612,
+              27.221223
+            ],
+            [
+              33.144667,
+              33.810223
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              9.717111,
+              10.415945
+            ],
+            [
+              10.449222,
+              11.381
+            ],
+            [
+              21.630556,
+              22.762
+            ],
+            [
+              22.861834,
+              23.094778
+            ],
+            [
+              23.128056,
+              23.327723
+            ],
+            [
+              23.394278,
+              23.593945
+            ],
+            [
+              23.6605,
+              24.658834
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              8.386,
+              11.214611
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              0.931778,
+              1.896833
+            ],
+            [
+              2.229611,
+              2.828611
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              4.725445,
+              7.554056
+            ],
+            [
+              17.537389,
+              21.530723
+            ],
+            [
+              32.678778,
+              33.144667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              33.876778,
+              34.442501
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              29.384278,
+              29.883445
+            ],
+            [
+              30.449167,
+              31.114723
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              27.720389,
+              29.184612
+            ],
+            [
+              29.983278,
+              30.415889
+            ]
+          ]
+        },
+        {
+          "text": "Unplugging something from something",
+          "intervals": [
+            [
+              12.712111,
+              16.372667
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4097.mp4",
+      "compressed_size": 15686476,
+      "eligible_labels": [
+        "Closing something",
+        "Hitting something against/with something",
+        "Opening something",
+        "Turning something on",
+        "Unplugging something from something"
+      ]
+    },
+    {
+      "id": "video_8877",
+      "publisher_split": "train",
+      "nominal_duration": 30.799610575001502,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              3.593848,
+              7.053346
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              22.671469,
+              26.869889
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.578606,
+              2.754164
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              20.118829,
+              22.40277
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              7.120521,
+              9.236524
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              10.378495,
+              19.782956
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              2.787751,
+              3.56026
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_8877.mp4",
+      "compressed_size": 7624928,
+      "eligible_labels": [
+        "Breaking something",
+        "Mixing something with something",
+        "Opening something",
+        "Pretending to put something into something",
+        "Putting something into something",
+        "Shuffling objects"
+      ]
+    },
+    {
+      "id": "video_7293",
+      "publisher_split": "train",
+      "nominal_duration": 35.00163349578344,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              8.074733,
+              12.6126
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              21.6216,
+              26.359667
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              20.8208,
+              21.6216
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.768433,
+              2.9029
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              13.279933,
+              26.192833
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              3.7037,
+              4.6046
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              5.4054,
+              7.374033
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_7293.mp4",
+      "compressed_size": 14485069,
+      "eligible_labels": [
+        "Closing something",
+        "Opening something",
+        "Pouring something from something into something",
+        "Taking something out of something"
+      ]
+    },
+    {
+      "id": "video_9799",
+      "publisher_split": "train",
+      "nominal_duration": 34.94429936968582,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              23.03222,
+              24.055141
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              27.189899,
+              32.601481
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              3.695714,
+              5.213597
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              18.445575,
+              19.633483
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              19.66648,
+              23.03222
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.744324,
+              9.206289
+            ],
+            [
+              9.569261,
+              12.506034
+            ],
+            [
+              12.605026,
+              14.353891
+            ],
+            [
+              14.419886,
+              17.884618
+            ],
+            [
+              24.517105,
+              26.859924
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              1.088916,
+              3.49773
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              5.774554,
+              7.226442
+            ],
+            [
+              7.259439,
+              8.711327
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9799.mp4",
+      "compressed_size": 8722776,
+      "eligible_labels": [
+        "Covering something with something",
+        "Mixing something with something",
+        "Opening something",
+        "Pretending to pour from something into something",
+        "Putting something into something",
+        "Shuffling objects",
+        "Tearing something into pieces"
+      ]
+    },
+    {
+      "id": "video_3284",
+      "publisher_split": "train",
+      "nominal_duration": 35.00333321368081,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              4.905138,
+              5.972923
+            ],
+            [
+              8.642386,
+              15.18257
+            ],
+            [
+              25.760317,
+              28.296307
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              29.097146,
+              31.666504
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              3.003146,
+              4.87177
+            ],
+            [
+              8.075125,
+              8.609018
+            ],
+            [
+              24.759269,
+              25.726949
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              15.749831,
+              19.08666
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              1.301363,
+              2.969778
+            ],
+            [
+              6.006292,
+              8.008389
+            ],
+            [
+              19.587184,
+              24.7259
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              29.931353,
+              31.432926
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3284.mp4",
+      "compressed_size": 22777910,
+      "eligible_labels": [
+        "Covering something with something",
+        "Opening something",
+        "Pretending to unplug something from something",
+        "Rotating something",
+        "Turning something on"
+      ]
+    },
+    {
+      "id": "video_5513",
+      "publisher_split": "train",
+      "nominal_duration": 34.73059918931526,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              9.784782,
+              12.7238
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              26.594535,
+              34.694757
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              11.361816,
+              12.257858
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              4.014269,
+              5.842196
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              13.261426,
+              22.616107
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              6.164771,
+              9.74894
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              2.508918,
+              4.910312
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              23.261258,
+              25.770176
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5513.mp4",
+      "compressed_size": 23370632,
+      "eligible_labels": [
+        "Closing something",
+        "Mixing something with something",
+        "Opening something",
+        "Pouring something from something into something",
+        "Putting something into something",
+        "Putting something on top of something",
+        "Shuffling objects"
+      ]
+    },
+    {
+      "id": "video_8571",
+      "publisher_split": "train",
+      "nominal_duration": 34.9199990348998,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              1.930753,
+              24.600457
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              28.162364,
+              30.492583
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              24.933346,
+              25.865433
+            ],
+            [
+              25.9653,
+              26.2649
+            ],
+            [
+              26.298188,
+              26.664366
+            ],
+            [
+              26.697655,
+              26.997254
+            ],
+            [
+              27.030543,
+              28.062497
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              30.59245,
+              31.990581
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              33.18898,
+              34.88671
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              32.02387,
+              33.155691
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_8571.mp4",
+      "compressed_size": 20660749,
+      "eligible_labels": [
+        "Browsing through something",
+        "Closing something",
+        "Hitting something against/with something",
+        "Opening something",
+        "Turning something off"
+      ]
+    },
+    {
+      "id": "video_4504",
+      "publisher_split": "train",
+      "nominal_duration": 31.061944763823806,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              8.598693,
+              12.031505
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.19997,
+              1.699742
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              20.596869,
+              21.830015
+            ],
+            [
+              23.796383,
+              24.896216
+            ],
+            [
+              26.029377,
+              27.262523
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              12.69807,
+              18.697158
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              1.93304,
+              4.23269
+            ],
+            [
+              4.366003,
+              5.932432
+            ],
+            [
+              5.96576,
+              7.998784
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4504.mp4",
+      "compressed_size": 19297489,
+      "eligible_labels": [
+        "Closing something",
+        "Opening something",
+        "Putting something on top of something",
+        "Showing something to the camera",
+        "Writing or drawing something on a piece of paper"
+      ]
+    },
+    {
+      "id": "video_6466",
+      "publisher_split": "train",
+      "nominal_duration": 30.033333333333335,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              6.6,
+              8.3
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              18.433333,
+              18.7
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              1.466667,
+              3.833333
+            ],
+            [
+              3.866667,
+              4.1
+            ],
+            [
+              4.166667,
+              4.3
+            ],
+            [
+              4.366667,
+              4.5
+            ],
+            [
+              4.566667,
+              4.666667
+            ],
+            [
+              4.733333,
+              4.833333
+            ],
+            [
+              4.933333,
+              5.033333
+            ],
+            [
+              26.1,
+              27.466667
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              18.866667,
+              25.733333
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              12.7,
+              13.2
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.333333,
+              12.633333
+            ],
+            [
+              14.6,
+              18.233333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6466.mp4",
+      "compressed_size": 11085933,
+      "eligible_labels": [
+        "Breaking something",
+        "Hitting something against/with something",
+        "Mixing something with something",
+        "Putting something into something"
+      ]
+    },
+    {
+      "id": "video_1073",
+      "publisher_split": "train",
+      "nominal_duration": 33.10687874347265,
+      "queries": [
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              24.771813,
+              28.705964
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              15.436541,
+              20.337559
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              20.837663,
+              24.538432
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              9.601995,
+              10.902265
+            ],
+            [
+              11.335689,
+              12.135855
+            ],
+            [
+              12.502598,
+              14.569694
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              2.467179,
+              3.734109
+            ],
+            [
+              4.467595,
+              7.001455
+            ],
+            [
+              7.7016,
+              9.135231
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1073.mp4",
+      "compressed_size": 7019134,
+      "eligible_labels": [
+        "Mixing something with something",
+        "Pouring something from something into something",
+        "Pretending to pour from something into something",
+        "Putting something into something",
+        "Tearing something into pieces"
+      ]
+    },
+    {
+      "id": "video_3289",
+      "publisher_split": "train",
+      "nominal_duration": 31.666666666666668,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              14.033333,
+              15.433333
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              1.2,
+              13.966667
+            ],
+            [
+              21.333333,
+              31.633333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              21.766667,
+              22.566667
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.0,
+              1.166667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              19.4,
+              21.3
+            ],
+            [
+              23.3,
+              24.966667
+            ],
+            [
+              26.166667,
+              27.6
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              15.466667,
+              18.9
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              1.966667,
+              6.3
+            ],
+            [
+              7.0,
+              10.1
+            ],
+            [
+              10.866667,
+              13.833333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3289.mp4",
+      "compressed_size": 19867598,
+      "eligible_labels": [
+        "Covering something with something",
+        "Opening something",
+        "Putting something into something",
+        "Showing something to the camera",
+        "Writing or drawing something on a piece of paper"
+      ]
+    },
+    {
+      "id": "video_3768",
+      "publisher_split": "train",
+      "nominal_duration": 35.057566067870134,
+      "queries": [
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              28.792525,
+              34.857618
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              24.593615,
+              28.192681
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              20.561329,
+              24.293693
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              6.998183,
+              7.431404
+            ],
+            [
+              9.497534,
+              9.864106
+            ],
+            [
+              10.46395,
+              11.630314
+            ],
+            [
+              12.663379,
+              13.296548
+            ],
+            [
+              13.896392,
+              15.662601
+            ],
+            [
+              17.928679,
+              18.328575
+            ],
+            [
+              19.294991,
+              19.861511
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              1.332987,
+              4.465507
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              5.698521,
+              6.964859
+            ],
+            [
+              7.8313,
+              9.430885
+            ],
+            [
+              16.429068,
+              17.895354
+            ],
+            [
+              18.595173,
+              19.228342
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3768.mp4",
+      "compressed_size": 12331673,
+      "eligible_labels": [
+        "Mixing something with something",
+        "Pouring something from something into something",
+        "Pretending to put something into something",
+        "Putting something into something",
+        "Shuffling objects",
+        "Tearing something into pieces"
+      ]
+    },
+    {
+      "id": "video_7754",
+      "publisher_split": "train",
+      "nominal_duration": 34.96666666666667,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              18.533333,
+              19.266667
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              29.533333,
+              34.9
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              13.866667,
+              15.066667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              6.066667,
+              7.966667
+            ],
+            [
+              15.233333,
+              18.366667
+            ],
+            [
+              20.7,
+              25.866667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              9.666667,
+              12.266667
+            ],
+            [
+              26.566667,
+              28.933333
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              0.733333,
+              2.933333
+            ],
+            [
+              3.733333,
+              4.5
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_7754.mp4",
+      "compressed_size": 19346275,
+      "eligible_labels": [
+        "Mixing something with something",
+        "Opening something",
+        "Putting something into something",
+        "Putting something on top of something",
+        "Tearing something into pieces"
+      ]
+    },
+    {
+      "id": "video_5412",
+      "publisher_split": "train",
+      "nominal_duration": 31.2,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              4.533333,
+              8.733333
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              18.533333,
+              26.933333
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.766667,
+              11.166667
+            ],
+            [
+              16.1,
+              18.233333
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              12.533333,
+              14.966667
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              3.3,
+              4.5
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5412.mp4",
+      "compressed_size": 4777258,
+      "eligible_labels": [
+        "Breaking something",
+        "Mixing something with something",
+        "Putting something into something",
+        "Shuffling objects",
+        "Taking something out of something"
+      ]
+    }
+  ]
+}

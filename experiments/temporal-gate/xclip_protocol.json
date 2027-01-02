@@ -1,0 +1,14 @@
+{
+ "status":"frozen_before_inference",
+ "manifest_sha256":"de8f9e0b2ec6a0f4c0b3cf66b9ba4087e69d9a3704a080422b6eae2b8bef1c8c",
+ "sources":["video_11430.mp4","video_7351.mp4","stereo_desk_wrist.mp4"],
+ "source_selection":"three already consumed, non-independent development sources, distinct script/task groups, common fixed4 PTS. No reserved footage.",
+ "model":"imbcmdth/xclip-onnx pinned 649f3c91b59cd24be316dc505e26eacf5cd00801, MIT exporter; base microsoft/xclip-base-patch16-kinetics-600 e4921c41fc296102aae210d43d4127c5e3e51928 (MIT). Pretrained pooled video and text towers only; no video-dependent prompt generator.",
+ "video_sha256":"87a87b51ae52efa549e6e48f3a3b41f4fe0e5b91e154afcda5d9ac8dd1b975b4",
+ "text_sha256":"c14df0fdda1ba530330e278b8fabeb0bfd9a58c8caa10dfdee38b6ea197d0afc",
+ "processor_sha256":"3376c13ec67e5505734b3d5b61d51b7f753cb1896d9661171c25ad35afcb69b6",
+ "tokenizer_sha256":"f3dba9c5f2100fc09edb20622a18083f1fbf5041e4c0af371959bd7502428d44",
+ "window":"Use same exact fixed4 source PTS and 320x180 letterbox-decoded frames as prior experiments; 2s source windows from previous groups function. For 4-7 actual samples repeat last input pixel frame to reach fixed 8 input, no new PTS; separately count padded windows, no interval extension. Skip <4, same eligible windows for comparator. Forward and reversed physical samples separately (pad after reversal). Official processor RGB resize shortest side to 224 bilinear, center crop, ImageNet mean/std. Raw text query, same tokenizer config and 77 tokens.",
+ "metrics":"Raw cosine ranking top1/top3 overlap>=0.3, mean best top1 and top3 IoU, source and per-query outputs, absent query max score only. No threshold, no claim of verified absence. Separate full eight-frame-only diagnostic and compare exact same eligible windows. Record model init, vision infer, wall, peak RSS, sample coverage, query latency. 2 CPU threads, one source at a time, no GPU.",
+ "gate":"Not an independently held-out gate. Experimental only; no production/model default change. Stop if first source exceeds 300s or memory >4GiB process peak. Do not publish pretrained graphs/cache/media."
+}

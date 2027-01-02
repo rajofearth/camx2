@@ -1,0 +1,12 @@
+# Native Windows ARM64 vision sampling smoke (single train clip)
+
+Verified on the user's Snapdragon X Plus Windows ARM64 laptop. Native Python 3.13.12, ONNX Runtime ARM64 1.32.0 CPUExecutionProvider, two encoder threads, no GPU/NPU. Pinned int8 CLIP vision model SHA256 matches research parent exactly (89,117,001 bytes). ORT 1.23.2 and tokenizers 0.22.1 lack native win_arm64 wheels; official newer 1.32.0 and 0.23.1 installed temporarily in an isolated directory. Tokenizer not used for this vision-only test. FFmpeg 8.1.1 Windows remuxed silent CC BY 4.0 DeepMind Perception Test train member video_11430; original SHA matches previously documented source, Windows remux SHA differs due container/version, source video codec copied, no audio. 23,505,238 bytes selective source transfer. No active checkout modifications, no holdout consumption.
+
+| Cadence | Source | Actual PTS samples | Wall | Model load | Inference | Intervals unseen / <2 samples |
+|---|---:|---:|---:|---:|---:|---:|
+| 1Hz | 32.1s | 33 | 5.177s | 0.559s | 0.920s | 2 / 9 of 12 |
+| 4Hz | 32.1s | 121 | 5.061s | 0.628s | 3.860s | 0 / 0 of 12 |
+
+Both measured decode/encode/model-session setup and in-memory vector output (not disk index, query/verification or full app path). Both far below source duration; sequential 1Hz then 4Hz in same process, cache/other load not controlled, not a speed ratio or general guarantee. Cumulative peak working set approximately 213 MiB, not isolated each pass. Exact dense PTS parity with cloud report, both native sampling grids match decoded source frames at zero observed timestamp error. No cross-runtime embedding numeric parity asserted. Coverage is sampling observability, not semantic accuracy or event identification. No model checkpoint promoted.
+
+Reproduce in a disposable isolated directory with CPU wheels, Python 3.13 ARM64, current NumPy/Pillow/psutil, pinned model file in models/, and parent clip_index/perception_import scripts. Set CAMX2_GATE_ROOT to the directory, PYTHONPATH to isolated deps, OMP_NUM_THREADS=2, OPENBLAS_NUM_THREADS=1. Run native-arm64-smoke.py. The original download was interrupted and resumed; the measured retry reused the verified source from the first attempt (media transfer excluded). The POSIX resource import shim is only to permit importing clip_index on Windows; actual memory measured via psutil. No source videos, weights or user files published.

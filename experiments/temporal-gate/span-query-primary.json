@@ -1,0 +1,21 @@
+{
+  "status": "experimental_never_verified_presence_or_absence",
+  "query": "Robot lowers green circuit board into black tray",
+  "explore_unverified": false,
+  "results": [
+    {
+      "source": "habit_000030.mp4",
+      "source_sha256": "3c37095e0269b6e42a027607c5c6711321d859a8ae6730b57c3d19a21b11770d",
+      "duration_s": 42.1,
+      "requested_range": [
+        20.0,
+        42.1
+      ],
+      "status": "insufficient_query_evidence",
+      "candidates": [],
+      "presence_score": 0.4375052668322212,
+      "actual_source_samples": 74,
+      "proposal_count": 365
+    }
+  ]
+}

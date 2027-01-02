@@ -1,0 +1,7479 @@
+{
+  "annotation_zip_sha256": "9eaa6aad3fabdf4cde4955f333cfddf3b9e6839c5abcb271afa410870f640d78",
+  "records": {
+    "video_7972": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_7972",
+        "frame_rate": 29.970029830932617,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1680754,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "tea-box"
+          ],
+          "span": [
+            2.535867,
+            3.336667
+          ],
+          "frame_ids": [
+            76,
+            100
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Showing something to the camera",
+          "objects": [
+            "tea-box"
+          ],
+          "span": [
+            3.4034,
+            4.9049
+          ],
+          "frame_ids": [
+            102,
+            147
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Taking something out of something",
+          "objects": [
+            "tea-bag",
+            "tea-box"
+          ],
+          "span": [
+            4.971633,
+            7.4074
+          ],
+          "frame_ids": [
+            149,
+            222
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something into something",
+          "objects": [
+            "tea-bag"
+          ],
+          "span": [
+            7.474133,
+            8.5085
+          ],
+          "frame_ids": [
+            224,
+            255
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "water--flow",
+            "kettle",
+            "cup"
+          ],
+          "span": [
+            9.142467,
+            18.3183
+          ],
+          "frame_ids": [
+            274,
+            549
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Opening something",
+          "objects": [
+            "glass-jar",
+            "glass-jar-cap"
+          ],
+          "span": [
+            18.351667,
+            19.085733
+          ],
+          "frame_ids": [
+            550,
+            572
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Mixing something with something",
+          "objects": [
+            "glass-jar--powder",
+            "spoon"
+          ],
+          "span": [
+            20.653967,
+            23.256567
+          ],
+          "frame_ids": [
+            619,
+            697
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Covering something with something",
+          "objects": [
+            "glass-jar",
+            "glass-jar-cap"
+          ],
+          "span": [
+            23.8238,
+            24.758067
+          ],
+          "frame_ids": [
+            714,
+            742
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Mixing something with something",
+          "objects": [
+            "tea-bag",
+            "cup-water",
+            "spoon"
+          ],
+          "span": [
+            25.158467,
+            34.968267
+          ],
+          "frame_ids": [
+            754,
+            1048
+          ]
+        }
+      ]
+    },
+    "video_11567": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_11567",
+        "frame_rate": 29.97142791748047,
+        "num_frames": 1049,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1678525,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            0.867493,
+            1.935176
+          ],
+          "frame_ids": [
+            26,
+            58
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Taking something out of something",
+          "objects": [
+            "tea-bag-packet",
+            "box"
+          ],
+          "span": [
+            2.102002,
+            2.93613
+          ],
+          "frame_ids": [
+            63,
+            88
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "tea-bag-packet"
+          ],
+          "span": [
+            2.969495,
+            4.270734
+          ],
+          "frame_ids": [
+            89,
+            128
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "water--flow",
+            "dish",
+            "cup"
+          ],
+          "span": [
+            9.876073,
+            18.350811
+          ],
+          "frame_ids": [
+            296,
+            550
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "milk--flow",
+            "milk-bottle",
+            "cup"
+          ],
+          "span": [
+            21.920877,
+            25.557674
+          ],
+          "frame_ids": [
+            657,
+            766
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Opening something",
+          "objects": [
+            "milk-bottle",
+            "milk-bottle-cap"
+          ],
+          "span": [
+            19.852241,
+            21.887512
+          ],
+          "frame_ids": [
+            595,
+            656
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Covering something with something",
+          "objects": [
+            "milk-bottle",
+            "milk-bottle-cap"
+          ],
+          "span": [
+            25.59104,
+            28.293614
+          ],
+          "frame_ids": [
+            767,
+            848
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Mixing something with something",
+          "objects": [
+            "milk",
+            "spoon"
+          ],
+          "span": [
+            33.598666,
+            34.93327
+          ],
+          "frame_ids": [
+            1007,
+            1047
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something into something",
+          "objects": [
+            "tea-bag",
+            "tea-bag-packet",
+            "cup"
+          ],
+          "span": [
+            4.304099,
+            8.875119
+          ],
+          "frame_ids": [
+            129,
+            266
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "bottle",
+            "fork"
+          ],
+          "span": [
+            28.427074,
+            33.865587
+          ],
+          "frame_ids": [
+            852,
+            1015
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Dropping something on top of something",
+          "objects": [
+            "cloth",
+            "table"
+          ],
+          "span": [
+            19.318399,
+            19.51859
+          ],
+          "frame_ids": [
+            579,
+            585
+          ]
+        }
+      ]
+    },
+    "video_5513": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_5513",
+        "frame_rate": 27.900468826293945,
+        "num_frames": 969,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Putting something on top of something",
+          "objects": [
+            "spoon",
+            "table"
+          ],
+          "span": [
+            2.508918,
+            4.910312
+          ],
+          "frame_ids": [
+            70,
+            137
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something into something",
+          "objects": [
+            "tea-bag",
+            "tea-box",
+            "cup"
+          ],
+          "span": [
+            6.164771,
+            9.74894
+          ],
+          "frame_ids": [
+            172,
+            272
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Moving object(s) around",
+          "objects": [
+            "letter-t"
+          ],
+          "span": [
+            11.361816,
+            12.257858
+          ],
+          "frame_ids": [
+            317,
+            342
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "water--flow",
+            "kettle",
+            "cup"
+          ],
+          "span": [
+            13.261426,
+            22.616107
+          ],
+          "frame_ids": [
+            370,
+            631
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-t",
+            "letter-i"
+          ],
+          "span": [
+            23.261258,
+            25.770176
+          ],
+          "frame_ids": [
+            649,
+            719
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Opening something",
+          "objects": [
+            "tea-box"
+          ],
+          "span": [
+            4.014269,
+            5.842196
+          ],
+          "frame_ids": [
+            112,
+            163
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Closing something",
+          "objects": [
+            "tea-box"
+          ],
+          "span": [
+            9.784782,
+            12.7238
+          ],
+          "frame_ids": [
+            273,
+            355
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Mixing something with something",
+          "objects": [
+            "cup-water",
+            "spoon"
+          ],
+          "span": [
+            26.594535,
+            34.694757
+          ],
+          "frame_ids": [
+            742,
+            968
+          ]
+        }
+      ]
+    },
+    "video_7293": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_7293",
+        "frame_rate": 29.970029830932617,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1680754,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "tumbler"
+          ],
+          "span": [
+            1.768433,
+            2.9029
+          ],
+          "frame_ids": [
+            53,
+            87
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something on top of something",
+          "objects": [
+            "tumbler-cap"
+          ],
+          "span": [
+            3.7037,
+            4.6046
+          ],
+          "frame_ids": [
+            111,
+            138
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Taking something out of something",
+          "objects": [
+            "tea-bags"
+          ],
+          "span": [
+            5.4054,
+            7.374033
+          ],
+          "frame_ids": [
+            162,
+            221
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Closing something",
+          "objects": [
+            "tumbler-cap"
+          ],
+          "span": [
+            8.074733,
+            12.6126
+          ],
+          "frame_ids": [
+            242,
+            378
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "kettle",
+            "cup",
+            "water--flow",
+            "tea-bags"
+          ],
+          "span": [
+            13.279933,
+            26.192833
+          ],
+          "frame_ids": [
+            398,
+            785
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Moving object(s) around",
+          "objects": [
+            "tumbler"
+          ],
+          "span": [
+            20.8208,
+            21.6216
+          ],
+          "frame_ids": [
+            624,
+            648
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Holding something in a state",
+          "objects": [
+            "tumbler"
+          ],
+          "span": [
+            21.6216,
+            26.359667
+          ],
+          "frame_ids": [
+            648,
+            790
+          ]
+        }
+      ]
+    },
+    "video_10690": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_10690",
+        "frame_rate": 30.22749137878418,
+        "num_frames": 1059,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1680384,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Putting something on top of something",
+          "objects": [
+            "spoon",
+            "table"
+          ],
+          "span": [
+            0.363907,
+            2.580432
+          ],
+          "frame_ids": [
+            11,
+            78
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Opening something",
+          "objects": [
+            "chai-spice"
+          ],
+          "span": [
+            2.54735,
+            3.870649
+          ],
+          "frame_ids": [
+            77,
+            117
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something into something",
+          "objects": [
+            "tea-bag",
+            "chai-spice",
+            "cup"
+          ],
+          "span": [
+            3.936814,
+            5.127783
+          ],
+          "frame_ids": [
+            119,
+            155
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Holding something in a state",
+          "objects": [
+            "chai-spice"
+          ],
+          "span": [
+            5.193947,
+            6.417999
+          ],
+          "frame_ids": [
+            157,
+            194
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Pretending to pour from something into something",
+          "objects": [
+            "kettle",
+            "cup"
+          ],
+          "span": [
+            7.311225,
+            12.670585
+          ],
+          "frame_ids": [
+            221,
+            383
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Holding something in a state",
+          "objects": [
+            "spoon"
+          ],
+          "span": [
+            7.37739,
+            12.670585
+          ],
+          "frame_ids": [
+            223,
+            383
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Pretending to mix",
+          "objects": [
+            "spoon"
+          ],
+          "span": [
+            12.935245,
+            16.475069
+          ],
+          "frame_ids": [
+            391,
+            498
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Opening something",
+          "objects": [
+            "jar",
+            "jar-lid"
+          ],
+          "span": [
+            16.905141,
+            20.24647
+          ],
+          "frame_ids": [
+            511,
+            612
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something into something",
+          "objects": [
+            "cup-sugar",
+            "jar",
+            "cup",
+            "spoon"
+          ],
+          "span": [
+            21.04045,
+            22.859985
+          ],
+          "frame_ids": [
+            636,
+            691
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "jar",
+            "cup",
+            "spoon"
+          ],
+          "span": [
+            22.959233,
+            24.050954
+          ],
+          "frame_ids": [
+            694,
+            727
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "jar",
+            "cup",
+            "spoon"
+          ],
+          "span": [
+            24.282531,
+            26.068985
+          ],
+          "frame_ids": [
+            734,
+            788
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Covering something with something",
+          "objects": [
+            "jar",
+            "jar-lid"
+          ],
+          "span": [
+            26.168232,
+            30.865943
+          ],
+          "frame_ids": [
+            791,
+            933
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Mixing something with something",
+          "objects": [
+            "cup-sugar",
+            "spoon"
+          ],
+          "span": [
+            31.163685,
+            33.51254
+          ],
+          "frame_ids": [
+            942,
+            1013
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Moving object(s) around",
+          "objects": [
+            "cup"
+          ],
+          "span": [
+            33.64487,
+            34.372684
+          ],
+          "frame_ids": [
+            1017,
+            1039
+          ]
+        }
+      ]
+    },
+    "video_557": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_557",
+        "frame_rate": 30.24848175048828,
+        "num_frames": 1059,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Putting something into something",
+          "objects": [
+            "packet",
+            "tea-bag",
+            "cup"
+          ],
+          "span": [
+            2.248047,
+            9.223603
+          ],
+          "frame_ids": [
+            68,
+            279
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "kettle",
+            "cup"
+          ],
+          "span": [
+            10.314567,
+            15.670208
+          ],
+          "frame_ids": [
+            312,
+            474
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "jar",
+            "cup",
+            "spoon"
+          ],
+          "span": [
+            20.100182,
+            25.588061
+          ],
+          "frame_ids": [
+            608,
+            774
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "jar",
+            "cup",
+            "spoon"
+          ],
+          "span": [
+            25.918656,
+            27.439393
+          ],
+          "frame_ids": [
+            784,
+            830
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Pretending to mix",
+          "objects": [
+            "tea-bag",
+            "spoon"
+          ],
+          "span": [
+            27.571632,
+            29.323786
+          ],
+          "frame_ids": [
+            834,
+            887
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Closing something",
+          "objects": [
+            "jar"
+          ],
+          "span": [
+            20.067123,
+            33.952117
+          ],
+          "frame_ids": [
+            607,
+            1027
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Opening something",
+          "objects": [
+            "jar"
+          ],
+          "span": [
+            20.067123,
+            23.406133
+          ],
+          "frame_ids": [
+            607,
+            708
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Moving object(s) around",
+          "objects": [
+            "bun",
+            "plate"
+          ],
+          "span": [
+            34.613307,
+            34.976962
+          ],
+          "frame_ids": [
+            1047,
+            1058
+          ]
+        }
+      ]
+    },
+    "video_9799": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_9799",
+        "frame_rate": 30.30537223815918,
+        "num_frames": 1059,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1680384,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-w",
+            "letter-o"
+          ],
+          "span": [
+            1.088916,
+            3.49773
+          ],
+          "frame_ids": [
+            33,
+            106
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "lettuce-leaves"
+          ],
+          "span": [
+            5.774554,
+            7.226442
+          ],
+          "frame_ids": [
+            175,
+            219
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something into something",
+          "objects": [
+            "lettuce-leaves",
+            "dish"
+          ],
+          "span": [
+            8.744324,
+            9.206289
+          ],
+          "frame_ids": [
+            265,
+            279
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something into something",
+          "objects": [
+            "tomato-pieces",
+            "bowl",
+            "dish",
+            "table-spoon"
+          ],
+          "span": [
+            9.569261,
+            12.506034
+          ],
+          "frame_ids": [
+            290,
+            379
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "corn-kernels",
+            "bowl",
+            "dish",
+            "table-spoon"
+          ],
+          "span": [
+            12.605026,
+            14.353891
+          ],
+          "frame_ids": [
+            382,
+            435
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something into something",
+          "objects": [
+            "cheese-pieces",
+            "bowl",
+            "dish",
+            "table-spoon"
+          ],
+          "span": [
+            14.419886,
+            17.884618
+          ],
+          "frame_ids": [
+            437,
+            542
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Pretending to pour from something into something",
+          "objects": [
+            "oil-bottle",
+            "dish"
+          ],
+          "span": [
+            19.66648,
+            23.03222
+          ],
+          "frame_ids": [
+            596,
+            698
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Opening something",
+          "objects": [
+            "oil-bottle",
+            "oil-bottle-cap"
+          ],
+          "span": [
+            18.445575,
+            19.633483
+          ],
+          "frame_ids": [
+            559,
+            595
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something into something",
+          "objects": [
+            "salt-flow",
+            "salt-bottle",
+            "dish"
+          ],
+          "span": [
+            24.517105,
+            26.859924
+          ],
+          "frame_ids": [
+            743,
+            814
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "lettuce-leaves"
+          ],
+          "span": [
+            7.259439,
+            8.711327
+          ],
+          "frame_ids": [
+            220,
+            264
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Mixing something with something",
+          "objects": [
+            "salad",
+            "table-spoon"
+          ],
+          "span": [
+            27.189899,
+            32.601481
+          ],
+          "frame_ids": [
+            824,
+            988
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Moving object(s) around",
+          "objects": [
+            "letter-w",
+            "letter-o"
+          ],
+          "span": [
+            3.695714,
+            5.213597
+          ],
+          "frame_ids": [
+            112,
+            158
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Covering something with something",
+          "objects": [
+            "oil-bottle",
+            "oil-bottle-cap"
+          ],
+          "span": [
+            23.03222,
+            24.055141
+          ],
+          "frame_ids": [
+            698,
+            729
+          ]
+        }
+      ]
+    },
+    "video_3768": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_3768",
+        "frame_rate": 30.007787704467773,
+        "num_frames": 1052,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-p",
+            "letter-t"
+          ],
+          "span": [
+            1.332987,
+            4.465507
+          ],
+          "frame_ids": [
+            40,
+            134
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "iceberg-lettuce-leaf"
+          ],
+          "span": [
+            5.698521,
+            6.964859
+          ],
+          "frame_ids": [
+            171,
+            209
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "iceberg-lettuce-leaf"
+          ],
+          "span": [
+            7.8313,
+            9.430885
+          ],
+          "frame_ids": [
+            235,
+            283
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something into something",
+          "objects": [
+            "cucumber-slice",
+            "bowl"
+          ],
+          "span": [
+            10.46395,
+            11.630314
+          ],
+          "frame_ids": [
+            314,
+            349
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "cucumber-slice",
+            "bowl"
+          ],
+          "span": [
+            12.663379,
+            13.296548
+          ],
+          "frame_ids": [
+            380,
+            399
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something into something",
+          "objects": [
+            "tomato-piece",
+            "bowl"
+          ],
+          "span": [
+            13.896392,
+            15.662601
+          ],
+          "frame_ids": [
+            417,
+            470
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "mint-leaves"
+          ],
+          "span": [
+            16.429068,
+            17.895354
+          ],
+          "frame_ids": [
+            493,
+            537
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "salt-bottle",
+            "bowl"
+          ],
+          "span": [
+            20.561329,
+            24.293693
+          ],
+          "frame_ids": [
+            617,
+            729
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "oil--flow",
+            "oil-bottle",
+            "bowl"
+          ],
+          "span": [
+            24.593615,
+            28.192681
+          ],
+          "frame_ids": [
+            738,
+            846
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Mixing something with something",
+          "objects": [
+            "iceberg-lettuce-leaf",
+            "cucumber-slice",
+            "oil--flow",
+            "tomato-piece",
+            "spoon"
+          ],
+          "span": [
+            28.792525,
+            34.857618
+          ],
+          "frame_ids": [
+            864,
+            1046
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Putting something into something",
+          "objects": [
+            "iceberg-lettuce-leaf",
+            "bowl"
+          ],
+          "span": [
+            6.998183,
+            7.431404
+          ],
+          "frame_ids": [
+            210,
+            223
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Putting something into something",
+          "objects": [
+            "iceberg-lettuce-leaf",
+            "bowl"
+          ],
+          "span": [
+            9.497534,
+            9.864106
+          ],
+          "frame_ids": [
+            285,
+            296
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Putting something into something",
+          "objects": [
+            "mint-leaves",
+            "bowl"
+          ],
+          "span": [
+            17.928679,
+            18.328575
+          ],
+          "frame_ids": [
+            538,
+            550
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "mint-leaves"
+          ],
+          "span": [
+            18.595173,
+            19.228342
+          ],
+          "frame_ids": [
+            558,
+            577
+          ]
+        },
+        {
+          "id": 14,
+          "label": "Putting something into something",
+          "objects": [
+            "mint-leaves",
+            "bowl"
+          ],
+          "span": [
+            19.294991,
+            19.861511
+          ],
+          "frame_ids": [
+            579,
+            596
+          ]
+        }
+      ]
+    },
+    "video_5736": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_5736",
+        "frame_rate": 29.414093017578125,
+        "num_frames": 1024,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-d",
+            "letter-o",
+            "letter-g"
+          ],
+          "span": [
+            1.291898,
+            7.411413
+          ],
+          "frame_ids": [
+            38,
+            218
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Cutting something with something",
+          "objects": [
+            "knife",
+            "lettuce-leaves",
+            "salad"
+          ],
+          "span": [
+            8.057362,
+            21.180323
+          ],
+          "frame_ids": [
+            237,
+            623
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something into something",
+          "objects": [
+            "vegetable-pieces",
+            "plate",
+            "fork"
+          ],
+          "span": [
+            21.792275,
+            26.925868
+          ],
+          "frame_ids": [
+            641,
+            792
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something into something",
+          "objects": [
+            "salt-flow",
+            "jar",
+            "plate"
+          ],
+          "span": [
+            27.265842,
+            29.169691
+          ],
+          "frame_ids": [
+            802,
+            858
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "oil--flow",
+            "bottle",
+            "salad"
+          ],
+          "span": [
+            28.081777,
+            31.07354
+          ],
+          "frame_ids": [
+            826,
+            914
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Mixing something with something",
+          "objects": [
+            "salad",
+            "fork"
+          ],
+          "span": [
+            30.359597,
+            34.779247
+          ],
+          "frame_ids": [
+            893,
+            1023
+          ]
+        }
+      ]
+    },
+    "video_8888": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_8888",
+        "frame_rate": 29.989736557006836,
+        "num_frames": 1050,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1687552,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "vegetable-leaf"
+          ],
+          "span": [
+            1.667237,
+            4.401506
+          ],
+          "frame_ids": [
+            50,
+            132
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "vegetable-leaf"
+          ],
+          "span": [
+            6.068743,
+            7.469222
+          ],
+          "frame_ids": [
+            182,
+            224
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Pretending to pour from something into something",
+          "objects": [
+            "oil-bottle",
+            "plate"
+          ],
+          "span": [
+            8.636288,
+            15.738718
+          ],
+          "frame_ids": [
+            259,
+            472
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Mixing something with something",
+          "objects": [
+            "salad",
+            "fork"
+          ],
+          "span": [
+            15.938786,
+            25.342003
+          ],
+          "frame_ids": [
+            478,
+            760
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Mixing something with something",
+          "objects": [
+            "salad",
+            "fork"
+          ],
+          "span": [
+            30.87723,
+            34.978633
+          ],
+          "frame_ids": [
+            926,
+            1049
+          ]
+        }
+      ]
+    },
+    "video_9112": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_9112",
+        "frame_rate": 30.03071403503418,
+        "num_frames": 967,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1546240,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Cutting something with something",
+          "objects": [
+            "bowl--lettuce",
+            "knife"
+          ],
+          "span": [
+            0.0,
+            1.964655
+          ],
+          "frame_ids": [
+            0,
+            59
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something into something",
+          "objects": [
+            "bowl--tomato",
+            "bowl"
+          ],
+          "span": [
+            4.961587,
+            7.492329
+          ],
+          "frame_ids": [
+            149,
+            225
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "bowl"
+          ],
+          "span": [
+            8.224913,
+            11.42164
+          ],
+          "frame_ids": [
+            247,
+            343
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something on top of something",
+          "objects": [
+            "bottle",
+            "table"
+          ],
+          "span": [
+            11.055348,
+            12.420617
+          ],
+          "frame_ids": [
+            332,
+            373
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "jar--salt",
+            "salt-jar",
+            "bowl"
+          ],
+          "span": [
+            13.685988,
+            19.979545
+          ],
+          "frame_ids": [
+            411,
+            600
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Pretending to pour from something into something",
+          "objects": [
+            "oil-jar",
+            "bowl"
+          ],
+          "span": [
+            21.910901,
+            24.708037
+          ],
+          "frame_ids": [
+            658,
+            742
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Mixing something with something",
+          "objects": [
+            "salad",
+            "fork"
+          ],
+          "span": [
+            25.707014,
+            30.402208
+          ],
+          "frame_ids": [
+            772,
+            913
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Putting something into something",
+          "objects": [
+            "bowl--lettuce",
+            "bowl"
+          ],
+          "span": [
+            2.031254,
+            4.029208
+          ],
+          "frame_ids": [
+            61,
+            121
+          ]
+        }
+      ]
+    },
+    "video_1073": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_1073",
+        "frame_rate": 29.99376678466797,
+        "num_frames": 993,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1589248,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "cabbage",
+            "cabbage-leaves"
+          ],
+          "span": [
+            2.467179,
+            3.734109
+          ],
+          "frame_ids": [
+            74,
+            112
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "cabbage",
+            "cabbage-leaf"
+          ],
+          "span": [
+            4.467595,
+            7.001455
+          ],
+          "frame_ids": [
+            134,
+            210
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "mint-leaves",
+            "mint-leaf"
+          ],
+          "span": [
+            7.7016,
+            9.135231
+          ],
+          "frame_ids": [
+            231,
+            274
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something into something",
+          "objects": [
+            "cucumber-slice",
+            "plate",
+            "bowl"
+          ],
+          "span": [
+            9.601995,
+            10.902265
+          ],
+          "frame_ids": [
+            288,
+            327
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "cucumber-slice",
+            "plate",
+            "bowl"
+          ],
+          "span": [
+            11.335689,
+            12.135855
+          ],
+          "frame_ids": [
+            340,
+            364
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something into something",
+          "objects": [
+            "tomato-pieces",
+            "plate",
+            "bowl"
+          ],
+          "span": [
+            12.502598,
+            14.569694
+          ],
+          "frame_ids": [
+            375,
+            437
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "salt-flow",
+            "salt-bottle",
+            "bowl"
+          ],
+          "span": [
+            15.436541,
+            20.337559
+          ],
+          "frame_ids": [
+            463,
+            610
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Pretending to pour from something into something",
+          "objects": [
+            "oil-bottle",
+            "bowl"
+          ],
+          "span": [
+            20.837663,
+            24.538432
+          ],
+          "frame_ids": [
+            625,
+            736
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Mixing something with something",
+          "objects": [
+            "salad",
+            "spoon"
+          ],
+          "span": [
+            24.771813,
+            28.705964
+          ],
+          "frame_ids": [
+            743,
+            861
+          ]
+        }
+      ]
+    },
+    "video_1830": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_1830",
+        "frame_rate": 30.005210876464844,
+        "num_frames": 1052,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Putting something into something",
+          "objects": [
+            "jar-jam",
+            "jar",
+            "bread-slice",
+            "knife"
+          ],
+          "span": [
+            0.199965,
+            7.59868
+          ],
+          "frame_ids": [
+            6,
+            228
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something on top of something",
+          "objects": [
+            "tomato-piece",
+            "bread-slice"
+          ],
+          "span": [
+            14.66412,
+            16.297169
+          ],
+          "frame_ids": [
+            440,
+            489
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something on top of something",
+          "objects": [
+            "lettuce-leaves",
+            "tomato-piece",
+            "bread-slice"
+          ],
+          "span": [
+            16.663772,
+            17.963546
+          ],
+          "frame_ids": [
+            500,
+            539
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something on top of something",
+          "objects": [
+            "lettuce-leaves"
+          ],
+          "span": [
+            18.46346,
+            19.229993
+          ],
+          "frame_ids": [
+            554,
+            577
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something on top of something",
+          "objects": [
+            "lettuce-leaves"
+          ],
+          "span": [
+            19.629924,
+            20.529767
+          ],
+          "frame_ids": [
+            589,
+            616
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something on top of something",
+          "objects": [
+            "bread-slice",
+            "lettuce-leaves"
+          ],
+          "span": [
+            21.162991,
+            22.296127
+          ],
+          "frame_ids": [
+            635,
+            669
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Moving object(s) around",
+          "objects": [
+            "sandwich"
+          ],
+          "span": [
+            22.462765,
+            24.029159
+          ],
+          "frame_ids": [
+            674,
+            721
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-r",
+            "letter-e",
+            "letter-f"
+          ],
+          "span": [
+            25.195624,
+            35.027249
+          ],
+          "frame_ids": [
+            756,
+            1051
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Spreading something",
+          "objects": [
+            "knife",
+            "bread-slice"
+          ],
+          "span": [
+            7.998611,
+            13.764276
+          ],
+          "frame_ids": [
+            240,
+            413
+          ]
+        }
+      ]
+    },
+    "video_5121": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_5121",
+        "frame_rate": 29.899999618530273,
+        "num_frames": 1044,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Clapping hands",
+          "objects": [
+            "person"
+          ],
+          "span": [
+            4.381271,
+            5.752508
+          ],
+          "frame_ids": [
+            131,
+            172
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Clapping hands",
+          "objects": [
+            "person"
+          ],
+          "span": [
+            5.785953,
+            7.324415
+          ],
+          "frame_ids": [
+            173,
+            219
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Opening something",
+          "objects": [
+            "egg-tray"
+          ],
+          "span": [
+            8.026756,
+            8.795987
+          ],
+          "frame_ids": [
+            240,
+            263
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Breaking something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            9.09699,
+            12.341137
+          ],
+          "frame_ids": [
+            272,
+            369
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "egg-white-yolk",
+            "bowl"
+          ],
+          "span": [
+            13.913043,
+            18.829431
+          ],
+          "frame_ids": [
+            416,
+            563
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Opening something",
+          "objects": [
+            "salt-bottle",
+            "lid"
+          ],
+          "span": [
+            18.862876,
+            20.234114
+          ],
+          "frame_ids": [
+            564,
+            605
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Putting something into something",
+          "objects": [
+            "salt-flow",
+            "salt-bottle",
+            "bowl",
+            "spoon"
+          ],
+          "span": [
+            21.371237,
+            24.414716
+          ],
+          "frame_ids": [
+            639,
+            730
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Covering something with something",
+          "objects": [
+            "salt-bottle",
+            "lid"
+          ],
+          "span": [
+            24.548495,
+            27.892977
+          ],
+          "frame_ids": [
+            734,
+            834
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Mixing something with something",
+          "objects": [
+            "egg-white-yolk",
+            "spoon"
+          ],
+          "span": [
+            28.227425,
+            34.882944
+          ],
+          "frame_ids": [
+            844,
+            1043
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Moving object(s) around",
+          "objects": [
+            "salt-bottle"
+          ],
+          "span": [
+            17.22408,
+            18.862876
+          ],
+          "frame_ids": [
+            515,
+            564
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Holding something in a state",
+          "objects": [
+            "lid"
+          ],
+          "span": [
+            21.304348,
+            24.414716
+          ],
+          "frame_ids": [
+            637,
+            730
+          ]
+        }
+      ]
+    },
+    "video_6466": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_6466",
+        "frame_rate": 30.0,
+        "num_frames": 901,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1441124,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 1
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            1.466667,
+            3.833333
+          ],
+          "frame_ids": [
+            44,
+            115
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something into something",
+          "objects": [
+            "egg-white-yolk",
+            "bowl"
+          ],
+          "span": [
+            8.333333,
+            12.633333
+          ],
+          "frame_ids": [
+            250,
+            379
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Opening something",
+          "objects": [
+            "jar",
+            "bottle-cap"
+          ],
+          "span": [
+            12.7,
+            13.2
+          ],
+          "frame_ids": [
+            381,
+            396
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something into something",
+          "objects": [
+            "spoon-salt",
+            "jar",
+            "bowl",
+            "spoon"
+          ],
+          "span": [
+            14.6,
+            18.233333
+          ],
+          "frame_ids": [
+            438,
+            547
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Closing something",
+          "objects": [
+            "jar",
+            "bottle-cap"
+          ],
+          "span": [
+            18.433333,
+            18.7
+          ],
+          "frame_ids": [
+            553,
+            561
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Mixing something with something",
+          "objects": [
+            "bowl--egg-white-yolk",
+            "fork"
+          ],
+          "span": [
+            18.866667,
+            25.733333
+          ],
+          "frame_ids": [
+            566,
+            772
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "cup",
+            "table"
+          ],
+          "span": [
+            26.1,
+            27.466667
+          ],
+          "frame_ids": [
+            783,
+            824
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Breaking something",
+          "objects": [
+            "egg",
+            "bowl",
+            "egg-shell"
+          ],
+          "span": [
+            6.6,
+            8.3
+          ],
+          "frame_ids": [
+            198,
+            249
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            3.866667,
+            4.1
+          ],
+          "frame_ids": [
+            116,
+            123
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            4.166667,
+            4.3
+          ],
+          "frame_ids": [
+            125,
+            129
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            4.366667,
+            4.5
+          ],
+          "frame_ids": [
+            131,
+            135
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            4.566667,
+            4.666667
+          ],
+          "frame_ids": [
+            137,
+            140
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            4.733333,
+            4.833333
+          ],
+          "frame_ids": [
+            142,
+            145
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            4.933333,
+            5.033333
+          ],
+          "frame_ids": [
+            148,
+            151
+          ]
+        }
+      ]
+    },
+    "video_9274": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_9274",
+        "frame_rate": 29.98107147216797,
+        "num_frames": 1048,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            1.06734,
+            3.368792
+          ],
+          "frame_ids": [
+            32,
+            101
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Taking something out of something",
+          "objects": [
+            "tea-bag",
+            "box"
+          ],
+          "span": [
+            5.837016,
+            7.037774
+          ],
+          "frame_ids": [
+            175,
+            211
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "tea-bag"
+          ],
+          "span": [
+            7.871633,
+            8.905619
+          ],
+          "frame_ids": [
+            236,
+            267
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Closing something",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            9.305872,
+            11.040299
+          ],
+          "frame_ids": [
+            279,
+            331
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Moving object(s) around",
+          "objects": [
+            "salt-box"
+          ],
+          "span": [
+            29.485271,
+            30.252422
+          ],
+          "frame_ids": [
+            884,
+            907
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Mixing something with something",
+          "objects": [
+            "bowl--egg-white-yolk",
+            "fork"
+          ],
+          "span": [
+            31.119635,
+            34.922034
+          ],
+          "frame_ids": [
+            933,
+            1047
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Breaking something",
+          "objects": [
+            "egg",
+            "bowl",
+            "egg-shell"
+          ],
+          "span": [
+            11.473906,
+            18.51168
+          ],
+          "frame_ids": [
+            344,
+            555
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Putting something into something",
+          "objects": [
+            "bowl--salt",
+            "salt-box",
+            "bowl"
+          ],
+          "span": [
+            24.215279,
+            28.417931
+          ],
+          "frame_ids": [
+            726,
+            852
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Holding something in a state",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            7.104483,
+            9.239163
+          ],
+          "frame_ids": [
+            213,
+            277
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Putting something into something",
+          "objects": [
+            "bowl--egg-white-yolk",
+            "egg-shell",
+            "bowl"
+          ],
+          "span": [
+            18.545035,
+            23.481483
+          ],
+          "frame_ids": [
+            556,
+            704
+          ]
+        }
+      ]
+    },
+    "video_3318": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_3318",
+        "frame_rate": 29.6033992767334,
+        "num_frames": 940,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1524736,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Pretending to break something",
+          "objects": [
+            "egg"
+          ],
+          "span": [
+            3.006412,
+            12.599904
+          ],
+          "frame_ids": [
+            89,
+            373
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something into something",
+          "objects": [
+            "egg",
+            "cup"
+          ],
+          "span": [
+            12.701244,
+            13.883541
+          ],
+          "frame_ids": [
+            376,
+            411
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Opening something",
+          "objects": [
+            "box",
+            "box-lid"
+          ],
+          "span": [
+            15.707656,
+            16.721053
+          ],
+          "frame_ids": [
+            465,
+            495
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Holding something in a state",
+          "objects": [
+            "box-lid"
+          ],
+          "span": [
+            16.754833,
+            22.767656
+          ],
+          "frame_ids": [
+            496,
+            674
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Covering something with something",
+          "objects": [
+            "box",
+            "box-lid"
+          ],
+          "span": [
+            22.801436,
+            23.477034
+          ],
+          "frame_ids": [
+            675,
+            695
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Mixing something with something",
+          "objects": [
+            "egg",
+            "salt",
+            "fork"
+          ],
+          "span": [
+            23.510814,
+            28.138661
+          ],
+          "frame_ids": [
+            696,
+            833
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Putting something into something",
+          "objects": [
+            "salt",
+            "box",
+            "cup",
+            "spoon"
+          ],
+          "span": [
+            17.295311,
+            22.767656
+          ],
+          "frame_ids": [
+            512,
+            674
+          ]
+        }
+      ]
+    },
+    "video_4504": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_4504",
+        "frame_rate": 30.004560470581055,
+        "num_frames": 932,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1489920,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 1
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            0.19997,
+            1.699742
+          ],
+          "frame_ids": [
+            6,
+            51
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "pen",
+            "paper"
+          ],
+          "span": [
+            1.93304,
+            4.23269
+          ],
+          "frame_ids": [
+            58,
+            127
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "pen",
+            "paper"
+          ],
+          "span": [
+            4.366003,
+            5.932432
+          ],
+          "frame_ids": [
+            131,
+            178
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "pen",
+            "paper"
+          ],
+          "span": [
+            5.96576,
+            7.998784
+          ],
+          "frame_ids": [
+            179,
+            240
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Closing something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            8.598693,
+            12.031505
+          ],
+          "frame_ids": [
+            258,
+            361
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Showing something to the camera",
+          "objects": [
+            "paper"
+          ],
+          "span": [
+            12.69807,
+            18.697158
+          ],
+          "frame_ids": [
+            381,
+            561
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Putting something on top of something",
+          "objects": [
+            "letter-b",
+            "table"
+          ],
+          "span": [
+            20.596869,
+            21.830015
+          ],
+          "frame_ids": [
+            618,
+            655
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Putting something on top of something",
+          "objects": [
+            "letter-a",
+            "table"
+          ],
+          "span": [
+            23.796383,
+            24.896216
+          ],
+          "frame_ids": [
+            714,
+            747
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something on top of something",
+          "objects": [
+            "letter-d",
+            "table"
+          ],
+          "span": [
+            26.029377,
+            27.262523
+          ],
+          "frame_ids": [
+            781,
+            818
+          ]
+        }
+      ]
+    },
+    "video_979": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_979",
+        "frame_rate": 30.0,
+        "num_frames": 979,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1567070,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            0.566667,
+            3.766667
+          ],
+          "frame_ids": [
+            17,
+            113
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "pen",
+            "paper"
+          ],
+          "span": [
+            4.833333,
+            11.433333
+          ],
+          "frame_ids": [
+            145,
+            343
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Showing something to the camera",
+          "objects": [
+            "paper"
+          ],
+          "span": [
+            12.066667,
+            18.533333
+          ],
+          "frame_ids": [
+            362,
+            556
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-n",
+            "letter-m",
+            "letter-i",
+            "letter-e"
+          ],
+          "span": [
+            19.0,
+            25.433333
+          ],
+          "frame_ids": [
+            570,
+            763
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Moving object(s) around",
+          "objects": [
+            "letter-n",
+            "letter-m",
+            "letter-i",
+            "letter-e"
+          ],
+          "span": [
+            25.666667,
+            27.233333
+          ],
+          "frame_ids": [
+            770,
+            817
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Holding something in a state",
+          "objects": [
+            "pen-cap"
+          ],
+          "span": [
+            4.833333,
+            32.6
+          ],
+          "frame_ids": [
+            145,
+            978
+          ]
+        }
+      ]
+    },
+    "video_3289": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_3289",
+        "frame_rate": 30.0,
+        "num_frames": 950,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1520188,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            0.0,
+            1.166667
+          ],
+          "frame_ids": [
+            0,
+            35
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "pen",
+            "paper"
+          ],
+          "span": [
+            1.966667,
+            6.3
+          ],
+          "frame_ids": [
+            59,
+            189
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Covering something with something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            14.033333,
+            15.433333
+          ],
+          "frame_ids": [
+            421,
+            463
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Holding something in a state",
+          "objects": [
+            "pen-cap"
+          ],
+          "span": [
+            1.2,
+            13.966667
+          ],
+          "frame_ids": [
+            36,
+            419
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Showing something to the camera",
+          "objects": [
+            "paper"
+          ],
+          "span": [
+            15.466667,
+            18.9
+          ],
+          "frame_ids": [
+            464,
+            567
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something into something",
+          "objects": [
+            "box",
+            "tray"
+          ],
+          "span": [
+            19.4,
+            21.3
+          ],
+          "frame_ids": [
+            582,
+            639
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Moving object(s) around",
+          "objects": [
+            "tray"
+          ],
+          "span": [
+            21.766667,
+            22.566667
+          ],
+          "frame_ids": [
+            653,
+            677
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Holding something in a state",
+          "objects": [
+            "paper"
+          ],
+          "span": [
+            21.333333,
+            31.633333
+          ],
+          "frame_ids": [
+            640,
+            949
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something into something",
+          "objects": [
+            "box",
+            "tray"
+          ],
+          "span": [
+            23.3,
+            24.966667
+          ],
+          "frame_ids": [
+            699,
+            749
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Putting something into something",
+          "objects": [
+            "box",
+            "tray"
+          ],
+          "span": [
+            26.166667,
+            27.6
+          ],
+          "frame_ids": [
+            785,
+            828
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "pen",
+            "paper"
+          ],
+          "span": [
+            7.0,
+            10.1
+          ],
+          "frame_ids": [
+            210,
+            303
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "paper",
+            "pen"
+          ],
+          "span": [
+            10.866667,
+            13.833333
+          ],
+          "frame_ids": [
+            326,
+            415
+          ]
+        }
+      ]
+    },
+    "video_9865": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_9865",
+        "frame_rate": 30.0,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1678525,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book",
+            "table"
+          ],
+          "span": [
+            0.7,
+            2.666667
+          ],
+          "frame_ids": [
+            21,
+            80
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something on top of something",
+          "objects": [
+            "perfume-bottle",
+            "table"
+          ],
+          "span": [
+            3.6,
+            5.133333
+          ],
+          "frame_ids": [
+            108,
+            154
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Dropping something on top of something",
+          "objects": [
+            "charger-cable",
+            "book"
+          ],
+          "span": [
+            8.6,
+            10.266667
+          ],
+          "frame_ids": [
+            258,
+            308
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something on top of something",
+          "objects": [
+            "fork",
+            "table"
+          ],
+          "span": [
+            13.3,
+            14.366667
+          ],
+          "frame_ids": [
+            399,
+            431
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something on top of something",
+          "objects": [
+            "toy",
+            "table"
+          ],
+          "span": [
+            16.333333,
+            17.833333
+          ],
+          "frame_ids": [
+            490,
+            535
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something on top of something",
+          "objects": [
+            "bottle",
+            "table"
+          ],
+          "span": [
+            21.066667,
+            22.766667
+          ],
+          "frame_ids": [
+            632,
+            683
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "fork"
+          ],
+          "span": [
+            24.4,
+            25.633333
+          ],
+          "frame_ids": [
+            732,
+            769
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Putting something into something",
+          "objects": [
+            "fork",
+            "bottle"
+          ],
+          "span": [
+            26.866667,
+            28.9
+          ],
+          "frame_ids": [
+            806,
+            867
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Moving object(s) around",
+          "objects": [
+            "bottle"
+          ],
+          "span": [
+            29.266667,
+            30.033333
+          ],
+          "frame_ids": [
+            878,
+            901
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Moving object(s) around",
+          "objects": [
+            "toy"
+          ],
+          "span": [
+            32.466667,
+            34.933333
+          ],
+          "frame_ids": [
+            974,
+            1048
+          ]
+        }
+      ]
+    },
+    "video_1454": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_1454",
+        "frame_rate": 30.007951736450195,
+        "num_frames": 907,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1451008,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Turning something on",
+          "objects": [
+            "table-lamp",
+            "switch"
+          ],
+          "span": [
+            0.866437,
+            2.432689
+          ],
+          "frame_ids": [
+            26,
+            73
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Browsing through something",
+          "objects": [
+            "book",
+            "person"
+          ],
+          "span": [
+            7.231417,
+            13.596396
+          ],
+          "frame_ids": [
+            217,
+            408
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Closing something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            13.663045,
+            15.32927
+          ],
+          "frame_ids": [
+            410,
+            460
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Turning something off",
+          "objects": [
+            "table-lamp",
+            "switch"
+          ],
+          "span": [
+            15.629191,
+            16.36233
+          ],
+          "frame_ids": [
+            469,
+            491
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book",
+            "box-lid"
+          ],
+          "span": [
+            16.795548,
+            18.528422
+          ],
+          "frame_ids": [
+            504,
+            556
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book",
+            "box-lid"
+          ],
+          "span": [
+            22.893932,
+            25.393269
+          ],
+          "frame_ids": [
+            687,
+            762
+          ]
+        }
+      ]
+    },
+    "video_8571": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_8571",
+        "frame_rate": 30.04009246826172,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Browsing through something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            1.930753,
+            24.600457
+          ],
+          "frame_ids": [
+            58,
+            739
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            24.933346,
+            25.865433
+          ],
+          "frame_ids": [
+            749,
+            777
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            25.9653,
+            26.2649
+          ],
+          "frame_ids": [
+            780,
+            789
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            26.298188,
+            26.664366
+          ],
+          "frame_ids": [
+            790,
+            801
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            26.697655,
+            26.997254
+          ],
+          "frame_ids": [
+            802,
+            811
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            27.030543,
+            28.062497
+          ],
+          "frame_ids": [
+            812,
+            843
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Closing something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            28.162364,
+            30.492583
+          ],
+          "frame_ids": [
+            846,
+            916
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "switch"
+          ],
+          "span": [
+            32.02387,
+            33.155691
+          ],
+          "frame_ids": [
+            962,
+            996
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Holding something in a state",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            30.59245,
+            31.990581
+          ],
+          "frame_ids": [
+            919,
+            961
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Opening something",
+          "objects": [
+            "pants"
+          ],
+          "span": [
+            33.18898,
+            34.88671
+          ],
+          "frame_ids": [
+            997,
+            1048
+          ]
+        }
+      ]
+    },
+    "video_3284": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_3284",
+        "frame_rate": 29.96857452392578,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1679640,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Rotating something",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            1.301363,
+            2.969778
+          ],
+          "frame_ids": [
+            39,
+            89
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Opening something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            3.003146,
+            4.87177
+          ],
+          "frame_ids": [
+            90,
+            146
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Covering something with something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            4.905138,
+            5.972923
+          ],
+          "frame_ids": [
+            147,
+            179
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Rotating something",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            6.006292,
+            8.008389
+          ],
+          "frame_ids": [
+            180,
+            240
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Opening something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            8.075125,
+            8.609018
+          ],
+          "frame_ids": [
+            242,
+            258
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Covering something with something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            8.642386,
+            15.18257
+          ],
+          "frame_ids": [
+            259,
+            455
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Pretending to unplug something from something",
+          "objects": [
+            "wires",
+            "extension-box"
+          ],
+          "span": [
+            15.749831,
+            19.08666
+          ],
+          "frame_ids": [
+            472,
+            572
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Rotating something",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            19.587184,
+            24.7259
+          ],
+          "frame_ids": [
+            587,
+            741
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Opening something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            24.759269,
+            25.726949
+          ],
+          "frame_ids": [
+            742,
+            771
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Covering something with something",
+          "objects": [
+            "pen",
+            "pen-cap"
+          ],
+          "span": [
+            25.760317,
+            28.296307
+          ],
+          "frame_ids": [
+            772,
+            848
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Holding something in a state",
+          "objects": [
+            "wires"
+          ],
+          "span": [
+            29.097146,
+            31.666504
+          ],
+          "frame_ids": [
+            872,
+            949
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "lamp-button"
+          ],
+          "span": [
+            29.931353,
+            31.432926
+          ],
+          "frame_ids": [
+            897,
+            942
+          ]
+        }
+      ]
+    },
+    "video_4838": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_4838",
+        "frame_rate": 30.04530143737793,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Moving object(s) around",
+          "objects": [
+            "glass"
+          ],
+          "span": [
+            2.529514,
+            2.962194
+          ],
+          "frame_ids": [
+            76,
+            89
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Moving object(s) around",
+          "objects": [
+            "pen",
+            "knife"
+          ],
+          "span": [
+            1.397889,
+            2.229966
+          ],
+          "frame_ids": [
+            42,
+            67
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            3.328307,
+            4.526498
+          ],
+          "frame_ids": [
+            100,
+            136
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            4.559781,
+            4.726197
+          ],
+          "frame_ids": [
+            137,
+            142
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            4.75948,
+            5.292009
+          ],
+          "frame_ids": [
+            143,
+            159
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "knife"
+          ],
+          "span": [
+            5.558273,
+            8.620316
+          ],
+          "frame_ids": [
+            167,
+            259
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Unplugging something from something",
+          "objects": [
+            "wire",
+            "socket"
+          ],
+          "span": [
+            10.118055,
+            15.177082
+          ],
+          "frame_ids": [
+            304,
+            456
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "knife"
+          ],
+          "span": [
+            16.34199,
+            17.673313
+          ],
+          "frame_ids": [
+            491,
+            531
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Browsing through something",
+          "objects": [
+            "book",
+            "person"
+          ],
+          "span": [
+            16.841236,
+            21.567432
+          ],
+          "frame_ids": [
+            506,
+            648
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Moving object(s) around",
+          "objects": [
+            "glass"
+          ],
+          "span": [
+            21.966829,
+            22.73234
+          ],
+          "frame_ids": [
+            660,
+            683
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "knife"
+          ],
+          "span": [
+            23.464568,
+            24.89574
+          ],
+          "frame_ids": [
+            705,
+            748
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "lamp-switch"
+          ],
+          "span": [
+            27.591669,
+            29.022841
+          ],
+          "frame_ids": [
+            829,
+            872
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "lamp-switch"
+          ],
+          "span": [
+            29.056124,
+            29.721786
+          ],
+          "frame_ids": [
+            873,
+            893
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "lamp-switch"
+          ],
+          "span": [
+            29.755069,
+            30.221032
+          ],
+          "frame_ids": [
+            894,
+            908
+          ]
+        },
+        {
+          "id": 14,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "lamp-switch"
+          ],
+          "span": [
+            30.254315,
+            31.552355
+          ],
+          "frame_ids": [
+            909,
+            948
+          ]
+        },
+        {
+          "id": 15,
+          "label": "Opening something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            32.084884,
+            34.31485
+          ],
+          "frame_ids": [
+            964,
+            1031
+          ]
+        },
+        {
+          "id": 16,
+          "label": "Closing something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            34.348133,
+            34.880662
+          ],
+          "frame_ids": [
+            1032,
+            1048
+          ]
+        },
+        {
+          "id": 17,
+          "label": "Holding something in a state",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            21.600716,
+            32.051601
+          ],
+          "frame_ids": [
+            649,
+            963
+          ]
+        }
+      ]
+    },
+    "video_4097": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_4097",
+        "frame_rate": 30.05008316040039,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1680384,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Moving object(s) around",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            0.931778,
+            1.896833
+          ],
+          "frame_ids": [
+            28,
+            57
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Moving object(s) around",
+          "objects": [
+            "knife"
+          ],
+          "span": [
+            2.229611,
+            2.828611
+          ],
+          "frame_ids": [
+            67,
+            85
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Opening something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            4.725445,
+            7.554056
+          ],
+          "frame_ids": [
+            142,
+            227
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Closing something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            7.620611,
+            8.319445
+          ],
+          "frame_ids": [
+            229,
+            250
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Holding something in a state",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            8.386,
+            11.214611
+          ],
+          "frame_ids": [
+            252,
+            337
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "round-glass-table"
+          ],
+          "span": [
+            9.717111,
+            10.415945
+          ],
+          "frame_ids": [
+            292,
+            313
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "round-glass-table"
+          ],
+          "span": [
+            10.449222,
+            11.381
+          ],
+          "frame_ids": [
+            314,
+            342
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Unplugging something from something",
+          "objects": [
+            "lamp-cable",
+            "socket"
+          ],
+          "span": [
+            12.712111,
+            16.372667
+          ],
+          "frame_ids": [
+            382,
+            492
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Opening something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            17.537389,
+            21.530723
+          ],
+          "frame_ids": [
+            527,
+            647
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "round-glass-table"
+          ],
+          "span": [
+            21.630556,
+            22.762
+          ],
+          "frame_ids": [
+            650,
+            684
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "round-glass-table"
+          ],
+          "span": [
+            22.861834,
+            23.094778
+          ],
+          "frame_ids": [
+            687,
+            694
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "round-glass-table"
+          ],
+          "span": [
+            23.128056,
+            23.327723
+          ],
+          "frame_ids": [
+            695,
+            701
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "round-glass-table"
+          ],
+          "span": [
+            23.394278,
+            23.593945
+          ],
+          "frame_ids": [
+            703,
+            709
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "round-glass-table"
+          ],
+          "span": [
+            23.6605,
+            24.658834
+          ],
+          "frame_ids": [
+            711,
+            741
+          ]
+        },
+        {
+          "id": 14,
+          "label": "Closing something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            24.991612,
+            27.221223
+          ],
+          "frame_ids": [
+            751,
+            818
+          ]
+        },
+        {
+          "id": 15,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "switch"
+          ],
+          "span": [
+            27.720389,
+            29.184612
+          ],
+          "frame_ids": [
+            833,
+            877
+          ]
+        },
+        {
+          "id": 16,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "switch"
+          ],
+          "span": [
+            29.384278,
+            29.883445
+          ],
+          "frame_ids": [
+            883,
+            898
+          ]
+        },
+        {
+          "id": 17,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "switch"
+          ],
+          "span": [
+            29.983278,
+            30.415889
+          ],
+          "frame_ids": [
+            901,
+            914
+          ]
+        },
+        {
+          "id": 18,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "switch"
+          ],
+          "span": [
+            30.449167,
+            31.114723
+          ],
+          "frame_ids": [
+            915,
+            935
+          ]
+        },
+        {
+          "id": 19,
+          "label": "Opening something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            32.678778,
+            33.144667
+          ],
+          "frame_ids": [
+            982,
+            996
+          ]
+        },
+        {
+          "id": 20,
+          "label": "Closing something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            33.144667,
+            33.810223
+          ],
+          "frame_ids": [
+            996,
+            1016
+          ]
+        },
+        {
+          "id": 21,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book",
+            "round-glass-table"
+          ],
+          "span": [
+            33.876778,
+            34.442501
+          ],
+          "frame_ids": [
+            1018,
+            1035
+          ]
+        }
+      ]
+    },
+    "video_5439": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_5439",
+        "frame_rate": 29.970029830932617,
+        "num_frames": 1050,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1681869,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "lamp-switch"
+          ],
+          "span": [
+            1.7017,
+            6.4064
+          ],
+          "frame_ids": [
+            51,
+            192
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Browsing through something",
+          "objects": [
+            "book",
+            "person"
+          ],
+          "span": [
+            8.575233,
+            10.6106
+          ],
+          "frame_ids": [
+            257,
+            318
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Opening something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            7.007,
+            8.1081
+          ],
+          "frame_ids": [
+            210,
+            243
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            11.5115,
+            11.644967
+          ],
+          "frame_ids": [
+            345,
+            349
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            11.8118,
+            11.945267
+          ],
+          "frame_ids": [
+            354,
+            358
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            12.045367,
+            12.245567
+          ],
+          "frame_ids": [
+            361,
+            367
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            12.379033,
+            12.545867
+          ],
+          "frame_ids": [
+            371,
+            376
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            12.645967,
+            12.8128
+          ],
+          "frame_ids": [
+            379,
+            384
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            12.946267,
+            13.1131
+          ],
+          "frame_ids": [
+            388,
+            393
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            13.4134,
+            14.481133
+          ],
+          "frame_ids": [
+            402,
+            434
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "lamp-switch"
+          ],
+          "span": [
+            14.9149,
+            16.7167
+          ],
+          "frame_ids": [
+            447,
+            501
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Pretending to unplug something from something",
+          "objects": [
+            "wire",
+            "socket"
+          ],
+          "span": [
+            18.018,
+            20.687333
+          ],
+          "frame_ids": [
+            540,
+            620
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Browsing through something",
+          "objects": [
+            "book",
+            "person"
+          ],
+          "span": [
+            23.1231,
+            26.793433
+          ],
+          "frame_ids": [
+            693,
+            803
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "lamp-switch"
+          ],
+          "span": [
+            30.864167,
+            32.1321
+          ],
+          "frame_ids": [
+            925,
+            963
+          ]
+        },
+        {
+          "id": 14,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            26.659967,
+            27.1271
+          ],
+          "frame_ids": [
+            799,
+            813
+          ]
+        },
+        {
+          "id": 15,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            27.1271,
+            27.394033
+          ],
+          "frame_ids": [
+            813,
+            821
+          ]
+        },
+        {
+          "id": 16,
+          "label": "Rotating something",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            27.494133,
+            27.9279
+          ],
+          "frame_ids": [
+            824,
+            837
+          ]
+        },
+        {
+          "id": 17,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            27.961267,
+            28.1281
+          ],
+          "frame_ids": [
+            838,
+            843
+          ]
+        },
+        {
+          "id": 18,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            28.161467,
+            28.395033
+          ],
+          "frame_ids": [
+            844,
+            851
+          ]
+        },
+        {
+          "id": 19,
+          "label": "Rotating something",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            28.4284,
+            29.562867
+          ],
+          "frame_ids": [
+            852,
+            886
+          ]
+        },
+        {
+          "id": 20,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            29.562867,
+            29.8298
+          ],
+          "frame_ids": [
+            886,
+            894
+          ]
+        },
+        {
+          "id": 21,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            29.863167,
+            30.096733
+          ],
+          "frame_ids": [
+            895,
+            902
+          ]
+        },
+        {
+          "id": 22,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            30.1301,
+            30.363667
+          ],
+          "frame_ids": [
+            903,
+            910
+          ]
+        },
+        {
+          "id": 23,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "pen",
+            "table"
+          ],
+          "span": [
+            30.397033,
+            31.398033
+          ],
+          "frame_ids": [
+            911,
+            941
+          ]
+        }
+      ]
+    },
+    "video_301": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_301",
+        "frame_rate": 27.167123794555664,
+        "num_frames": 935,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1643520,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Turning something on",
+          "objects": [
+            "light",
+            "switch"
+          ],
+          "span": [
+            4.343485,
+            7.840359
+          ],
+          "frame_ids": [
+            118,
+            213
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Opening something",
+          "objects": [
+            "bottle",
+            "bottle-cap"
+          ],
+          "span": [
+            8.68697,
+            9.202299
+          ],
+          "frame_ids": [
+            236,
+            250
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "bottle-water",
+            "bottle",
+            "glass"
+          ],
+          "span": [
+            9.239108,
+            14.502823
+          ],
+          "frame_ids": [
+            251,
+            394
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Covering something with something",
+          "objects": [
+            "bottle",
+            "bottle-cap"
+          ],
+          "span": [
+            14.576442,
+            16.637757
+          ],
+          "frame_ids": [
+            396,
+            452
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Turning something off",
+          "objects": [
+            "light",
+            "switch"
+          ],
+          "span": [
+            17.116276,
+            19.876966
+          ],
+          "frame_ids": [
+            465,
+            540
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Pretending to unplug something from something",
+          "objects": [
+            "plug",
+            "socket"
+          ],
+          "span": [
+            20.392295,
+            24.404497
+          ],
+          "frame_ids": [
+            554,
+            663
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Holding something in a state",
+          "objects": [
+            "bottle-cap"
+          ],
+          "span": [
+            9.239108,
+            14.502823
+          ],
+          "frame_ids": [
+            251,
+            394
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Putting something on top of something",
+          "objects": [
+            "glass",
+            "floor-mat"
+          ],
+          "span": [
+            24.919826,
+            26.355385
+          ],
+          "frame_ids": [
+            677,
+            716
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            26.833904,
+            27.754134
+          ],
+          "frame_ids": [
+            729,
+            754
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Turning something on",
+          "objects": [
+            "light",
+            "switch"
+          ],
+          "span": [
+            28.527127,
+            31.398244
+          ],
+          "frame_ids": [
+            775,
+            853
+          ]
+        }
+      ]
+    },
+    "video_3835": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_3835",
+        "frame_rate": 30.188495635986328,
+        "num_frames": 951,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1510400,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "button"
+          ],
+          "span": [
+            1.65626,
+            2.881892
+          ],
+          "frame_ids": [
+            50,
+            87
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something into something",
+          "objects": [
+            "apple",
+            "cup"
+          ],
+          "span": [
+            4.803154,
+            6.823791
+          ],
+          "frame_ids": [
+            145,
+            206
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Taking something out of something",
+          "objects": [
+            "apple",
+            "cup"
+          ],
+          "span": [
+            6.890042,
+            8.413801
+          ],
+          "frame_ids": [
+            208,
+            254
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Rotating something",
+          "objects": [
+            "cup"
+          ],
+          "span": [
+            9.010055,
+            11.958198
+          ],
+          "frame_ids": [
+            272,
+            361
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "button"
+          ],
+          "span": [
+            12.985079,
+            13.713833
+          ],
+          "frame_ids": [
+            392,
+            414
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Pretending to unplug something from something",
+          "objects": [
+            "switch",
+            "switch-board"
+          ],
+          "span": [
+            15.701345,
+            18.185735
+          ],
+          "frame_ids": [
+            474,
+            549
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Rotating something",
+          "objects": [
+            "apple"
+          ],
+          "span": [
+            20.239498,
+            22.094509
+          ],
+          "frame_ids": [
+            611,
+            667
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Moving object(s) around",
+          "objects": [
+            "cup"
+          ],
+          "span": [
+            22.657638,
+            24.082021
+          ],
+          "frame_ids": [
+            684,
+            727
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something on top of something",
+          "objects": [
+            "apple",
+            "cup"
+          ],
+          "span": [
+            24.612024,
+            25.837657
+          ],
+          "frame_ids": [
+            743,
+            780
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "button"
+          ],
+          "span": [
+            27.891419,
+            28.719549
+          ],
+          "frame_ids": [
+            842,
+            867
+          ]
+        }
+      ]
+    },
+    "video_6633": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_6633",
+        "frame_rate": 30.003740310668945,
+        "num_frames": 925,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1481728,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Dropping something on top of something",
+          "objects": [
+            "slipper",
+            "floor"
+          ],
+          "span": [
+            2.03308,
+            3.166272
+          ],
+          "frame_ids": [
+            61,
+            95
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Closing something",
+          "objects": [
+            "door"
+          ],
+          "span": [
+            4.332793,
+            6.765823
+          ],
+          "frame_ids": [
+            130,
+            203
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Opening something",
+          "objects": [
+            "door"
+          ],
+          "span": [
+            6.865811,
+            9.632133
+          ],
+          "frame_ids": [
+            206,
+            289
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something on top of something",
+          "objects": [
+            "glass",
+            "floor"
+          ],
+          "span": [
+            12.365125,
+            13.631634
+          ],
+          "frame_ids": [
+            371,
+            409
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Closing something",
+          "objects": [
+            "door"
+          ],
+          "span": [
+            14.498193,
+            16.831235
+          ],
+          "frame_ids": [
+            435,
+            505
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Opening something",
+          "objects": [
+            "door"
+          ],
+          "span": [
+            17.197856,
+            20.230811
+          ],
+          "frame_ids": [
+            516,
+            607
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Putting something on top of something",
+          "objects": [
+            "bag",
+            "floor"
+          ],
+          "span": [
+            21.530649,
+            22.930475
+          ],
+          "frame_ids": [
+            646,
+            688
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Trying to close something but something prevents that",
+          "objects": [
+            "door",
+            "bag"
+          ],
+          "span": [
+            23.463742,
+            26.36338
+          ],
+          "frame_ids": [
+            704,
+            791
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Opening something",
+          "objects": [
+            "door"
+          ],
+          "span": [
+            26.430038,
+            28.529777
+          ],
+          "frame_ids": [
+            793,
+            856
+          ]
+        }
+      ]
+    },
+    "video_7754": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_7754",
+        "frame_rate": 30.0,
+        "num_frames": 1049,
+        "resolution": [
+          1080,
+          1920
+        ],
+        "audio_samples": 1678525,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "cabbage-leaf"
+          ],
+          "span": [
+            0.733333,
+            2.933333
+          ],
+          "frame_ids": [
+            22,
+            88
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Tearing something into pieces",
+          "objects": [
+            "cabbage-leaf"
+          ],
+          "span": [
+            3.733333,
+            4.5
+          ],
+          "frame_ids": [
+            112,
+            135
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something into something",
+          "objects": [
+            "tomato-piece",
+            "dish"
+          ],
+          "span": [
+            6.066667,
+            7.966667
+          ],
+          "frame_ids": [
+            182,
+            239
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something on top of something",
+          "objects": [
+            "cup",
+            "table"
+          ],
+          "span": [
+            9.666667,
+            12.266667
+          ],
+          "frame_ids": [
+            290,
+            368
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Opening something",
+          "objects": [
+            "oil-bottle",
+            "bottle-cap"
+          ],
+          "span": [
+            13.866667,
+            15.066667
+          ],
+          "frame_ids": [
+            416,
+            452
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something into something",
+          "objects": [
+            "oil--flow",
+            "oil-bottle",
+            "dish"
+          ],
+          "span": [
+            15.233333,
+            18.366667
+          ],
+          "frame_ids": [
+            457,
+            551
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Closing something",
+          "objects": [
+            "oil-bottle",
+            "bottle-cap"
+          ],
+          "span": [
+            18.533333,
+            19.266667
+          ],
+          "frame_ids": [
+            556,
+            578
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Putting something into something",
+          "objects": [
+            "salt-flow",
+            "white-bottle",
+            "dish"
+          ],
+          "span": [
+            20.7,
+            25.866667
+          ],
+          "frame_ids": [
+            621,
+            776
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something on top of something",
+          "objects": [
+            "cabbage",
+            "table"
+          ],
+          "span": [
+            26.566667,
+            28.933333
+          ],
+          "frame_ids": [
+            797,
+            868
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Mixing something with something",
+          "objects": [
+            "cabbage-leaf",
+            "tomato-piece",
+            "oil--flow",
+            "fork"
+          ],
+          "span": [
+            29.533333,
+            34.9
+          ],
+          "frame_ids": [
+            886,
+            1047
+          ]
+        }
+      ]
+    },
+    "video_8877": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_8877",
+        "frame_rate": 29.773103713989258,
+        "num_frames": 917,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1477632,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "eggs-tray"
+          ],
+          "span": [
+            1.578606,
+            2.754164
+          ],
+          "frame_ids": [
+            47,
+            82
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Breaking something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            3.593848,
+            7.053346
+          ],
+          "frame_ids": [
+            107,
+            210
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something into something",
+          "objects": [
+            "egg-white-yolk",
+            "egg-shells",
+            "bowl"
+          ],
+          "span": [
+            7.120521,
+            9.236524
+          ],
+          "frame_ids": [
+            212,
+            275
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-k",
+            "letter-l",
+            "letter-m"
+          ],
+          "span": [
+            10.378495,
+            19.782956
+          ],
+          "frame_ids": [
+            309,
+            589
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Mixing something with something",
+          "objects": [
+            "egg-white-yolk",
+            "fork"
+          ],
+          "span": [
+            22.671469,
+            26.869889
+          ],
+          "frame_ids": [
+            675,
+            800
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Pretending to put something into something",
+          "objects": [
+            "salt-container",
+            "bowl"
+          ],
+          "span": [
+            20.118829,
+            22.40277
+          ],
+          "frame_ids": [
+            599,
+            667
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Taking something out of something",
+          "objects": [
+            "egg",
+            "eggs-tray"
+          ],
+          "span": [
+            2.787751,
+            3.56026
+          ],
+          "frame_ids": [
+            83,
+            106
+          ]
+        }
+      ]
+    },
+    "video_5412": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_5412",
+        "frame_rate": 30.0,
+        "num_frames": 936,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1498112,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Taking something out of something",
+          "objects": [
+            "egg",
+            "egg-tray"
+          ],
+          "span": [
+            3.3,
+            4.5
+          ],
+          "frame_ids": [
+            99,
+            135
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Breaking something",
+          "objects": [
+            "egg",
+            "bowl"
+          ],
+          "span": [
+            4.533333,
+            8.733333
+          ],
+          "frame_ids": [
+            136,
+            262
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something into something",
+          "objects": [
+            "egg-white-yolk",
+            "egg-shells",
+            "bowl"
+          ],
+          "span": [
+            8.766667,
+            11.166667
+          ],
+          "frame_ids": [
+            263,
+            335
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Shuffling objects",
+          "objects": [
+            "letter-s",
+            "letter-b",
+            "letter-e",
+            "letter-f"
+          ],
+          "span": [
+            12.533333,
+            14.966667
+          ],
+          "frame_ids": [
+            376,
+            449
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "bottle",
+            "bowl"
+          ],
+          "span": [
+            16.1,
+            18.233333
+          ],
+          "frame_ids": [
+            483,
+            547
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Mixing something with something",
+          "objects": [
+            "egg-white-yolk",
+            "fork"
+          ],
+          "span": [
+            18.533333,
+            26.933333
+          ],
+          "frame_ids": [
+            556,
+            808
+          ]
+        }
+      ]
+    },
+    "video_6169": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_6169",
+        "frame_rate": 30.022964477539062,
+        "num_frames": 994,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1590272,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "marker",
+            "cap"
+          ],
+          "span": [
+            1.598776,
+            2.498088
+          ],
+          "frame_ids": [
+            48,
+            75
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Holding something in a state",
+          "objects": [
+            "cap"
+          ],
+          "span": [
+            2.531396,
+            15.121758
+          ],
+          "frame_ids": [
+            76,
+            454
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "marker",
+            "paper"
+          ],
+          "span": [
+            2.531396,
+            7.194493
+          ],
+          "frame_ids": [
+            76,
+            216
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "marker",
+            "paper"
+          ],
+          "span": [
+            7.227801,
+            10.491969
+          ],
+          "frame_ids": [
+            217,
+            315
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Writing or drawing something on a piece of paper",
+          "objects": [
+            "marker",
+            "paper"
+          ],
+          "span": [
+            10.525277,
+            15.08845
+          ],
+          "frame_ids": [
+            316,
+            453
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Covering something with something",
+          "objects": [
+            "marker",
+            "cap"
+          ],
+          "span": [
+            15.155066,
+            16.920381
+          ],
+          "frame_ids": [
+            455,
+            508
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Showing something to the camera",
+          "objects": [
+            "paper"
+          ],
+          "span": [
+            16.653919,
+            21.183785
+          ],
+          "frame_ids": [
+            500,
+            636
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Taking something out of something",
+          "objects": [
+            "plastic-triangle-shape",
+            "plastic-rectangle-shape",
+            "hoodie"
+          ],
+          "span": [
+            21.317016,
+            22.749253
+          ],
+          "frame_ids": [
+            640,
+            683
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Putting something on top of something",
+          "objects": [
+            "plastic-rectangle-shape",
+            "geometry-scale"
+          ],
+          "span": [
+            22.782561,
+            25.180725
+          ],
+          "frame_ids": [
+            684,
+            756
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Putting something on top of something",
+          "objects": [
+            "plastic-triangle-shape",
+            "geometry-scale"
+          ],
+          "span": [
+            25.214033,
+            27.012656
+          ],
+          "frame_ids": [
+            757,
+            811
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Putting something on top of something",
+          "objects": [
+            "plastic-rectangle-shape",
+            "geometry-scale"
+          ],
+          "span": [
+            27.045964,
+            28.711356
+          ],
+          "frame_ids": [
+            812,
+            862
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Holding something in a state",
+          "objects": [
+            "plastic-triangle-shape"
+          ],
+          "span": [
+            22.782561,
+            25.180725
+          ],
+          "frame_ids": [
+            684,
+            756
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Holding something in a state",
+          "objects": [
+            "plastic-rectangle-shape"
+          ],
+          "span": [
+            24.281413,
+            27.012656
+          ],
+          "frame_ids": [
+            729,
+            811
+          ]
+        }
+      ]
+    },
+    "video_4500": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_4500",
+        "frame_rate": 30.0,
+        "num_frames": 941,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1505769,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            2.2,
+            3.3
+          ],
+          "frame_ids": [
+            66,
+            99
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Covering something with something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            3.733333,
+            4.466667
+          ],
+          "frame_ids": [
+            112,
+            134
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Opening something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            4.7,
+            5.533333
+          ],
+          "frame_ids": [
+            141,
+            166
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Covering something with something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            5.566667,
+            6.166667
+          ],
+          "frame_ids": [
+            167,
+            185
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Opening something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            6.4,
+            6.533333
+          ],
+          "frame_ids": [
+            192,
+            196
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Covering something with something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            6.9,
+            7.566667
+          ],
+          "frame_ids": [
+            207,
+            227
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Opening something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            7.733333,
+            8.466667
+          ],
+          "frame_ids": [
+            232,
+            254
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Covering something with something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            8.5,
+            9.1
+          ],
+          "frame_ids": [
+            255,
+            273
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Opening something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            9.133333,
+            9.666667
+          ],
+          "frame_ids": [
+            274,
+            290
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Covering something with something",
+          "objects": [
+            "lipstick",
+            "cap"
+          ],
+          "span": [
+            9.7,
+            11.433333
+          ],
+          "frame_ids": [
+            291,
+            343
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Plugging something into something",
+          "objects": [
+            "plug",
+            "socket"
+          ],
+          "span": [
+            11.633333,
+            15.7
+          ],
+          "frame_ids": [
+            349,
+            471
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "person",
+            "tin"
+          ],
+          "span": [
+            15.966667,
+            22.4
+          ],
+          "frame_ids": [
+            479,
+            672
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Turning something on",
+          "objects": [
+            "hairdryer",
+            "hairdryer-button"
+          ],
+          "span": [
+            22.666667,
+            24.1
+          ],
+          "frame_ids": [
+            680,
+            723
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Turning something off",
+          "objects": [
+            "hairdryer",
+            "hairdryer-button"
+          ],
+          "span": [
+            27.666667,
+            30.266667
+          ],
+          "frame_ids": [
+            830,
+            908
+          ]
+        },
+        {
+          "id": 14,
+          "label": "Holding something in a state",
+          "objects": [
+            "hairdryer"
+          ],
+          "span": [
+            24.133333,
+            29.133333
+          ],
+          "frame_ids": [
+            724,
+            874
+          ]
+        }
+      ]
+    },
+    "video_10246": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_10246",
+        "frame_rate": 29.603471755981445,
+        "num_frames": 978,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1588224,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "wallet"
+          ],
+          "span": [
+            3.377982,
+            5.877689
+          ],
+          "frame_ids": [
+            100,
+            174
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Folding something",
+          "objects": [
+            "money-bill"
+          ],
+          "span": [
+            6.958643,
+            8.850313
+          ],
+          "frame_ids": [
+            206,
+            262
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something into something",
+          "objects": [
+            "money-bill",
+            "wallet"
+          ],
+          "span": [
+            8.850313,
+            12.667433
+          ],
+          "frame_ids": [
+            262,
+            375
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Hitting something against/with something",
+          "objects": [
+            "paper",
+            "table"
+          ],
+          "span": [
+            13.039011,
+            15.0658
+          ],
+          "frame_ids": [
+            386,
+            446
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "paper",
+            "wallet"
+          ],
+          "span": [
+            15.0658,
+            19.085599
+          ],
+          "frame_ids": [
+            446,
+            565
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something into something",
+          "objects": [
+            "coin",
+            "wallet"
+          ],
+          "span": [
+            19.558517,
+            21.517746
+          ],
+          "frame_ids": [
+            579,
+            637
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Closing something",
+          "objects": [
+            "wallet"
+          ],
+          "span": [
+            22.193343,
+            23.476976
+          ],
+          "frame_ids": [
+            657,
+            695
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Putting something into something",
+          "objects": [
+            "wallet",
+            "pants"
+          ],
+          "span": [
+            23.476976,
+            28.746628
+          ],
+          "frame_ids": [
+            695,
+            851
+          ]
+        }
+      ]
+    },
+    "video_11388": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_11388",
+        "frame_rate": 29.978073120117188,
+        "num_frames": 921,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1474560,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Turning something on",
+          "objects": [
+            "lamp",
+            "switch"
+          ],
+          "span": [
+            4.169714,
+            8.439502
+          ],
+          "frame_ids": [
+            125,
+            253
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Turning something off",
+          "objects": [
+            "lamp",
+            "switch"
+          ],
+          "span": [
+            24.251058,
+            28.587561
+          ],
+          "frame_ids": [
+            727,
+            857
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Pretending to mix",
+          "objects": [
+            "brush"
+          ],
+          "span": [
+            9.440233,
+            12.876078
+          ],
+          "frame_ids": [
+            283,
+            386
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something into something",
+          "objects": [
+            "brush",
+            "glass"
+          ],
+          "span": [
+            12.976151,
+            16.912361
+          ],
+          "frame_ids": [
+            389,
+            507
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Putting something into something",
+          "objects": [
+            "brush",
+            "glass"
+          ],
+          "span": [
+            17.07915,
+            18.546889
+          ],
+          "frame_ids": [
+            512,
+            556
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Putting something into something",
+          "objects": [
+            "brush",
+            "glass"
+          ],
+          "span": [
+            19.314117,
+            22.082807
+          ],
+          "frame_ids": [
+            579,
+            662
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Holding something in a state",
+          "objects": [
+            "brush"
+          ],
+          "span": [
+            4.536649,
+            5.8376
+          ],
+          "frame_ids": [
+            136,
+            175
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Dunking something",
+          "objects": [
+            "brush",
+            "glass"
+          ],
+          "span": [
+            22.449742,
+            23.417116
+          ],
+          "frame_ids": [
+            673,
+            702
+          ]
+        }
+      ]
+    },
+    "video_6589": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_6589",
+        "frame_rate": 30.0,
+        "num_frames": 1050,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1679640,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book",
+            "platform"
+          ],
+          "span": [
+            0.366667,
+            1.6
+          ],
+          "frame_ids": [
+            11,
+            48
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            1.833333,
+            3.233333
+          ],
+          "frame_ids": [
+            55,
+            97
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            2.8,
+            5.033333
+          ],
+          "frame_ids": [
+            84,
+            151
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            3.1,
+            6.066667
+          ],
+          "frame_ids": [
+            93,
+            182
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Plugging something into something",
+          "objects": [
+            "plug",
+            "socket"
+          ],
+          "span": [
+            6.6,
+            9.1
+          ],
+          "frame_ids": [
+            198,
+            273
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Moving object(s) around",
+          "objects": [
+            "black-cup"
+          ],
+          "span": [
+            10.3,
+            12.166667
+          ],
+          "frame_ids": [
+            309,
+            365
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Moving object(s) around",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            12.733333,
+            13.633333
+          ],
+          "frame_ids": [
+            382,
+            409
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Rotating something",
+          "objects": [
+            "pen",
+            "platform"
+          ],
+          "span": [
+            13.833333,
+            14.433333
+          ],
+          "frame_ids": [
+            415,
+            433
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Moving object(s) around",
+          "objects": [
+            "flower-vase"
+          ],
+          "span": [
+            14.8,
+            15.266667
+          ],
+          "frame_ids": [
+            444,
+            458
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Moving object(s) around",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            15.466667,
+            16.3
+          ],
+          "frame_ids": [
+            464,
+            489
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Pretending to open something",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            16.3,
+            17.766667
+          ],
+          "frame_ids": [
+            489,
+            533
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Lifting something and placing it back down",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            17.8,
+            18.633333
+          ],
+          "frame_ids": [
+            534,
+            559
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Moving object(s) around",
+          "objects": [
+            "flower-vase"
+          ],
+          "span": [
+            18.933333,
+            19.466667
+          ],
+          "frame_ids": [
+            568,
+            584
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Turning something on",
+          "objects": [
+            "hairdryer",
+            "power-button"
+          ],
+          "span": [
+            21.0,
+            33.533333
+          ],
+          "frame_ids": [
+            630,
+            1006
+          ]
+        },
+        {
+          "id": 14,
+          "label": "Turning something off",
+          "objects": [
+            "hairdryer",
+            "power-button"
+          ],
+          "span": [
+            33.633333,
+            34.966667
+          ],
+          "frame_ids": [
+            1009,
+            1049
+          ]
+        },
+        {
+          "id": 15,
+          "label": "Holding something in a state",
+          "objects": [
+            "hairdryer"
+          ],
+          "span": [
+            9.2,
+            20.866667
+          ],
+          "frame_ids": [
+            276,
+            626
+          ]
+        },
+        {
+          "id": 16,
+          "label": "Moving object(s) around",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            0.3,
+            0.8
+          ],
+          "frame_ids": [
+            9,
+            24
+          ]
+        }
+      ]
+    },
+    "video_1912": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_1912",
+        "frame_rate": 30.0,
+        "num_frames": 1049,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1678525,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            1.533333,
+            3.133333
+          ],
+          "frame_ids": [
+            46,
+            94
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            3.266667,
+            5.066667
+          ],
+          "frame_ids": [
+            98,
+            152
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            5.233333,
+            6.4
+          ],
+          "frame_ids": [
+            157,
+            192
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Putting something on top of something",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            6.666667,
+            8.7
+          ],
+          "frame_ids": [
+            200,
+            261
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Moving object(s) around",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            9.2,
+            9.766667
+          ],
+          "frame_ids": [
+            276,
+            293
+          ]
+        },
+        {
+          "id": 5,
+          "label": "Plugging something into something",
+          "objects": [
+            "wire",
+            "plug",
+            "plug-board"
+          ],
+          "span": [
+            9.866667,
+            14.833333
+          ],
+          "frame_ids": [
+            296,
+            445
+          ]
+        },
+        {
+          "id": 6,
+          "label": "Moving object(s) around",
+          "objects": [
+            "hairdryer"
+          ],
+          "span": [
+            15.6,
+            16.733333
+          ],
+          "frame_ids": [
+            468,
+            502
+          ]
+        },
+        {
+          "id": 7,
+          "label": "Moving object(s) around",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            17.0,
+            17.433333
+          ],
+          "frame_ids": [
+            510,
+            523
+          ]
+        },
+        {
+          "id": 8,
+          "label": "Moving object(s) around",
+          "objects": [
+            "book"
+          ],
+          "span": [
+            17.633333,
+            19.066667
+          ],
+          "frame_ids": [
+            529,
+            572
+          ]
+        },
+        {
+          "id": 9,
+          "label": "Moving object(s) around",
+          "objects": [
+            "pen"
+          ],
+          "span": [
+            19.366667,
+            20.266667
+          ],
+          "frame_ids": [
+            581,
+            608
+          ]
+        },
+        {
+          "id": 10,
+          "label": "Rotating something",
+          "objects": [
+            "pen",
+            "floor"
+          ],
+          "span": [
+            20.366667,
+            24.733333
+          ],
+          "frame_ids": [
+            611,
+            742
+          ]
+        },
+        {
+          "id": 11,
+          "label": "Pushing something",
+          "objects": [
+            "box"
+          ],
+          "span": [
+            20.733333,
+            21.433333
+          ],
+          "frame_ids": [
+            622,
+            643
+          ]
+        },
+        {
+          "id": 12,
+          "label": "Moving object(s) around",
+          "objects": [
+            "hairdryer"
+          ],
+          "span": [
+            9.0,
+            11.166667
+          ],
+          "frame_ids": [
+            270,
+            335
+          ]
+        },
+        {
+          "id": 13,
+          "label": "Turning something on",
+          "objects": [
+            "hairdryer",
+            "hairdryer-button"
+          ],
+          "span": [
+            26.5,
+            27.866667
+          ],
+          "frame_ids": [
+            795,
+            836
+          ]
+        },
+        {
+          "id": 14,
+          "label": "Holding something in a state",
+          "objects": [
+            "hairdryer"
+          ],
+          "span": [
+            27.866667,
+            34.933333
+          ],
+          "frame_ids": [
+            836,
+            1048
+          ]
+        }
+      ]
+    },
+    "video_9584": {
+      "metadata": {
+        "split": "train",
+        "video_id": "video_9584",
+        "frame_rate": 30.004066467285156,
+        "num_frames": 1050,
+        "resolution": [
+          720,
+          1280
+        ],
+        "audio_samples": 1681408,
+        "audio_sample_rate": 48000.0,
+        "is_cup_game": 0,
+        "is_camera_moving": 0
+      },
+      "events": [
+        {
+          "id": 0,
+          "label": "Opening something",
+          "objects": [
+            "water-bottle",
+            "bottle-cap"
+          ],
+          "span": [
+            8.465519,
+            10.865194
+          ],
+          "frame_ids": [
+            254,
+            326
+          ]
+        },
+        {
+          "id": 1,
+          "label": "Pouring something from something into something",
+          "objects": [
+            "bottle-water",
+            "water-bottle",
+            "cup"
+          ],
+          "span": [
+            11.231811,
+            19.530686
+          ],
+          "frame_ids": [
+            337,
+            586
+          ]
+        },
+        {
+          "id": 2,
+          "label": "Holding something in a state",
+          "objects": [
+            "water-bottle"
+          ],
+          "span": [
+            19.564015,
+            29.462673
+          ],
+          "frame_ids": [
+            587,
+            884
+          ]
+        },
+        {
+          "id": 3,
+          "label": "Drinking something from something",
+          "objects": [
+            "water-cup",
+            "cup"
+          ],
+          "span": [
+            19.730659,
+            29.162714
+          ],
+          "frame_ids": [
+            592,
+            875
+          ]
+        },
+        {
+          "id": 4,
+          "label": "Covering something with something",
+          "objects": [
+            "water-bottle",
+            "bottle-cap"
+          ],
+          "span": [
+            29.56266,
+            33.728762
+          ],
+          "frame_ids": [
+            887,
+            1012
+          ]
+        }
+      ]
+    }
+  }
+}

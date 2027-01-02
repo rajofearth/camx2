@@ -1,0 +1,10 @@
+{
+  "seconds": 28.02040181099983,
+  "samples": 104,
+  "duration_s": 103.372,
+  "semantic_bytes": 100364,
+  "motion_bytes": 7134,
+  "separate_index_seconds": 10.466722119999986,
+  "separate_motion_seconds": 1.7725136450001173,
+  "parity": "exact timestamp, numerical embedding and motion parity"
+}

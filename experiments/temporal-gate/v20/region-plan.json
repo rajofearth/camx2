@@ -1,0 +1,155 @@
+{
+  "status": "frozen before region scores; exact same inner-dev five; new fit clips selected on labels only",
+  "sources": [
+    {
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-20-01.10-25-01.school.G423.r13.avi",
+      "size": 71450404,
+      "etag": "46d373d31c193ccba62a1d0ce1c3e85b-9",
+      "clip": "2018-03-12.10-20-01.10-25-01.school.G423",
+      "blob": "c936f2258f05aeb6f046d63d5bd5cbf77e1ab2ee",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G423",
+      "split": "unassigned-training-eligible",
+      "provider_good_label_counts": {
+        "person_carries_heavy_object": 1,
+        "person_enters_scene_through_structure": 13,
+        "person_exits_scene_through_structure": 9,
+        "person_picks_up_object": 33,
+        "person_purchases": 1,
+        "person_puts_down_object": 24,
+        "person_talks_on_phone": 2,
+        "person_talks_to_person": 2,
+        "person_texts_on_phone": 2,
+        "person_transfers_object": 2
+      },
+      "provider_good_count": 89,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-25-04.10-30-04.school.G424.r13.avi",
+      "size": 90566332,
+      "etag": "73cd1e66f1f81d07be14a97415d5c07f-11",
+      "clip": "2018-03-12.10-25-04.10-30-04.school.G424",
+      "blob": "ec06689c55f24d239a2d80c826a6709d43a8faaa",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G424",
+      "split": "unassigned-training-eligible",
+      "provider_good_label_counts": {
+        "person_closes_vehicle_door": 2,
+        "person_enters_vehicle": 2,
+        "person_opens_vehicle_door": 2,
+        "vehicle_turns_right": 1
+      },
+      "provider_good_count": 7,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-05/14/2018-03-05.14-10-01.14-15-01.bus.G331.r13.avi",
+      "size": 48624060,
+      "etag": "1582da33ad6ffba5dcf39eb78e96b364-6",
+      "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+      "blob": "c8056884f2decc8157be3d86ca46932bf7e4c2c4",
+      "date": "2018-03-05",
+      "building": "bus",
+      "camera": "G331",
+      "split": "unassigned-training-eligible",
+      "provider_good_label_counts": {},
+      "provider_good_count": 0,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-15-00.10-20-00.hospital.G436.r13.avi",
+      "size": 120540600,
+      "etag": "4cc0472e854b8332e91825e2f1c908ed-15",
+      "clip": "2018-03-12.10-15-00.10-20-00.hospital.G436",
+      "blob": "db9ab2f07d39834ccd31b1fc9215f0cf387a0aca",
+      "date": "2018-03-12",
+      "building": "hospital",
+      "camera": "G436",
+      "split": "unassigned-training-eligible",
+      "provider_good_label_counts": {
+        "person_closes_vehicle_door": 3,
+        "person_enters_vehicle": 1,
+        "person_exits_vehicle": 1,
+        "person_opens_vehicle_door": 3,
+        "person_talks_to_person": 1,
+        "vehicle_starts": 3,
+        "vehicle_stops": 2,
+        "vehicle_turns_left": 3,
+        "vehicle_turns_right": 4
+      },
+      "provider_good_count": 21,
+      "role": "fit-new"
+    },
+    {
+      "clip": "2018-03-09.10-20-01.10-25-01.hospital.G301",
+      "key": "drops-123-r13/2018-03-09/10/2018-03-09.10-20-01.10-25-01.hospital.G301.r13.avi",
+      "size": 98547628,
+      "blob": "8fbe67b3e1c9f435e435e72614c469e8a0f5a571",
+      "etag": "72c0448d0f9539065f1fc4201a30bd47-12",
+      "date": "2018-03-09",
+      "camera": "G301",
+      "building": "hospital",
+      "role": "fit-empty-reprocess"
+    },
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.school.G330",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-40-00.17-45-00.school.G330.r13.avi",
+      "size": 132299940,
+      "blob": "b22ea07cbb2d2cb1776cde155115560ad2f1064f",
+      "etag": "22b09965537ab2cecb733d191237ed01-16",
+      "date": "2018-03-13",
+      "camera": "G330",
+      "building": "school",
+      "role": "inner-dev-reprocess"
+    },
+    {
+      "clip": "2018-03-13.17-15-05.17-20-05.bus.G340",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-15-05.17-20-05.bus.G340.r13.avi",
+      "size": 133606430,
+      "blob": "3ead577a25cfd3b3a26109b573a54c62fc9c4076",
+      "etag": "3b5f572894607c149ee3aa9715f980f0-16",
+      "date": "2018-03-13",
+      "camera": "G340",
+      "building": "bus",
+      "role": "inner-dev-reprocess"
+    },
+    {
+      "clip": "2018-03-13.16-10-00.16-15-00.school.G421",
+      "key": "drops-123-r13/2018-03-13/16/2018-03-13.16-10-00.16-15-00.school.G421.r13.avi",
+      "size": 101339578,
+      "blob": "28d91e483afa791994a7c43622b17f17f8f22f7f",
+      "etag": "1af7b73f5f0aa30c7a215ed05f2f85ad-13",
+      "date": "2018-03-13",
+      "camera": "G421",
+      "building": "school",
+      "role": "inner-dev-reprocess"
+    },
+    {
+      "clip": "2018-03-13.17-40-00.17-45-00.bus.G506",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-40-00.17-45-00.bus.G506.r13.avi",
+      "size": 130764164,
+      "blob": "be354b505a8a9b1ed0838495a2e935dd062ed00c",
+      "etag": "7411340d6db781bd33d55e8d04e99280-16",
+      "date": "2018-03-13",
+      "camera": "G506",
+      "building": "bus",
+      "role": "inner-dev-reprocess"
+    },
+    {
+      "clip": "2018-03-13.17-05-00.17-10-00.bus.G508",
+      "key": "drops-123-r13/2018-03-13/17/2018-03-13.17-05-00.17-10-00.bus.G508.r13.avi",
+      "size": 97345222,
+      "blob": "7005dc4436d91aaeea66ed8ac4f1f9e147998cf0",
+      "etag": "17516aa150fd4b592bc190e2eef57fc4-12",
+      "date": "2018-03-13",
+      "camera": "G508",
+      "building": "bus",
+      "role": "inner-dev-reprocess"
+    }
+  ],
+  "previous_inner_dev_sha": "6ae4cc85b6e4b2d3ee9dc50fb23eb13bfeb6ea7a356674c961004e65ed07a2db",
+  "total_bytes": 1025084358
+}

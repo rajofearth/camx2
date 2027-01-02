@@ -1,0 +1,4334 @@
+{
+  "status": "fresh_small_challenge_no_training_or_threshold_change",
+  "development_sha256": "fcc8c069ed0c9da29e03fe5a7ccf8a6f59c3d867eca3f0745fe7ec5b3699401b",
+  "challenge_sha256": "e768e7686c17e03f719d45551fd4714cb5b1f379464725568dbbd70cbc4d6ea2",
+  "development_groups": 15,
+  "challenge_groups": 3,
+  "development_queries": 191,
+  "challenge_queries": 18,
+  "dev_prep_s": 45.38510568399943,
+  "inner_s": 21.467240001999016,
+  "fit_s": 13.388317307999387,
+  "challenge_feature_prep_s": 3.363643463999324,
+  "peak_rss_kib": 283036,
+  "policy": {
+    "1": {
+      "examples": 191,
+      "continue_count": 13,
+      "mean": [
+        0.6146546602249146,
+        0.09802836179733276,
+        0.5535338521003723,
+        0.5449814796447754,
+        0.01539625134319067,
+        1.4546005725860596,
+        0.4724876880645752,
+        0.561758816242218,
+        0.4536782205104828,
+        0.5664799213409424,
+        4.321932792663574,
+        0.0,
+        0.0
+      ],
+      "std": [
+        0.3725935220718384,
+        0.06824400275945663,
+        0.16632628440856934,
+        0.16823795437812805,
+        0.013583372347056866,
+        1.1527581214904785,
+        0.23849183320999146,
+        0.23489391803741455,
+        0.2230023443698883,
+        0.21627619862556458,
+        0.29911506175994873,
+        9.999999974752427e-07,
+        9.999999974752427e-07
+      ],
+      "coef": [
+        0.4358638525009155,
+        0.17424295842647552,
+        0.20497211813926697,
+        0.20909805595874786,
+        -0.18164171278476715,
+        0.18707577884197235,
+        0.098354771733284,
+        0.05644942447543144,
+        0.12142720073461533,
+        0.14919087290763855,
+        -0.6801470518112183,
+        0.0,
+        0.0
+      ],
+      "intercept": -0.7879164814949036
+    },
+    "2": {
+      "examples": 191,
+      "continue_count": 9,
+      "mean": [
+        0.6159851551055908,
+        0.07476057857275009,
+        0.5505000948905945,
+        0.5435324311256409,
+        0.012829412706196308,
+        1.4532023668289185,
+        0.48534929752349854,
+        0.5587872266769409,
+        0.4659126102924347,
+        0.5614719986915588,
+        4.321932792663574,
+        0.001330527593381703,
+        -0.0030337441712617874
+      ],
+      "std": [
+        0.4022274315357208,
+        0.059931203722953796,
+        0.18437016010284424,
+        0.18570443987846375,
+        0.010595212690532207,
+        1.1616804599761963,
+        0.265970915555954,
+        0.2627451419830322,
+        0.24250173568725586,
+        0.23605842888355255,
+        0.29911506175994873,
+        0.06063200160861015,
+        0.03995699808001518
+      ],
+      "coef": [
+        0.36558815836906433,
+        -0.0031743214931339025,
+        0.16697411239147186,
+        0.15569603443145752,
+        0.04615408182144165,
+        0.3720201551914215,
+        0.07072893530130386,
+        0.10882975906133652,
+        0.06893908232450485,
+        0.051303163170814514,
+        -0.3620200753211975,
+        0.27782511711120605,
+        0.3679399788379669
+      ],
+      "intercept": -0.9808946847915649
+    }
+  },
+  "inner": [
+    {
+      "teacher_groups": [
+        "commons-fiver-rabbit",
+        "commons-hummingbird-feeding",
+        "habit-shared-lab-conservative",
+        "nvidia-human1m-sample-shared-vendor",
+        "perception-box-packing-failed-close",
+        "perception-clothing-folding",
+        "perception-paper-fold-clap",
+        "perception-shoelace-tying"
+      ],
+      "target_groups": [
+        "commons-schertzer-bicycle-drivetrain",
+        "perception-appliance-toggle",
+        "perception-break-egg-and-mix",
+        "perception-juggle-tear",
+        "perception-table-object-arrangement",
+        "perception-test-script-hot-drink",
+        "perception-writing-paper"
+      ],
+      "train_queries": 85,
+      "target_queries": 106
+    },
+    {
+      "teacher_groups": [
+        "commons-schertzer-bicycle-drivetrain",
+        "perception-appliance-toggle",
+        "perception-break-egg-and-mix",
+        "perception-juggle-tear",
+        "perception-table-object-arrangement",
+        "perception-test-script-hot-drink",
+        "perception-writing-paper"
+      ],
+      "target_groups": [
+        "commons-fiver-rabbit",
+        "commons-hummingbird-feeding",
+        "habit-shared-lab-conservative",
+        "nvidia-human1m-sample-shared-vendor",
+        "perception-box-packing-failed-close",
+        "perception-clothing-folding",
+        "perception-paper-fold-clap",
+        "perception-shoelace-tying"
+      ],
+      "train_queries": 106,
+      "target_queries": 85
+    }
+  ],
+  "summary": {
+    "fixed1": {
+      "positive_queries": 9,
+      "top1_hits": 0,
+      "top3_hits": 1,
+      "merged_positive_hits": 0,
+      "mean_best_event_iou": 0.005449732043650797,
+      "macro_group_mean_iou": 0.005813047513227517,
+      "negative_queries": 9,
+      "negative_candidates": 1,
+      "presence_positive_pass": 1,
+      "presence_negative_pass": 1,
+      "loops": {
+        "1": 18
+      },
+      "mean_loops": 1.0,
+      "mean_utility": 0.3588888888888888
+    },
+    "fixed2": {
+      "positive_queries": 9,
+      "top1_hits": 0,
+      "top3_hits": 0,
+      "merged_positive_hits": 0,
+      "mean_best_event_iou": 0.005449732043650797,
+      "macro_group_mean_iou": 0.005813047513227517,
+      "negative_queries": 9,
+      "negative_candidates": 0,
+      "presence_positive_pass": 1,
+      "presence_negative_pass": 0,
+      "loops": {
+        "2": 18
+      },
+      "mean_loops": 2.0,
+      "mean_utility": 0.4399999999999999
+    },
+    "fixed4": {
+      "positive_queries": 9,
+      "top1_hits": 0,
+      "top3_hits": 2,
+      "merged_positive_hits": 0,
+      "mean_best_event_iou": 0.005449732043650797,
+      "macro_group_mean_iou": 0.005813047513227517,
+      "negative_queries": 9,
+      "negative_candidates": 0,
+      "presence_positive_pass": 1,
+      "presence_negative_pass": 0,
+      "loops": {
+        "4": 18
+      },
+      "mean_loops": 4.0,
+      "mean_utility": 0.38
+    },
+    "adaptive": {
+      "positive_queries": 9,
+      "top1_hits": 0,
+      "top3_hits": 1,
+      "merged_positive_hits": 0,
+      "mean_best_event_iou": 0.005449732043650797,
+      "macro_group_mean_iou": 0.005813047513227517,
+      "negative_queries": 9,
+      "negative_candidates": 1,
+      "presence_positive_pass": 1,
+      "presence_negative_pass": 1,
+      "loops": {
+        "1": 17,
+        "4": 1
+      },
+      "mean_loops": 1.1666666666666667,
+      "mean_utility": 0.35388888888888886
+    }
+  },
+  "timing_summary": {
+    "fixed1": {
+      "total_s": 0.03661001800719532,
+      "median_s": 0.0017368625003655325,
+      "p95_s": 0.0041961013497711945
+    },
+    "fixed2": {
+      "total_s": 0.033603594994929153,
+      "median_s": 0.0014567995003744727,
+      "p95_s": 0.003083269299531811
+    },
+    "fixed4": {
+      "total_s": 0.042316383003708324,
+      "median_s": 0.0016231605004577432,
+      "p95_s": 0.006265512400022991
+    },
+    "adaptive": {
+      "total_s": 0.05187931000182289,
+      "median_s": 0.002236165000795154,
+      "p95_s": 0.0068997093500911405
+    }
+  },
+  "per_query": {
+    "fixed1": [
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "expected": [
+          [
+            0,
+            0.75
+          ],
+          [
+            10,
+            15.5
+          ],
+          [
+            25.5,
+            29.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            5.4,
+            6.0
+          ],
+          [
+            5.4,
+            6.6
+          ],
+          [
+            6.0,
+            6.6
+          ]
+        ],
+        "ranked_scores": [
+          0.36214097488455366,
+          0.3436444006257628,
+          0.32922697901797743
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.058634255081415176,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Dense visible cloud texture across central sky",
+        "expected": [
+          [
+            1,
+            9.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            9.0,
+            9.6
+          ],
+          [
+            10.2,
+            10.8
+          ],
+          [
+            4.8,
+            13.2
+          ]
+        ],
+        "ranked_scores": [
+          0.26488810199917445,
+          0.26436879183116946,
+          0.2635699472046736
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": true,
+        "presence_score": 0.03558017313480377,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Purple glow along horizon beneath dark sky",
+        "expected": [
+          [
+            35,
+            41.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            34.2,
+            34.8
+          ],
+          [
+            28.2,
+            28.8
+          ],
+          [
+            37.8,
+            38.4
+          ]
+        ],
+        "ranked_scores": [
+          0.30353506083301784,
+          0.2993756172306606,
+          0.2987564746641103
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.04964696988463402,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Bright circular moon disk visible above the roof",
+        "expected": [],
+        "ranked_windows": [
+          [
+            3.0,
+            35.4
+          ],
+          [
+            4.8,
+            13.2
+          ],
+          [
+            7.8,
+            16.2
+          ]
+        ],
+        "ranked_scores": [
+          0.2538238707631559,
+          0.2527940936441154,
+          0.2509509373091615
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.03450657054781914,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Forked white lightning bolt crossing the sky",
+        "expected": [],
+        "ranked_windows": [
+          [
+            0.0,
+            0.6
+          ],
+          [
+            2.4,
+            3.0
+          ],
+          [
+            13.8,
+            14.4
+          ]
+        ],
+        "ranked_scores": [
+          0.3337441712212905,
+          0.3086179224772309,
+          0.30006267716195156
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.10252953320741653,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Firework burst of separate sparks above the houses",
+        "expected": [],
+        "ranked_windows": [
+          [
+            28.2,
+            28.8
+          ],
+          [
+            8.4,
+            12.6
+          ],
+          [
+            3.0,
+            35.4
+          ]
+        ],
+        "ranked_scores": [
+          0.253187501703037,
+          0.24783485799667665,
+          0.2455866640697783
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.05075531080365181,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx walking toward the camera through the snow",
+        "expected": [
+          [
+            0,
+            2.8
+          ],
+          [
+            14.2,
+            20
+          ]
+        ],
+        "ranked_windows": [
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            29.362667,
+            29.896533
+          ],
+          [
+            20.8208,
+            21.888533
+          ]
+        ],
+        "ranked_scores": [
+          0.4326913575149737,
+          0.42932358046276364,
+          0.42189127029169116
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.12266627699136734,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "expected": [
+          [
+            3.4,
+            5.8
+          ],
+          [
+            21.4,
+            23.3
+          ]
+        ],
+        "ranked_windows": [
+          [
+            29.362667,
+            29.896533
+          ],
+          [
+            4.8048,
+            5.338667
+          ],
+          [
+            20.8208,
+            21.354667
+          ]
+        ],
+        "ranked_scores": [
+          0.3666693431584368,
+          0.36588534933978945,
+          0.3553622235854961
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.08802496641874313,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "expected": [
+          [
+            6.1,
+            13.8
+          ],
+          [
+            23.8,
+            30.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            20.8208,
+            21.354667
+          ],
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            16.549867,
+            17.083733
+          ]
+        ],
+        "ranked_scores": [
+          0.6807083458762638,
+          0.6752777843708501,
+          0.6693144371193538
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.6084972023963928,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx jumps over the creek",
+        "expected": [],
+        "ranked_windows": [
+          [
+            22.956267,
+            23.490133
+          ],
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            29.362667,
+            29.896533
+          ]
+        ],
+        "ranked_scores": [
+          0.4148434912976675,
+          0.41280720135785776,
+          0.4089930797072156
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.10381074249744415,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Two lynxes visible together in the same frame",
+        "expected": [],
+        "ranked_windows": [
+          [
+            26.159467,
+            26.693333
+          ],
+          [
+            25.6256,
+            26.693333
+          ],
+          [
+            26.159467,
+            27.2272
+          ]
+        ],
+        "ranked_scores": [
+          0.47822224004312985,
+          0.4695172106303625,
+          0.4640965866659964
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.665472686290741,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx holds a captured animal in its mouth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            20.8208,
+            21.354667
+          ],
+          [
+            3.737067,
+            4.270933
+          ],
+          [
+            19.753067,
+            20.8208
+          ]
+        ],
+        "ranked_scores": [
+          0.333154712128894,
+          0.3254604438294161,
+          0.3247060475301492
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.06598753482103348,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "expected": [
+          [
+            1.5,
+            11.5
+          ],
+          [
+            13,
+            44.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            13.866667,
+            14.933333
+          ]
+        ],
+        "ranked_scores": [
+          0.6353853713683802,
+          0.6318056121087084,
+          0.6231114678964471
+        ],
+        "candidates": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            13.866667,
+            14.933333
+          ],
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            22.933333,
+            23.466667
+          ],
+          [
+            14.4,
+            14.933333
+          ],
+          [
+            12.8,
+            13.333333
+          ],
+          [
+            37.333333,
+            37.866667
+          ],
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            5.866667,
+            6.4
+          ]
+        ],
+        "candidate_scores": [
+          0.6353853713683802,
+          0.6318056121087084,
+          0.6231114678964471,
+          0.6165043922566487,
+          0.6150437667683692,
+          0.6141485612286867,
+          0.6136173378211671,
+          0.6131800825431111,
+          0.6105831008794957,
+          0.6088515473269747
+        ],
+        "best_iou": [
+          0.05333330000000007,
+          0.03386241269841269
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.8743596076965332,
+        "gate_pass": true,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "expected": [
+          [
+            13.5,
+            40.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            28.8,
+            29.333333
+          ],
+          [
+            5.866667,
+            6.4
+          ]
+        ],
+        "ranked_scores": [
+          0.5753752465141646,
+          0.5493086337179787,
+          0.5404801394896751
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.7240188717842102,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Red marking pencil held beside the white cloth",
+        "expected": [
+          [
+            12,
+            40.5
+          ],
+          [
+            46.5,
+            48.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            5.333333,
+            6.4
+          ],
+          [
+            44.266667,
+            44.8
+          ]
+        ],
+        "ranked_scores": [
+          0.5838764609829802,
+          0.5725521510281915,
+          0.560529408424203
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.5910788178443909,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Sewing machine needle stitching the cloth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            26.133333,
+            26.666667
+          ],
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            5.866667,
+            6.4
+          ]
+        ],
+        "ranked_scores": [
+          0.3094606579746984,
+          0.3025295490748867,
+          0.30186665369166216
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.11256170272827148,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "expected": [],
+        "ranked_windows": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            46.933333,
+            47.466667
+          ],
+          [
+            49.6,
+            50.133333
+          ]
+        ],
+        "ranked_scores": [
+          0.640872613465892,
+          0.6314472505146048,
+          0.6285593151698519
+        ],
+        "candidates": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            46.933333,
+            47.466667
+          ],
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            22.4,
+            22.933333
+          ],
+          [
+            12.8,
+            13.333333
+          ],
+          [
+            22.4,
+            23.466667
+          ],
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            26.133333,
+            26.666667
+          ],
+          [
+            24.0,
+            24.533333
+          ]
+        ],
+        "candidate_scores": [
+          0.640872613465892,
+          0.6314472505146048,
+          0.6285593151698519,
+          0.6168713564492794,
+          0.6149507425211718,
+          0.6149216309304841,
+          0.6117922896344068,
+          0.6071256454992652,
+          0.6025290575179709,
+          0.6008051067901337
+        ],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.8095721006393433,
+        "gate_pass": true,
+        "positive_query_hit": false,
+        "negative_candidate": true,
+        "loops": 1,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Cutting blue fabric with scissors",
+        "expected": [],
+        "ranked_windows": [
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            8.0,
+            8.533333
+          ],
+          [
+            24.0,
+            24.533333
+          ]
+        ],
+        "ranked_scores": [
+          0.3840951334974959,
+          0.3438452546553394,
+          0.34347132097518196
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.16097433865070343,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": []
+      }
+    ],
+    "fixed2": [
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "expected": [
+          [
+            0,
+            0.75
+          ],
+          [
+            10,
+            15.5
+          ],
+          [
+            25.5,
+            29.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            5.4,
+            6.0
+          ],
+          [
+            5.4,
+            6.6
+          ],
+          [
+            10.8,
+            11.4
+          ]
+        ],
+        "ranked_scores": [
+          0.3368727039478736,
+          0.3164878924557818,
+          0.30518437264580506
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.048828016966581345,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Dense visible cloud texture across central sky",
+        "expected": [
+          [
+            1,
+            9.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            10.2,
+            10.8
+          ],
+          [
+            7.8,
+            12.0
+          ],
+          [
+            9.0,
+            9.6
+          ]
+        ],
+        "ranked_scores": [
+          0.26570068817624787,
+          0.2635576913339389,
+          0.263242389254866
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.03512951359152794,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Purple glow along horizon beneath dark sky",
+        "expected": [
+          [
+            35,
+            41.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            28.2,
+            28.8
+          ],
+          [
+            24.0,
+            24.6
+          ],
+          [
+            34.2,
+            34.8
+          ]
+        ],
+        "ranked_scores": [
+          0.28705795127160527,
+          0.28370714961107946,
+          0.2826028367092186
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.04064808040857315,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Bright circular moon disk visible above the roof",
+        "expected": [],
+        "ranked_windows": [
+          [
+            3.0,
+            35.4
+          ],
+          [
+            4.8,
+            13.2
+          ],
+          [
+            7.8,
+            16.2
+          ]
+        ],
+        "ranked_scores": [
+          0.25331147526731257,
+          0.25235304524225777,
+          0.2497782993400397
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.03463513031601906,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Forked white lightning bolt crossing the sky",
+        "expected": [],
+        "ranked_windows": [
+          [
+            0.0,
+            0.6
+          ],
+          [
+            2.4,
+            3.0
+          ],
+          [
+            28.2,
+            28.8
+          ]
+        ],
+        "ranked_scores": [
+          0.31186851243416597,
+          0.29101723694373277,
+          0.28848986056941983
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.06282259523868561,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Firework burst of separate sparks above the houses",
+        "expected": [],
+        "ranked_windows": [
+          [
+            28.2,
+            28.8
+          ],
+          [
+            8.4,
+            12.6
+          ],
+          [
+            3.6,
+            4.8
+          ]
+        ],
+        "ranked_scores": [
+          0.2538795831411096,
+          0.24945025724212033,
+          0.2476769681286017
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.04692944884300232,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx walking toward the camera through the snow",
+        "expected": [
+          [
+            0,
+            2.8
+          ],
+          [
+            14.2,
+            20
+          ]
+        ],
+        "ranked_windows": [
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            29.362667,
+            29.896533
+          ],
+          [
+            20.8208,
+            21.888533
+          ]
+        ],
+        "ranked_scores": [
+          0.4376250579037341,
+          0.4351460479959342,
+          0.4298413033824944
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.11330848932266235,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "expected": [
+          [
+            3.4,
+            5.8
+          ],
+          [
+            21.4,
+            23.3
+          ]
+        ],
+        "ranked_windows": [
+          [
+            22.956267,
+            23.490133
+          ],
+          [
+            4.8048,
+            5.338667
+          ],
+          [
+            20.8208,
+            21.354667
+          ]
+        ],
+        "ranked_scores": [
+          0.3017146841067773,
+          0.3010118497066877,
+          0.29766483696671636
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.04992822930216789,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "expected": [
+          [
+            6.1,
+            13.8
+          ],
+          [
+            23.8,
+            30.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            20.8208,
+            21.888533
+          ],
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            20.286933,
+            21.354667
+          ]
+        ],
+        "ranked_scores": [
+          0.6965985265747606,
+          0.6964268850701094,
+          0.6915098018730959
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.6800158619880676,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx jumps over the creek",
+        "expected": [],
+        "ranked_windows": [
+          [
+            22.956267,
+            23.490133
+          ],
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            22.4224,
+            23.490133
+          ]
+        ],
+        "ranked_scores": [
+          0.39492121236253264,
+          0.38697475667051817,
+          0.3800097019791038
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.07706831395626068,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Two lynxes visible together in the same frame",
+        "expected": [],
+        "ranked_windows": [
+          [
+            26.159467,
+            26.693333
+          ],
+          [
+            25.6256,
+            26.693333
+          ],
+          [
+            26.159467,
+            27.2272
+          ]
+        ],
+        "ranked_scores": [
+          0.47093792753042624,
+          0.4615614918617701,
+          0.4565649330784919
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.6724885106086731,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx holds a captured animal in its mouth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            20.8208,
+            21.354667
+          ],
+          [
+            19.753067,
+            20.8208
+          ],
+          [
+            19.753067,
+            20.286933
+          ]
+        ],
+        "ranked_scores": [
+          0.2946735114866209,
+          0.2894996683450753,
+          0.2872781989009504
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.05291534587740898,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "expected": [
+          [
+            1.5,
+            11.5
+          ],
+          [
+            13,
+            44.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            2.666667,
+            3.2
+          ]
+        ],
+        "ranked_scores": [
+          0.6492448957373678,
+          0.6353589574546926,
+          0.6351633811151186
+        ],
+        "candidates": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            37.333333,
+            37.866667
+          ],
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            13.866667,
+            14.933333
+          ],
+          [
+            12.8,
+            13.333333
+          ],
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            14.4,
+            14.933333
+          ],
+          [
+            22.933333,
+            23.466667
+          ]
+        ],
+        "candidate_scores": [
+          0.6492448957373678,
+          0.6353589574546926,
+          0.6351633811151186,
+          0.6315157153819715,
+          0.6312735018053884,
+          0.6308583416655618,
+          0.6240732398077236,
+          0.623718107517905,
+          0.6231635945511023,
+          0.6221665786559345
+        ],
+        "best_iou": [
+          0.05333330000000007,
+          0.03386241269841269
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.9124438166618347,
+        "gate_pass": true,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "expected": [
+          [
+            13.5,
+            40.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            28.8,
+            29.333333
+          ]
+        ],
+        "ranked_scores": [
+          0.5611312146985354,
+          0.5323176229477637,
+          0.5265342103670496
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.6484554409980774,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Red marking pencil held beside the white cloth",
+        "expected": [
+          [
+            12,
+            40.5
+          ],
+          [
+            46.5,
+            48.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            5.333333,
+            6.4
+          ],
+          [
+            26.133333,
+            26.666667
+          ]
+        ],
+        "ranked_scores": [
+          0.4179579905937245,
+          0.39940044707572536,
+          0.3993465437619419
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.21030990779399872,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Sewing machine needle stitching the cloth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            3.2,
+            4.266667
+          ],
+          [
+            2.133333,
+            4.266667
+          ],
+          [
+            26.133333,
+            26.666667
+          ]
+        ],
+        "ranked_scores": [
+          0.2773284507331765,
+          0.271722868980815,
+          0.2694021563016159
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.07029486447572708,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "expected": [],
+        "ranked_windows": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            12.8,
+            13.333333
+          ]
+        ],
+        "ranked_scores": [
+          0.6160880249128508,
+          0.609555221467069,
+          0.5966542049040356
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.7566273212432861,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Cutting blue fabric with scissors",
+        "expected": [],
+        "ranked_windows": [
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            46.4,
+            47.466667
+          ],
+          [
+            24.0,
+            24.533333
+          ]
+        ],
+        "ranked_scores": [
+          0.3107932463445444,
+          0.2835166018000188,
+          0.28148693372548667
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.07438375800848007,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 2,
+        "decisions": []
+      }
+    ],
+    "fixed4": [
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "expected": [
+          [
+            0,
+            0.75
+          ],
+          [
+            10,
+            15.5
+          ],
+          [
+            25.5,
+            29.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            5.4,
+            6.0
+          ],
+          [
+            5.4,
+            6.6
+          ],
+          [
+            4.8,
+            6.0
+          ]
+        ],
+        "ranked_scores": [
+          0.30478090355350285,
+          0.2871408100236075,
+          0.2847500110222889
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.0403575673699379,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Dense visible cloud texture across central sky",
+        "expected": [
+          [
+            1,
+            9.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            7.8,
+            12.0
+          ],
+          [
+            10.2,
+            10.8
+          ],
+          [
+            33.6,
+            41.1
+          ]
+        ],
+        "ranked_scores": [
+          0.25950906923144856,
+          0.2585472927969281,
+          0.25735903572117225
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.034553542733192444,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Purple glow along horizon beneath dark sky",
+        "expected": [
+          [
+            35,
+            41.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            34.2,
+            34.8
+          ],
+          [
+            28.2,
+            28.8
+          ],
+          [
+            27.0,
+            41.1
+          ]
+        ],
+        "ranked_scores": [
+          0.26964094757549084,
+          0.26599461521946555,
+          0.26543817632591005
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": true,
+        "presence_score": 0.03638524189591408,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Bright circular moon disk visible above the roof",
+        "expected": [],
+        "ranked_windows": [
+          [
+            3.0,
+            35.4
+          ],
+          [
+            4.8,
+            13.2
+          ],
+          [
+            7.8,
+            16.2
+          ]
+        ],
+        "ranked_scores": [
+          0.25268904820990046,
+          0.2516415163588312,
+          0.24943216360833098
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.034162528812885284,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Forked white lightning bolt crossing the sky",
+        "expected": [],
+        "ranked_windows": [
+          [
+            0.0,
+            0.6
+          ],
+          [
+            2.4,
+            3.0
+          ],
+          [
+            28.2,
+            28.8
+          ]
+        ],
+        "ranked_scores": [
+          0.2586829603913743,
+          0.25335221993739226,
+          0.2531327258086859
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.04873067885637283,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Firework burst of separate sparks above the houses",
+        "expected": [],
+        "ranked_windows": [
+          [
+            28.2,
+            28.8
+          ],
+          [
+            8.4,
+            12.6
+          ],
+          [
+            3.6,
+            4.8
+          ]
+        ],
+        "ranked_scores": [
+          0.25346955543684463,
+          0.24886373474233603,
+          0.2465102482345054
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.04688477888703346,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx walking toward the camera through the snow",
+        "expected": [
+          [
+            0,
+            2.8
+          ],
+          [
+            14.2,
+            20
+          ]
+        ],
+        "ranked_windows": [
+          [
+            29.362667,
+            29.896533
+          ],
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            18.685333,
+            19.2192
+          ]
+        ],
+        "ranked_scores": [
+          0.43714885829162303,
+          0.4355623432421749,
+          0.43197530216537705
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.11229467391967773,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "expected": [
+          [
+            3.4,
+            5.8
+          ],
+          [
+            21.4,
+            23.3
+          ]
+        ],
+        "ranked_windows": [
+          [
+            22.956267,
+            23.490133
+          ],
+          [
+            19.2192,
+            23.490133
+          ],
+          [
+            22.4224,
+            23.490133
+          ]
+        ],
+        "ranked_scores": [
+          0.27814059860909224,
+          0.26855630442367007,
+          0.26828048839369856
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": true,
+        "presence_score": 0.04305652156472206,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "expected": [
+          [
+            6.1,
+            13.8
+          ],
+          [
+            23.8,
+            30.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            20.8208,
+            21.888533
+          ],
+          [
+            20.286933,
+            21.354667
+          ]
+        ],
+        "ranked_scores": [
+          0.7144122228361549,
+          0.714323851016796,
+          0.7109130777425271
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.7380484342575073,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx jumps over the creek",
+        "expected": [],
+        "ranked_windows": [
+          [
+            22.956267,
+            23.490133
+          ],
+          [
+            22.4224,
+            23.490133
+          ],
+          [
+            21.354667,
+            21.888533
+          ]
+        ],
+        "ranked_scores": [
+          0.36134814073311816,
+          0.3449788041873735,
+          0.3447211417008863
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.06627235561609268,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Two lynxes visible together in the same frame",
+        "expected": [],
+        "ranked_windows": [
+          [
+            26.159467,
+            26.693333
+          ],
+          [
+            22.956267,
+            23.490133
+          ],
+          [
+            25.6256,
+            26.693333
+          ]
+        ],
+        "ranked_scores": [
+          0.36156718906490803,
+          0.3611911959038764,
+          0.3534529034215965
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.42856496572494507,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx holds a captured animal in its mouth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            20.8208,
+            21.354667
+          ],
+          [
+            19.753067,
+            20.8208
+          ],
+          [
+            19.753067,
+            20.286933
+          ]
+        ],
+        "ranked_scores": [
+          0.28546817059766283,
+          0.2798656226535531,
+          0.2785406778570201
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.051146116107702255,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "expected": [
+          [
+            1.5,
+            11.5
+          ],
+          [
+            13,
+            44.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            37.333333,
+            37.866667
+          ]
+        ],
+        "ranked_scores": [
+          0.669144211712007,
+          0.6551993836817748,
+          0.6519278081024811
+        ],
+        "candidates": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            37.333333,
+            37.866667
+          ],
+          [
+            13.866667,
+            14.933333
+          ],
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            14.4,
+            14.933333
+          ],
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            22.933333,
+            23.466667
+          ],
+          [
+            12.8,
+            13.333333
+          ]
+        ],
+        "candidate_scores": [
+          0.669144211712007,
+          0.6551993836817748,
+          0.6519278081024811,
+          0.6484768503697466,
+          0.6476815758168836,
+          0.6453439100978673,
+          0.6448642815262637,
+          0.6429627307547288,
+          0.6413607230672962,
+          0.6375971982434127
+        ],
+        "best_iou": [
+          0.05333330000000007,
+          0.03386241269841269
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.935467541217804,
+        "gate_pass": true,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "expected": [
+          [
+            13.5,
+            40.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            28.8,
+            29.333333
+          ]
+        ],
+        "ranked_scores": [
+          0.4997913989388124,
+          0.4813012879857859,
+          0.47309333877260773
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.6269164085388184,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Red marking pencil held beside the white cloth",
+        "expected": [
+          [
+            12,
+            40.5
+          ],
+          [
+            46.5,
+            48.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            26.133333,
+            26.666667
+          ],
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            49.6,
+            50.133333
+          ]
+        ],
+        "ranked_scores": [
+          0.27416786622051204,
+          0.2719821926285681,
+          0.2684687771616122
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.06236833706498146,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Sewing machine needle stitching the cloth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            3.2,
+            4.266667
+          ],
+          [
+            2.133333,
+            4.266667
+          ],
+          [
+            26.133333,
+            26.666667
+          ]
+        ],
+        "ranked_scores": [
+          0.26678890615751494,
+          0.261926902233124,
+          0.2522568359187244
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.06539344042539597,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "expected": [],
+        "ranked_windows": [
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            12.8,
+            13.333333
+          ],
+          [
+            2.666667,
+            3.2
+          ]
+        ],
+        "ranked_scores": [
+          0.4804809845674057,
+          0.4632536375232429,
+          0.45714067930777236
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.503972589969635,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Cutting blue fabric with scissors",
+        "expected": [],
+        "ranked_windows": [
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            46.4,
+            47.466667
+          ],
+          [
+            50.666667,
+            52.8
+          ]
+        ],
+        "ranked_scores": [
+          0.26745225585697907,
+          0.2560023515884541,
+          0.2515558224554597
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.056539345532655716,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": []
+      }
+    ],
+    "adaptive": [
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "expected": [
+          [
+            0,
+            0.75
+          ],
+          [
+            10,
+            15.5
+          ],
+          [
+            25.5,
+            29.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            5.4,
+            6.0
+          ],
+          [
+            5.4,
+            6.6
+          ],
+          [
+            6.0,
+            6.6
+          ]
+        ],
+        "ranked_scores": [
+          0.36214097488455366,
+          0.3436444006257628,
+          0.32922697901797743
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.058634255081415176,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.06259272247552872,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Dense visible cloud texture across central sky",
+        "expected": [
+          [
+            1,
+            9.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            9.0,
+            9.6
+          ],
+          [
+            10.2,
+            10.8
+          ],
+          [
+            4.8,
+            13.2
+          ]
+        ],
+        "ranked_scores": [
+          0.26488810199917445,
+          0.26436879183116946,
+          0.2635699472046736
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": true,
+        "presence_score": 0.03558017313480377,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.05700259283185005,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Purple glow along horizon beneath dark sky",
+        "expected": [
+          [
+            35,
+            41.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            34.2,
+            34.8
+          ],
+          [
+            28.2,
+            28.8
+          ],
+          [
+            37.8,
+            38.4
+          ]
+        ],
+        "ranked_scores": [
+          0.30353506083301784,
+          0.2993756172306606,
+          0.2987564746641103
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.04964696988463402,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.06950923055410385,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Bright circular moon disk visible above the roof",
+        "expected": [],
+        "ranked_windows": [
+          [
+            3.0,
+            35.4
+          ],
+          [
+            4.8,
+            13.2
+          ],
+          [
+            7.8,
+            16.2
+          ]
+        ],
+        "ranked_scores": [
+          0.2538238707631559,
+          0.2527940936441154,
+          0.2509509373091615
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.03450657054781914,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.05267176032066345,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Forked white lightning bolt crossing the sky",
+        "expected": [],
+        "ranked_windows": [
+          [
+            0.0,
+            0.6
+          ],
+          [
+            2.4,
+            3.0
+          ],
+          [
+            13.8,
+            14.4
+          ]
+        ],
+        "ranked_scores": [
+          0.3337441712212905,
+          0.3086179224772309,
+          0.30006267716195156
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.10252953320741653,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.06025104969739914,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "aurora.mov",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "query": "Firework burst of separate sparks above the houses",
+        "expected": [],
+        "ranked_windows": [
+          [
+            28.2,
+            28.8
+          ],
+          [
+            8.4,
+            12.6
+          ],
+          [
+            3.0,
+            35.4
+          ]
+        ],
+        "ranked_scores": [
+          0.253187501703037,
+          0.24783485799667665,
+          0.2455866640697783
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.05075531080365181,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.05099288746714592,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx walking toward the camera through the snow",
+        "expected": [
+          [
+            0,
+            2.8
+          ],
+          [
+            14.2,
+            20
+          ]
+        ],
+        "ranked_windows": [
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            29.362667,
+            29.896533
+          ],
+          [
+            20.8208,
+            21.888533
+          ]
+        ],
+        "ranked_scores": [
+          0.4326913575149737,
+          0.42932358046276364,
+          0.42189127029169116
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.12266627699136734,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.20285305380821228,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "expected": [
+          [
+            3.4,
+            5.8
+          ],
+          [
+            21.4,
+            23.3
+          ]
+        ],
+        "ranked_windows": [
+          [
+            29.362667,
+            29.896533
+          ],
+          [
+            4.8048,
+            5.338667
+          ],
+          [
+            20.8208,
+            21.354667
+          ]
+        ],
+        "ranked_scores": [
+          0.3666693431584368,
+          0.36588534933978945,
+          0.3553622235854961
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.08802496641874313,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.13163970410823822,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "expected": [
+          [
+            6.1,
+            13.8
+          ],
+          [
+            23.8,
+            30.05
+          ]
+        ],
+        "ranked_windows": [
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            20.8208,
+            21.888533
+          ],
+          [
+            20.286933,
+            21.354667
+          ]
+        ],
+        "ranked_scores": [
+          0.7144122228361549,
+          0.714323851016796,
+          0.7109130777425271
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.7380484342575073,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 4,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.7561008930206299,
+            "continued": true
+          },
+          {
+            "depth": 2,
+            "continue_probability": 0.6701966524124146,
+            "continued": true
+          }
+        ]
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx jumps over the creek",
+        "expected": [],
+        "ranked_windows": [
+          [
+            22.956267,
+            23.490133
+          ],
+          [
+            21.354667,
+            21.888533
+          ],
+          [
+            29.362667,
+            29.896533
+          ]
+        ],
+        "ranked_scores": [
+          0.4148434912976675,
+          0.41280720135785776,
+          0.4089930797072156
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.10381074249744415,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.18778252601623535,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Two lynxes visible together in the same frame",
+        "expected": [],
+        "ranked_windows": [
+          [
+            26.159467,
+            26.693333
+          ],
+          [
+            25.6256,
+            26.693333
+          ],
+          [
+            26.159467,
+            27.2272
+          ]
+        ],
+        "ranked_scores": [
+          0.47822224004312985,
+          0.4695172106303625,
+          0.4640965866659964
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.665472686290741,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.3809502124786377,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "lynx.mov",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "query": "Lynx holds a captured animal in its mouth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            20.8208,
+            21.354667
+          ],
+          [
+            3.737067,
+            4.270933
+          ],
+          [
+            19.753067,
+            20.8208
+          ]
+        ],
+        "ranked_scores": [
+          0.333154712128894,
+          0.3254604438294161,
+          0.3247060475301492
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.06598753482103348,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.11432833224534988,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "expected": [
+          [
+            1.5,
+            11.5
+          ],
+          [
+            13,
+            44.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            13.866667,
+            14.933333
+          ]
+        ],
+        "ranked_scores": [
+          0.6353853713683802,
+          0.6318056121087084,
+          0.6231114678964471
+        ],
+        "candidates": [
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            42.133333,
+            42.666667
+          ],
+          [
+            13.866667,
+            14.933333
+          ],
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            22.933333,
+            23.466667
+          ],
+          [
+            14.4,
+            14.933333
+          ],
+          [
+            12.8,
+            13.333333
+          ],
+          [
+            37.333333,
+            37.866667
+          ],
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            5.866667,
+            6.4
+          ]
+        ],
+        "candidate_scores": [
+          0.6353853713683802,
+          0.6318056121087084,
+          0.6231114678964471,
+          0.6165043922566487,
+          0.6150437667683692,
+          0.6141485612286867,
+          0.6136173378211671,
+          0.6131800825431111,
+          0.6105831008794957,
+          0.6088515473269747
+        ],
+        "best_iou": [
+          0.05333330000000007,
+          0.03386241269841269
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.8743596076965332,
+        "gate_pass": true,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.3517446517944336,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "expected": [
+          [
+            13.5,
+            40.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            28.8,
+            29.333333
+          ],
+          [
+            5.866667,
+            6.4
+          ]
+        ],
+        "ranked_scores": [
+          0.5753752465141646,
+          0.5493086337179787,
+          0.5404801394896751
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.7240188717842102,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.23545922338962555,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Red marking pencil held beside the white cloth",
+        "expected": [
+          [
+            12,
+            40.5
+          ],
+          [
+            46.5,
+            48.5
+          ]
+        ],
+        "ranked_windows": [
+          [
+            5.866667,
+            6.4
+          ],
+          [
+            5.333333,
+            6.4
+          ],
+          [
+            44.266667,
+            44.8
+          ]
+        ],
+        "ranked_scores": [
+          0.5838764609829802,
+          0.5725521510281915,
+          0.560529408424203
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [
+          0.0,
+          0.0
+        ],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.5910788178443909,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.2688160538673401,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Sewing machine needle stitching the cloth",
+        "expected": [],
+        "ranked_windows": [
+          [
+            26.133333,
+            26.666667
+          ],
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            5.866667,
+            6.4
+          ]
+        ],
+        "ranked_scores": [
+          0.3094606579746984,
+          0.3025295490748867,
+          0.30186665369166216
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.11256170272827148,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.03347542881965637,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "expected": [],
+        "ranked_windows": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            46.933333,
+            47.466667
+          ],
+          [
+            49.6,
+            50.133333
+          ]
+        ],
+        "ranked_scores": [
+          0.640872613465892,
+          0.6314472505146048,
+          0.6285593151698519
+        ],
+        "candidates": [
+          [
+            2.666667,
+            3.2
+          ],
+          [
+            46.933333,
+            47.466667
+          ],
+          [
+            49.6,
+            50.133333
+          ],
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            22.4,
+            22.933333
+          ],
+          [
+            12.8,
+            13.333333
+          ],
+          [
+            22.4,
+            23.466667
+          ],
+          [
+            45.333333,
+            45.866667
+          ],
+          [
+            26.133333,
+            26.666667
+          ],
+          [
+            24.0,
+            24.533333
+          ]
+        ],
+        "candidate_scores": [
+          0.640872613465892,
+          0.6314472505146048,
+          0.6285593151698519,
+          0.6168713564492794,
+          0.6149507425211718,
+          0.6149216309304841,
+          0.6117922896344068,
+          0.6071256454992652,
+          0.6025290575179709,
+          0.6008051067901337
+        ],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.8095721006393433,
+        "gate_pass": true,
+        "positive_query_hit": false,
+        "negative_candidate": true,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.3662926256656647,
+            "continued": false
+          }
+        ]
+      },
+      {
+        "file": "tailor-silent.mov",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "query": "Cutting blue fabric with scissors",
+        "expected": [],
+        "ranked_windows": [
+          [
+            48.533333,
+            49.066667
+          ],
+          [
+            8.0,
+            8.533333
+          ],
+          [
+            24.0,
+            24.533333
+          ]
+        ],
+        "ranked_scores": [
+          0.3840951334974959,
+          0.3438452546553394,
+          0.34347132097518196
+        ],
+        "candidates": [],
+        "candidate_scores": [],
+        "best_iou": [],
+        "top1_hit": false,
+        "top3_hit": false,
+        "presence_score": 0.16097433865070343,
+        "gate_pass": false,
+        "positive_query_hit": false,
+        "negative_candidate": false,
+        "loops": 1,
+        "decisions": [
+          {
+            "depth": 1,
+            "continue_probability": 0.03390025720000267,
+            "continued": false
+          }
+        ]
+      }
+    ]
+  },
+  "timings": {
+    "fixed1": [
+      {
+        "file": "aurora.mov",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0013857969988748664,
+        "incremental_s": 0.0025039249994733837,
+        "wall_s": 0.003890903999490547
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Dense visible cloud texture across central sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0009195970014843624,
+        "incremental_s": 0.0016117489994940115,
+        "wall_s": 0.002532348000386264
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Purple glow along horizon beneath dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0008302500009449432,
+        "incremental_s": 0.0008733710001251893,
+        "wall_s": 0.0017048730005626567
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Bright circular moon disk visible above the roof",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0005115049989399267,
+        "incremental_s": 0.001283696999962558,
+        "wall_s": 0.0017957429990929086
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Forked white lightning bolt crossing the sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0006817630001023645,
+        "incremental_s": 0.0009462269990763161,
+        "wall_s": 0.001628580999749829
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Firework burst of separate sparks above the houses",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0002586230002634693,
+        "incremental_s": 0.00034443300137354527,
+        "wall_s": 0.000603536000198801
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx walking toward the camera through the snow",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.0005339270010153996,
+        "incremental_s": 0.005390574000557535,
+        "wall_s": 0.00592555300136155
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.0028303839990257984,
+        "incremental_s": 0.0007627330014656764,
+        "wall_s": 0.0035958230000687763
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.000343150999469799,
+        "incremental_s": 0.0014250399999582442,
+        "wall_s": 0.0017688520001684083
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx jumps over the creek",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.0004725920007331297,
+        "incremental_s": 0.0007334490001085214,
+        "wall_s": 0.0012067630013916641
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Two lynxes visible together in the same frame",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.0003565360002539819,
+        "incremental_s": 0.0005427740015875315,
+        "wall_s": 0.0008998800003610086
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx holds a captured animal in its mouth",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.00032925500090641435,
+        "incremental_s": 0.0008431049991486361,
+        "wall_s": 0.0011730500009434763
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.0007826210003258893,
+        "incremental_s": 0.001249803999598953,
+        "wall_s": 0.0020332760013843654
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.0005786399997305125,
+        "incremental_s": 0.0011016669996024575,
+        "wall_s": 0.0016811280002002604
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Red marking pencil held beside the white cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.0006600819997402141,
+        "incremental_s": 0.0012772850004694192,
+        "wall_s": 0.001938158000484691
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Sewing machine needle stitching the cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.00036719600029755384,
+        "incremental_s": 0.0006999569995969068,
+        "wall_s": 0.0010678640010155505
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.000829799000712228,
+        "incremental_s": 0.001088852999600931,
+        "wall_s": 0.001919954000186408
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Cutting blue fabric with scissors",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.00036898899998050183,
+        "incremental_s": 0.0008739509994484251,
+        "wall_s": 0.0012437320001481567
+      }
+    ],
+    "fixed2": [
+      {
+        "file": "aurora.mov",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 2,
+        "encoder_s": 0.0004892739998467732,
+        "incremental_s": 0.0007295819996215869,
+        "wall_s": 0.0012194769988127518
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Dense visible cloud texture across central sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 2,
+        "encoder_s": 0.0003916000005119713,
+        "incremental_s": 0.0014345590006996645,
+        "wall_s": 0.0018268600015289849
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Purple glow along horizon beneath dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 2,
+        "encoder_s": 0.00047880399870336987,
+        "incremental_s": 0.0010906860006798524,
+        "wall_s": 0.001570341999467928
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Bright circular moon disk visible above the roof",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 2,
+        "encoder_s": 0.00035659599961945787,
+        "incremental_s": 0.0007069799994496861,
+        "wall_s": 0.0010644069989211857
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Forked white lightning bolt crossing the sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 2,
+        "encoder_s": 0.0004953750012646196,
+        "incremental_s": 0.0010667219994502375,
+        "wall_s": 0.0015626870008418337
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Firework burst of separate sparks above the houses",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 2,
+        "encoder_s": 0.0005339670005923836,
+        "incremental_s": 0.0004045859986945288,
+        "wall_s": 0.000939043000471429
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx walking toward the camera through the snow",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 2,
+        "encoder_s": 0.0035689630003616912,
+        "incremental_s": 0.005682900000465452,
+        "wall_s": 0.009253505999367917
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 2,
+        "encoder_s": 0.0004538770008366555,
+        "incremental_s": 0.0007304840000870172,
+        "wall_s": 0.0011867659995914437
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 2,
+        "encoder_s": 0.0004382679999253014,
+        "incremental_s": 0.0013725019998673815,
+        "wall_s": 0.001811571999496664
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx jumps over the creek",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 2,
+        "encoder_s": 0.0003927329998987261,
+        "incremental_s": 0.0008004949995665811,
+        "wall_s": 0.001193787999000051
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Two lynxes visible together in the same frame",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 2,
+        "encoder_s": 0.00033671900018816814,
+        "incremental_s": 0.0005368519996409304,
+        "wall_s": 0.000874261999342707
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx holds a captured animal in its mouth",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 2,
+        "encoder_s": 0.0006421680009225383,
+        "incremental_s": 0.0006509459999506362,
+        "wall_s": 0.0012937550000060583
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 2,
+        "encoder_s": 0.0003996659997937968,
+        "incremental_s": 0.001380817999233841,
+        "wall_s": 0.0017810949993872782
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 2,
+        "encoder_s": 0.0004718710006272886,
+        "incremental_s": 0.001521911999589065,
+        "wall_s": 0.0019944039995607454
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Red marking pencil held beside the white cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 2,
+        "encoder_s": 0.0003559750002750661,
+        "incremental_s": 0.0008605260009062476,
+        "wall_s": 0.0012171630005468614
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Sewing machine needle stitching the cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 2,
+        "encoder_s": 0.0005605770002148347,
+        "incremental_s": 0.00078955400022096,
+        "wall_s": 0.0013509119999071117
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 2,
+        "encoder_s": 0.00031577899972035084,
+        "incremental_s": 0.0014709059996675933,
+        "wall_s": 0.0017873669985419838
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Cutting blue fabric with scissors",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 2,
+        "encoder_s": 0.0008449769993603695,
+        "incremental_s": 0.0008303600006911438,
+        "wall_s": 0.001676189000136219
+      }
+    ],
+    "fixed4": [
+      {
+        "file": "aurora.mov",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 4,
+        "encoder_s": 0.00033374300073774066,
+        "incremental_s": 0.0024285640010930365,
+        "wall_s": 0.002763028000117629
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Dense visible cloud texture across central sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 4,
+        "encoder_s": 0.0014395480011444306,
+        "incremental_s": 0.0039924439988681115,
+        "wall_s": 0.005432691999885719
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Purple glow along horizon beneath dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 4,
+        "encoder_s": 0.0007113279989425791,
+        "incremental_s": 0.0010001079990615835,
+        "wall_s": 0.0017121370001405012
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Bright circular moon disk visible above the roof",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 4,
+        "encoder_s": 0.0004822709997824859,
+        "incremental_s": 0.0007306239986064611,
+        "wall_s": 0.0012134360003983602
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Forked white lightning bolt crossing the sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 4,
+        "encoder_s": 0.0008142100014083553,
+        "incremental_s": 0.0005514799995580688,
+        "wall_s": 0.0013663110003108159
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Firework burst of separate sparks above the houses",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 4,
+        "encoder_s": 0.0001915970005939016,
+        "incremental_s": 0.0014003539999976056,
+        "wall_s": 0.001592533000803087
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx walking toward the camera through the snow",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 4,
+        "encoder_s": 0.005517601000974537,
+        "incremental_s": 0.005465755000841455,
+        "wall_s": 0.010984828000800917
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 4,
+        "encoder_s": 0.00041642699943622574,
+        "incremental_s": 0.0010974189990520244,
+        "wall_s": 0.00151455699960934
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 4,
+        "encoder_s": 0.00041276999945694115,
+        "incremental_s": 0.0013965170001029037,
+        "wall_s": 0.0018098889995599166
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx jumps over the creek",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 4,
+        "encoder_s": 0.00036974099930375814,
+        "incremental_s": 0.0009554729986120947,
+        "wall_s": 0.0013258960007078713
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Two lynxes visible together in the same frame",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 4,
+        "encoder_s": 0.0003961300008086255,
+        "incremental_s": 0.0007654189994354965,
+        "wall_s": 0.0011623400005191797
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx holds a captured animal in its mouth",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 4,
+        "encoder_s": 0.0005224249998718733,
+        "incremental_s": 0.0008530520008207532,
+        "wall_s": 0.0013761289992544334
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 4,
+        "encoder_s": 0.0004225690008752281,
+        "incremental_s": 0.001460296000004746,
+        "wall_s": 0.0018834460006473819
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 4,
+        "encoder_s": 0.00036486200042418204,
+        "incremental_s": 0.0012170019999757642,
+        "wall_s": 0.00158240500059037
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Red marking pencil held beside the white cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 4,
+        "encoder_s": 0.0004889430001639994,
+        "incremental_s": 0.001229845998750534,
+        "wall_s": 0.001719600999422255
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Sewing machine needle stitching the cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 4,
+        "encoder_s": 0.0005244300009508152,
+        "incremental_s": 0.0011285569999017753,
+        "wall_s": 0.0016537880001123995
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 4,
+        "encoder_s": 0.000745912000638782,
+        "incremental_s": 0.0011523409993969835,
+        "wall_s": 0.0018990450007549953
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Cutting blue fabric with scissors",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 4,
+        "encoder_s": 0.0003147869992972119,
+        "incremental_s": 0.0010089139996125596,
+        "wall_s": 0.0013243220000731526
+      }
+    ],
+    "adaptive": [
+      {
+        "file": "aurora.mov",
+        "query": "Brilliant vertical magenta curtains rising toward central dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.00029966900001454633,
+        "incremental_s": 0.0016122999986691866,
+        "wall_s": 0.0019132919987896457
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Dense visible cloud texture across central sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.003540759998941212,
+        "incremental_s": 0.003093203999014804,
+        "wall_s": 0.0066354680002405075
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Purple glow along horizon beneath dark sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0004989419994672062,
+        "incremental_s": 0.0020462000011320924,
+        "wall_s": 0.002545813000324415
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Bright circular moon disk visible above the roof",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0002606170000944985,
+        "incremental_s": 0.0019557309988158522,
+        "wall_s": 0.0022168390005390393
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Forked white lightning bolt crossing the sky",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.00021382999875640962,
+        "incremental_s": 0.0010083430006488925,
+        "wall_s": 0.0012226029994053533
+      },
+      {
+        "file": "aurora.mov",
+        "query": "Firework burst of separate sparks above the houses",
+        "group": "commons-simgde-aurora-timelapse-20240511",
+        "loops": 1,
+        "encoder_s": 0.0002212330000475049,
+        "incremental_s": 0.008175253000445082,
+        "wall_s": 0.008397076999244746
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx walking toward the camera through the snow",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.00040098800127452705,
+        "incremental_s": 0.004056739000589005,
+        "wall_s": 0.004458479001186788
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx crossing close to the lower left edge of the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.0004353219992481172,
+        "incremental_s": 0.0011065359994972823,
+        "wall_s": 0.0015428400001837872
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Snowy creek bank visible with no lynx in the image",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 4,
+        "encoder_s": 0.0004980200010322733,
+        "incremental_s": 0.004461399001229438,
+        "wall_s": 0.0049602710005274275
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx jumps over the creek",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.00032701999953133054,
+        "incremental_s": 0.0011342979996697977,
+        "wall_s": 0.0014622199996665586
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Two lynxes visible together in the same frame",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.00041113699990091845,
+        "incremental_s": 0.0010615419996611308,
+        "wall_s": 0.0014732899999216897
+      },
+      {
+        "file": "lynx.mov",
+        "query": "Lynx holds a captured animal in its mouth",
+        "group": "usfws-alaska-canada-lynx-trail-camera",
+        "loops": 1,
+        "encoder_s": 0.0003065920009248657,
+        "incremental_s": 0.0011692730004142504,
+        "wall_s": 0.0014765460000489838
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Long metal ruler lying across light patterned cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.0003909700008080108,
+        "incremental_s": 0.0019357339988346212,
+        "wall_s": 0.0023274250015674625
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Tailor holding a hand flat on white cloth next to a long ruler",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.0010408329999336274,
+        "incremental_s": 0.002296747999935178,
+        "wall_s": 0.0033383819991286146
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Red marking pencil held beside the white cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.0008274150004581315,
+        "incremental_s": 0.001907680998556316,
+        "wall_s": 0.002735808000579709
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Sewing machine needle stitching the cloth",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.00032075899980554823,
+        "incremental_s": 0.0010419459995318903,
+        "wall_s": 0.0013632650006911717
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Measuring tape wrapped around a person\u2019s body",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.00032618900149827823,
+        "incremental_s": 0.0019286810002085986,
+        "wall_s": 0.0022554910010512685
+      },
+      {
+        "file": "tailor-silent.mov",
+        "query": "Cutting blue fabric with scissors",
+        "group": "commons-dasupremo-tailor-measuring-ghana",
+        "loops": 1,
+        "encoder_s": 0.00038038999991840683,
+        "incremental_s": 0.0011729599991667783,
+        "wall_s": 0.0015542009987257188
+      }
+    ]
+  }
+}

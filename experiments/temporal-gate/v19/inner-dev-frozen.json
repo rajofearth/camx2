@@ -1,0 +1,22 @@
+{
+  "status": "frozen inner development, not external test; no model score used",
+  "dev_date": "2018-03-13",
+  "dev_cameras": [
+    "G330",
+    "G340",
+    "G421",
+    "G506",
+    "G508"
+  ],
+  "dev_clip_ids": [
+    "2018-03-13.17-40-00.17-45-00.school.G330",
+    "2018-03-13.17-15-05.17-20-05.bus.G340",
+    "2018-03-13.16-10-00.16-15-00.school.G421",
+    "2018-03-13.17-40-00.17-45-00.bus.G506",
+    "2018-03-13.17-05-00.17-10-00.bus.G508"
+  ],
+  "fit": "completed current train-only sources excluding all dev date and camera IDs; all OTW prefix train-only",
+  "metric": "raw top1 frame inside labeled ranges, trained center and temporal positive top1 frame, top1 segment IoU using fixed threshold 0.5 and gap <=0.8s; provider empty video negative contrast only, no certified absence",
+  "negative_threshold": 0.5,
+  "warning": "same MEVA facility/actor pool; inner development only, sealed camera/day test untouched, no threshold tuning or external accuracy claim"
+}

@@ -1,0 +1,48 @@
+{
+  "revision": "f2ee47547450045a3e80af59caac60d8be61017b",
+  "annotation_git_blob": "e2db9265f1294e9f6d71178ccfea374779e2f313",
+  "annotation_bytes": 82693949,
+  "sources": {
+    "00150": [
+      {
+        "activity": "conversation",
+        "frame_range": [
+          179,
+          3074
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2896
+      }
+    ],
+    "00398": [
+      {
+        "activity": "talking on phone",
+        "frame_range": [
+          1299,
+          3210
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 1912
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          1107,
+          1284
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 178
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          3219,
+          4048
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 830
+      }
+    ]
+  },
+  "frame_index_origin": 0
+}

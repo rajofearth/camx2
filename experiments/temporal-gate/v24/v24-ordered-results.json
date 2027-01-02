@@ -1,0 +1,2006 @@
+{
+  "status": "V24 adjacent motion-feature continuity, ordered vs orderless fit-only diagnostic; camera/day groups held out within fit, no V21 dev loaded. Oracle sees all annotated action regions solely for diagnostic, never inference; other-labelled weak negative not certified absence. Window AP on matched GT-region-covered windows only, not full source retrieval.",
+  "classes": [
+    "person_closes_vehicle_door",
+    "person_enters_scene_through_structure",
+    "person_enters_vehicle",
+    "person_opens_vehicle_door",
+    "person_talks_to_person",
+    "vehicle_turns_right"
+  ],
+  "mode": "ordered",
+  "linkstats": {
+    "2018-03-12.10-20-01.10-25-01.school.G423": {
+      "teacher": {
+        "n": 334,
+        "prev": 224,
+        "next": 224,
+        "both": 154
+      },
+      "actual": {
+        "n": 600,
+        "prev": 395,
+        "next": 395,
+        "both": 284
+      }
+    },
+    "2018-03-12.10-25-04.10-30-04.school.G424": {
+      "teacher": {
+        "n": 41,
+        "prev": 17,
+        "next": 17,
+        "both": 15
+      },
+      "actual": {
+        "n": 476,
+        "prev": 386,
+        "next": 386,
+        "both": 336
+      }
+    },
+    "2018-03-05.14-10-01.14-15-01.bus.G331": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 7,
+        "prev": 4,
+        "next": 4,
+        "both": 2
+      }
+    },
+    "2018-03-12.10-15-00.10-20-00.hospital.G436": {
+      "teacher": {
+        "n": 106,
+        "prev": 68,
+        "next": 68,
+        "both": 48
+      },
+      "actual": {
+        "n": 591,
+        "prev": 478,
+        "next": 478,
+        "both": 409
+      }
+    },
+    "2018-03-09.10-20-01.10-25-01.hospital.G301": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 319,
+        "prev": 203,
+        "next": 203,
+        "both": 157
+      }
+    },
+    "2018-03-11.11-25-00.11-30-00.school.G419": {
+      "teacher": {
+        "n": 166,
+        "prev": 97,
+        "next": 97,
+        "both": 63
+      },
+      "actual": {
+        "n": 338,
+        "prev": 214,
+        "next": 214,
+        "both": 146
+      }
+    },
+    "2018-03-05.14-05-01.14-10-01.bus.G331": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      }
+    },
+    "2018-03-11.17-10-00.17-15-00.bus.G331": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 16,
+        "prev": 7,
+        "next": 7,
+        "both": 3
+      }
+    },
+    "2018-03-12.10-15-00.10-20-00.bus.G331": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 8,
+        "prev": 5,
+        "next": 5,
+        "both": 3
+      }
+    },
+    "2018-03-11.17-25-08.17-30-08.hospital.G436": {
+      "teacher": {
+        "n": 624,
+        "prev": 499,
+        "next": 499,
+        "both": 443
+      },
+      "actual": {
+        "n": 394,
+        "prev": 302,
+        "next": 302,
+        "both": 242
+      }
+    },
+    "2018-03-05.13-15-01.13-20-01.bus.G331": {
+      "teacher": {
+        "n": 682,
+        "prev": 632,
+        "next": 632,
+        "both": 599
+      },
+      "actual": {
+        "n": 526,
+        "prev": 317,
+        "next": 317,
+        "both": 206
+      }
+    },
+    "2018-03-09.10-40-01.10-45-01.school.G424": {
+      "teacher": {
+        "n": 579,
+        "prev": 470,
+        "next": 470,
+        "both": 416
+      },
+      "actual": {
+        "n": 600,
+        "prev": 487,
+        "next": 487,
+        "both": 410
+      }
+    },
+    "2018-03-11.14-05-00.14-10-00.school.G299": {
+      "teacher": {
+        "n": 1733,
+        "prev": 1633,
+        "next": 1633,
+        "both": 1546
+      },
+      "actual": {
+        "n": 600,
+        "prev": 460,
+        "next": 460,
+        "both": 363
+      }
+    },
+    "2018-03-05.13-20-00.13-25-00.hospital.G436": {
+      "teacher": {
+        "n": 149,
+        "prev": 82,
+        "next": 82,
+        "both": 64
+      },
+      "actual": {
+        "n": 600,
+        "prev": 424,
+        "next": 424,
+        "both": 322
+      }
+    },
+    "2018-03-11.17-25-00.17-30-00.school.G639": {
+      "teacher": {
+        "n": 163,
+        "prev": 75,
+        "next": 75,
+        "both": 45
+      },
+      "actual": {
+        "n": 549,
+        "prev": 455,
+        "next": 455,
+        "both": 395
+      }
+    },
+    "2018-03-09.10-30-00.10-35-00.school.G299": {
+      "teacher": {
+        "n": 1404,
+        "prev": 1320,
+        "next": 1320,
+        "both": 1245
+      },
+      "actual": {
+        "n": 599,
+        "prev": 400,
+        "next": 400,
+        "both": 293
+      }
+    },
+    "2018-03-12.10-00-01.10-05-00.school.G638": {
+      "teacher": {
+        "n": 106,
+        "prev": 75,
+        "next": 75,
+        "both": 60
+      },
+      "actual": {
+        "n": 185,
+        "prev": 114,
+        "next": 114,
+        "both": 69
+      }
+    },
+    "2018-03-11.13-55-01.14-00-01.school.G423": {
+      "teacher": {
+        "n": 518,
+        "prev": 316,
+        "next": 316,
+        "both": 224
+      },
+      "actual": {
+        "n": 332,
+        "prev": 257,
+        "next": 257,
+        "both": 207
+      }
+    },
+    "2018-03-12.10-20-00.10-25-00.school.G299": {
+      "teacher": {
+        "n": 1688,
+        "prev": 1481,
+        "next": 1481,
+        "both": 1314
+      },
+      "actual": {
+        "n": 593,
+        "prev": 457,
+        "next": 457,
+        "both": 369
+      }
+    },
+    "2018-03-09.10-20-01.10-25-01.school.G638": {
+      "teacher": {
+        "n": 38,
+        "prev": 18,
+        "next": 18,
+        "both": 9
+      },
+      "actual": {
+        "n": 203,
+        "prev": 122,
+        "next": 122,
+        "both": 73
+      }
+    },
+    "2018-03-09.10-15-00.10-20-00.school.G423": {
+      "teacher": {
+        "n": 379,
+        "prev": 199,
+        "next": 199,
+        "both": 112
+      },
+      "actual": {
+        "n": 407,
+        "prev": 309,
+        "next": 309,
+        "both": 245
+      }
+    },
+    "2018-03-12.11-00-01.11-05-00.school.G419": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 143,
+        "prev": 81,
+        "next": 81,
+        "both": 43
+      }
+    },
+    "2018-03-05.14-00-00.14-05-00.school.G423": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      }
+    },
+    "2018-03-11.17-20-02.17-25-02.school.G424": {
+      "teacher": {
+        "n": 0,
+        "prev": 0,
+        "next": 0,
+        "both": 0
+      },
+      "actual": {
+        "n": 586,
+        "prev": 503,
+        "next": 503,
+        "both": 453
+      }
+    },
+    "2018-03-05.13-10-00.13-15-00.school.G424": {
+      "teacher": {
+        "n": 56,
+        "prev": 37,
+        "next": 37,
+        "both": 30
+      },
+      "actual": {
+        "n": 600,
+        "prev": 410,
+        "next": 410,
+        "both": 316
+      }
+    },
+    "2018-03-12.10-40-00.10-45-00.bus.G505": {
+      "teacher": {
+        "n": 54,
+        "prev": 41,
+        "next": 41,
+        "both": 31
+      },
+      "actual": {
+        "n": 313,
+        "prev": 185,
+        "next": 185,
+        "both": 115
+      }
+    },
+    "2018-03-09.10-35-00.10-40-00.school.G419": {
+      "teacher": {
+        "n": 84,
+        "prev": 45,
+        "next": 45,
+        "both": 30
+      },
+      "actual": {
+        "n": 320,
+        "prev": 205,
+        "next": 205,
+        "both": 146
+      }
+    },
+    "2018-03-12.11-10-01.11-15-01.school.G639": {
+      "teacher": {
+        "n": 38,
+        "prev": 24,
+        "next": 24,
+        "both": 13
+      },
+      "actual": {
+        "n": 97,
+        "prev": 72,
+        "next": 72,
+        "both": 56
+      }
+    },
+    "2018-03-11.14-15-04.14-20-04.school.G300": {
+      "teacher": {
+        "n": 30,
+        "prev": 23,
+        "next": 23,
+        "both": 20
+      },
+      "actual": {
+        "n": 553,
+        "prev": 412,
+        "next": 412,
+        "both": 335
+      }
+    },
+    "2018-03-11.11-50-01.11-55-01.bus.G505": {
+      "teacher": {
+        "n": 7,
+        "prev": 6,
+        "next": 6,
+        "both": 5
+      },
+      "actual": {
+        "n": 241,
+        "prev": 164,
+        "next": 164,
+        "both": 118
+      }
+    }
+  },
+  "rows": [
+    {
+      "clip": "2018-03-05.13-10-00.13-15-00.school.G424",
+      "camera_day": "2018-03-05/G424",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 4,
+      "other_labeled_windows": 39,
+      "opposite_windows": 3,
+      "oracle_regions_positive": 4,
+      "oracle_regions_other": 47,
+      "oracle_regions_opposite": 3,
+      "actual": {
+        "ap": 0.7095238095238094,
+        "auc": 0.9615384615384617,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.22654428904428903,
+        "auc": 0.7948717948717948,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.22509337068160595,
+        "auc": 0.7884615384615385,
+        "point_hit": false
+      },
+      "weak_other_region": 0.7659574468085107,
+      "opposite_region": 0.33333333333333337
+    },
+    {
+      "clip": "2018-03-05.13-20-00.13-25-00.hospital.G436",
+      "camera_day": "2018-03-05/G436",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 14,
+      "other_labeled_windows": 71,
+      "opposite_windows": 13,
+      "oracle_regions_positive": 14,
+      "oracle_regions_other": 113,
+      "oracle_regions_opposite": 13,
+      "actual": {
+        "ap": 0.14012854340112915,
+        "auc": 0.3661971830985915,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.22819258545360238,
+        "auc": 0.49295774647887325,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.2244907856062102,
+        "auc": 0.5191146881287726,
+        "point_hit": false
+      },
+      "weak_other_region": 0.5031605562579013,
+      "opposite_region": 0.5824175824175823
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G424",
+      "camera_day": "2018-03-09/G424",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 22,
+      "other_labeled_windows": 232,
+      "opposite_windows": 13,
+      "oracle_regions_positive": 28,
+      "oracle_regions_other": 489,
+      "oracle_regions_opposite": 20,
+      "actual": {
+        "ap": 0.08102828251166128,
+        "auc": 0.49079153605015674,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.3467778272315576,
+        "auc": 0.8350313479623825,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.09533807002545353,
+        "auc": 0.5515282131661442,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8376424189307625,
+      "opposite_region": 0.6714285714285715
+    },
+    {
+      "clip": "2018-03-09.10-20-01.10-25-01.school.G638",
+      "camera_day": "2018-03-09/G638",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 8,
+      "other_labeled_windows": 17,
+      "opposite_windows": 5,
+      "oracle_regions_positive": 8,
+      "oracle_regions_other": 26,
+      "oracle_regions_opposite": 5,
+      "actual": {
+        "ap": 0.909375,
+        "auc": 0.9044117647058822,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9704861111111112,
+        "auc": 0.9852941176470588,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.4291650682011935,
+        "auc": 0.4779411764705882,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9855769230769231,
+      "opposite_region": 0.9500000000000001
+    },
+    {
+      "clip": "2018-03-11.17-25-08.17-30-08.hospital.G436",
+      "camera_day": "2018-03-11/G436",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 13,
+      "other_labeled_windows": 253,
+      "opposite_windows": 9,
+      "oracle_regions_positive": 17,
+      "oracle_regions_other": 566,
+      "oracle_regions_opposite": 11,
+      "actual": {
+        "ap": 0.06224234488441601,
+        "auc": 0.36363636363636365,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.24579406981308902,
+        "auc": 0.8726056552143509,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.21799558452555073,
+        "auc": 0.6366676801459411,
+        "point_hit": true
+      },
+      "weak_other_region": 0.8436915402203284,
+      "opposite_region": 0.5989304812834224
+    },
+    {
+      "clip": "2018-03-11.17-25-00.17-30-00.school.G639",
+      "camera_day": "2018-03-11/G639",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 8,
+      "other_labeled_windows": 75,
+      "opposite_windows": 4,
+      "oracle_regions_positive": 8,
+      "oracle_regions_other": 125,
+      "oracle_regions_opposite": 5,
+      "actual": {
+        "ap": 0.2587961934795868,
+        "auc": 0.45666666666666667,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.4687229437229437,
+        "auc": 0.9333333333333333,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.06704969044414844,
+        "auc": 0.22999999999999998,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9510000000000001,
+      "opposite_region": 0.9
+    },
+    {
+      "clip": "2018-03-12.10-25-04.10-30-04.school.G424",
+      "camera_day": "2018-03-12/G424",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 8,
+      "other_labeled_windows": 11,
+      "opposite_windows": 4,
+      "oracle_regions_positive": 8,
+      "oracle_regions_other": 19,
+      "oracle_regions_opposite": 6,
+      "actual": {
+        "ap": 0.3300669918316977,
+        "auc": 0.26136363636363635,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.8553436147186148,
+        "auc": 0.9090909090909091,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.2762726539671199,
+        "auc": 0.02272727272727272,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8486842105263158,
+      "opposite_region": 0.75
+    },
+    {
+      "clip": "2018-03-12.10-15-00.10-20-00.hospital.G436",
+      "camera_day": "2018-03-12/G436",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 13,
+      "other_labeled_windows": 64,
+      "opposite_windows": 11,
+      "oracle_regions_positive": 13,
+      "oracle_regions_other": 85,
+      "oracle_regions_opposite": 11,
+      "actual": {
+        "ap": 0.4777417817266014,
+        "auc": 0.8545673076923077,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.36163208501469485,
+        "auc": 0.6862980769230769,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.21283559629685003,
+        "auc": 0.6117788461538461,
+        "point_hit": false
+      },
+      "weak_other_region": 0.6552036199095023,
+      "opposite_region": 0.5594405594405594
+    },
+    {
+      "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+      "camera_day": "2018-03-12/G638",
+      "action": "person_closes_vehicle_door",
+      "positive_windows": 3,
+      "other_labeled_windows": 57,
+      "opposite_windows": 11,
+      "oracle_regions_positive": 3,
+      "oracle_regions_other": 102,
+      "oracle_regions_opposite": 11,
+      "actual": {
+        "ap": 0.6805555555555556,
+        "auc": 0.9649122807017544,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.38596491228070173,
+        "auc": 0.8888888888888888,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.12300194931773878,
+        "auc": 0.760233918128655,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9248366013071896,
+      "opposite_region": 0.8484848484848484
+    },
+    {
+      "clip": "2018-03-05.13-15-01.13-20-01.bus.G331",
+      "camera_day": "2018-03-05/G331",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 10,
+      "other_labeled_windows": 271,
+      "opposite_windows": 7,
+      "oracle_regions_positive": 10,
+      "oracle_regions_other": 654,
+      "oracle_regions_opposite": 7,
+      "actual": {
+        "ap": 0.08983944155810894,
+        "auc": 0.6774907749077491,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.3500801181941052,
+        "auc": 0.8988929889298893,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.04343622923842627,
+        "auc": 0.5199261992619927,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9457186544342507,
+      "opposite_region": 0.5428571428571429
+    },
+    {
+      "clip": "2018-03-09.10-15-00.10-20-00.school.G423",
+      "camera_day": "2018-03-09/G423",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 108,
+      "other_labeled_windows": 67,
+      "opposite_windows": 62,
+      "oracle_regions_positive": 186,
+      "oracle_regions_other": 110,
+      "oracle_regions_opposite": 95,
+      "actual": {
+        "ap": 0.8781188423149245,
+        "auc": 0.8185461580983969,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.8675161582761196,
+        "auc": 0.833747927031509,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.7301812187448216,
+        "auc": 0.6073797678275291,
+        "point_hit": true
+      },
+      "weak_other_region": 0.7531769305962854,
+      "opposite_region": 0.7685342388228636
+    },
+    {
+      "clip": "2018-03-09.10-20-01.10-25-01.school.G638",
+      "camera_day": "2018-03-09/G638",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 3,
+      "other_labeled_windows": 22,
+      "opposite_windows": 7,
+      "oracle_regions_positive": 3,
+      "oracle_regions_other": 35,
+      "oracle_regions_opposite": 7,
+      "actual": {
+        "ap": 0.31777777777777777,
+        "auc": 0.5909090909090908,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.6464646464646464,
+        "auc": 0.8636363636363635,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.4232323232323232,
+        "auc": 0.5151515151515151,
+        "point_hit": true
+      },
+      "weak_other_region": 0.8952380952380952,
+      "opposite_region": 0.8095238095238095
+    },
+    {
+      "clip": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "camera_day": "2018-03-11/G419",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 68,
+      "other_labeled_windows": 35,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 90,
+      "oracle_regions_other": 35,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.7464756071616785,
+        "auc": 0.5991596638655462,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.8609892777873596,
+        "auc": 0.7731092436974789,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.8502211005836333,
+        "auc": 0.745798319327731,
+        "point_hit": true
+      },
+      "weak_other_region": 0.7066666666666667,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-11.13-55-01.14-00-01.school.G423",
+      "camera_day": "2018-03-11/G423",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 91,
+      "other_labeled_windows": 111,
+      "opposite_windows": 44,
+      "oracle_regions_positive": 151,
+      "oracle_regions_other": 174,
+      "oracle_regions_opposite": 65,
+      "actual": {
+        "ap": 0.8178933267590494,
+        "auc": 0.8071973071973072,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9023460031075622,
+        "auc": 0.8987228987228986,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.5442925431859736,
+        "auc": 0.5698445698445699,
+        "point_hit": true
+      },
+      "weak_other_region": 0.8504605313237422,
+      "opposite_region": 0.8100866021395822
+    },
+    {
+      "clip": "2018-03-11.17-25-08.17-30-08.hospital.G436",
+      "camera_day": "2018-03-11/G436",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 23,
+      "other_labeled_windows": 243,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 30,
+      "oracle_regions_other": 553,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.07293832941987513,
+        "auc": 0.4168903202719628,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.09074037879714747,
+        "auc": 0.521023438897835,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.08210205166415599,
+        "auc": 0.4975845410628019,
+        "point_hit": false
+      },
+      "weak_other_region": 0.3552742616033755,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-11.17-25-00.17-30-00.school.G639",
+      "camera_day": "2018-03-11/G639",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 46,
+      "other_labeled_windows": 37,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 89,
+      "oracle_regions_other": 49,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.9196268769784829,
+        "auc": 0.9153936545240893,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9982608695652174,
+        "auc": 0.9976498237367802,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.8978868803490853,
+        "auc": 0.873678025851939,
+        "point_hit": true
+      },
+      "weak_other_region": 0.9990827791790874,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-12.10-20-01.10-25-01.school.G423",
+      "camera_day": "2018-03-12/G423",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 34,
+      "other_labeled_windows": 157,
+      "opposite_windows": 27,
+      "oracle_regions_positive": 41,
+      "oracle_regions_other": 240,
+      "oracle_regions_opposite": 27,
+      "actual": {
+        "ap": 0.5047842792002968,
+        "auc": 0.7326714125140502,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.5531572112226527,
+        "auc": 0.8373922817534657,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.16574918502937064,
+        "auc": 0.4001498688647433,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8408536585365854,
+      "opposite_region": 0.7660343270099368
+    },
+    {
+      "clip": "2018-03-12.11-10-01.11-15-01.school.G639",
+      "camera_day": "2018-03-12/G639",
+      "action": "person_enters_scene_through_structure",
+      "positive_windows": 15,
+      "other_labeled_windows": 10,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 27,
+      "oracle_regions_other": 10,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.9280829793987688,
+        "auc": 0.9133333333333333,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 1.0,
+        "auc": 1.0,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.9186036186036186,
+        "auc": 0.8466666666666667,
+        "point_hit": true
+      },
+      "weak_other_region": 1.0,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-05.13-10-00.13-15-00.school.G424",
+      "camera_day": "2018-03-05/G424",
+      "action": "person_enters_vehicle",
+      "positive_windows": 7,
+      "other_labeled_windows": 36,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 7,
+      "oracle_regions_other": 41,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.2480149236728184,
+        "auc": 0.6468253968253967,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.4339544513457557,
+        "auc": 0.8174603174603174,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.17682834291856847,
+        "auc": 0.5119047619047619,
+        "point_hit": false
+      },
+      "weak_other_region": 0.7526132404181185,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-05.13-20-00.13-25-00.hospital.G436",
+      "camera_day": "2018-03-05/G436",
+      "action": "person_enters_vehicle",
+      "positive_windows": 7,
+      "other_labeled_windows": 78,
+      "opposite_windows": 20,
+      "oracle_regions_positive": 7,
+      "oracle_regions_other": 127,
+      "oracle_regions_opposite": 20,
+      "actual": {
+        "ap": 0.3530474330062525,
+        "auc": 0.717948717948718,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.48848448470297207,
+        "auc": 0.9230769230769231,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.21078718258811388,
+        "auc": 0.7435897435897436,
+        "point_hit": false
+      },
+      "weak_other_region": 0.875140607424072,
+      "opposite_region": 0.8714285714285714
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G424",
+      "camera_day": "2018-03-09/G424",
+      "action": "person_enters_vehicle",
+      "positive_windows": 31,
+      "other_labeled_windows": 223,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 49,
+      "oracle_regions_other": 419,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.11371017375497065,
+        "auc": 0.49385216259221754,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.4760335990282199,
+        "auc": 0.9106032113409519,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.136645258636698,
+        "auc": 0.5696513814552293,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9321513808387316,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-11.17-25-08.17-30-08.hospital.G436",
+      "camera_day": "2018-03-11/G436",
+      "action": "person_enters_vehicle",
+      "positive_windows": 17,
+      "other_labeled_windows": 249,
+      "opposite_windows": 2,
+      "oracle_regions_positive": 28,
+      "oracle_regions_other": 547,
+      "oracle_regions_opposite": 2,
+      "actual": {
+        "ap": 0.10891564763536883,
+        "auc": 0.468698322702575,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.6115558817474445,
+        "auc": 0.9319631467044649,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.05550842860105831,
+        "auc": 0.4202693125442948,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9579524680073127,
+      "opposite_region": 0.7142857142857142
+    },
+    {
+      "clip": "2018-03-11.17-25-00.17-30-00.school.G639",
+      "camera_day": "2018-03-11/G639",
+      "action": "person_enters_vehicle",
+      "positive_windows": 15,
+      "other_labeled_windows": 68,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 20,
+      "oracle_regions_other": 107,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.21211950645411554,
+        "auc": 0.4352941176470588,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.7388668157321407,
+        "auc": 0.957843137254902,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.12361946558680109,
+        "auc": 0.22156862745098038,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9668224299065421,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-12.10-25-04.10-30-04.school.G424",
+      "camera_day": "2018-03-12/G424",
+      "action": "person_enters_vehicle",
+      "positive_windows": 12,
+      "other_labeled_windows": 7,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 18,
+      "oracle_regions_other": 7,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.7238914465307655,
+        "auc": 0.44047619047619047,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 1.0,
+        "auc": 1.0,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.5327538803931993,
+        "auc": 0.27380952380952384,
+        "point_hit": false
+      },
+      "weak_other_region": 1.0,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-12.10-15-00.10-20-00.hospital.G436",
+      "camera_day": "2018-03-12/G436",
+      "action": "person_enters_vehicle",
+      "positive_windows": 7,
+      "other_labeled_windows": 70,
+      "opposite_windows": 7,
+      "oracle_regions_positive": 7,
+      "oracle_regions_other": 91,
+      "oracle_regions_opposite": 7,
+      "actual": {
+        "ap": 0.26300100865318254,
+        "auc": 0.7285714285714285,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.13688246259674833,
+        "auc": 0.6632653061224489,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.10085723757777104,
+        "auc": 0.5265306122448979,
+        "point_hit": false
+      },
+      "weak_other_region": 0.653061224489796,
+      "opposite_region": 0.8775510204081634
+    },
+    {
+      "clip": "2018-03-05.13-10-00.13-15-00.school.G424",
+      "camera_day": "2018-03-05/G424",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 4,
+      "other_labeled_windows": 39,
+      "opposite_windows": 3,
+      "oracle_regions_positive": 4,
+      "oracle_regions_other": 47,
+      "oracle_regions_opposite": 3,
+      "actual": {
+        "ap": 0.3520300751879699,
+        "auc": 0.641025641025641,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.20587121212121212,
+        "auc": 0.7692307692307692,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.0828021978021978,
+        "auc": 0.3205128205128205,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8085106382978723,
+      "opposite_region": 1.0
+    },
+    {
+      "clip": "2018-03-05.13-20-00.13-25-00.hospital.G436",
+      "camera_day": "2018-03-05/G436",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 18,
+      "other_labeled_windows": 67,
+      "opposite_windows": 9,
+      "oracle_regions_positive": 18,
+      "oracle_regions_other": 96,
+      "oracle_regions_opposite": 9,
+      "actual": {
+        "ap": 0.24112840232144034,
+        "auc": 0.42371475953565507,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.24503014430957906,
+        "auc": 0.5149253731343284,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.25029981718797295,
+        "auc": 0.4585406301824212,
+        "point_hit": false
+      },
+      "weak_other_region": 0.4756944444444444,
+      "opposite_region": 0.5987654320987654
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G424",
+      "camera_day": "2018-03-09/G424",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 19,
+      "other_labeled_windows": 235,
+      "opposite_windows": 16,
+      "oracle_regions_positive": 26,
+      "oracle_regions_other": 476,
+      "oracle_regions_opposite": 18,
+      "actual": {
+        "ap": 0.11140005898661648,
+        "auc": 0.5776035834266517,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.318624048227622,
+        "auc": 0.8779395296752519,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.11254559748265015,
+        "auc": 0.5690929451287794,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8607789269553975,
+      "opposite_region": 0.5961538461538461
+    },
+    {
+      "clip": "2018-03-09.10-20-01.10-25-01.school.G638",
+      "camera_day": "2018-03-09/G638",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 6,
+      "other_labeled_windows": 19,
+      "opposite_windows": 7,
+      "oracle_regions_positive": 6,
+      "oracle_regions_other": 28,
+      "oracle_regions_opposite": 7,
+      "actual": {
+        "ap": 0.4854212372594725,
+        "auc": 0.6491228070175439,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.4827020202020202,
+        "auc": 0.7807017543859649,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.24923941798941796,
+        "auc": 0.4736842105263158,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8511904761904762,
+      "opposite_region": 0.5714285714285714
+    },
+    {
+      "clip": "2018-03-11.17-25-08.17-30-08.hospital.G436",
+      "camera_day": "2018-03-11/G436",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 13,
+      "other_labeled_windows": 253,
+      "opposite_windows": 9,
+      "oracle_regions_positive": 16,
+      "oracle_regions_other": 567,
+      "oracle_regions_opposite": 12,
+      "actual": {
+        "ap": 0.04065306545390274,
+        "auc": 0.37123745819397996,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.5327035416131898,
+        "auc": 0.9765886287625418,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.04058685378607657,
+        "auc": 0.38948008513225907,
+        "point_hit": false
+      },
+      "weak_other_region": 0.914021164021164,
+      "opposite_region": 0.7552083333333334
+    },
+    {
+      "clip": "2018-03-11.17-25-00.17-30-00.school.G639",
+      "camera_day": "2018-03-11/G639",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 9,
+      "other_labeled_windows": 74,
+      "opposite_windows": 3,
+      "oracle_regions_positive": 12,
+      "oracle_regions_other": 120,
+      "oracle_regions_opposite": 3,
+      "actual": {
+        "ap": 0.07863780648426447,
+        "auc": 0.27477477477477474,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.6992229992229992,
+        "auc": 0.942942942942943,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.13215452434155145,
+        "auc": 0.39039039039039036,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9388888888888889,
+      "opposite_region": 0.5833333333333334
+    },
+    {
+      "clip": "2018-03-12.10-25-04.10-30-04.school.G424",
+      "camera_day": "2018-03-12/G424",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 6,
+      "other_labeled_windows": 13,
+      "opposite_windows": 6,
+      "oracle_regions_positive": 8,
+      "oracle_regions_other": 21,
+      "oracle_regions_opposite": 6,
+      "actual": {
+        "ap": 0.8972222222222221,
+        "auc": 0.9487179487179487,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9150793650793649,
+        "auc": 0.9615384615384616,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.3246406371406371,
+        "auc": 0.3846153846153846,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9761904761904762,
+      "opposite_region": 1.0
+    },
+    {
+      "clip": "2018-03-12.10-15-00.10-20-00.hospital.G436",
+      "camera_day": "2018-03-12/G436",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 12,
+      "other_labeled_windows": 65,
+      "opposite_windows": 12,
+      "oracle_regions_positive": 12,
+      "oracle_regions_other": 81,
+      "oracle_regions_opposite": 12,
+      "actual": {
+        "ap": 0.2996691214552432,
+        "auc": 0.617948717948718,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.18260875854537387,
+        "auc": 0.5846153846153846,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.15373858719520617,
+        "auc": 0.4717948717948718,
+        "point_hit": false
+      },
+      "weak_other_region": 0.5802469135802469,
+      "opposite_region": 0.8680555555555556
+    },
+    {
+      "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+      "camera_day": "2018-03-12/G638",
+      "action": "person_opens_vehicle_door",
+      "positive_windows": 11,
+      "other_labeled_windows": 49,
+      "opposite_windows": 3,
+      "oracle_regions_positive": 11,
+      "oracle_regions_other": 83,
+      "oracle_regions_opposite": 3,
+      "actual": {
+        "ap": 0.1645408528337027,
+        "auc": 0.29313543599257885,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.33351127712412976,
+        "auc": 0.7476808905380334,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.14694588784160975,
+        "auc": 0.35250463821892397,
+        "point_hit": false
+      },
+      "weak_other_region": 0.6440306681270537,
+      "opposite_region": 0.7878787878787878
+    },
+    {
+      "clip": "2018-03-05.13-15-01.13-20-01.bus.G331",
+      "camera_day": "2018-03-05/G331",
+      "action": "person_talks_to_person",
+      "positive_windows": 43,
+      "other_labeled_windows": 238,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 43,
+      "oracle_regions_other": 593,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.16538677674426028,
+        "auc": 0.5578463943717022,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.33420333489666876,
+        "auc": 0.8001758843072112,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.25437840352052854,
+        "auc": 0.5341020128981826,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8788579944311542,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-05.13-10-00.13-15-00.school.G424",
+      "camera_day": "2018-03-05/G424",
+      "action": "person_talks_to_person",
+      "positive_windows": 22,
+      "other_labeled_windows": 21,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 22,
+      "oracle_regions_other": 34,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.9175467846520478,
+        "auc": 0.8528138528138528,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9486895074127694,
+        "auc": 0.9458874458874458,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.836308545184841,
+        "auc": 0.8116883116883116,
+        "point_hit": true
+      },
+      "weak_other_region": 0.9371657754010694,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-09.10-30-00.10-35-00.school.G299",
+      "camera_day": "2018-03-09/G299",
+      "action": "person_talks_to_person",
+      "positive_windows": 165,
+      "other_labeled_windows": 133,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 303,
+      "oracle_regions_other": 477,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.5515905436684784,
+        "auc": 0.4986557302346777,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.8128714288429764,
+        "auc": 0.746138072453862,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.6260290236326953,
+        "auc": 0.534609250398724,
+        "point_hit": true
+      },
+      "weak_other_region": 0.663068822605531,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-09.10-35-00.10-40-00.school.G419",
+      "camera_day": "2018-03-09/G419",
+      "action": "person_talks_to_person",
+      "positive_windows": 9,
+      "other_labeled_windows": 43,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 9,
+      "oracle_regions_other": 75,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.29319700107733804,
+        "auc": 0.7183462532299741,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.6546737213403879,
+        "auc": 0.9509043927648578,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.29456559140511673,
+        "auc": 0.7467700258397932,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9718518518518519,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-09.10-15-00.10-20-00.school.G423",
+      "camera_day": "2018-03-09/G423",
+      "action": "person_talks_to_person",
+      "positive_windows": 31,
+      "other_labeled_windows": 144,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 31,
+      "oracle_regions_other": 282,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.3037074502756806,
+        "auc": 0.6852598566308243,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.3421049531654532,
+        "auc": 0.758736559139785,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.209780524254068,
+        "auc": 0.4943996415770609,
+        "point_hit": false
+      },
+      "weak_other_region": 0.742164264470373,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G424",
+      "camera_day": "2018-03-09/G424",
+      "action": "person_talks_to_person",
+      "positive_windows": 183,
+      "other_labeled_windows": 71,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 323,
+      "oracle_regions_other": 142,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.9674309950692848,
+        "auc": 0.9093357961979527,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9979794410949412,
+        "auc": 0.9949203417224659,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.886160239673939,
+        "auc": 0.7050719618255984,
+        "point_hit": true
+      },
+      "weak_other_region": 0.9883355862730564,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-11.14-05-00.14-10-00.school.G299",
+      "camera_day": "2018-03-11/G299",
+      "action": "person_talks_to_person",
+      "positive_windows": 266,
+      "other_labeled_windows": 31,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 423,
+      "oracle_regions_other": 58,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.9175919355516426,
+        "auc": 0.5419597380548145,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9958526575056659,
+        "auc": 0.9671355808877031,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.8202317018425613,
+        "auc": 0.2384186272131943,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9142822205918317,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-11.11-25-00.11-30-00.school.G419",
+      "camera_day": "2018-03-11/G419",
+      "action": "person_talks_to_person",
+      "positive_windows": 37,
+      "other_labeled_windows": 66,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 37,
+      "oracle_regions_other": 111,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.5662418531046698,
+        "auc": 0.6850941850941851,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.655222878300953,
+        "auc": 0.7354627354627356,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.38981088790753515,
+        "auc": 0.4991809991809992,
+        "point_hit": false
+      },
+      "weak_other_region": 0.7404431458485512,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-11.13-55-01.14-00-01.school.G423",
+      "camera_day": "2018-03-11/G423",
+      "action": "person_talks_to_person",
+      "positive_windows": 54,
+      "other_labeled_windows": 148,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 67,
+      "oracle_regions_other": 262,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.7726510080631376,
+        "auc": 0.867992992992993,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.6197074299761497,
+        "auc": 0.8379629629629629,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.23287521800912875,
+        "auc": 0.46046046046046046,
+        "point_hit": false
+      },
+      "weak_other_region": 0.7333940982112338,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-11.17-25-08.17-30-08.hospital.G436",
+      "camera_day": "2018-03-11/G436",
+      "action": "person_talks_to_person",
+      "positive_windows": 214,
+      "other_labeled_windows": 52,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 362,
+      "oracle_regions_other": 116,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.8118586529220828,
+        "auc": 0.4985621854780733,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9441151373809331,
+        "auc": 0.8433680805176133,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.7794024176693242,
+        "auc": 0.47142343637670736,
+        "point_hit": false
+      },
+      "weak_other_region": 0.6784387502381406,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-12.10-20-00.10-25-00.school.G299",
+      "camera_day": "2018-03-12/G299",
+      "action": "person_talks_to_person",
+      "positive_windows": 272,
+      "other_labeled_windows": 25,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 515,
+      "oracle_regions_other": 60,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.9501619398316357,
+        "auc": 0.6105882352941177,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9878976173918689,
+        "auc": 0.9033823529411765,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.868546432810276,
+        "auc": 0.21911764705882353,
+        "point_hit": true
+      },
+      "weak_other_region": 0.8223948220064725,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-12.10-15-00.10-20-00.hospital.G436",
+      "camera_day": "2018-03-12/G436",
+      "action": "person_talks_to_person",
+      "positive_windows": 10,
+      "other_labeled_windows": 67,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 10,
+      "oracle_regions_other": 90,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.6324876585402901,
+        "auc": 0.9044776119402985,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.39583863110461576,
+        "auc": 0.853731343283582,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.10854083175284804,
+        "auc": 0.3805970149253732,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8911111111111111,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-12.10-00-01.10-05-00.school.G638",
+      "camera_day": "2018-03-12/G638",
+      "action": "person_talks_to_person",
+      "positive_windows": 11,
+      "other_labeled_windows": 49,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 11,
+      "oracle_regions_other": 83,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.8086296972595395,
+        "auc": 0.8886827458256029,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9062937062937064,
+        "auc": 0.9128014842300557,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.7460940574576937,
+        "auc": 0.961038961038961,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8532311062431545,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-05.13-20-00.13-25-00.hospital.G436",
+      "camera_day": "2018-03-05/G436",
+      "action": "vehicle_turns_right",
+      "positive_windows": 9,
+      "other_labeled_windows": 76,
+      "opposite_windows": 21,
+      "oracle_regions_positive": 9,
+      "oracle_regions_other": 140,
+      "oracle_regions_opposite": 21,
+      "actual": {
+        "ap": 0.429060972150403,
+        "auc": 0.5628654970760233,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.5955622083073063,
+        "auc": 0.9254385964912281,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.09796833629299928,
+        "auc": 0.4415204678362573,
+        "point_hit": false
+      },
+      "weak_other_region": 0.95,
+      "opposite_region": 0.8412698412698413
+    },
+    {
+      "clip": "2018-03-09.10-40-01.10-45-01.school.G424",
+      "camera_day": "2018-03-09/G424",
+      "action": "vehicle_turns_right",
+      "positive_windows": 37,
+      "other_labeled_windows": 217,
+      "opposite_windows": 19,
+      "oracle_regions_positive": 37,
+      "oracle_regions_other": 494,
+      "oracle_regions_opposite": 19,
+      "actual": {
+        "ap": 0.38109946903288583,
+        "auc": 0.7428073234524848,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.5853663135360315,
+        "auc": 0.9136878814298169,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.21181787092303278,
+        "auc": 0.6455349358575165,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9532771638034796,
+      "opposite_region": 0.689900426742532
+    },
+    {
+      "clip": "2018-03-11.17-25-08.17-30-08.hospital.G436",
+      "camera_day": "2018-03-11/G436",
+      "action": "vehicle_turns_right",
+      "positive_windows": 16,
+      "other_labeled_windows": 250,
+      "opposite_windows": 42,
+      "oracle_regions_positive": 16,
+      "oracle_regions_other": 584,
+      "oracle_regions_opposite": 42,
+      "actual": {
+        "ap": 0.06885559074684026,
+        "auc": 0.5385,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.16761004965797696,
+        "auc": 0.79925,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.102721435983396,
+        "auc": 0.641,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8541309931506849,
+      "opposite_region": 0.5074404761904762
+    },
+    {
+      "clip": "2018-03-11.17-25-00.17-30-00.school.G639",
+      "camera_day": "2018-03-11/G639",
+      "action": "vehicle_turns_right",
+      "positive_windows": 7,
+      "other_labeled_windows": 76,
+      "opposite_windows": 5,
+      "oracle_regions_positive": 7,
+      "oracle_regions_other": 152,
+      "oracle_regions_opposite": 5,
+      "actual": {
+        "ap": 0.3720564593866801,
+        "auc": 0.7913533834586466,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.5610569985569985,
+        "auc": 0.9454887218045113,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.09146726252304554,
+        "auc": 0.513157894736842,
+        "point_hit": false
+      },
+      "weak_other_region": 0.955827067669173,
+      "opposite_region": 0.3142857142857143
+    },
+    {
+      "clip": "2018-03-12.10-25-04.10-30-04.school.G424",
+      "camera_day": "2018-03-12/G424",
+      "action": "vehicle_turns_right",
+      "positive_windows": 7,
+      "other_labeled_windows": 12,
+      "opposite_windows": 0,
+      "oracle_regions_positive": 7,
+      "oracle_regions_other": 34,
+      "oracle_regions_opposite": 0,
+      "actual": {
+        "ap": 0.9999999999999998,
+        "auc": 1.0,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.9999999999999998,
+        "auc": 1.0,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.5536023500309214,
+        "auc": 0.7142857142857142,
+        "point_hit": false
+      },
+      "weak_other_region": 1.0,
+      "opposite_region": null
+    },
+    {
+      "clip": "2018-03-12.10-15-00.10-20-00.hospital.G436",
+      "camera_day": "2018-03-12/G436",
+      "action": "vehicle_turns_right",
+      "positive_windows": 20,
+      "other_labeled_windows": 57,
+      "opposite_windows": 19,
+      "oracle_regions_positive": 20,
+      "oracle_regions_other": 85,
+      "oracle_regions_opposite": 19,
+      "actual": {
+        "ap": 0.7299521730429439,
+        "auc": 0.8754385964912281,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.7244703363301912,
+        "auc": 0.8289473684210527,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.30944466196254633,
+        "auc": 0.5350877192982456,
+        "point_hit": false
+      },
+      "weak_other_region": 0.8376470588235294,
+      "opposite_region": 0.6263157894736842
+    },
+    {
+      "clip": "2018-03-12.10-40-00.10-45-00.bus.G505",
+      "camera_day": "2018-03-12/G505",
+      "action": "vehicle_turns_right",
+      "positive_windows": 29,
+      "other_labeled_windows": 22,
+      "opposite_windows": 22,
+      "oracle_regions_positive": 29,
+      "oracle_regions_other": 22,
+      "oracle_regions_opposite": 22,
+      "actual": {
+        "ap": 0.5971931141909405,
+        "auc": 0.5313479623824451,
+        "point_hit": true
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.6399539556512559,
+        "auc": 0.5940438871473355,
+        "point_hit": false
+      },
+      "global": {
+        "ap": 0.6539071637076245,
+        "auc": 0.6050156739811913,
+        "point_hit": true
+      },
+      "weak_other_region": 0.5893416927899686,
+      "opposite_region": 0.5893416927899686
+    },
+    {
+      "clip": "2018-03-12.11-10-01.11-15-01.school.G639",
+      "camera_day": "2018-03-12/G639",
+      "action": "vehicle_turns_right",
+      "positive_windows": 6,
+      "other_labeled_windows": 19,
+      "opposite_windows": 5,
+      "oracle_regions_positive": 6,
+      "oracle_regions_other": 30,
+      "oracle_regions_opposite": 5,
+      "actual": {
+        "ap": 0.2974074074074074,
+        "auc": 0.5482456140350878,
+        "point_hit": false
+      },
+      "oracle_all_teacher_regions": {
+        "ap": 0.6446127946127946,
+        "auc": 0.868421052631579,
+        "point_hit": true
+      },
+      "global": {
+        "ap": 0.3348736424394319,
+        "auc": 0.6140350877192983,
+        "point_hit": false
+      },
+      "weak_other_region": 0.9166666666666667,
+      "opposite_region": 0.49999999999999994
+    }
+  ],
+  "wall_s": 106.87790307099931,
+  "actual": {
+    "ap": 0.4755001168747985,
+    "auc": 0.6479054242641348,
+    "point_hit": 0.5272727272727272
+  },
+  "oracle_all_teacher_regions": {
+    "ap": 0.5940768593593425,
+    "auc": 0.8456146792379556,
+    "point_hit": 0.5454545454545454
+  },
+  "global": {
+    "ap": 0.3411895970136431,
+    "auc": 0.5276197925625655,
+    "point_hit": 0.21818181818181817
+  },
+  "weak_other_region": {
+    "mean_auc": 0.8312936188106026,
+    "queries": 55
+  },
+  "opposite_region": {
+    "mean_auc": 0.7025368061635913,
+    "queries": 33
+  },
+  "coverage": {
+    "queries": 55,
+    "positive_windows": 2133,
+    "other_labeled_windows": 5134,
+    "opposite_windows": 450
+  }
+}

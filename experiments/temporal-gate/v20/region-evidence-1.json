@@ -1,0 +1,2892 @@
+[
+  {
+    "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-20-01.10-25-01.school.G423.r13.avi",
+    "size": 71450404,
+    "etag": "46d373d31c193ccba62a1d0ce1c3e85b-9",
+    "clip": "2018-03-12.10-20-01.10-25-01.school.G423",
+    "blob": "c936f2258f05aeb6f046d63d5bd5cbf77e1ab2ee",
+    "date": "2018-03-12",
+    "building": "school",
+    "camera": "G423",
+    "split": "unassigned-training-eligible",
+    "provider_good_label_counts": {
+      "person_carries_heavy_object": 1,
+      "person_enters_scene_through_structure": 13,
+      "person_exits_scene_through_structure": 9,
+      "person_picks_up_object": 33,
+      "person_purchases": 1,
+      "person_puts_down_object": 24,
+      "person_talks_on_phone": 2,
+      "person_talks_to_person": 2,
+      "person_texts_on_phone": 2,
+      "person_transfers_object": 2
+    },
+    "provider_good_count": 89,
+    "role": "fit-new",
+    "video_sha256": "527628397ccaa11a092fb243d7668d0943139731eb2a6db2080a1e9887533f7e",
+    "annotation_sha256": "ea77cf7836bb10f3f2c2b6119ab695171facb0e5cd241fa82ee0bf9c04dc25f6",
+    "provider_events": [
+      {
+        "activity": "person_carries_heavy_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1232,
+          1319
+        ],
+        "pts_zero_based": [
+          41.133333,
+          44.033333
+        ],
+        "pts_one_based": [
+          41.1,
+          44.0
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          121,
+          177
+        ],
+        "pts_zero_based": [
+          4.1,
+          5.966667
+        ],
+        "pts_one_based": [
+          4.066667,
+          5.933333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          164,
+          243
+        ],
+        "pts_zero_based": [
+          5.533333,
+          8.166667
+        ],
+        "pts_one_based": [
+          5.5,
+          8.133333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2075,
+          2120
+        ],
+        "pts_zero_based": [
+          69.233333,
+          70.733333
+        ],
+        "pts_one_based": [
+          69.2,
+          70.7
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2972,
+          3017
+        ],
+        "pts_zero_based": [
+          99.133333,
+          100.633333
+        ],
+        "pts_one_based": [
+          99.1,
+          100.6
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1728,
+          1825
+        ],
+        "pts_zero_based": [
+          57.666667,
+          60.9
+        ],
+        "pts_one_based": [
+          57.633333,
+          60.866667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          348,
+          388
+        ],
+        "pts_zero_based": [
+          11.666667,
+          13.0
+        ],
+        "pts_one_based": [
+          11.633333,
+          12.966667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          219,
+          267
+        ],
+        "pts_zero_based": [
+          7.366667,
+          8.966667
+        ],
+        "pts_one_based": [
+          7.333333,
+          8.933333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          704,
+          743
+        ],
+        "pts_zero_based": [
+          23.533333,
+          24.833333
+        ],
+        "pts_one_based": [
+          23.5,
+          24.8
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1381,
+          1411
+        ],
+        "pts_zero_based": [
+          46.1,
+          47.1
+        ],
+        "pts_one_based": [
+          46.066667,
+          47.066667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2067,
+          2119
+        ],
+        "pts_zero_based": [
+          68.966667,
+          70.7
+        ],
+        "pts_one_based": [
+          68.933333,
+          70.666667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2730,
+          2779
+        ],
+        "pts_zero_based": [
+          91.066667,
+          92.7
+        ],
+        "pts_one_based": [
+          91.033333,
+          92.666667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3321,
+          3365
+        ],
+        "pts_zero_based": [
+          110.766667,
+          112.233333
+        ],
+        "pts_one_based": [
+          110.733333,
+          112.2
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6487,
+          6529
+        ],
+        "pts_zero_based": [
+          216.3,
+          217.7
+        ],
+        "pts_one_based": [
+          216.266667,
+          217.666667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2981,
+          3065
+        ],
+        "pts_zero_based": [
+          99.433333,
+          102.233333
+        ],
+        "pts_one_based": [
+          99.4,
+          102.2
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6346,
+          6393
+        ],
+        "pts_zero_based": [
+          211.6,
+          213.166667
+        ],
+        "pts_one_based": [
+          211.566667,
+          213.133333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          412,
+          491
+        ],
+        "pts_zero_based": [
+          13.8,
+          16.433333
+        ],
+        "pts_one_based": [
+          13.766667,
+          16.4
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          789,
+          838
+        ],
+        "pts_zero_based": [
+          26.366667,
+          28.0
+        ],
+        "pts_one_based": [
+          26.333333,
+          27.966667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1414,
+          1455
+        ],
+        "pts_zero_based": [
+          47.2,
+          48.566667
+        ],
+        "pts_one_based": [
+          47.166667,
+          48.533333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2852,
+          2900
+        ],
+        "pts_zero_based": [
+          95.133333,
+          96.733333
+        ],
+        "pts_one_based": [
+          95.1,
+          96.7
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3556,
+          3632
+        ],
+        "pts_zero_based": [
+          118.6,
+          121.133333
+        ],
+        "pts_one_based": [
+          118.566667,
+          121.1
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6736,
+          6776
+        ],
+        "pts_zero_based": [
+          224.6,
+          225.933333
+        ],
+        "pts_one_based": [
+          224.566667,
+          225.9
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_exits_scene_through_structure",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6983,
+          7059
+        ],
+        "pts_zero_based": [
+          232.833333,
+          235.366667
+        ],
+        "pts_one_based": [
+          232.8,
+          235.333333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          579,
+          601
+        ],
+        "pts_zero_based": [
+          19.366667,
+          20.1
+        ],
+        "pts_one_based": [
+          19.333333,
+          20.066667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8875,
+          8897
+        ],
+        "pts_zero_based": [
+          295.9,
+          296.633333
+        ],
+        "pts_one_based": [
+          295.866667,
+          296.6
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2613,
+          2641
+        ],
+        "pts_zero_based": [
+          87.166667,
+          88.1
+        ],
+        "pts_one_based": [
+          87.133333,
+          88.066667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6116,
+          6142
+        ],
+        "pts_zero_based": [
+          203.933333,
+          204.8
+        ],
+        "pts_one_based": [
+          203.9,
+          204.766667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3763,
+          3792
+        ],
+        "pts_zero_based": [
+          125.5,
+          126.466667
+        ],
+        "pts_one_based": [
+          125.466667,
+          126.433333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          5662,
+          5684
+        ],
+        "pts_zero_based": [
+          188.8,
+          189.533333
+        ],
+        "pts_one_based": [
+          188.766667,
+          189.5
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2756,
+          2771
+        ],
+        "pts_zero_based": [
+          91.933333,
+          92.433333
+        ],
+        "pts_one_based": [
+          91.9,
+          92.4
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2934,
+          2954
+        ],
+        "pts_zero_based": [
+          97.866667,
+          98.533333
+        ],
+        "pts_one_based": [
+          97.833333,
+          98.5
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3005,
+          3020
+        ],
+        "pts_zero_based": [
+          100.233333,
+          100.733333
+        ],
+        "pts_one_based": [
+          100.2,
+          100.7
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3017,
+          3037
+        ],
+        "pts_zero_based": [
+          100.633333,
+          101.3
+        ],
+        "pts_one_based": [
+          100.6,
+          101.266667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3354,
+          3369
+        ],
+        "pts_zero_based": [
+          111.866667,
+          112.366667
+        ],
+        "pts_one_based": [
+          111.833333,
+          112.333333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3440,
+          3455
+        ],
+        "pts_zero_based": [
+          114.733333,
+          115.233333
+        ],
+        "pts_one_based": [
+          114.7,
+          115.2
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3493,
+          3525
+        ],
+        "pts_zero_based": [
+          116.5,
+          117.566667
+        ],
+        "pts_one_based": [
+          116.466667,
+          117.533333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3953,
+          3971
+        ],
+        "pts_zero_based": [
+          131.833333,
+          132.433333
+        ],
+        "pts_one_based": [
+          131.8,
+          132.4
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3731,
+          3747
+        ],
+        "pts_zero_based": [
+          124.433333,
+          124.966667
+        ],
+        "pts_one_based": [
+          124.4,
+          124.933333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6164,
+          6182
+        ],
+        "pts_zero_based": [
+          205.533333,
+          206.133333
+        ],
+        "pts_one_based": [
+          205.5,
+          206.1
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6259,
+          6275
+        ],
+        "pts_zero_based": [
+          208.7,
+          209.233333
+        ],
+        "pts_one_based": [
+          208.666667,
+          209.2
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6326,
+          6341
+        ],
+        "pts_zero_based": [
+          210.933333,
+          211.433333
+        ],
+        "pts_one_based": [
+          210.9,
+          211.4
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6398,
+          6413
+        ],
+        "pts_zero_based": [
+          213.333333,
+          213.833333
+        ],
+        "pts_one_based": [
+          213.3,
+          213.8
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6451,
+          6465
+        ],
+        "pts_zero_based": [
+          215.1,
+          215.566667
+        ],
+        "pts_one_based": [
+          215.066667,
+          215.533333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6526,
+          6541
+        ],
+        "pts_zero_based": [
+          217.6,
+          218.1
+        ],
+        "pts_one_based": [
+          217.566667,
+          218.066667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6593,
+          6608
+        ],
+        "pts_zero_based": [
+          219.833333,
+          220.333333
+        ],
+        "pts_one_based": [
+          219.8,
+          220.3
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6808,
+          6825
+        ],
+        "pts_zero_based": [
+          227.0,
+          227.566667
+        ],
+        "pts_one_based": [
+          226.966667,
+          227.533333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6883,
+          6898
+        ],
+        "pts_zero_based": [
+          229.5,
+          230.0
+        ],
+        "pts_one_based": [
+          229.466667,
+          229.966667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6951,
+          6966
+        ],
+        "pts_zero_based": [
+          231.766667,
+          232.266667
+        ],
+        "pts_one_based": [
+          231.733333,
+          232.233333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7024,
+          7039
+        ],
+        "pts_zero_based": [
+          234.2,
+          234.7
+        ],
+        "pts_one_based": [
+          234.166667,
+          234.666667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7093,
+          7110
+        ],
+        "pts_zero_based": [
+          236.5,
+          237.066667
+        ],
+        "pts_one_based": [
+          236.466667,
+          237.033333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7788,
+          7808
+        ],
+        "pts_zero_based": [
+          259.666667,
+          260.333333
+        ],
+        "pts_one_based": [
+          259.633333,
+          260.3
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7980,
+          7997
+        ],
+        "pts_zero_based": [
+          266.066667,
+          266.633333
+        ],
+        "pts_one_based": [
+          266.033333,
+          266.6
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8090,
+          8106
+        ],
+        "pts_zero_based": [
+          269.733333,
+          270.266667
+        ],
+        "pts_one_based": [
+          269.7,
+          270.233333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8286,
+          8316
+        ],
+        "pts_zero_based": [
+          276.266667,
+          277.266667
+        ],
+        "pts_one_based": [
+          276.233333,
+          277.233333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1887,
+          1907
+        ],
+        "pts_zero_based": [
+          62.966667,
+          63.633333
+        ],
+        "pts_one_based": [
+          62.933333,
+          63.6
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_picks_up_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2349,
+          2364
+        ],
+        "pts_zero_based": [
+          78.366667,
+          78.866667
+        ],
+        "pts_one_based": [
+          78.333333,
+          78.833333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_purchases",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          5077,
+          5694
+        ],
+        "pts_zero_based": [
+          169.3,
+          189.866667
+        ],
+        "pts_one_based": [
+          169.266667,
+          189.833333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8238,
+          8262
+        ],
+        "pts_zero_based": [
+          274.666667,
+          275.466667
+        ],
+        "pts_one_based": [
+          274.633333,
+          275.433333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3695,
+          3722
+        ],
+        "pts_zero_based": [
+          123.233333,
+          124.133333
+        ],
+        "pts_one_based": [
+          123.2,
+          124.1
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2582,
+          2601
+        ],
+        "pts_zero_based": [
+          86.133333,
+          86.766667
+        ],
+        "pts_one_based": [
+          86.1,
+          86.733333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2769,
+          2784
+        ],
+        "pts_zero_based": [
+          92.366667,
+          92.866667
+        ],
+        "pts_one_based": [
+          92.333333,
+          92.833333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2955,
+          2975
+        ],
+        "pts_zero_based": [
+          98.566667,
+          99.233333
+        ],
+        "pts_one_based": [
+          98.533333,
+          99.2
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3017,
+          3033
+        ],
+        "pts_zero_based": [
+          100.633333,
+          101.166667
+        ],
+        "pts_one_based": [
+          100.6,
+          101.133333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3037,
+          3057
+        ],
+        "pts_zero_based": [
+          101.3,
+          101.966667
+        ],
+        "pts_one_based": [
+          101.266667,
+          101.933333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3364,
+          3384
+        ],
+        "pts_zero_based": [
+          112.2,
+          112.866667
+        ],
+        "pts_one_based": [
+          112.166667,
+          112.833333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3455,
+          3470
+        ],
+        "pts_zero_based": [
+          115.233333,
+          115.733333
+        ],
+        "pts_one_based": [
+          115.2,
+          115.7
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3589,
+          3621
+        ],
+        "pts_zero_based": [
+          119.7,
+          120.766667
+        ],
+        "pts_one_based": [
+          119.666667,
+          120.733333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3972,
+          3992
+        ],
+        "pts_zero_based": [
+          132.466667,
+          133.133333
+        ],
+        "pts_one_based": [
+          132.433333,
+          133.1
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          3745,
+          3762
+        ],
+        "pts_zero_based": [
+          124.9,
+          125.466667
+        ],
+        "pts_one_based": [
+          124.866667,
+          125.433333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6179,
+          6200
+        ],
+        "pts_zero_based": [
+          206.033333,
+          206.733333
+        ],
+        "pts_one_based": [
+          206.0,
+          206.7
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6276,
+          6293
+        ],
+        "pts_zero_based": [
+          209.266667,
+          209.833333
+        ],
+        "pts_one_based": [
+          209.233333,
+          209.8
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6339,
+          6355
+        ],
+        "pts_zero_based": [
+          211.366667,
+          211.9
+        ],
+        "pts_one_based": [
+          211.333333,
+          211.866667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6405,
+          6420
+        ],
+        "pts_zero_based": [
+          213.566667,
+          214.066667
+        ],
+        "pts_one_based": [
+          213.533333,
+          214.033333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          6461,
+          6476
+        ],
+        "pts_zero_based": [
+          215.433333,
+          215.933333
+        ],
+        "pts_one_based": [
+          215.4,
+          215.9
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7734,
+          7754
+        ],
+        "pts_zero_based": [
+          257.866667,
+          258.533333
+        ],
+        "pts_one_based": [
+          257.833333,
+          258.5
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7809,
+          7832
+        ],
+        "pts_zero_based": [
+          260.366667,
+          261.133333
+        ],
+        "pts_one_based": [
+          260.333333,
+          261.1
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7993,
+          8013
+        ],
+        "pts_zero_based": [
+          266.5,
+          267.166667
+        ],
+        "pts_one_based": [
+          266.466667,
+          267.133333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8103,
+          8120
+        ],
+        "pts_zero_based": [
+          270.166667,
+          270.733333
+        ],
+        "pts_one_based": [
+          270.133333,
+          270.7
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1279,
+          1307
+        ],
+        "pts_zero_based": [
+          42.7,
+          43.633333
+        ],
+        "pts_one_based": [
+          42.666667,
+          43.6
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1908,
+          1931
+        ],
+        "pts_zero_based": [
+          63.666667,
+          64.433333
+        ],
+        "pts_one_based": [
+          63.633333,
+          64.4
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_puts_down_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2373,
+          2388
+        ],
+        "pts_zero_based": [
+          79.166667,
+          79.666667
+        ],
+        "pts_one_based": [
+          79.133333,
+          79.633333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_talks_on_phone",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          0,
+          2311
+        ],
+        "pts_zero_based": [
+          0.066667,
+          77.1
+        ],
+        "pts_one_based": [
+          0.066667,
+          77.066667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_talks_on_phone",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          732,
+          838
+        ],
+        "pts_zero_based": [
+          24.466667,
+          28.0
+        ],
+        "pts_one_based": [
+          24.433333,
+          27.966667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_texts_on_phone",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          2319,
+          2737
+        ],
+        "pts_zero_based": [
+          77.366667,
+          91.3
+        ],
+        "pts_one_based": [
+          77.333333,
+          91.266667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_texts_on_phone",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          1381,
+          1433
+        ],
+        "pts_zero_based": [
+          46.1,
+          47.833333
+        ],
+        "pts_one_based": [
+          46.066667,
+          47.8
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_transfers_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          5077,
+          5139
+        ],
+        "pts_zero_based": [
+          169.3,
+          171.366667
+        ],
+        "pts_one_based": [
+          169.266667,
+          171.333333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_transfers_object",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          5197,
+          5261
+        ],
+        "pts_zero_based": [
+          173.3,
+          175.433333
+        ],
+        "pts_one_based": [
+          173.266667,
+          175.4
+        ],
+        "status": "good"
+      }
+    ],
+    "annotation_status_counts": {
+      "good": 89,
+      "not_good": 1
+    },
+    "decoded_frames": 9002,
+    "sampled_frames": 600,
+    "source_pts": [
+      0.0666667,
+      0.566667,
+      1.066667,
+      1.566667,
+      2.1,
+      2.6,
+      3.1,
+      3.6,
+      4.133333,
+      4.633333,
+      5.133333,
+      5.633333,
+      6.133333,
+      6.633333,
+      7.133333,
+      7.633333,
+      8.133333,
+      8.633333,
+      9.133333,
+      9.633333,
+      10.133333,
+      10.633333,
+      11.133333,
+      11.633333,
+      12.133333,
+      12.633333,
+      13.133333,
+      13.633333,
+      14.133333,
+      14.633333,
+      15.133333,
+      15.633333,
+      16.133333,
+      16.633333,
+      17.133333,
+      17.633333,
+      18.133333,
+      18.633333,
+      19.133333,
+      19.633333,
+      20.133333,
+      20.633333,
+      21.133333,
+      21.633333,
+      22.133333,
+      22.633333,
+      23.133333,
+      23.633333,
+      24.133333,
+      24.633333,
+      25.133333,
+      25.633333,
+      26.133333,
+      26.633333,
+      27.133333,
+      27.633333,
+      28.133333,
+      28.633333,
+      29.133333,
+      29.633333,
+      30.133333,
+      30.633333,
+      31.133333,
+      31.633333,
+      32.133333,
+      32.633333,
+      33.133333,
+      33.633333,
+      34.133333,
+      34.633333,
+      35.133333,
+      35.633333,
+      36.133333,
+      36.633333,
+      37.133333,
+      37.633333,
+      38.133333,
+      38.633333,
+      39.133333,
+      39.633333,
+      40.133333,
+      40.633333,
+      41.133333,
+      41.633333,
+      42.133333,
+      42.633333,
+      43.133333,
+      43.633333,
+      44.133333,
+      44.633333,
+      45.133333,
+      45.633333,
+      46.133333,
+      46.633333,
+      47.133333,
+      47.633333,
+      48.133333,
+      48.633333,
+      49.133333,
+      49.633333,
+      50.133333,
+      50.633333,
+      51.133333,
+      51.633333,
+      52.133333,
+      52.633333,
+      53.133333,
+      53.633333,
+      54.133333,
+      54.633333,
+      55.133333,
+      55.633333,
+      56.133333,
+      56.633333,
+      57.133333,
+      57.633333,
+      58.133333,
+      58.633333,
+      59.133333,
+      59.633333,
+      60.133333,
+      60.633333,
+      61.133333,
+      61.633333,
+      62.133333,
+      62.633333,
+      63.133333,
+      63.633333,
+      64.166667,
+      64.666667,
+      65.166667,
+      65.666667,
+      66.166667,
+      66.666667,
+      67.166667,
+      67.666667,
+      68.166667,
+      68.666667,
+      69.166667,
+      69.666667,
+      70.166667,
+      70.666667,
+      71.166667,
+      71.666667,
+      72.166667,
+      72.666667,
+      73.166667,
+      73.666667,
+      74.166667,
+      74.666667,
+      75.166667,
+      75.666667,
+      76.166667,
+      76.666667,
+      77.166667,
+      77.666667,
+      78.166667,
+      78.666667,
+      79.166667,
+      79.666667,
+      80.166667,
+      80.666667,
+      81.166667,
+      81.666667,
+      82.166667,
+      82.666667,
+      83.166667,
+      83.666667,
+      84.166667,
+      84.666667,
+      85.166667,
+      85.666667,
+      86.166667,
+      86.666667,
+      87.166667,
+      87.666667,
+      88.166667,
+      88.666667,
+      89.166667,
+      89.666667,
+      90.166667,
+      90.666667,
+      91.166667,
+      91.666667,
+      92.166667,
+      92.666667,
+      93.166667,
+      93.666667,
+      94.166667,
+      94.666667,
+      95.166667,
+      95.666667,
+      96.166667,
+      96.666667,
+      97.166667,
+      97.666667,
+      98.166667,
+      98.666667,
+      99.166667,
+      99.666667,
+      100.166667,
+      100.666667,
+      101.166667,
+      101.666667,
+      102.166667,
+      102.666667,
+      103.166667,
+      103.666667,
+      104.166667,
+      104.666667,
+      105.166667,
+      105.666667,
+      106.166667,
+      106.666667,
+      107.166667,
+      107.666667,
+      108.166667,
+      108.666667,
+      109.166667,
+      109.666667,
+      110.166667,
+      110.666667,
+      111.166667,
+      111.666667,
+      112.166667,
+      112.666667,
+      113.166667,
+      113.666667,
+      114.166667,
+      114.666667,
+      115.166667,
+      115.666667,
+      116.166667,
+      116.666667,
+      117.166667,
+      117.666667,
+      118.166667,
+      118.666667,
+      119.166667,
+      119.666667,
+      120.166667,
+      120.666667,
+      121.166667,
+      121.666667,
+      122.166667,
+      122.666667,
+      123.166667,
+      123.666667,
+      124.166667,
+      124.666667,
+      125.166667,
+      125.666667,
+      126.166667,
+      126.666667,
+      127.166667,
+      127.666667,
+      128.2,
+      128.7,
+      129.2,
+      129.7,
+      130.2,
+      130.7,
+      131.2,
+      131.7,
+      132.2,
+      132.7,
+      133.2,
+      133.7,
+      134.2,
+      134.7,
+      135.2,
+      135.7,
+      136.2,
+      136.7,
+      137.2,
+      137.7,
+      138.2,
+      138.7,
+      139.2,
+      139.7,
+      140.2,
+      140.7,
+      141.2,
+      141.7,
+      142.2,
+      142.7,
+      143.2,
+      143.7,
+      144.2,
+      144.7,
+      145.2,
+      145.7,
+      146.2,
+      146.7,
+      147.2,
+      147.7,
+      148.2,
+      148.7,
+      149.2,
+      149.7,
+      150.2,
+      150.7,
+      151.2,
+      151.7,
+      152.2,
+      152.7,
+      153.2,
+      153.7,
+      154.2,
+      154.7,
+      155.2,
+      155.7,
+      156.2,
+      156.7,
+      157.2,
+      157.7,
+      158.2,
+      158.7,
+      159.2,
+      159.7,
+      160.2,
+      160.7,
+      161.2,
+      161.7,
+      162.2,
+      162.7,
+      163.2,
+      163.7,
+      164.2,
+      164.7,
+      165.2,
+      165.7,
+      166.2,
+      166.7,
+      167.2,
+      167.7,
+      168.2,
+      168.7,
+      169.2,
+      169.7,
+      170.2,
+      170.7,
+      171.2,
+      171.7,
+      172.2,
+      172.7,
+      173.2,
+      173.7,
+      174.2,
+      174.7,
+      175.2,
+      175.7,
+      176.2,
+      176.7,
+      177.2,
+      177.7,
+      178.2,
+      178.7,
+      179.2,
+      179.7,
+      180.2,
+      180.7,
+      181.2,
+      181.7,
+      182.2,
+      182.7,
+      183.2,
+      183.7,
+      184.2,
+      184.7,
+      185.2,
+      185.7,
+      186.2,
+      186.7,
+      187.2,
+      187.7,
+      188.2,
+      188.7,
+      189.2,
+      189.7,
+      190.2,
+      190.7,
+      191.2,
+      191.7,
+      192.2,
+      192.7,
+      193.2,
+      193.7,
+      194.2,
+      194.7,
+      195.2,
+      195.7,
+      196.2,
+      196.7,
+      197.2,
+      197.7,
+      198.2,
+      198.7,
+      199.2,
+      199.7,
+      200.2,
+      200.7,
+      201.2,
+      201.7,
+      202.2,
+      202.7,
+      203.2,
+      203.7,
+      204.2,
+      204.7,
+      205.2,
+      205.7,
+      206.2,
+      206.7,
+      207.2,
+      207.7,
+      208.2,
+      208.7,
+      209.2,
+      209.7,
+      210.2,
+      210.7,
+      211.2,
+      211.7,
+      212.2,
+      212.7,
+      213.2,
+      213.7,
+      214.2,
+      214.7,
+      215.2,
+      215.7,
+      216.2,
+      216.7,
+      217.2,
+      217.7,
+      218.2,
+      218.7,
+      219.2,
+      219.7,
+      220.2,
+      220.7,
+      221.2,
+      221.7,
+      222.2,
+      222.7,
+      223.2,
+      223.7,
+      224.2,
+      224.7,
+      225.2,
+      225.7,
+      226.2,
+      226.7,
+      227.2,
+      227.7,
+      228.2,
+      228.7,
+      229.2,
+      229.7,
+      230.2,
+      230.7,
+      231.2,
+      231.7,
+      232.2,
+      232.7,
+      233.2,
+      233.7,
+      234.2,
+      234.7,
+      235.2,
+      235.7,
+      236.2,
+      236.7,
+      237.2,
+      237.7,
+      238.2,
+      238.7,
+      239.2,
+      239.7,
+      240.2,
+      240.7,
+      241.2,
+      241.7,
+      242.2,
+      242.7,
+      243.2,
+      243.7,
+      244.2,
+      244.7,
+      245.2,
+      245.7,
+      246.2,
+      246.7,
+      247.2,
+      247.7,
+      248.2,
+      248.7,
+      249.2,
+      249.7,
+      250.2,
+      250.7,
+      251.2,
+      251.7,
+      252.2,
+      252.7,
+      253.2,
+      253.7,
+      254.2,
+      254.7,
+      255.2,
+      255.7,
+      256.2,
+      256.7,
+      257.2,
+      257.7,
+      258.2,
+      258.7,
+      259.2,
+      259.7,
+      260.2,
+      260.7,
+      261.2,
+      261.7,
+      262.2,
+      262.7,
+      263.2,
+      263.7,
+      264.2,
+      264.7,
+      265.2,
+      265.7,
+      266.2,
+      266.7,
+      267.2,
+      267.7,
+      268.2,
+      268.7,
+      269.2,
+      269.7,
+      270.2,
+      270.7,
+      271.2,
+      271.7,
+      272.2,
+      272.7,
+      273.2,
+      273.7,
+      274.2,
+      274.7,
+      275.2,
+      275.7,
+      276.2,
+      276.7,
+      277.2,
+      277.7,
+      278.2,
+      278.7,
+      279.2,
+      279.7,
+      280.2,
+      280.7,
+      281.2,
+      281.7,
+      282.2,
+      282.7,
+      283.2,
+      283.7,
+      284.2,
+      284.7,
+      285.2,
+      285.7,
+      286.2,
+      286.7,
+      287.2,
+      287.7,
+      288.2,
+      288.7,
+      289.2,
+      289.7,
+      290.2,
+      290.7,
+      291.2,
+      291.7,
+      292.2,
+      292.7,
+      293.2,
+      293.7,
+      294.2,
+      294.7,
+      295.2,
+      295.7,
+      296.2,
+      296.7,
+      297.2,
+      297.7,
+      298.2,
+      298.7,
+      299.2,
+      299.7
+    ],
+    "missing_source_pts": 2,
+    "region_count": 1199,
+    "region_frames": 600,
+    "detector_frames": 600,
+    "index_sha256": "9090bfe73e6242984867acea6e2bde1dfabf7d679e70a67b4989e1a070eeb9a9",
+    "index_bytes": 1723491,
+    "download_s": 11.091741692999676,
+    "probe_s": 26.649683456000275,
+    "detector_s": 23.366903667996667,
+    "clip_s": 120.54557793699314,
+    "ingest_s": 154.028776741,
+    "peak_rss_kib": 272632
+  },
+  {
+    "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-25-04.10-30-04.school.G424.r13.avi",
+    "size": 90566332,
+    "etag": "73cd1e66f1f81d07be14a97415d5c07f-11",
+    "clip": "2018-03-12.10-25-04.10-30-04.school.G424",
+    "blob": "ec06689c55f24d239a2d80c826a6709d43a8faaa",
+    "date": "2018-03-12",
+    "building": "school",
+    "camera": "G424",
+    "split": "unassigned-training-eligible",
+    "provider_good_label_counts": {
+      "person_closes_vehicle_door": 2,
+      "person_enters_vehicle": 2,
+      "person_opens_vehicle_door": 2,
+      "vehicle_turns_right": 1
+    },
+    "provider_good_count": 7,
+    "role": "fit-new",
+    "max_pts_error_s": 3.000000000086267e-07,
+    "video_sha256": "cd05bb08f65dc51d574cfd23641f3b06dfaf61f20234a0a50e8504b828b11a63",
+    "annotation_sha256": "74cd60aa348ab73df4d49c4f63d75263322bb0b3280111b352a0dff9c813cac8",
+    "provider_events": [
+      {
+        "activity": "person_closes_vehicle_door",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8496,
+          8563
+        ],
+        "pts_zero_based": [
+          283.266667,
+          285.5
+        ],
+        "pts_one_based": [
+          283.233333,
+          285.466667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_closes_vehicle_door",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8378,
+          8460
+        ],
+        "pts_zero_based": [
+          279.333333,
+          282.066667
+        ],
+        "pts_one_based": [
+          279.3,
+          282.033333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_vehicle",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8251,
+          8563
+        ],
+        "pts_zero_based": [
+          275.1,
+          285.5
+        ],
+        "pts_one_based": [
+          275.066667,
+          285.466667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_enters_vehicle",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8329,
+          8460
+        ],
+        "pts_zero_based": [
+          277.7,
+          282.066667
+        ],
+        "pts_one_based": [
+          277.666667,
+          282.033333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_opens_vehicle_door",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8251,
+          8325
+        ],
+        "pts_zero_based": [
+          275.1,
+          277.566667
+        ],
+        "pts_one_based": [
+          275.066667,
+          277.533333
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "person_opens_vehicle_door",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          8329,
+          8389
+        ],
+        "pts_zero_based": [
+          277.7,
+          279.7
+        ],
+        "pts_one_based": [
+          277.666667,
+          279.666667
+        ],
+        "status": "good"
+      },
+      {
+        "activity": "vehicle_turns_right",
+        "provider_confidence": 1.0,
+        "frame_range": [
+          7398,
+          7536
+        ],
+        "pts_zero_based": [
+          246.666667,
+          251.266667
+        ],
+        "pts_one_based": [
+          246.633333,
+          251.233333
+        ],
+        "status": "good"
+      }
+    ],
+    "annotation_status_counts": {
+      "good": 7
+    },
+    "decoded_frames": 9000,
+    "sampled_frames": 600,
+    "source_pts": [
+      0.0666667,
+      0.566667,
+      1.066667,
+      1.566667,
+      2.1,
+      2.6,
+      3.1,
+      3.6,
+      4.133333,
+      4.633333,
+      5.133333,
+      5.633333,
+      6.133333,
+      6.633333,
+      7.133333,
+      7.633333,
+      8.133333,
+      8.633333,
+      9.133333,
+      9.633333,
+      10.133333,
+      10.633333,
+      11.133333,
+      11.633333,
+      12.133333,
+      12.633333,
+      13.133333,
+      13.633333,
+      14.133333,
+      14.633333,
+      15.133333,
+      15.633333,
+      16.133333,
+      16.633333,
+      17.133333,
+      17.633333,
+      18.133333,
+      18.633333,
+      19.133333,
+      19.633333,
+      20.133333,
+      20.633333,
+      21.133333,
+      21.633333,
+      22.133333,
+      22.633333,
+      23.133333,
+      23.633333,
+      24.133333,
+      24.633333,
+      25.133333,
+      25.633333,
+      26.133333,
+      26.633333,
+      27.133333,
+      27.633333,
+      28.133333,
+      28.633333,
+      29.133333,
+      29.633333,
+      30.133333,
+      30.633333,
+      31.133333,
+      31.633333,
+      32.133333,
+      32.633333,
+      33.133333,
+      33.633333,
+      34.133333,
+      34.633333,
+      35.133333,
+      35.633333,
+      36.133333,
+      36.633333,
+      37.133333,
+      37.633333,
+      38.133333,
+      38.633333,
+      39.133333,
+      39.633333,
+      40.133333,
+      40.633333,
+      41.133333,
+      41.633333,
+      42.133333,
+      42.633333,
+      43.133333,
+      43.633333,
+      44.133333,
+      44.633333,
+      45.133333,
+      45.633333,
+      46.133333,
+      46.633333,
+      47.133333,
+      47.633333,
+      48.133333,
+      48.633333,
+      49.133333,
+      49.633333,
+      50.133333,
+      50.633333,
+      51.133333,
+      51.633333,
+      52.133333,
+      52.633333,
+      53.133333,
+      53.633333,
+      54.133333,
+      54.633333,
+      55.133333,
+      55.633333,
+      56.133333,
+      56.633333,
+      57.133333,
+      57.633333,
+      58.133333,
+      58.633333,
+      59.133333,
+      59.633333,
+      60.133333,
+      60.633333,
+      61.133333,
+      61.633333,
+      62.133333,
+      62.633333,
+      63.133333,
+      63.633333,
+      64.166667,
+      64.666667,
+      65.166667,
+      65.666667,
+      66.166667,
+      66.666667,
+      67.166667,
+      67.666667,
+      68.166667,
+      68.666667,
+      69.166667,
+      69.666667,
+      70.166667,
+      70.666667,
+      71.166667,
+      71.666667,
+      72.166667,
+      72.666667,
+      73.166667,
+      73.666667,
+      74.166667,
+      74.666667,
+      75.166667,
+      75.666667,
+      76.166667,
+      76.666667,
+      77.166667,
+      77.666667,
+      78.166667,
+      78.666667,
+      79.166667,
+      79.666667,
+      80.166667,
+      80.666667,
+      81.166667,
+      81.666667,
+      82.166667,
+      82.666667,
+      83.166667,
+      83.666667,
+      84.166667,
+      84.666667,
+      85.166667,
+      85.666667,
+      86.166667,
+      86.666667,
+      87.166667,
+      87.666667,
+      88.166667,
+      88.666667,
+      89.166667,
+      89.666667,
+      90.166667,
+      90.666667,
+      91.166667,
+      91.666667,
+      92.166667,
+      92.666667,
+      93.166667,
+      93.666667,
+      94.166667,
+      94.666667,
+      95.166667,
+      95.666667,
+      96.166667,
+      96.666667,
+      97.166667,
+      97.666667,
+      98.166667,
+      98.666667,
+      99.166667,
+      99.666667,
+      100.166667,
+      100.666667,
+      101.166667,
+      101.666667,
+      102.166667,
+      102.666667,
+      103.166667,
+      103.666667,
+      104.166667,
+      104.666667,
+      105.166667,
+      105.666667,
+      106.166667,
+      106.666667,
+      107.166667,
+      107.666667,
+      108.166667,
+      108.666667,
+      109.166667,
+      109.666667,
+      110.166667,
+      110.666667,
+      111.166667,
+      111.666667,
+      112.166667,
+      112.666667,
+      113.166667,
+      113.666667,
+      114.166667,
+      114.666667,
+      115.166667,
+      115.666667,
+      116.166667,
+      116.666667,
+      117.166667,
+      117.666667,
+      118.166667,
+      118.666667,
+      119.166667,
+      119.666667,
+      120.166667,
+      120.666667,
+      121.166667,
+      121.666667,
+      122.166667,
+      122.666667,
+      123.166667,
+      123.666667,
+      124.166667,
+      124.666667,
+      125.166667,
+      125.666667,
+      126.166667,
+      126.666667,
+      127.166667,
+      127.666667,
+      128.2,
+      128.7,
+      129.2,
+      129.7,
+      130.2,
+      130.7,
+      131.2,
+      131.7,
+      132.2,
+      132.7,
+      133.2,
+      133.7,
+      134.2,
+      134.7,
+      135.2,
+      135.7,
+      136.2,
+      136.7,
+      137.2,
+      137.7,
+      138.2,
+      138.7,
+      139.2,
+      139.7,
+      140.2,
+      140.7,
+      141.2,
+      141.7,
+      142.2,
+      142.7,
+      143.2,
+      143.7,
+      144.2,
+      144.7,
+      145.2,
+      145.7,
+      146.2,
+      146.7,
+      147.2,
+      147.7,
+      148.2,
+      148.7,
+      149.2,
+      149.7,
+      150.2,
+      150.7,
+      151.2,
+      151.7,
+      152.2,
+      152.7,
+      153.2,
+      153.7,
+      154.2,
+      154.7,
+      155.2,
+      155.7,
+      156.2,
+      156.7,
+      157.2,
+      157.7,
+      158.2,
+      158.7,
+      159.2,
+      159.7,
+      160.2,
+      160.7,
+      161.2,
+      161.7,
+      162.2,
+      162.7,
+      163.2,
+      163.7,
+      164.2,
+      164.7,
+      165.2,
+      165.7,
+      166.2,
+      166.7,
+      167.2,
+      167.7,
+      168.2,
+      168.7,
+      169.2,
+      169.7,
+      170.2,
+      170.7,
+      171.2,
+      171.7,
+      172.2,
+      172.7,
+      173.2,
+      173.7,
+      174.2,
+      174.7,
+      175.2,
+      175.7,
+      176.2,
+      176.7,
+      177.2,
+      177.7,
+      178.2,
+      178.7,
+      179.2,
+      179.7,
+      180.2,
+      180.7,
+      181.2,
+      181.7,
+      182.2,
+      182.7,
+      183.2,
+      183.7,
+      184.2,
+      184.7,
+      185.2,
+      185.7,
+      186.2,
+      186.7,
+      187.2,
+      187.7,
+      188.2,
+      188.7,
+      189.2,
+      189.7,
+      190.2,
+      190.7,
+      191.2,
+      191.7,
+      192.2,
+      192.7,
+      193.2,
+      193.7,
+      194.2,
+      194.7,
+      195.2,
+      195.7,
+      196.2,
+      196.7,
+      197.2,
+      197.7,
+      198.2,
+      198.7,
+      199.2,
+      199.7,
+      200.2,
+      200.7,
+      201.2,
+      201.7,
+      202.2,
+      202.7,
+      203.2,
+      203.7,
+      204.2,
+      204.7,
+      205.2,
+      205.7,
+      206.2,
+      206.7,
+      207.2,
+      207.7,
+      208.2,
+      208.7,
+      209.2,
+      209.7,
+      210.2,
+      210.7,
+      211.2,
+      211.7,
+      212.2,
+      212.7,
+      213.2,
+      213.7,
+      214.2,
+      214.7,
+      215.2,
+      215.7,
+      216.2,
+      216.7,
+      217.2,
+      217.7,
+      218.2,
+      218.7,
+      219.2,
+      219.7,
+      220.2,
+      220.7,
+      221.2,
+      221.7,
+      222.2,
+      222.7,
+      223.2,
+      223.7,
+      224.2,
+      224.7,
+      225.2,
+      225.7,
+      226.2,
+      226.7,
+      227.2,
+      227.7,
+      228.2,
+      228.7,
+      229.2,
+      229.7,
+      230.2,
+      230.7,
+      231.2,
+      231.7,
+      232.2,
+      232.7,
+      233.2,
+      233.7,
+      234.2,
+      234.7,
+      235.2,
+      235.7,
+      236.2,
+      236.7,
+      237.2,
+      237.7,
+      238.2,
+      238.7,
+      239.2,
+      239.7,
+      240.2,
+      240.7,
+      241.2,
+      241.7,
+      242.2,
+      242.7,
+      243.2,
+      243.7,
+      244.2,
+      244.7,
+      245.2,
+      245.7,
+      246.2,
+      246.7,
+      247.2,
+      247.7,
+      248.2,
+      248.7,
+      249.2,
+      249.7,
+      250.2,
+      250.7,
+      251.2,
+      251.7,
+      252.2,
+      252.7,
+      253.2,
+      253.7,
+      254.2,
+      254.7,
+      255.2,
+      255.7,
+      256.2,
+      256.7,
+      257.2,
+      257.7,
+      258.2,
+      258.7,
+      259.2,
+      259.7,
+      260.2,
+      260.7,
+      261.2,
+      261.7,
+      262.2,
+      262.7,
+      263.2,
+      263.7,
+      264.2,
+      264.7,
+      265.2,
+      265.7,
+      266.2,
+      266.7,
+      267.2,
+      267.7,
+      268.2,
+      268.7,
+      269.2,
+      269.7,
+      270.2,
+      270.7,
+      271.2,
+      271.7,
+      272.2,
+      272.7,
+      273.2,
+      273.7,
+      274.2,
+      274.7,
+      275.2,
+      275.7,
+      276.2,
+      276.7,
+      277.2,
+      277.7,
+      278.2,
+      278.7,
+      279.2,
+      279.7,
+      280.2,
+      280.7,
+      281.2,
+      281.7,
+      282.2,
+      282.7,
+      283.2,
+      283.7,
+      284.2,
+      284.7,
+      285.2,
+      285.7,
+      286.2,
+      286.7,
+      287.2,
+      287.7,
+      288.2,
+      288.7,
+      289.2,
+      289.7,
+      290.2,
+      290.7,
+      291.2,
+      291.7,
+      292.2,
+      292.7,
+      293.2,
+      293.7,
+      294.2,
+      294.7,
+      295.2,
+      295.7,
+      296.2,
+      296.7,
+      297.2,
+      297.7,
+      298.2,
+      298.7,
+      299.2,
+      299.7
+    ],
+    "missing_source_pts": 2,
+    "region_count": 1160,
+    "region_frames": 600,
+    "detector_frames": 600,
+    "index_sha256": "85cf1b420134751c359b8ab43d1fed084e219fca92af23d7f75551e64121d361",
+    "index_bytes": 1683794,
+    "download_s": 82.18312563900054,
+    "probe_s": 19.742101457999524,
+    "detector_s": 24.5550419749934,
+    "clip_s": 113.0369240450027,
+    "ingest_s": 147.48867266900015,
+    "peak_rss_kib": 291772
+  }
+]

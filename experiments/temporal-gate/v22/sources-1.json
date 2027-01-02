@@ -1,0 +1,843 @@
+[
+  {
+    "key": "drops-123-r13/2018-03-05/14/2018-03-05.14-05-01.14-10-01.bus.G331.r13.avi",
+    "size": 48833742,
+    "etag": "24f38a017edc79f4d61819001cb73c91-6",
+    "clip": "2018-03-05.14-05-01.14-10-01.bus.G331",
+    "blob": "2da709c058d6a0e24a7a5a2047bc698a98d90093",
+    "date": "2018-03-05",
+    "building": "bus",
+    "camera": "G331",
+    "split": "unassigned-training-eligible",
+    "good_counts": {},
+    "explicit_empty": true,
+    "role": "fit-new",
+    "video_sha256": "092c032cc4d771ee6a5225e79daa9a4ec6701aeee6237fdc594251de593dc3a7",
+    "geometry_sha256": null,
+    "events": [],
+    "decoded_frames": 9008,
+    "sampled_frames": 1369,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 0,
+    "proposal_count": 0,
+    "teacher_positive_features": 0,
+    "oracle_region_support": 0,
+    "proposal_region_match": 0,
+    "download_s": 15.775616717999583,
+    "probe_s": 23.352088482999534,
+    "proposal_s": 13.159934304012495,
+    "model_s": 14.608230632993582,
+    "ingest_wall_s": 29.795410341001116,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 150744,
+    "index_bytes": 39318,
+    "index_sha256": "1754fcb9810351bbaabb68844b1132830cd202f0e28bce28ebf7a74363373bdb",
+    "sampled_pts_sha256": "4979fde5602e1f612c503c5e4b8a70ea5f20dd013110cf31da228537c51caa7c",
+    "first_last_pts": [
+      0.0666667,
+      300.1
+    ]
+  },
+  {
+    "key": "drops-123-r13/2018-03-11/17/2018-03-11.17-10-00.17-15-00.bus.G331.r13.avi",
+    "size": 60955698,
+    "etag": "2aa5d15a069ae6a38f0f07276752a161-8",
+    "clip": "2018-03-11.17-10-00.17-15-00.bus.G331",
+    "blob": "b1bd154288c6d076ad0e8e88d46897216d0955b2",
+    "date": "2018-03-11",
+    "building": "bus",
+    "camera": "G331",
+    "split": "unassigned-training-eligible",
+    "good_counts": {},
+    "explicit_empty": true,
+    "role": "fit-new",
+    "video_sha256": "d38b1ec02f627fa693a0f5ae52b9e612de8713420eaed9a2bff2c36fef6b49f4",
+    "geometry_sha256": null,
+    "events": [],
+    "decoded_frames": 9008,
+    "sampled_frames": 1369,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 16,
+    "proposal_count": 16,
+    "teacher_positive_features": 0,
+    "oracle_region_support": 0,
+    "proposal_region_match": 0,
+    "download_s": 14.706425444999695,
+    "probe_s": 17.944228665999617,
+    "proposal_s": 12.668091585004731,
+    "model_s": 14.324092334987654,
+    "ingest_wall_s": 28.730843969999114,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 154528,
+    "index_bytes": 49698,
+    "index_sha256": "e8011b3f1a84d058f8982b1a4d623359d677268d97302731f95343e33807efe5",
+    "sampled_pts_sha256": "4979fde5602e1f612c503c5e4b8a70ea5f20dd013110cf31da228537c51caa7c",
+    "first_last_pts": [
+      0.0666667,
+      300.1
+    ]
+  },
+  {
+    "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-15-00.10-20-00.bus.G331.r13.avi",
+    "size": 61333100,
+    "etag": "a0a2f05d70506fa66109c41e53faca54-8",
+    "clip": "2018-03-12.10-15-00.10-20-00.bus.G331",
+    "blob": "8f9ff62fcf5561ad9de8cc54aa5311a14e850cc3",
+    "date": "2018-03-12",
+    "building": "bus",
+    "camera": "G331",
+    "split": "unassigned-training-eligible",
+    "good_counts": {},
+    "explicit_empty": true,
+    "role": "fit-new",
+    "video_sha256": "98c53d2352843a6b534b029654bd06eff602dfd9dfe7d8527bfaf2b2d820652b",
+    "geometry_sha256": null,
+    "events": [],
+    "decoded_frames": 9007,
+    "sampled_frames": 1369,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 8,
+    "proposal_count": 8,
+    "teacher_positive_features": 0,
+    "oracle_region_support": 0,
+    "proposal_region_match": 0,
+    "download_s": 16.372513351001544,
+    "probe_s": 20.604635278999922,
+    "proposal_s": 13.528471171006458,
+    "model_s": 15.233717328997955,
+    "ingest_wall_s": 31.015274506000424,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 155452,
+    "index_bytes": 50542,
+    "index_sha256": "0fc761278f43e4b316521d8253d20824e198f38822c6b2444960a67b90defe6a",
+    "sampled_pts_sha256": "4979fde5602e1f612c503c5e4b8a70ea5f20dd013110cf31da228537c51caa7c",
+    "first_last_pts": [
+      0.0666667,
+      300.1
+    ]
+  },
+  {
+    "key": "drops-123-r13/2018-03-11/17/2018-03-11.17-25-08.17-30-08.hospital.G436.r13.avi",
+    "size": 148444206,
+    "etag": "849ea95bfdfdef905741d421f32abafc-18",
+    "clip": "2018-03-11.17-25-08.17-30-08.hospital.G436",
+    "blob": "6bd4d3d7acde377ce497e25d2f7a195744d2cc08",
+    "date": "2018-03-11",
+    "building": "hospital",
+    "camera": "G436",
+    "split": "unassigned-training-eligible",
+    "good_counts": {
+      "person_closes_vehicle_door": 4,
+      "person_embraces_person": 5,
+      "person_enters_scene_through_structure": 11,
+      "person_enters_vehicle": 5,
+      "person_exits_vehicle": 1,
+      "person_opens_vehicle_door": 4,
+      "person_talks_on_phone": 2,
+      "person_talks_to_person": 7,
+      "person_texts_on_phone": 1,
+      "vehicle_makes_u_turn": 1,
+      "vehicle_picks_up_person": 1,
+      "vehicle_starts": 5,
+      "vehicle_stops": 4,
+      "vehicle_turns_left": 7,
+      "vehicle_turns_right": 3
+    },
+    "explicit_empty": false,
+    "role": "fit-new",
+    "video_sha256": "d52fd33bc19550957292721ff56178ccfe44b194ff078fc5e0b59ec6aeb38ef5",
+    "geometry_sha256": "a783770b231b6b880a7822bf9fbcded77d80cf99f642670b9611f85ca4f29582",
+    "events": [
+      {
+        "label": "person_closes_vehicle_door",
+        "span": [
+          224.566667,
+          226.8
+        ],
+        "native_frames": [
+          6735,
+          6803
+        ]
+      },
+      {
+        "label": "person_closes_vehicle_door",
+        "span": [
+          227.566667,
+          229.733333
+        ],
+        "native_frames": [
+          6825,
+          6891
+        ]
+      },
+      {
+        "label": "person_closes_vehicle_door",
+        "span": [
+          226.066667,
+          228.0
+        ],
+        "native_frames": [
+          6780,
+          6839
+        ]
+      },
+      {
+        "label": "person_closes_vehicle_door",
+        "span": [
+          161.3,
+          166.133333
+        ],
+        "native_frames": [
+          4837,
+          4983
+        ]
+      },
+      {
+        "label": "person_embraces_person",
+        "span": [
+          3.5,
+          7.3
+        ],
+        "native_frames": [
+          103,
+          218
+        ]
+      },
+      {
+        "label": "person_embraces_person",
+        "span": [
+          7.433333,
+          11.3
+        ],
+        "native_frames": [
+          221,
+          338
+        ]
+      },
+      {
+        "label": "person_embraces_person",
+        "span": [
+          9.333333,
+          13.366667
+        ],
+        "native_frames": [
+          278,
+          400
+        ]
+      },
+      {
+        "label": "person_embraces_person",
+        "span": [
+          6.633333,
+          9.766667
+        ],
+        "native_frames": [
+          197,
+          292
+        ]
+      },
+      {
+        "label": "person_embraces_person",
+        "span": [
+          8.933333,
+          12.133333
+        ],
+        "native_frames": [
+          266,
+          363
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          50.666667,
+          51.933333
+        ],
+        "native_frames": [
+          1518,
+          1557
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          113.533333,
+          114.666667
+        ],
+        "native_frames": [
+          3404,
+          3439
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          253.033333,
+          254.433333
+        ],
+        "native_frames": [
+          7589,
+          7632
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          261.133333,
+          262.433333
+        ],
+        "native_frames": [
+          7832,
+          7872
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          262.133333,
+          263.633333
+        ],
+        "native_frames": [
+          7862,
+          7908
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          262.933333,
+          264.233333
+        ],
+        "native_frames": [
+          7886,
+          7926
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          57.9,
+          60.066667
+        ],
+        "native_frames": [
+          1735,
+          1801
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          60.166667,
+          61.0
+        ],
+        "native_frames": [
+          1803,
+          1829
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          61.566667,
+          63.2
+        ],
+        "native_frames": [
+          1845,
+          1895
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          101.166667,
+          102.066667
+        ],
+        "native_frames": [
+          3033,
+          3061
+        ]
+      },
+      {
+        "label": "person_enters_scene_through_structure",
+        "span": [
+          102.1,
+          103.266667
+        ],
+        "native_frames": [
+          3061,
+          3097
+        ]
+      },
+      {
+        "label": "person_enters_vehicle",
+        "span": [
+          222.866667,
+          226.8
+        ],
+        "native_frames": [
+          6684,
+          6803
+        ]
+      },
+      {
+        "label": "person_enters_vehicle",
+        "span": [
+          222.233333,
+          229.733333
+        ],
+        "native_frames": [
+          6665,
+          6891
+        ]
+      },
+      {
+        "label": "person_enters_vehicle",
+        "span": [
+          224.433333,
+          225.566667
+        ],
+        "native_frames": [
+          6731,
+          6766
+        ]
+      },
+      {
+        "label": "person_enters_vehicle",
+        "span": [
+          228.433333,
+          229.533333
+        ],
+        "native_frames": [
+          6851,
+          6885
+        ]
+      },
+      {
+        "label": "person_enters_vehicle",
+        "span": [
+          158.866667,
+          166.133333
+        ],
+        "native_frames": [
+          4764,
+          4983
+        ]
+      },
+      {
+        "label": "person_exits_vehicle",
+        "span": [
+          219.966667,
+          222.733333
+        ],
+        "native_frames": [
+          6597,
+          6681
+        ]
+      },
+      {
+        "label": "person_opens_vehicle_door",
+        "span": [
+          217.8,
+          220.866667
+        ],
+        "native_frames": [
+          6532,
+          6625
+        ]
+      },
+      {
+        "label": "person_opens_vehicle_door",
+        "span": [
+          222.233333,
+          225.266667
+        ],
+        "native_frames": [
+          6665,
+          6757
+        ]
+      },
+      {
+        "label": "person_opens_vehicle_door",
+        "span": [
+          221.9,
+          223.966667
+        ],
+        "native_frames": [
+          6655,
+          6718
+        ]
+      },
+      {
+        "label": "person_opens_vehicle_door",
+        "span": [
+          158.866667,
+          161.1
+        ],
+        "native_frames": [
+          4764,
+          4832
+        ]
+      },
+      {
+        "label": "person_talks_on_phone",
+        "span": [
+          71.7,
+          79.3
+        ],
+        "native_frames": [
+          2149,
+          2378
+        ]
+      },
+      {
+        "label": "person_talks_on_phone",
+        "span": [
+          56.133333,
+          58.266667
+        ],
+        "native_frames": [
+          1682,
+          1747
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          0.066667,
+          21.433333
+        ],
+        "native_frames": [
+          0,
+          642
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          25.266667,
+          79.833333
+        ],
+        "native_frames": [
+          756,
+          2394
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          99.2,
+          215.966667
+        ],
+        "native_frames": [
+          2974,
+          6478
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          25.833333,
+          155.633333
+        ],
+        "native_frames": [
+          773,
+          4668
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          62.1,
+          68.866667
+        ],
+        "native_frames": [
+          1861,
+          2065
+        ]
+      },
+      {
+        "label": "person_talks_to_person",
+        "span": [
+          72.166667,
+          97.3
+        ],
+        "native_frames": [
+          2163,
+          2918
+        ]
+      },
+      {
+        "label": "person_texts_on_phone",
+        "span": [
+          87.733333,
+          91.966667
+        ],
+        "native_frames": [
+          2630,
+          2758
+        ]
+      },
+      {
+        "label": "vehicle_makes_u_turn",
+        "span": [
+          237.666667,
+          242.8
+        ],
+        "native_frames": [
+          7128,
+          7283
+        ]
+      },
+      {
+        "label": "vehicle_picks_up_person",
+        "span": [
+          216.633333,
+          234.8
+        ],
+        "native_frames": [
+          6497,
+          7043
+        ]
+      },
+      {
+        "label": "vehicle_starts",
+        "span": [
+          0.066667,
+          1.333333
+        ],
+        "native_frames": [
+          0,
+          39
+        ]
+      },
+      {
+        "label": "vehicle_starts",
+        "span": [
+          233.866667,
+          237.433333
+        ],
+        "native_frames": [
+          7014,
+          7122
+        ]
+      },
+      {
+        "label": "vehicle_starts",
+        "span": [
+          167.7,
+          171.866667
+        ],
+        "native_frames": [
+          5029,
+          5155
+        ]
+      },
+      {
+        "label": "vehicle_starts",
+        "span": [
+          190.533333,
+          192.166667
+        ],
+        "native_frames": [
+          5714,
+          5764
+        ]
+      },
+      {
+        "label": "vehicle_starts",
+        "span": [
+          293.266667,
+          294.533333
+        ],
+        "native_frames": [
+          8796,
+          8835
+        ]
+      },
+      {
+        "label": "vehicle_stops",
+        "span": [
+          215.8,
+          217.6
+        ],
+        "native_frames": [
+          6472,
+          6527
+        ]
+      },
+      {
+        "label": "vehicle_stops",
+        "span": [
+          154.766667,
+          158.633333
+        ],
+        "native_frames": [
+          4641,
+          4758
+        ]
+      },
+      {
+        "label": "vehicle_stops",
+        "span": [
+          188.766667,
+          190.466667
+        ],
+        "native_frames": [
+          5661,
+          5713
+        ]
+      },
+      {
+        "label": "vehicle_stops",
+        "span": [
+          291.2,
+          293.2
+        ],
+        "native_frames": [
+          8734,
+          8795
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          212.033333,
+          216.0
+        ],
+        "native_frames": [
+          6359,
+          6479
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          256.766667,
+          262.133333
+        ],
+        "native_frames": [
+          7701,
+          7863
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          16.666667,
+          18.966667
+        ],
+        "native_frames": [
+          498,
+          568
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          105.7,
+          111.1
+        ],
+        "native_frames": [
+          3169,
+          3332
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          118.733333,
+          123.733333
+        ],
+        "native_frames": [
+          3560,
+          3711
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          152.633333,
+          158.766667
+        ],
+        "native_frames": [
+          4577,
+          4762
+        ]
+      },
+      {
+        "label": "vehicle_turns_left",
+        "span": [
+          293.766667,
+          297.766667
+        ],
+        "native_frames": [
+          8811,
+          8932
+        ]
+      },
+      {
+        "label": "vehicle_turns_right",
+        "span": [
+          100.666667,
+          105.2
+        ],
+        "native_frames": [
+          3018,
+          3155
+        ]
+      },
+      {
+        "label": "vehicle_turns_right",
+        "span": [
+          197.366667,
+          200.2
+        ],
+        "native_frames": [
+          5919,
+          6005
+        ]
+      },
+      {
+        "label": "vehicle_turns_right",
+        "span": [
+          267.033333,
+          270.766667
+        ],
+        "native_frames": [
+          8009,
+          8122
+        ]
+      }
+    ],
+    "decoded_frames": 9000,
+    "sampled_frames": 1368,
+    "max_pts_error_s": 3.000000000086267e-07,
+    "missing_source_pts": 2,
+    "windows": 300,
+    "proposal_windows": 300,
+    "proposal_count": 394,
+    "teacher_positive_features": 624,
+    "oracle_region_support": 624,
+    "proposal_region_match": 119,
+    "download_s": 176.99502371999915,
+    "probe_s": 22.159649507999347,
+    "proposal_s": 13.586599951004246,
+    "model_s": 48.80095015901861,
+    "ingest_wall_s": 65.02517462800097,
+    "max_buffer_frames": 10,
+    "peak_rss_kib": 167184,
+    "index_bytes": 236318,
+    "index_sha256": "7836d061506abb41833a48686c669b9e9bc51952c0053d26e8668ac5025ed40e",
+    "sampled_pts_sha256": "794a734526141a84c8dfdf88e598a5522c2879de720e1bf07bd1b43086365c66",
+    "first_last_pts": [
+      0.0666667,
+      299.9
+    ]
+  }
+]

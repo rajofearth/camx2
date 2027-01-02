@@ -1,0 +1,308 @@
+{
+  "selected": [
+    {
+      "id": "video_11430",
+      "publisher_split": "train",
+      "nominal_duration": 32.1,
+      "queries": [
+        {
+          "text": "Clapping hands",
+          "intervals": [
+            [
+              0.833333,
+              1.5
+            ],
+            [
+              1.9,
+              2.6
+            ],
+            [
+              2.933333,
+              3.633333
+            ],
+            [
+              4.0,
+              4.633333
+            ],
+            [
+              5.033333,
+              5.666667
+            ],
+            [
+              6.0,
+              6.766667
+            ]
+          ]
+        },
+        {
+          "text": "Folding something",
+          "intervals": [
+            [
+              18.8,
+              32.066667
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              8.533333,
+              10.0
+            ],
+            [
+              10.033333,
+              11.066667
+            ],
+            [
+              11.1,
+              12.033333
+            ],
+            [
+              12.066667,
+              12.9
+            ]
+          ]
+        },
+        {
+          "text": "Unfolding something",
+          "intervals": [
+            [
+              14.266667,
+              18.766667
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "636ef43203138faa372675f24d229cf8b0d88b6f680edaee40891bbfdc73e2e9",
+      "train_member_sha256": "636ef43203138faa372675f24d229cf8b0d88b6f680edaee40891bbfdc73e2e9",
+      "train_member_size": 23251947
+    },
+    {
+      "id": "video_5461",
+      "publisher_split": "train",
+      "nominal_duration": 31.75373284988654,
+      "queries": [
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              14.885612,
+              15.860065
+            ],
+            [
+              16.229685,
+              17.069731
+            ],
+            [
+              17.372148,
+              18.14499
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              26.814263,
+              28.359947
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              5.342691,
+              12.46628
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              21.337164,
+              22.479626
+            ],
+            [
+              23.084459,
+              23.622089
+            ],
+            [
+              24.529338,
+              25.335782
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              18.649017,
+              21.26996
+            ],
+            [
+              22.580432,
+              23.28607
+            ],
+            [
+              23.857302,
+              24.56294
+            ]
+          ]
+        },
+        {
+          "text": "Unplugging something from something",
+          "intervals": [
+            [
+              12.600687,
+              13.575141
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "38f0bed02f12a6da33d6d7ff5320d6c3c5b25c921c152d001b90ad80715f4e1d",
+      "train_member_sha256": "38f0bed02f12a6da33d6d7ff5320d6c3c5b25c921c152d001b90ad80715f4e1d",
+      "train_member_size": 18172720
+    },
+    {
+      "id": "video_8969",
+      "publisher_split": "train",
+      "nominal_duration": 33.748810221439186,
+      "queries": [
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              23.320994,
+              24.52036
+            ],
+            [
+              25.553146,
+              26.719196
+            ],
+            [
+              27.885246,
+              29.01798
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              15.158646,
+              21.48863
+            ]
+          ]
+        },
+        {
+          "text": "Working on a computer",
+          "intervals": [
+            [
+              33.082496,
+              33.715495
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              0.0,
+              4.830777
+            ],
+            [
+              4.864093,
+              9.195135
+            ],
+            [
+              9.228451,
+              14.858805
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "c9b2bca565acdebfe793645bdef3e93f87388b097102c2eebe98c4e2fe085212",
+      "train_member_sha256": "c9b2bca565acdebfe793645bdef3e93f87388b097102c2eebe98c4e2fe085212",
+      "train_member_size": 14941967
+    },
+    {
+      "id": "video_6677",
+      "publisher_split": "train",
+      "nominal_duration": 30.263566807126388,
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              16.7167,
+              17.7177
+            ],
+            [
+              17.784433,
+              18.284933
+            ],
+            [
+              18.351667,
+              18.952267
+            ],
+            [
+              18.985633,
+              19.652967
+            ]
+          ]
+        },
+        {
+          "text": "Juggling something",
+          "intervals": [
+            [
+              2.335667,
+              6.539867
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              20.954267,
+              21.6216
+            ],
+            [
+              22.2222,
+              23.2232
+            ],
+            [
+              23.790433,
+              24.9249
+            ],
+            [
+              25.5255,
+              26.393033
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              6.9069,
+              16.082733
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "7d53481254d8be8dd700c229f6794a6828a854a9964d46477dd8afa1b48cc508",
+      "train_member_sha256": "7d53481254d8be8dd700c229f6794a6828a854a9964d46477dd8afa1b48cc508",
+      "train_member_size": 17879120
+    }
+  ],
+  "train_range_bytes": 74622492,
+  "train_zip_size": 28404087974
+}

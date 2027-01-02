@@ -4,7 +4,6 @@ export interface CameraDevice {
   readonly deviceId: string;
   readonly label: string;
 }
-
 export interface UseCameraDevicesResult {
   readonly devices: readonly CameraDevice[];
   readonly isLoading: boolean;
@@ -16,64 +15,35 @@ export function useCameraDevices(): UseCameraDevicesResult {
   const [devices, setDevices] = useState<readonly CameraDevice[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-
-  // Enumerate video input devices, requesting camera access first for labels
-  const enumerateDevices = useCallback(async (): Promise<void> => {
-    setIsLoading(true);
-    setError(null);
-
+  // Passive discovery never opens a camera. A user-triggered refresh can request
+  // permission for device names, and releases the short probe stream immediately.
+  const enumerate = useCallback(async (requestPermission = false) => {
+    setIsLoading(true); setError(null);
     try {
-      try {
-        await navigator.mediaDevices.getUserMedia({ video: true });
-      } catch (err) {
-        if (
-          err instanceof Error &&
-          (err.name === "NotAllowedError" || err.name === "NotFoundError")
-        ) {
-          setError("Camera access denied or no cameras available");
-          setDevices([]);
-          setIsLoading(false);
-          return;
-        }
-        throw err;
+      if (!navigator.mediaDevices?.enumerateDevices) {
+        setDevices([]); setError("Camera discovery needs a secure browser context."); return;
       }
-
-      const allDevices = await navigator.mediaDevices.enumerateDevices();
-      const videoDevices = allDevices
-        .filter((d) => d.kind === "videoinput")
-        .map((d) => ({
-          deviceId: d.deviceId,
-          label: d.label || `Camera ${d.deviceId.slice(0, 8)}`,
-        }));
-
-      setDevices(videoDevices);
-      setError(videoDevices.length === 0 ? "No cameras found" : null);
+      if (requestPermission) {
+        const probe = await navigator.mediaDevices.getUserMedia({ video: true, audio: false });
+        try { /* Permission has been granted; labels can now be enumerated. */ }
+        finally { probe.getTracks().forEach(track => track.stop()); }
+      }
+      const all = await navigator.mediaDevices.enumerateDevices();
+      const video = all.filter(d => d.kind === "videoinput" && d.deviceId)
+        .map(d => ({ deviceId: d.deviceId, label: d.label || `Camera ${d.deviceId.slice(0, 8)}` }));
+      setDevices(video);
+      if (video.length === 0) setError("No camera discovered. Use Refresh devices to grant access.");
     } catch (err) {
+      setError(err instanceof Error ? err.message : "Failed to enumerate devices");
       setDevices([]);
-      setError(
-        err instanceof Error ? err.message : "Failed to enumerate devices"
-      );
-    } finally {
-      setIsLoading(false);
-    }
+    } finally { setIsLoading(false); }
   }, []);
-
   useEffect(() => {
-    void enumerateDevices();
-
-    // Handle dynamic device changes
-    const handleDeviceChange = () => void enumerateDevices();
-    navigator.mediaDevices.addEventListener("devicechange", handleDeviceChange);
-
-    return () => {
-      navigator.mediaDevices.removeEventListener("devicechange", handleDeviceChange);
-    };
-  }, [enumerateDevices]);
-
-  return {
-    devices,
-    isLoading,
-    error,
-    refreshDevices: enumerateDevices,
-  };
+    void enumerate();
+    const change = () => { void enumerate(); };
+    navigator.mediaDevices?.addEventListener("devicechange", change);
+    return () => navigator.mediaDevices?.removeEventListener("devicechange", change);
+  }, [enumerate]);
+  const refreshDevices = useCallback(() => enumerate(true), [enumerate]);
+  return { devices, isLoading, error, refreshDevices };
 }

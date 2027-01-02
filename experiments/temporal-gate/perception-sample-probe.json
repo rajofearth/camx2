@@ -1,0 +1,331 @@
+{
+  "status": "loader_only_no_train",
+  "source": "https://github.com/google-deepmind/perception_test",
+  "license": "CC BY 4.0",
+  "split_counts": {
+    "train": 4,
+    "valid": 4,
+    "test": 0
+  },
+  "selected": [
+    {
+      "id": "video_10993",
+      "publisher_split": "train",
+      "nominal_duration": 33.70655488340066,
+      "queries": [
+        {
+          "text": "Clapping hands",
+          "intervals": [
+            [
+              0.371515,
+              1.89135
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              18.541983,
+              31.038401
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              17.292341,
+              18.238016
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.533058,
+              4.390633
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              7.464077,
+              14.995702
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.52573,
+              6.619724
+            ],
+            [
+              15.941377,
+              16.887052
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "9ccfbf39dade7e6108b610e37eb7d478a3b5ad5463d169dfd3ad69dbbfd1921b",
+      "sample_member_size": 91078692,
+      "train_member_sha256": "9ccfbf39dade7e6108b610e37eb7d478a3b5ad5463d169dfd3ad69dbbfd1921b",
+      "train_member_size": 91078692
+    },
+    {
+      "id": "video_2564",
+      "publisher_split": "train",
+      "nominal_duration": 31.753743770148283,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              29.182726,
+              30.117642
+            ]
+          ]
+        },
+        {
+          "text": "Cutting something with something",
+          "intervals": [
+            [
+              6.243901,
+              14.090515
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              0.267119,
+              5.776443
+            ],
+            [
+              6.177122,
+              14.023736
+            ],
+            [
+              14.557973,
+              21.83696
+            ],
+            [
+              26.478148,
+              29.149336
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              28.548319,
+              31.720354
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.10017,
+              0.901526
+            ],
+            [
+              25.643402,
+              26.444759
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              15.659838,
+              23.506452
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              1.135255,
+              5.208816
+            ],
+            [
+              26.511538,
+              28.514929
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "43aa9f4c7eec12c0599c915fc3e6fe29b8825bc1c9d09ebe5ad96d4082b55950",
+      "sample_member_size": 36790707
+    },
+    {
+      "id": "video_874",
+      "publisher_split": "train",
+      "nominal_duration": 35.05883342757111,
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              21.413584,
+              26.817643
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              8.477618,
+              10.50414
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              19.319511,
+              26.412339
+            ],
+            [
+              32.89721,
+              35.025058
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.675507,
+              2.634479
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              10.402814,
+              19.116859
+            ],
+            [
+              29.789876,
+              32.627007
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.465602,
+              7.126603
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              27.459375,
+              29.317021
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "208eb2914766296d4af10361c3683381d330480b9edb5fbff20238740af18a0e",
+      "sample_member_size": 6377635
+    },
+    {
+      "id": "video_3501",
+      "publisher_split": "train",
+      "nominal_duration": 34.956356650129955,
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              17.861399,
+              20.127397
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              33.856681,
+              34.923033
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              29.124743,
+              34.923033
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.266588,
+              4.032144
+            ],
+            [
+              21.060455,
+              22.493366
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              7.764377,
+              17.794752
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.66588,
+              7.297848
+            ],
+            [
+              21.726925,
+              31.324095
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "sample_member_sha256": "8de619c6bc3ae7b7f676b3d33fba85b954a69a544c4245bf3b3282ec380a4d16",
+      "sample_member_size": 18717639
+    }
+  ],
+  "train_zip_size": 28404087974,
+  "train_zip_member_count": 2184,
+  "train_range_bytes": 91630726
+}

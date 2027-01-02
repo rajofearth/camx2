@@ -1,0 +1,819 @@
+{
+  "status": "fit-only expansion, coverage gating, and diagnostic optimization; no held evaluation or release",
+  "base_source_commit": "b5482ab0b43f0fe7e4a78de19993bb74769d3899",
+  "manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+  "encoder_sha256": "a80dc024028d5c89d8bcf5582476c8c744a63b44606cd5a1a293ff57ec170856",
+  "frozen_fit_total": 96,
+  "frozen_held_total": 20,
+  "held_opened": 0,
+  "distinct_cameras": 12,
+  "provider_good_intervals_all_labels": 2325,
+  "distinct_source_sha256": 42,
+  "batch6": {
+    "planned": [
+      {
+        "clip": "2018-03-09.10-10-01.10-15-01.hospital.G301",
+        "source_bytes": 101995076,
+        "group": "2018-03-09/G301",
+        "provider_empty": true,
+        "review_requested": true
+      },
+      {
+        "clip": "2018-03-11.14-10-08.14-15-08.hospital.G301",
+        "source_bytes": 120827506,
+        "group": "2018-03-11/G301",
+        "provider_empty": true,
+        "review_requested": true
+      },
+      {
+        "clip": "2018-03-05.13-15-00.13-20-00.school.G330",
+        "source_bytes": 138097612,
+        "group": "2018-03-05/G330",
+        "provider_empty": true,
+        "review_requested": true
+      },
+      {
+        "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+        "source_bytes": 191633522,
+        "group": "2018-03-12/G505",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+        "source_bytes": 107958740,
+        "group": "2018-03-12/G639",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-11.14-10-01.14-15-01.school.G639",
+        "source_bytes": 178466648,
+        "group": "2018-03-11/G639",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-11.16-15-00.16-20-00.school.G639",
+        "source_bytes": 168051216,
+        "group": "2018-03-11/G639",
+        "provider_empty": false,
+        "review_requested": false
+      }
+    ],
+    "completed": [
+      {
+        "clip": "2018-03-09.10-10-01.10-15-01.hospital.G301",
+        "group": "2018-03-09/G301",
+        "source_bytes": 101995076,
+        "decoded_native_frames": 9000,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 5427290,
+        "source_sha256": "ec2f2a9e3b31499ac114f1fb7d8d1829b8e5b0807050cee89a9c60056b1295b6",
+        "cache_sha256": "29e555c4e78d260730f8eee9de2380e428adbc90337d637b7322d4a832893c6b"
+      },
+      {
+        "clip": "2018-03-11.14-10-08.14-15-08.hospital.G301",
+        "group": "2018-03-11/G301",
+        "source_bytes": 120827506,
+        "decoded_native_frames": 9000,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 5405575,
+        "source_sha256": "649dd7aa553c5b01bfe2a362d4f23559e17fa1a1fa58ac563f091735278fd7d8",
+        "cache_sha256": "13007faa46c21e732e685ccc444988aa5191f9d675a0508aa19e8104a29a927c"
+      },
+      {
+        "clip": "2018-03-05.13-15-00.13-20-00.school.G330",
+        "group": "2018-03-05/G330",
+        "source_bytes": 138097612,
+        "decoded_native_frames": 9009,
+        "actual_sample_pts": 1126,
+        "valid_anchors": 297,
+        "cache_bytes": 5649797,
+        "source_sha256": "bf7c4ccfd249c36cd3d9ee0e4bc5702d80b75f724f9f209773dac51ffad33c44",
+        "cache_sha256": "f07654c575b0e8f9bf709bc84a8a9c255375e5f7ef9b63e07442c6269a626de5"
+      },
+      {
+        "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+        "group": "2018-03-12/G505",
+        "source_bytes": 191633522,
+        "decoded_native_frames": 9002,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 5664169,
+        "source_sha256": "66b9a1f3c7fbacfd87ebf1efd545e6ecfc6e090df39bd44acf6f9a74b83c6934",
+        "cache_sha256": "3d0578e3e4b185303521e39a7a0c9f000549e0e2348b3cd669cf6b0c54435292"
+      },
+      {
+        "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+        "group": "2018-03-12/G639",
+        "source_bytes": 107958740,
+        "decoded_native_frames": 9000,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 3104410,
+        "source_sha256": "321ae898cc7c0d3bfb042ce45672df2091697fb94ea16650b22fb01726ddcade",
+        "cache_sha256": "00bba679d100b669b616e2efa62491912fd6d26f64c9a8dabf8a81f15bae6633"
+      },
+      {
+        "clip": "2018-03-11.14-10-01.14-15-01.school.G639",
+        "group": "2018-03-11/G639",
+        "source_bytes": 178466648,
+        "decoded_native_frames": 9001,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 3140664,
+        "source_sha256": "e44202b48d48316889074f327be73472bc5ee49219ffd0261b841228f87ebab2",
+        "cache_sha256": "6ea280d373fcc600fc6c836b6a6df50e56c6ace29f393876b260afcc10fb97fb"
+      },
+      {
+        "clip": "2018-03-11.16-15-00.16-20-00.school.G639",
+        "group": "2018-03-11/G639",
+        "source_bytes": 168051216,
+        "decoded_native_frames": 9001,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 3129561,
+        "source_sha256": "7aabb8a38fef64db6da66f10a5a6a3a34eed0f3a0cef66560b4dc0664360b82f",
+        "cache_sha256": "41358544a554aecc9db69c0a03053a03a19f574dbcea4b0f4cbf83ed80d81cbe"
+      }
+    ],
+    "failures": [],
+    "wall_s": 661.46841
+  },
+  "batch7": {
+    "planned": [
+      {
+        "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+        "source_bytes": 218551588,
+        "group": "2018-03-12/G330",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-09.10-15-00.10-20-00.school.G419",
+        "source_bytes": 102712734,
+        "group": "2018-03-09/G419",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-11.17-10-08.17-15-08.bus.G340",
+        "source_bytes": 143939990,
+        "group": "2018-03-11/G340",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-05.14-00-00.14-05-00.school.G421",
+        "source_bytes": 130549998,
+        "group": "2018-03-05/G421",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+        "source_bytes": 185677304,
+        "group": "2018-03-12/G299",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-09.10-40-00.10-45-00.school.G421",
+        "source_bytes": 121686036,
+        "group": "2018-03-09/G421",
+        "provider_empty": false,
+        "review_requested": false
+      },
+      {
+        "clip": "2018-03-11.13-50-01.13-55-01.admin.G329",
+        "source_bytes": 143159978,
+        "group": "2018-03-11/G329",
+        "provider_empty": false,
+        "review_requested": false
+      }
+    ],
+    "completed": [
+      {
+        "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+        "group": "2018-03-12/G330",
+        "source_bytes": 218551588,
+        "decoded_native_frames": 9009,
+        "actual_sample_pts": 1126,
+        "valid_anchors": 297,
+        "cache_bytes": 5667242,
+        "source_sha256": "562f09e2fe07883d6d82d07cf41eeb00bb8d19ef9aa1f2737d4d068a819328cf",
+        "cache_sha256": "72a50743bcdc98b266088c53b866da57ad421a3c47457d8749f2ed65871c4db1"
+      },
+      {
+        "clip": "2018-03-09.10-15-00.10-20-00.school.G419",
+        "group": "2018-03-09/G419",
+        "source_bytes": 102712734,
+        "decoded_native_frames": 9001,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 5623947,
+        "source_sha256": "30d2cab4682aff4fdb56d7d4f9813e09f38a83e80e58ea428c16755d7ace7632",
+        "cache_sha256": "ffb1be3e84e1238937c01f543a301f8b1f13af27e0f8485aae3711740b3527c0"
+      },
+      {
+        "clip": "2018-03-11.17-10-08.17-15-08.bus.G340",
+        "group": "2018-03-11/G340",
+        "source_bytes": 143939990,
+        "decoded_native_frames": 9006,
+        "actual_sample_pts": 1126,
+        "valid_anchors": 297,
+        "cache_bytes": 5440196,
+        "source_sha256": "d6e3fdf6d85fee544fd5806ad0de79f002a4879fbeb534392ec4102cb8f288c9",
+        "cache_sha256": "23b1d2bf3b172182d8cdbdaed49d88d89ea96f99d1a443b1841de61e60914519"
+      },
+      {
+        "clip": "2018-03-05.14-00-00.14-05-00.school.G421",
+        "group": "2018-03-05/G421",
+        "source_bytes": 130549998,
+        "decoded_native_frames": 9002,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 5629925,
+        "source_sha256": "dad32a9a55ed154e90263963dbb7e8f3257354dedd0104fd9cad32125633189b",
+        "cache_sha256": "1123dbd52957014ac80a00815718fc285b34ab44032f098cedbeafc481cbbb60"
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+        "group": "2018-03-12/G299",
+        "source_bytes": 185677304,
+        "decoded_native_frames": 9008,
+        "actual_sample_pts": 1126,
+        "valid_anchors": 297,
+        "cache_bytes": 5638760,
+        "source_sha256": "3a93389d23a82512c442c34bd75ab84cf2a72bf020c397ad79fabd7d5222356f",
+        "cache_sha256": "9c4597c9e234d3578146115f14ac406d4fefb7c1574bc04db2abdcc66fca16fc"
+      },
+      {
+        "clip": "2018-03-09.10-40-00.10-45-00.school.G421",
+        "group": "2018-03-09/G421",
+        "source_bytes": 121686036,
+        "decoded_native_frames": 9002,
+        "actual_sample_pts": 1125,
+        "valid_anchors": 297,
+        "cache_bytes": 5563762,
+        "source_sha256": "69f8bf802cff1cfae9a8ad4fa6be7f8608a04b54b62ccdce12712797d64f707f",
+        "cache_sha256": "f2883231a8d622d11338198e91d568a8aa3e352271517c6f25730eea5a197535"
+      },
+      {
+        "clip": "2018-03-11.13-50-01.13-55-01.admin.G329",
+        "group": "2018-03-11/G329",
+        "source_bytes": 143159978,
+        "decoded_native_frames": 9005,
+        "actual_sample_pts": 1126,
+        "valid_anchors": 297,
+        "cache_bytes": 5566594,
+        "source_sha256": "75f460c46e21ae862c14f5df500da64fdead7a47af13549c07b71fb283c1719f",
+        "cache_sha256": "b089094a34be358f8af0faedd5993ab2fc84af374e6edf2ab473f73ff9c2387a"
+      }
+    ],
+    "failures": [],
+    "wall_s": 858.796282
+  },
+  "sum_new_ingest_wall_s": 1457.9449406380008,
+  "new_source_timings": [
+    [
+      "2018-03-09.10-10-01.10-15-01.hospital.G301",
+      61.92493093101075
+    ],
+    [
+      "2018-03-11.14-10-08.14-15-08.hospital.G301",
+      168.1540907890012
+    ],
+    [
+      "2018-03-05.13-15-00.13-20-00.school.G330",
+      64.25845614200807
+    ],
+    [
+      "2018-03-12.11-10-00.11-15-00.bus.G505",
+      94.35810778100858
+    ],
+    [
+      "2018-03-12.10-00-01.10-05-01.school.G639",
+      83.83125273798942
+    ],
+    [
+      "2018-03-11.14-10-01.14-15-01.school.G639",
+      73.6321756959951
+    ],
+    [
+      "2018-03-11.16-15-00.16-20-00.school.G639",
+      84.84223921800731
+    ],
+    [
+      "2018-03-12.10-10-00.10-15-00.school.G330",
+      128.72614310399513
+    ],
+    [
+      "2018-03-09.10-15-00.10-20-00.school.G419",
+      157.55217238000478
+    ],
+    [
+      "2018-03-11.17-10-08.17-15-08.bus.G340",
+      87.91080888500437
+    ],
+    [
+      "2018-03-05.14-00-00.14-05-00.school.G421",
+      109.24722192398622
+    ],
+    [
+      "2018-03-12.11-05-00.11-10-00.school.G299",
+      114.40141847598716
+    ],
+    [
+      "2018-03-09.10-40-00.10-45-00.school.G421",
+      119.78199484199286
+    ],
+    [
+      "2018-03-11.13-50-01.13-55-01.admin.G329",
+      109.3239277320099
+    ]
+  ],
+  "reviewed_new_absence": [
+    {
+      "clip": "2018-03-09.10-10-01.10-15-01.hospital.G301",
+      "role": "fit",
+      "group": "2018-03-09/G301",
+      "source_sha256": "ec2f2a9e3b31499ac114f1fb7d8d1829b8e5b0807050cee89a9c60056b1295b6",
+      "cache_sha256": "29e555c4e78d260730f8eee9de2380e428adbc90337d637b7322d4a832893c6b",
+      "resolution": "192x112",
+      "reviewer": "assistant visual review of each actual sampled frame, not human review",
+      "intervals": [
+        {
+          "first": 30.2,
+          "last": 39.8,
+          "actual_samples": 37,
+          "accepted": true,
+          "decision": "Two parked vehicles remain stationary; no visible persons or supported event activity in observed samples. Sampled anchor-local only."
+        },
+        {
+          "first": 150.2,
+          "last": 159.8,
+          "actual_samples": 37,
+          "accepted": true,
+          "decision": "Parked vehicles remain stationary; no visible persons or supported event activity in observed samples. Sampled anchor-local only."
+        }
+      ]
+    },
+    {
+      "clip": "2018-03-11.14-10-08.14-15-08.hospital.G301",
+      "role": "fit",
+      "group": "2018-03-11/G301",
+      "source_sha256": "649dd7aa553c5b01bfe2a362d4f23559e17fa1a1fa58ac563f091735278fd7d8",
+      "cache_sha256": "13007faa46c21e732e685ccc444988aa5191f9d675a0508aa19e8104a29a927c",
+      "resolution": "192x112",
+      "reviewer": "assistant visual review of each actual sampled frame, not human review",
+      "intervals": [
+        {
+          "first": 30.2,
+          "last": 39.8,
+          "actual_samples": 37,
+          "accepted": true,
+          "decision": "Empty visible service driveway, closed garage doors, no people or moving vehicles in observed samples. Sampled anchor-local only."
+        },
+        {
+          "first": 150.2,
+          "last": 159.8,
+          "actual_samples": 37,
+          "accepted": true,
+          "decision": "Empty visible service driveway, no supported class activity in observed samples. Sampled anchor-local only."
+        }
+      ]
+    },
+    {
+      "clip": "2018-03-05.13-15-00.13-20-00.school.G330",
+      "role": "fit",
+      "group": "2018-03-05/G330",
+      "source_sha256": "bf7c4ccfd249c36cd3d9ee0e4bc5702d80b75f724f9f209773dac51ffad33c44",
+      "cache_sha256": "f07654c575b0e8f9bf709bc84a8a9c255375e5f7ef9b63e07442c6269a626de5",
+      "resolution": "192x112",
+      "reviewer": "assistant visual review of each actual sampled frame, not human review",
+      "intervals": [
+        {
+          "first": 30.2,
+          "last": 39.8,
+          "actual_samples": 37,
+          "accepted": true,
+          "decision": "Empty visible gym floor and bleachers; stationary folding chair, no visible people or vehicles. Sampled anchor-local restriction only."
+        },
+        {
+          "first": 150.2,
+          "last": 159.8,
+          "actual_samples": 37,
+          "accepted": true,
+          "decision": "Empty visible gym floor and bleachers; stationary chair, no visible supported action. Sampled anchor-local restriction only."
+        }
+      ]
+    }
+  ],
+  "fit42": {
+    "status": "fit-only pilot, not eligible for held evaluation or release",
+    "manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+    "encoder_sha256": "a80dc024028d5c89d8bcf5582476c8c744a63b44606cd5a1a293ff57ec170856",
+    "weights_sha256": "16b3daee83feaa6195a3dc8c8cb679d74d220761700c8a9e9420645f26095172",
+    "weights_bytes": 114798,
+    "parameters": 26271,
+    "wall_s": 51.84532024600776,
+    "peak_rss_kib": 694436,
+    "counts": {
+      "clips": 42,
+      "groups": 38,
+      "native_frames": 378108,
+      "actual_sample_pts": 47262,
+      "actual_anchors": 12473,
+      "source_bytes": 5782912224,
+      "cache_bytes": 219147894,
+      "per_class": {
+        "person_closes_vehicle_door": {
+          "provider_intervals": 17,
+          "observed_intervals": 17,
+          "positive_groups": 7,
+          "positive_anchors": 35,
+          "reviewed_negative_anchors": 95,
+          "reviewed_negative_groups": 10,
+          "provisional_support": false
+        },
+        "person_enters_scene_through_structure": {
+          "provider_intervals": 265,
+          "observed_intervals": 264,
+          "positive_groups": 20,
+          "positive_anchors": 461,
+          "reviewed_negative_anchors": 95,
+          "reviewed_negative_groups": 10,
+          "provisional_support": true
+        },
+        "person_enters_vehicle": {
+          "provider_intervals": 15,
+          "observed_intervals": 15,
+          "positive_groups": 6,
+          "positive_anchors": 80,
+          "reviewed_negative_anchors": 95,
+          "reviewed_negative_groups": 10,
+          "provisional_support": false
+        },
+        "person_opens_vehicle_door": {
+          "provider_intervals": 16,
+          "observed_intervals": 16,
+          "positive_groups": 7,
+          "positive_anchors": 35,
+          "reviewed_negative_anchors": 95,
+          "reviewed_negative_groups": 10,
+          "provisional_support": false
+        },
+        "person_talks_to_person": {
+          "provider_intervals": 308,
+          "observed_intervals": 308,
+          "positive_groups": 23,
+          "positive_anchors": 2761,
+          "reviewed_negative_anchors": 95,
+          "reviewed_negative_groups": 10,
+          "provisional_support": true
+        },
+        "vehicle_turns_right": {
+          "provider_intervals": 39,
+          "observed_intervals": 38,
+          "positive_groups": 10,
+          "positive_anchors": 146,
+          "reviewed_negative_anchors": 95,
+          "reviewed_negative_groups": 10,
+          "provisional_support": false
+        }
+      }
+    },
+    "metrics": [
+      {
+        "epoch": 1,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 2.6640191617466153,
+        "parts": {
+          "presence": 0.6901278850578126,
+          "endpoints": 0.7551327255510148,
+          "direct": 1.0256855111746561,
+          "overlap": 0.5018727970974786,
+          "spatial": 4.3092765013376875,
+          "clip": 0.5787784457206726
+        }
+      },
+      {
+        "epoch": 2,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 2.40384997072674,
+        "parts": {
+          "presence": 0.6260046369972683,
+          "endpoints": 0.5624096304887817,
+          "direct": 0.9302231889395487,
+          "overlap": 0.4857610052540189,
+          "spatial": 4.111189229147775,
+          "clip": 0.521950245258354
+        }
+      },
+      {
+        "epoch": 3,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 2.2371625297126316,
+        "parts": {
+          "presence": 0.5391822922087851,
+          "endpoints": 0.5484124485935483,
+          "direct": 0.8691927013652665,
+          "overlap": 0.4691798580544336,
+          "spatial": 3.978399628684634,
+          "clip": 0.4655434439579646
+        }
+      },
+      {
+        "epoch": 4,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 2.1023598242373693,
+        "parts": {
+          "presence": 0.4955997443979695,
+          "endpoints": 0.5288272835314274,
+          "direct": 0.7355899285702479,
+          "overlap": 0.4394305021989913,
+          "spatial": 3.9002672831217446,
+          "clip": 0.45409274881794337
+        }
+      },
+      {
+        "epoch": 5,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 1.9844055303505488,
+        "parts": {
+          "presence": 0.44413820033272106,
+          "endpoints": 0.5008117270966371,
+          "direct": 0.6842829645389602,
+          "overlap": 0.42968894683179404,
+          "spatial": 3.847670907065982,
+          "clip": 0.39235798872652505
+        }
+      },
+      {
+        "epoch": 6,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 1.9879680059495426,
+        "parts": {
+          "presence": 0.4659628130140759,
+          "endpoints": 0.4982221410388038,
+          "direct": 0.6560459211468697,
+          "overlap": 0.4288460598105476,
+          "spatial": 3.8052197694778442,
+          "clip": 0.4025930967181921
+        }
+      },
+      {
+        "epoch": 7,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 1.8914870612678074,
+        "parts": {
+          "presence": 0.4333356873442729,
+          "endpoints": 0.48055928324659664,
+          "direct": 0.5872376650749218,
+          "overlap": 0.41240228641600835,
+          "spatial": 3.7764056637173606,
+          "clip": 0.34658273149813923
+        }
+      },
+      {
+        "epoch": 8,
+        "optimizer_steps": 42,
+        "mean_fit_loss": 1.9828535339662008,
+        "parts": {
+          "presence": 0.4787730191435133,
+          "endpoints": 0.4837266620958135,
+          "direct": 0.6585502997040749,
+          "overlap": 0.4307926573923656,
+          "spatial": 3.748477822258359,
+          "clip": 0.3995455702145894
+        }
+      }
+    ],
+    "source_cache_ids": [
+      {
+        "clip": "2018-03-05.13-10-00.13-15-00.bus.G340",
+        "source_sha256": "6c369788c1da0d8d76440ad1185ca34d3063190b1ecd384c6ee3392f5be45853",
+        "cache_sha256": "52736682ce8209c8bfeb0b44bc8fb65e6f71708a51e3cc8fdf9bb274679045b8"
+      },
+      {
+        "clip": "2018-03-05.13-15-00.13-20-00.school.G330",
+        "source_sha256": "bf7c4ccfd249c36cd3d9ee0e4bc5702d80b75f724f9f209773dac51ffad33c44",
+        "cache_sha256": "f07654c575b0e8f9bf709bc84a8a9c255375e5f7ef9b63e07442c6269a626de5"
+      },
+      {
+        "clip": "2018-03-05.13-20-01.13-25-00.bus.G505",
+        "source_sha256": "9db1f1989fd44c9bf782fcd571f4703533cab63299d5cf95851a04c0eec04f4d",
+        "cache_sha256": "2e42ea00558abcf33c8864406ff533219221000e215341f3ff7ee8273e9150fd"
+      },
+      {
+        "clip": "2018-03-05.14-00-00.14-05-00.school.G421",
+        "source_sha256": "dad32a9a55ed154e90263963dbb7e8f3257354dedd0104fd9cad32125633189b",
+        "cache_sha256": "1123dbd52957014ac80a00815718fc285b34ab44032f098cedbeafc481cbbb60"
+      },
+      {
+        "clip": "2018-03-05.14-05-01.14-10-01.school.G419",
+        "source_sha256": "a951fae6e6f3debfb16e4b43194b82f6eb32ea85ffa0f3b5507ab8526cf44159",
+        "cache_sha256": "bf892e4a544d6e9f557032b926e6439193a3e1c637303ec8033c08e8dde576fe"
+      },
+      {
+        "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+        "source_sha256": "9f2c07027730921c1484cddbce488446aa98c1a9cb9c24dad0ea517f126dc93e",
+        "cache_sha256": "8c482da79e4eee0f82e5d54443d7234d5fc0dcbacb1825200977853260c528b9"
+      },
+      {
+        "clip": "2018-03-09.10-10-01.10-15-01.hospital.G301",
+        "source_sha256": "ec2f2a9e3b31499ac114f1fb7d8d1829b8e5b0807050cee89a9c60056b1295b6",
+        "cache_sha256": "29e555c4e78d260730f8eee9de2380e428adbc90337d637b7322d4a832893c6b"
+      },
+      {
+        "clip": "2018-03-09.10-15-00.10-20-00.bus.G331",
+        "source_sha256": "d782b3efec1a60241a59828951d57d28b81e9529f2bd559f8a008f79d5873b3c",
+        "cache_sha256": "5412e044d6d0c3f3070eca19b272ede7c6c266d69aeba7a1d8deaa3e49c00886"
+      },
+      {
+        "clip": "2018-03-09.10-15-00.10-20-00.school.G419",
+        "source_sha256": "30d2cab4682aff4fdb56d7d4f9813e09f38a83e80e58ea428c16755d7ace7632",
+        "cache_sha256": "ffb1be3e84e1238937c01f543a301f8b1f13af27e0f8485aae3711740b3527c0"
+      },
+      {
+        "clip": "2018-03-09.10-20-00.10-25-00.school.G299",
+        "source_sha256": "a8df02f0824f53562b9d55c250e36d591dba42006c91b9ba408c6eec5dd7f75a",
+        "cache_sha256": "6758d6371e4bc4e9eb12941f880a84c40425eed35b0f33a3d405f965c423fb22"
+      },
+      {
+        "clip": "2018-03-09.10-35-00.10-39-59.school.G330",
+        "source_sha256": "8eca2cb67e2935d2c354f56cd4ad31814dc4483bdac9d67f9aec2046710faa75",
+        "cache_sha256": "653542e6f173c48058612d7f33676f078c1d1070532a64435131b4406c8e77be"
+      },
+      {
+        "clip": "2018-03-09.10-40-00.10-45-00.school.G421",
+        "source_sha256": "69f8bf802cff1cfae9a8ad4fa6be7f8608a04b54b62ccdce12712797d64f707f",
+        "cache_sha256": "f2883231a8d622d11338198e91d568a8aa3e352271517c6f25730eea5a197535"
+      },
+      {
+        "clip": "2018-03-09.10-40-00.10-45-00.school.G639",
+        "source_sha256": "29c9d811dfa9974305ee0a1c5563c8fcf138f140eedb15a148f8e4d2179f4780",
+        "cache_sha256": "1fb5ca816174d2ff76a0eb913e18c4091f56e4ac6c33eb29a40eebe6a59026ce"
+      },
+      {
+        "clip": "2018-03-09.10-40-01.10-45-01.admin.G329",
+        "source_sha256": "a0770c152c04e09403d916ecd468a0460a4a65256e35f22bca1fd07a10e832d4",
+        "cache_sha256": "64253364f371073e4d3bb5e0d92714cdf690f37da17343c1c7a92c3571c91d67"
+      },
+      {
+        "clip": "2018-03-09.10-40-01.10-45-01.bus.G340",
+        "source_sha256": "7819a74a6c4e089dcf80d834de58366fefd779105f327538df3dc691fc06cba8",
+        "cache_sha256": "51d908df6125ee26f3bf4e70c818c2ddf5375c190ff96cfa81ff61a4fc549756"
+      },
+      {
+        "clip": "2018-03-09.10-40-01.10-45-01.school.G638",
+        "source_sha256": "efd1a3fbbf948b1f1b41ef56254c854ec9a95f383ce3a0de6bd4a93fcebec735",
+        "cache_sha256": "7103a475af948c6c7fd48e0aebc8f491d154381f823669c5675d64e27f3754a0"
+      },
+      {
+        "clip": "2018-03-11.11-25-00.11-30-00.school.G419",
+        "source_sha256": "d6e4bd7fa80c79038e801518f7a1665791a3c3777b6cada5522dfd795fd4c8b6",
+        "cache_sha256": "31feb66bbe4e74deb1a58778a394df0c36fe1c645b223617ee497fd7a2256b08"
+      },
+      {
+        "clip": "2018-03-11.11-35-01.11-40-01.bus.G505",
+        "source_sha256": "8bb2f45f783c9b834093ef2701a8b43ec4a74e79093a056243b906d4c8eb0ea2",
+        "cache_sha256": "648d279474f724e48eb60b8c863b2fa3ed3dc8618f5a8e6cdbbe66759ff67c80"
+      },
+      {
+        "clip": "2018-03-11.13-50-01.13-55-01.admin.G329",
+        "source_sha256": "75f460c46e21ae862c14f5df500da64fdead7a47af13549c07b71fb283c1719f",
+        "cache_sha256": "b089094a34be358f8af0faedd5993ab2fc84af374e6edf2ab473f73ff9c2387a"
+      },
+      {
+        "clip": "2018-03-11.13-55-01.14-00-01.school.G421",
+        "source_sha256": "19664b87727b70c19a7143d9e6a6a6269892ec5385f0659de79b0401c57fb07f",
+        "cache_sha256": "9b837a7b094523e21bfa8c79eb83c0b1631124d333a1f145606c5ccd1edea518"
+      },
+      {
+        "clip": "2018-03-11.14-00-00.14-05-00.school.G299",
+        "source_sha256": "d2ccfe678761e0acb11a29ca84f6a9cced67d49d8a26f838f9240d4352eecb5d",
+        "cache_sha256": "2b4bf5dcb0a18687ebb4979820eca3dae5d2d3e75c5178b99807d4aaeb36df00"
+      },
+      {
+        "clip": "2018-03-11.14-10-01.14-15-01.school.G639",
+        "source_sha256": "e44202b48d48316889074f327be73472bc5ee49219ffd0261b841228f87ebab2",
+        "cache_sha256": "6ea280d373fcc600fc6c836b6a6df50e56c6ace29f393876b260afcc10fb97fb"
+      },
+      {
+        "clip": "2018-03-11.14-10-08.14-15-08.hospital.G301",
+        "source_sha256": "649dd7aa553c5b01bfe2a362d4f23559e17fa1a1fa58ac563f091735278fd7d8",
+        "cache_sha256": "13007faa46c21e732e685ccc444988aa5191f9d675a0508aa19e8104a29a927c"
+      },
+      {
+        "clip": "2018-03-11.14-20-00.14-25-00.school.G638",
+        "source_sha256": "b8b777ec1c5c9811a4378e8850afc51e3424c7620b1c49b23bcb0a6a3a21288c",
+        "cache_sha256": "fdc4d07163cf9d25d79eb0ea521c1962abf4b32831514d45e5c3af1b2641d0ca"
+      },
+      {
+        "clip": "2018-03-11.16-15-00.16-20-00.school.G639",
+        "source_sha256": "7aabb8a38fef64db6da66f10a5a6a3a34eed0f3a0cef66560b4dc0664360b82f",
+        "cache_sha256": "41358544a554aecc9db69c0a03053a03a19f574dbcea4b0f4cbf83ed80d81cbe"
+      },
+      {
+        "clip": "2018-03-11.16-35-00.16-40-00.school.G639",
+        "source_sha256": "24caca00faa5542c11dbe13673c3a2604411b88264f26c454c145624a989dcef",
+        "cache_sha256": "be78a58607827e76e8899a4b687a8aa7f4e9cca746f8b60d4f84d029d2fc18d3"
+      },
+      {
+        "clip": "2018-03-11.17-10-04.17-15-04.school.G300",
+        "source_sha256": "95377fd72f36f09d184e3c0ee1746433d6a7a839d0b7cf4f54f52a8930f9713b",
+        "cache_sha256": "a200bfe516b3fc0d73d6cc5eeea170e76b8d0261ded386cfb885681bc3b7ce2c"
+      },
+      {
+        "clip": "2018-03-11.17-10-08.17-15-08.bus.G340",
+        "source_sha256": "d6e3fdf6d85fee544fd5806ad0de79f002a4879fbeb534392ec4102cb8f288c9",
+        "cache_sha256": "23b1d2bf3b172182d8cdbdaed49d88d89ea96f99d1a443b1841de61e60914519"
+      },
+      {
+        "clip": "2018-03-11.17-15-00.17-20-00.bus.G331",
+        "source_sha256": "0cad176b299a1070d54baaf96d44e60467567b2168bf6897c2d3f53f445fd173",
+        "cache_sha256": "691506e4b47fb1bd60304b87860b6aa4c1464868698912f196a0b53cc1470466"
+      },
+      {
+        "clip": "2018-03-11.17-15-00.17-20-00.school.G330",
+        "source_sha256": "9f78fb18dd528f173acd72ece4d26d9c8a3380bfa644bf4e62a2d75d46e50288",
+        "cache_sha256": "c295d3f42ff0895887653b3591e3854209899b5ce72c0841564d89d3af954fdf"
+      },
+      {
+        "clip": "2018-03-12.10-00-01.10-05-01.school.G639",
+        "source_sha256": "321ae898cc7c0d3bfb042ce45672df2091697fb94ea16650b22fb01726ddcade",
+        "cache_sha256": "00bba679d100b669b616e2efa62491912fd6d26f64c9a8dabf8a81f15bae6633"
+      },
+      {
+        "clip": "2018-03-12.10-05-00.10-10-00.bus.G505",
+        "source_sha256": "2944bdc3eb71bd97c6818654f80560ffe636ecba580ae757d2b787306a0c0ccd",
+        "cache_sha256": "2a87cd99431b006465a54020f03efe5dce9b04772328016f3ce975d65e2be54a"
+      },
+      {
+        "clip": "2018-03-12.10-10-00.10-15-00.school.G330",
+        "source_sha256": "562f09e2fe07883d6d82d07cf41eeb00bb8d19ef9aa1f2737d4d068a819328cf",
+        "cache_sha256": "72a50743bcdc98b266088c53b866da57ad421a3c47457d8749f2ed65871c4db1"
+      },
+      {
+        "clip": "2018-03-12.10-20-01.10-25-01.school.G419",
+        "source_sha256": "acd74d17885a867a53ae2e1519c3825666bd637a1a4b4ce4bfe2d1fbd550c481",
+        "cache_sha256": "0740f17c74c7456fc3120bf40b7b7aeee961d2b07ac58203d56fea01f9c1eef7"
+      },
+      {
+        "clip": "2018-03-12.10-25-00.10-30-00.bus.G331",
+        "source_sha256": "89af8ebb81a91a742b6ed47d4ee009e24a95979acaf90c3dc433ffe1d010429b",
+        "cache_sha256": "3e0f664cdf63fd73a3a8d1c2893933edf318f7904f7b8a0e760940cd159ad1c9"
+      },
+      {
+        "clip": "2018-03-12.10-30-00.10-35-00.school.G638",
+        "source_sha256": "03bda6b2ca832ac0eba7719ed6238664033819b6d1a6092a4b1fdf4871b59cb5",
+        "cache_sha256": "eb222da6fc64fc83b077d12cb7bbff92b267b6e1ca4f756f94e1f64a51e1e6aa"
+      },
+      {
+        "clip": "2018-03-12.10-40-01.10-45-01.school.G639",
+        "source_sha256": "2e0991cdae0c024abae13fff47ee5e6d0e58c5f9f179861671c05b1efe1eefdb",
+        "cache_sha256": "05a26d0d95823df6c84b36b2b7e2ad695c6e9c8f026b754f78d7250dac0f97d8"
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.bus.G340",
+        "source_sha256": "8823980cf68a2f2f9574ccb883aab9de0bf7b52a52ba67265a30b9ad35eeb97a",
+        "cache_sha256": "ec27bc8a6480c5adfc9ebd246101015be75d5cb068e78a82318cf924b6780d32"
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.hospital.G301",
+        "source_sha256": "09c95f120ef09220b68b6f05c00a72d895bbff67bd68c5070104f06147a1c79e",
+        "cache_sha256": "4404cca60784cbda49f50d78bb3674a6ebc610677479e3348ce7bb6a1a94f58d"
+      },
+      {
+        "clip": "2018-03-12.11-05-00.11-10-00.school.G299",
+        "source_sha256": "3a93389d23a82512c442c34bd75ab84cf2a72bf020c397ad79fabd7d5222356f",
+        "cache_sha256": "9c4597c9e234d3578146115f14ac406d4fefb7c1574bc04db2abdcc66fca16fc"
+      },
+      {
+        "clip": "2018-03-12.11-10-00.11-15-00.bus.G505",
+        "source_sha256": "66b9a1f3c7fbacfd87ebf1efd545e6ecfc6e090df39bd44acf6f9a74b83c6934",
+        "cache_sha256": "3d0578e3e4b185303521e39a7a0c9f000549e0e2348b3cd669cf6b0c54435292"
+      },
+      {
+        "clip": "2018-03-12.11-10-00.11-15-00.school.G421",
+        "source_sha256": "58cfab040b9b5523f86bdc143533582b6cae9d7900aad2b2768187622fa3c9c9",
+        "cache_sha256": "41138e86e55dd5d346818785f452e38e8f3afabf8f193c6f82cf8baecc002ad4"
+      }
+    ]
+  },
+  "right_turn_ceiling": {
+    "actual_observed": 38,
+    "remaining_provider_metadata": 11,
+    "frozen_upper_bound": 49,
+    "threshold": 50,
+    "eligible": false
+  },
+  "final_state_dict_verified": true,
+  "all_42_real_fit_forward_outputs_finite": true,
+  "raw_review_artifacts_remaining": 0
+}

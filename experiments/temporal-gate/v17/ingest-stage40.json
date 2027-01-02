@@ -1,0 +1,6648 @@
+{
+  "status": "training_candidates_only",
+  "sources": [
+    {
+      "id": "video_4838",
+      "publisher_split": "train",
+      "nominal_duration": 34.91394493699401,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              16.841236,
+              21.567432
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              34.348133,
+              34.880662
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              3.328307,
+              4.526498
+            ],
+            [
+              4.559781,
+              4.726197
+            ],
+            [
+              4.75948,
+              5.292009
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              21.600716,
+              32.051601
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              5.558273,
+              8.620316
+            ],
+            [
+              16.34199,
+              17.673313
+            ],
+            [
+              23.464568,
+              24.89574
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              1.397889,
+              2.229966
+            ],
+            [
+              2.529514,
+              2.962194
+            ],
+            [
+              21.966829,
+              22.73234
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              32.084884,
+              34.31485
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              29.056124,
+              29.721786
+            ],
+            [
+              30.254315,
+              31.552355
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              27.591669,
+              29.022841
+            ],
+            [
+              29.755069,
+              30.221032
+            ]
+          ]
+        },
+        {
+          "text": "Unplugging something from something",
+          "intervals": [
+            [
+              10.118055,
+              15.177082
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4838.mp4",
+      "source_sha256": "a59320539b7c0641bbdc07a0206b741bea91c97aa154460bfab6935fdb68e6b6",
+      "source_size": 15261265,
+      "indexed_sha256": "de37e1d03dcc9d562d24d70366cbe78830e3a38f85018c073ca6d2adbc6e811a",
+      "samples": 66,
+      "actual_duration": 34.914295,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 103.11537960100031,
+      "pts": [
+        0.0,
+        0.532535,
+        1.065069,
+        1.597604,
+        2.130138,
+        2.662673,
+        3.195207,
+        3.727742,
+        4.260276,
+        4.792811,
+        5.325345,
+        5.85788,
+        6.390414,
+        6.922949,
+        7.455483,
+        7.988018,
+        8.520553,
+        9.053087,
+        9.585622,
+        10.118156,
+        10.650691,
+        11.183225,
+        11.71576,
+        12.248294,
+        12.780829,
+        13.313363,
+        13.845898,
+        14.378432,
+        14.910967,
+        15.443501,
+        15.976036,
+        16.50857,
+        17.041105,
+        17.57364,
+        18.106174,
+        18.638709,
+        19.171243,
+        19.703778,
+        20.236312,
+        20.768847,
+        21.301381,
+        21.833916,
+        22.36645,
+        22.898985,
+        23.431519,
+        23.964054,
+        24.496588,
+        25.029123,
+        25.561658,
+        26.094192,
+        26.626727,
+        27.159261,
+        27.691796,
+        28.22433,
+        28.756865,
+        29.289399,
+        29.821934,
+        30.354468,
+        30.887003,
+        31.419537,
+        31.952072,
+        32.484606,
+        33.017141,
+        33.549675,
+        34.08221,
+        34.614745
+      ],
+      "coverage": {
+        "intervals": 18,
+        "zero_samples": 1,
+        "less_than_two_samples": 7
+      },
+      "cumulative_transfer_bytes": 15419719
+    },
+    {
+      "id": "video_10690",
+      "publisher_split": "train",
+      "nominal_duration": 35.03433304238016,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              26.168232,
+              30.865943
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              5.193947,
+              6.417999
+            ],
+            [
+              7.37739,
+              12.670585
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              31.163685,
+              33.51254
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              33.64487,
+              34.372684
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.54735,
+              3.870649
+            ],
+            [
+              16.905141,
+              20.24647
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to mix",
+          "intervals": [
+            [
+              12.935245,
+              16.475069
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              7.311225,
+              12.670585
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              22.959233,
+              24.050954
+            ],
+            [
+              24.282531,
+              26.068985
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              3.936814,
+              5.127783
+            ],
+            [
+              21.04045,
+              22.859985
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              0.363907,
+              2.580432
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_10690.mp4",
+      "source_sha256": "b331dfeb2734c21dea7fdebc631c1f8fe3eef8fdc920cd2dae1c0600102f1c77",
+      "source_size": 19570431,
+      "indexed_sha256": "d2d4054efb64d39e7d8d5d2706aff7630461d032aad65318057afc0393aff272",
+      "samples": 67,
+      "actual_duration": 35.034903,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 84.51908951299993,
+      "pts": [
+        0.0,
+        0.529328,
+        1.058656,
+        1.587984,
+        2.117312,
+        2.64664,
+        3.175969,
+        3.705297,
+        4.234625,
+        4.763953,
+        5.293281,
+        5.822609,
+        6.351937,
+        6.881265,
+        7.410593,
+        7.939921,
+        8.469249,
+        8.998577,
+        9.527906,
+        10.057234,
+        10.586562,
+        11.11589,
+        11.645218,
+        12.174546,
+        12.703874,
+        13.233202,
+        13.76253,
+        14.291858,
+        14.821186,
+        15.350514,
+        15.879843,
+        16.409171,
+        16.938499,
+        17.467827,
+        17.997155,
+        18.526483,
+        19.055811,
+        19.585139,
+        20.114467,
+        20.643795,
+        21.173123,
+        21.702451,
+        22.23178,
+        22.761108,
+        23.290436,
+        23.819764,
+        24.349092,
+        24.87842,
+        25.407748,
+        25.937076,
+        26.466404,
+        26.995732,
+        27.52506,
+        28.054388,
+        28.583717,
+        29.113045,
+        29.642373,
+        30.171701,
+        30.701029,
+        31.230357,
+        31.759685,
+        32.289013,
+        32.818341,
+        33.347669,
+        33.876997,
+        34.406325,
+        34.935654
+      ],
+      "coverage": {
+        "intervals": 14,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 35051960
+    },
+    {
+      "id": "video_3835",
+      "publisher_split": "train",
+      "nominal_duration": 31.50206659739468,
+      "queries": [
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              22.657638,
+              24.082021
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              15.701345,
+              18.185735
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.803154,
+              6.823791
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              24.612024,
+              25.837657
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              9.010055,
+              11.958198
+            ],
+            [
+              20.239498,
+              22.094509
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              6.890042,
+              8.413801
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              12.985079,
+              13.713833
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              1.65626,
+              2.881892
+            ],
+            [
+              27.891419,
+              28.719549
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3835.mp4",
+      "source_sha256": "e68c56455c695824be5ac4e5ff43a1d7d4a584580421798655457a93f01e2f9d",
+      "source_size": 12232850,
+      "indexed_sha256": "92f55650c59fff1d600b727a28c4d24f26c2145afccbd8ebaa2d9f9c3d585c28",
+      "samples": 60,
+      "actual_duration": 31.469458,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 59.14257336800074,
+      "pts": [
+        0.0,
+        0.530012,
+        1.060024,
+        1.590036,
+        2.120048,
+        2.65006,
+        3.180072,
+        3.710083,
+        4.240095,
+        4.770107,
+        5.300119,
+        5.830131,
+        6.360143,
+        6.890155,
+        7.420167,
+        7.950179,
+        8.480191,
+        9.010203,
+        9.540215,
+        10.070227,
+        10.600239,
+        11.13025,
+        11.660262,
+        12.190274,
+        12.720286,
+        13.250298,
+        13.78031,
+        14.310322,
+        14.840334,
+        15.370346,
+        15.900358,
+        16.43037,
+        16.960382,
+        17.490394,
+        18.020405,
+        18.550417,
+        19.080429,
+        19.610441,
+        20.140453,
+        20.670465,
+        21.200477,
+        21.730489,
+        22.260501,
+        22.790513,
+        23.320525,
+        23.850537,
+        24.380549,
+        24.91056,
+        25.440572,
+        25.970584,
+        26.500596,
+        27.030608,
+        27.56062,
+        28.090632,
+        28.620644,
+        29.150656,
+        29.680668,
+        30.21068,
+        30.740692,
+        31.270704
+      ],
+      "coverage": {
+        "intervals": 10,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 47293073
+    },
+    {
+      "id": "video_6633",
+      "publisher_split": "train",
+      "nominal_duration": 30.829489604370487,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              4.332793,
+              6.765823
+            ],
+            [
+              14.498193,
+              16.831235
+            ]
+          ]
+        },
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              2.03308,
+              3.166272
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              6.865811,
+              9.632133
+            ],
+            [
+              17.197856,
+              20.230811
+            ],
+            [
+              26.430038,
+              28.529777
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              12.365125,
+              13.631634
+            ],
+            [
+              21.530649,
+              22.930475
+            ]
+          ]
+        },
+        {
+          "text": "Trying to close something but something prevents that",
+          "intervals": [
+            [
+              23.463742,
+              26.36338
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6633.mp4",
+      "source_sha256": "adbe422644e1f6f025ec5c55a9f89f3ebe4ebf20705292e9867f2ba1551ef980",
+      "source_size": 14556511,
+      "indexed_sha256": "c460e856eb3999ed865be7bbafeed8490766444e1e3cae38af06705c833a3e19",
+      "samples": 58,
+      "actual_duration": 30.829223,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 45.581449030998556,
+      "pts": [
+        0.0,
+        0.533262,
+        1.066524,
+        1.599787,
+        2.133049,
+        2.666311,
+        3.199573,
+        3.732836,
+        4.266098,
+        4.79936,
+        5.332622,
+        5.865885,
+        6.399147,
+        6.932409,
+        7.465671,
+        7.998933,
+        8.532196,
+        9.065458,
+        9.59872,
+        10.131982,
+        10.665245,
+        11.198507,
+        11.731769,
+        12.265031,
+        12.798294,
+        13.331556,
+        13.864818,
+        14.39808,
+        14.931342,
+        15.464605,
+        15.997867,
+        16.531129,
+        17.064391,
+        17.597654,
+        18.130916,
+        18.664178,
+        19.19744,
+        19.730703,
+        20.263965,
+        20.797227,
+        21.330489,
+        21.863751,
+        22.397014,
+        22.930276,
+        23.463538,
+        23.9968,
+        24.530063,
+        25.063325,
+        25.596587,
+        26.129849,
+        26.663112,
+        27.196374,
+        27.729636,
+        28.262898,
+        28.796161,
+        29.329423,
+        29.862685,
+        30.395947
+      ],
+      "coverage": {
+        "intervals": 9,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 61893176
+    },
+    {
+      "id": "video_6589",
+      "publisher_split": "train",
+      "nominal_duration": 35.0,
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              9.2,
+              20.866667
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              17.8,
+              18.633333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              0.3,
+              0.8
+            ],
+            [
+              10.3,
+              12.166667
+            ],
+            [
+              12.733333,
+              13.633333
+            ],
+            [
+              14.8,
+              15.266667
+            ],
+            [
+              15.466667,
+              16.3
+            ],
+            [
+              18.933333,
+              19.466667
+            ]
+          ]
+        },
+        {
+          "text": "Plugging something into something",
+          "intervals": [
+            [
+              6.6,
+              9.1
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to open something",
+          "intervals": [
+            [
+              16.3,
+              17.766667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              0.366667,
+              1.6
+            ],
+            [
+              1.833333,
+              3.233333
+            ],
+            [
+              2.8,
+              5.033333
+            ],
+            [
+              3.1,
+              6.066667
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              13.833333,
+              14.433333
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              33.633333,
+              34.966667
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              21.0,
+              33.533333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6589.mp4",
+      "source_sha256": "7f702ddaa2d91f95948e4c5df12bf59557fafc3e26ff6b376876bdc9b299a8b7",
+      "source_size": 9764456,
+      "indexed_sha256": "a4f0260b69928930638fdb54a1fe243b280df07624dfb448063d3fe5466942b0",
+      "samples": 70,
+      "actual_duration": 35.0,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 46.06689114500114,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0,
+        31.5,
+        32.0,
+        32.5,
+        33.0,
+        33.5,
+        34.0,
+        34.5
+      ],
+      "coverage": {
+        "intervals": 17,
+        "zero_samples": 0,
+        "less_than_two_samples": 4
+      },
+      "cumulative_transfer_bytes": 71678192
+    },
+    {
+      "id": "video_5736",
+      "publisher_split": "train",
+      "nominal_duration": 34.81324409316474,
+      "queries": [
+        {
+          "text": "Cutting something with something",
+          "intervals": [
+            [
+              8.057362,
+              21.180323
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              30.359597,
+              34.779247
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              28.081777,
+              31.07354
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              21.792275,
+              26.925868
+            ],
+            [
+              27.265842,
+              29.169691
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              1.291898,
+              7.411413
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5736.mp4",
+      "source_sha256": "1dd07dbb84995112bf7c5981bf2348f64c5ab7b17efac3144a9abdb411944f73",
+      "source_size": 16320838,
+      "indexed_sha256": "0e203b9db547ba72e6da10cfc95aed223db62096bb032d1d90ea0e128b5c4ce1",
+      "samples": 69,
+      "actual_duration": 34.881349,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 50.008194082000045,
+      "pts": [
+        0.0,
+        0.509961,
+        1.019922,
+        1.529884,
+        2.039845,
+        2.549806,
+        3.059767,
+        3.569729,
+        4.07969,
+        4.589651,
+        5.099612,
+        5.609574,
+        6.119535,
+        6.629496,
+        7.139457,
+        7.649419,
+        8.15938,
+        8.669341,
+        9.179302,
+        9.689264,
+        10.199225,
+        10.709186,
+        11.219147,
+        11.729109,
+        12.23907,
+        12.749031,
+        13.258992,
+        13.768954,
+        14.278915,
+        14.788876,
+        15.298837,
+        15.808799,
+        16.31876,
+        16.828721,
+        17.338682,
+        17.848644,
+        18.358605,
+        18.868566,
+        19.378527,
+        19.888488,
+        20.39845,
+        20.908411,
+        21.418372,
+        21.928333,
+        22.438295,
+        22.948256,
+        23.458217,
+        23.968178,
+        24.47814,
+        24.988101,
+        25.498062,
+        26.008023,
+        26.517985,
+        27.027946,
+        27.537907,
+        28.047868,
+        28.55783,
+        29.067791,
+        29.577752,
+        30.087713,
+        30.597675,
+        31.107636,
+        31.617597,
+        32.127558,
+        32.63752,
+        33.147481,
+        33.657442,
+        34.167403,
+        34.677365
+      ],
+      "coverage": {
+        "intervals": 6,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 88041047
+    },
+    {
+      "id": "video_9274",
+      "publisher_split": "train",
+      "nominal_duration": 34.95538846811661,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              11.473906,
+              18.51168
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              9.305872,
+              11.040299
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              7.104483,
+              9.239163
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              7.871633,
+              8.905619
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              31.119635,
+              34.922034
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              29.485271,
+              30.252422
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.06734,
+              3.368792
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              18.545035,
+              23.481483
+            ],
+            [
+              24.215279,
+              28.417931
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              5.837016,
+              7.037774
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9274.mp4",
+      "source_sha256": "131817a4179da24ed2c9c265bea7c0ae830726df38a9b039a895ad4504390606",
+      "source_size": 18706468,
+      "indexed_sha256": "14147cd94f8c73dd5b0d7e4e4dc90867eca3f8812096c41f118c31315221d48f",
+      "samples": 70,
+      "actual_duration": 34.955472,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 45.60300784699939,
+      "pts": [
+        0.0,
+        0.500317,
+        1.000634,
+        1.500951,
+        2.001267,
+        2.501584,
+        3.001901,
+        3.502218,
+        4.002535,
+        4.502852,
+        5.003169,
+        5.503486,
+        6.003802,
+        6.504119,
+        7.004436,
+        7.504753,
+        8.00507,
+        8.505387,
+        9.005704,
+        9.50602,
+        10.006337,
+        10.506654,
+        11.006971,
+        11.507288,
+        12.007605,
+        12.507922,
+        13.008239,
+        13.508555,
+        14.008872,
+        14.509189,
+        15.009506,
+        15.509823,
+        16.01014,
+        16.510457,
+        17.010773,
+        17.51109,
+        18.011407,
+        18.511724,
+        19.012041,
+        19.512358,
+        20.012675,
+        20.512992,
+        21.013308,
+        21.513625,
+        22.013942,
+        22.514259,
+        23.014576,
+        23.514893,
+        24.01521,
+        24.515527,
+        25.015843,
+        25.51616,
+        26.016477,
+        26.516794,
+        27.017111,
+        27.517428,
+        28.017745,
+        28.518061,
+        29.018378,
+        29.518695,
+        30.019012,
+        30.519329,
+        31.019646,
+        31.519963,
+        32.02028,
+        32.520596,
+        33.020913,
+        33.52123,
+        34.021547,
+        34.521864
+      ],
+      "coverage": {
+        "intervals": 10,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 106809833
+    },
+    {
+      "id": "video_979",
+      "publisher_split": "train",
+      "nominal_duration": 32.63333333333333,
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              4.833333,
+              32.6
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              25.666667,
+              27.233333
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.566667,
+              3.766667
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              12.066667,
+              18.533333
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              19.0,
+              25.433333
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              4.833333,
+              11.433333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_979.mp4",
+      "source_sha256": "65ec0c101cb7daccf721107677ea3c77cba466b7e21dad561bb321decf512922",
+      "source_size": 10206524,
+      "indexed_sha256": "0560ccb35ae61d64911b65f68e84b916616562e28e082b724c7b9c9045e34e68",
+      "samples": 66,
+      "actual_duration": 32.633333,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 34.857776834000106,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0,
+        31.5,
+        32.0,
+        32.5
+      ],
+      "coverage": {
+        "intervals": 6,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 117039276
+    },
+    {
+      "id": "video_9584",
+      "publisher_split": "train",
+      "nominal_duration": 34.9952564311529,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              29.56266,
+              33.728762
+            ]
+          ]
+        },
+        {
+          "text": "Drinking something from something",
+          "intervals": [
+            [
+              19.730659,
+              29.162714
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              19.564015,
+              29.462673
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              8.465519,
+              10.865194
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              11.231811,
+              19.530686
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9584.mp4",
+      "source_sha256": "8c1a1615aa6071b3acde37f490b6af71107191f873dc13627a70e9b460a1a28d",
+      "source_size": 6246984,
+      "indexed_sha256": "64dd9c4f60b426807aa6faf4b80352228cdb99162de81ea76d8ae27ffe7bdfcc",
+      "samples": 66,
+      "actual_duration": 34.995334,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 16.51307596100014,
+      "pts": [
+        0.0,
+        0.533262,
+        1.066524,
+        1.599787,
+        2.133049,
+        2.666311,
+        3.199573,
+        3.732836,
+        4.266098,
+        4.79936,
+        5.332622,
+        5.865885,
+        6.399147,
+        6.932409,
+        7.465671,
+        7.998933,
+        8.532196,
+        9.065458,
+        9.59872,
+        10.131982,
+        10.665245,
+        11.198507,
+        11.731769,
+        12.265031,
+        12.798294,
+        13.331556,
+        13.864818,
+        14.39808,
+        14.931342,
+        15.464605,
+        15.997867,
+        16.531129,
+        17.064391,
+        17.597654,
+        18.130916,
+        18.664178,
+        19.19744,
+        19.730703,
+        20.263965,
+        20.797227,
+        21.330489,
+        21.863751,
+        22.397014,
+        22.930276,
+        23.463538,
+        23.9968,
+        24.530063,
+        25.063325,
+        25.596587,
+        26.129849,
+        26.663112,
+        27.196374,
+        27.729636,
+        28.262898,
+        28.796161,
+        29.329423,
+        29.862685,
+        30.395947,
+        30.929209,
+        31.462472,
+        31.995734,
+        32.528996,
+        33.062258,
+        33.595521,
+        34.128783,
+        34.662045
+      ],
+      "coverage": {
+        "intervals": 5,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 123231360
+    },
+    {
+      "id": "video_10246",
+      "publisher_split": "train",
+      "nominal_duration": 33.036665701292044,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              22.193343,
+              23.476976
+            ]
+          ]
+        },
+        {
+          "text": "Folding something",
+          "intervals": [
+            [
+              6.958643,
+              8.850313
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              13.039011,
+              15.0658
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              3.377982,
+              5.877689
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.850313,
+              12.667433
+            ],
+            [
+              15.0658,
+              19.085599
+            ],
+            [
+              19.558517,
+              21.517746
+            ],
+            [
+              23.476976,
+              28.746628
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_10246.mp4",
+      "source_sha256": "08359f9d623a0b9c967e551a24ea33b4de9ba237a2d7bcb45553682bc5ad0f51",
+      "source_size": 8290118,
+      "indexed_sha256": "22ff95f0495347301f333849ab52594387f79995d07d9ec52cf3733642de3f33",
+      "samples": 66,
+      "actual_duration": 33.037192,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 14.648932680000144,
+      "pts": [
+        0.0,
+        0.506705,
+        1.013411,
+        1.520116,
+        2.026822,
+        2.533527,
+        3.040232,
+        3.546938,
+        4.053643,
+        4.560349,
+        5.067054,
+        5.573759,
+        6.080465,
+        6.58717,
+        7.093876,
+        7.600581,
+        8.107286,
+        8.613992,
+        9.120697,
+        9.627403,
+        10.134108,
+        10.640813,
+        11.147519,
+        11.654224,
+        12.16093,
+        12.667635,
+        13.17434,
+        13.681046,
+        14.187751,
+        14.694457,
+        15.201162,
+        15.707867,
+        16.214573,
+        16.721278,
+        17.227984,
+        17.734689,
+        18.241394,
+        18.7481,
+        19.254805,
+        19.761511,
+        20.268216,
+        20.774921,
+        21.281627,
+        21.788332,
+        22.295038,
+        22.801743,
+        23.308448,
+        23.815154,
+        24.321859,
+        24.828565,
+        25.33527,
+        25.841975,
+        26.348681,
+        26.855386,
+        27.362092,
+        27.868797,
+        28.375502,
+        28.882208,
+        29.388913,
+        29.895619,
+        30.402324,
+        30.909029,
+        31.415735,
+        31.92244,
+        32.429146,
+        32.935851
+      ],
+      "coverage": {
+        "intervals": 8,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 131535067
+    },
+    {
+      "id": "video_8888",
+      "publisher_split": "train",
+      "nominal_duration": 35.011978114715276,
+      "queries": [
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              6.068743,
+              7.469222
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              15.938786,
+              25.342003
+            ],
+            [
+              30.87723,
+              34.978633
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              8.636288,
+              15.738718
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              1.667237,
+              4.401506
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_8888.mp4",
+      "source_sha256": "c7b12562e5d6c52793ab3d32372980b460d0bcab55beef28212dfc89e24991b9",
+      "source_size": 15623040,
+      "indexed_sha256": "551bb97224a7cbe65cd2338d9fc50adc7b2d7bc17d7893458b28c2e7b3ee11a6",
+      "samples": 70,
+      "actual_duration": 35.011671,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 47.9114457630003,
+      "pts": [
+        0.0,
+        0.500167,
+        1.000333,
+        1.5005,
+        2.000667,
+        2.500834,
+        3.001,
+        3.501167,
+        4.001334,
+        4.501501,
+        5.001667,
+        5.501834,
+        6.002001,
+        6.502167,
+        7.002334,
+        7.502501,
+        8.002668,
+        8.502834,
+        9.003001,
+        9.503168,
+        10.003334,
+        10.503501,
+        11.003668,
+        11.503835,
+        12.004001,
+        12.504168,
+        13.004335,
+        13.504502,
+        14.004668,
+        14.504835,
+        15.005002,
+        15.505168,
+        16.005335,
+        16.505502,
+        17.005669,
+        17.505835,
+        18.006002,
+        18.506169,
+        19.006335,
+        19.506502,
+        20.006669,
+        20.506836,
+        21.007002,
+        21.507169,
+        22.007336,
+        22.507503,
+        23.007669,
+        23.507836,
+        24.008003,
+        24.508169,
+        25.008336,
+        25.508503,
+        26.00867,
+        26.508836,
+        27.009003,
+        27.50917,
+        28.009336,
+        28.509503,
+        29.00967,
+        29.509837,
+        30.010003,
+        30.51017,
+        31.010337,
+        31.510504,
+        32.01067,
+        32.510837,
+        33.011004,
+        33.51117,
+        34.011337,
+        34.511504
+      ],
+      "coverage": {
+        "intervals": 5,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 147203613
+    },
+    {
+      "id": "video_1830",
+      "publisher_split": "train",
+      "nominal_duration": 35.06057678885224,
+      "queries": [
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              22.462765,
+              24.029159
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              0.199965,
+              7.59868
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              14.66412,
+              16.297169
+            ],
+            [
+              16.663772,
+              17.963546
+            ],
+            [
+              18.46346,
+              19.229993
+            ],
+            [
+              19.629924,
+              20.529767
+            ],
+            [
+              21.162991,
+              22.296127
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              25.195624,
+              35.027249
+            ]
+          ]
+        },
+        {
+          "text": "Spreading something",
+          "intervals": [
+            [
+              7.998611,
+              13.764276
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1830.mp4",
+      "source_sha256": "c30b1804a6475f473a82c16858eccd4ae9e75c21658d94fddf4a319818aab6f1",
+      "source_size": 15018347,
+      "indexed_sha256": "1231cbaba33156f3969f57329a6c5fcf518d979403e924288316f542f6984923",
+      "samples": 66,
+      "actual_duration": 35.060823,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 45.03172841000014,
+      "pts": [
+        0.0,
+        0.533244,
+        1.066489,
+        1.599733,
+        2.132978,
+        2.666222,
+        3.199467,
+        3.732711,
+        4.265956,
+        4.7992,
+        5.332445,
+        5.865689,
+        6.398934,
+        6.932178,
+        7.465422,
+        7.998667,
+        8.531911,
+        9.065156,
+        9.5984,
+        10.131645,
+        10.664889,
+        11.198134,
+        11.731378,
+        12.264623,
+        12.797867,
+        13.331111,
+        13.864356,
+        14.3976,
+        14.930845,
+        15.464089,
+        15.997334,
+        16.530578,
+        17.063823,
+        17.597067,
+        18.130312,
+        18.663556,
+        19.196801,
+        19.730045,
+        20.263289,
+        20.796534,
+        21.329778,
+        21.863023,
+        22.396267,
+        22.929512,
+        23.462756,
+        23.996001,
+        24.529245,
+        25.06249,
+        25.595734,
+        26.128979,
+        26.662223,
+        27.195467,
+        27.728712,
+        28.261956,
+        28.795201,
+        29.328445,
+        29.86169,
+        30.394934,
+        30.928179,
+        31.461423,
+        31.994668,
+        32.527912,
+        33.061156,
+        33.594401,
+        34.127645,
+        34.66089
+      ],
+      "coverage": {
+        "intervals": 9,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 162259365
+    },
+    {
+      "id": "video_6169",
+      "publisher_split": "train",
+      "nominal_duration": 33.10798974377219,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              15.155066,
+              16.920381
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              2.531396,
+              15.121758
+            ],
+            [
+              22.782561,
+              25.180725
+            ],
+            [
+              24.281413,
+              27.012656
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.598776,
+              2.498088
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              22.782561,
+              25.180725
+            ],
+            [
+              25.214033,
+              27.012656
+            ],
+            [
+              27.045964,
+              28.711356
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              16.653919,
+              21.183785
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              21.317016,
+              22.749253
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              2.531396,
+              7.194493
+            ],
+            [
+              7.227801,
+              10.491969
+            ],
+            [
+              10.525277,
+              15.08845
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6169.mp4",
+      "source_sha256": "a332af6d565fa9e5d35f1195c6b72b6df4178ca60f305c409f16738ae3d6d9ee",
+      "source_size": 3586574,
+      "indexed_sha256": "f062593ed4a90bc0dd8adb63dae0245a07ccd5433dbf049ff7ecbc67feff993e",
+      "samples": 63,
+      "actual_duration": 33.107951,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 16.82349794500078,
+      "pts": [
+        0.0,
+        0.532925,
+        1.06585,
+        1.598774,
+        2.131699,
+        2.664624,
+        3.197549,
+        3.730473,
+        4.263398,
+        4.796323,
+        5.329248,
+        5.862172,
+        6.395097,
+        6.928022,
+        7.460947,
+        7.993871,
+        8.526796,
+        9.059721,
+        9.592646,
+        10.12557,
+        10.658495,
+        11.19142,
+        11.724345,
+        12.257269,
+        12.790194,
+        13.323119,
+        13.856044,
+        14.388968,
+        14.921893,
+        15.454818,
+        15.987743,
+        16.520667,
+        17.053592,
+        17.586517,
+        18.119442,
+        18.652367,
+        19.185291,
+        19.718216,
+        20.251141,
+        20.784066,
+        21.31699,
+        21.849915,
+        22.38284,
+        22.915765,
+        23.448689,
+        23.981614,
+        24.514539,
+        25.047464,
+        25.580388,
+        26.113313,
+        26.646238,
+        27.179163,
+        27.712087,
+        28.245012,
+        28.777937,
+        29.310862,
+        29.843786,
+        30.376711,
+        30.909636,
+        31.442561,
+        31.975485,
+        32.50841,
+        33.041335
+      ],
+      "coverage": {
+        "intervals": 13,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 165825911
+    },
+    {
+      "id": "video_5439",
+      "publisher_split": "train",
+      "nominal_duration": 35.035000162604966,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              8.575233,
+              10.6106
+            ],
+            [
+              23.1231,
+              26.793433
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              11.5115,
+              11.644967
+            ],
+            [
+              11.8118,
+              11.945267
+            ],
+            [
+              12.045367,
+              12.245567
+            ],
+            [
+              12.379033,
+              12.545867
+            ],
+            [
+              12.645967,
+              12.8128
+            ],
+            [
+              12.946267,
+              13.1131
+            ],
+            [
+              13.4134,
+              14.481133
+            ],
+            [
+              26.659967,
+              27.1271
+            ],
+            [
+              27.1271,
+              27.394033
+            ],
+            [
+              27.961267,
+              28.1281
+            ],
+            [
+              28.161467,
+              28.395033
+            ],
+            [
+              29.562867,
+              29.8298
+            ],
+            [
+              29.863167,
+              30.096733
+            ],
+            [
+              30.1301,
+              30.363667
+            ],
+            [
+              30.397033,
+              31.398033
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              7.007,
+              8.1081
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              18.018,
+              20.687333
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              27.494133,
+              27.9279
+            ],
+            [
+              28.4284,
+              29.562867
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              14.9149,
+              16.7167
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              1.7017,
+              6.4064
+            ],
+            [
+              30.864167,
+              32.1321
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5439.mp4",
+      "source_sha256": "a1e29dc9e5b7839ac9e4a1ba24f2bea3069d89447a572c986bda681ca26e780a",
+      "source_size": 10570161,
+      "indexed_sha256": "fa1de445be88851d662b36834cdb421377bc6a15d133f0c9b8580288e847d1a8",
+      "samples": 70,
+      "actual_duration": 35.035035,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 29.595521090001057,
+      "pts": [
+        0.0,
+        0.500501,
+        1.001001,
+        1.501502,
+        2.002002,
+        2.502503,
+        3.003003,
+        3.503504,
+        4.004004,
+        4.504505,
+        5.005005,
+        5.505506,
+        6.006006,
+        6.506507,
+        7.007007,
+        7.507508,
+        8.008008,
+        8.508509,
+        9.009009,
+        9.50951,
+        10.01001,
+        10.510511,
+        11.011011,
+        11.511512,
+        12.012012,
+        12.512513,
+        13.013013,
+        13.513514,
+        14.014014,
+        14.514515,
+        15.015015,
+        15.515516,
+        16.016016,
+        16.516517,
+        17.017017,
+        17.517518,
+        18.018018,
+        18.518519,
+        19.019019,
+        19.51952,
+        20.02002,
+        20.520521,
+        21.021021,
+        21.521522,
+        22.022022,
+        22.522523,
+        23.023023,
+        23.523524,
+        24.024024,
+        24.524525,
+        25.025025,
+        25.525526,
+        26.026026,
+        26.526527,
+        27.027027,
+        27.527528,
+        28.028028,
+        28.528529,
+        29.029029,
+        29.52953,
+        30.03003,
+        30.530531,
+        31.031031,
+        31.531532,
+        32.032032,
+        32.532533,
+        33.033033,
+        33.533534,
+        34.034034,
+        34.534535
+      ],
+      "coverage": {
+        "intervals": 24,
+        "zero_samples": 7,
+        "less_than_two_samples": 14
+      },
+      "cumulative_transfer_bytes": 176419879
+    },
+    {
+      "id": "video_5121",
+      "publisher_split": "train",
+      "nominal_duration": 34.91638840533596,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              9.09699,
+              12.341137
+            ]
+          ]
+        },
+        {
+          "text": "Clapping hands",
+          "intervals": [
+            [
+              4.381271,
+              5.752508
+            ],
+            [
+              5.785953,
+              7.324415
+            ]
+          ]
+        },
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              24.548495,
+              27.892977
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              21.304348,
+              24.414716
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              28.227425,
+              34.882944
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              17.22408,
+              18.862876
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              8.026756,
+              8.795987
+            ],
+            [
+              18.862876,
+              20.234114
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              13.913043,
+              18.829431
+            ],
+            [
+              21.371237,
+              24.414716
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5121.mp4",
+      "source_sha256": "2a06b948b8e25ffe35c332d1104737ccf5936fc8ece19600b228fafcf9e47875",
+      "source_size": 13788997,
+      "indexed_sha256": "9b030602086ba04fbd397477938cb6713e6310bed1b0f7426123b01a4390587b",
+      "samples": 70,
+      "actual_duration": 34.916388,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 31.5490986650002,
+      "pts": [
+        0.0,
+        0.501672,
+        1.003344,
+        1.505017,
+        2.006689,
+        2.508361,
+        3.010033,
+        3.511706,
+        4.013378,
+        4.51505,
+        5.016722,
+        5.518395,
+        6.020067,
+        6.521739,
+        7.023411,
+        7.525084,
+        8.026756,
+        8.528428,
+        9.0301,
+        9.531773,
+        10.033445,
+        10.535117,
+        11.036789,
+        11.538462,
+        12.040134,
+        12.541806,
+        13.043478,
+        13.545151,
+        14.046823,
+        14.548495,
+        15.050167,
+        15.551839,
+        16.053512,
+        16.555184,
+        17.056856,
+        17.558528,
+        18.060201,
+        18.561873,
+        19.063545,
+        19.565217,
+        20.06689,
+        20.568562,
+        21.070234,
+        21.571906,
+        22.073579,
+        22.575251,
+        23.076923,
+        23.578595,
+        24.080268,
+        24.58194,
+        25.083612,
+        25.585284,
+        26.086957,
+        26.588629,
+        27.090301,
+        27.591973,
+        28.093645,
+        28.595318,
+        29.09699,
+        29.598662,
+        30.100334,
+        30.602007,
+        31.103679,
+        31.605351,
+        32.107023,
+        32.608696,
+        33.110368,
+        33.61204,
+        34.113712,
+        34.615385
+      ],
+      "coverage": {
+        "intervals": 11,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 190245677
+    },
+    {
+      "id": "video_11388",
+      "publisher_split": "train",
+      "nominal_duration": 30.72245491929068,
+      "queries": [
+        {
+          "text": "Dunking something",
+          "intervals": [
+            [
+              22.449742,
+              23.417116
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              4.536649,
+              5.8376
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to mix",
+          "intervals": [
+            [
+              9.440233,
+              12.876078
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              12.976151,
+              16.912361
+            ],
+            [
+              17.07915,
+              18.546889
+            ],
+            [
+              19.314117,
+              22.082807
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              24.251058,
+              28.587561
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              4.169714,
+              8.439502
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_11388.mp4",
+      "source_sha256": "71ee5ac7c4eef7e9449208d37540bfb0b1cc0c9f827e7978297b220e7874dad2",
+      "source_size": 7029190,
+      "indexed_sha256": "cc542ef3526d2e89b92642efa42a972926f45b1add83806656e9a778138ecaed",
+      "samples": 62,
+      "actual_duration": 30.72253,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 25.78280496700063,
+      "pts": [
+        0.0,
+        0.500367,
+        1.000734,
+        1.501101,
+        2.001468,
+        2.501835,
+        3.002202,
+        3.502569,
+        4.002935,
+        4.503302,
+        5.003669,
+        5.504036,
+        6.004403,
+        6.50477,
+        7.005137,
+        7.505504,
+        8.005871,
+        8.506238,
+        9.006605,
+        9.506972,
+        10.007339,
+        10.507706,
+        11.008073,
+        11.50844,
+        12.008806,
+        12.509173,
+        13.00954,
+        13.509907,
+        14.010274,
+        14.510641,
+        15.011008,
+        15.511375,
+        16.011742,
+        16.512109,
+        17.012476,
+        17.512843,
+        18.01321,
+        18.513577,
+        19.013944,
+        19.51431,
+        20.014677,
+        20.515044,
+        21.015411,
+        21.515778,
+        22.016145,
+        22.516512,
+        23.016879,
+        23.517246,
+        24.017613,
+        24.51798,
+        25.018347,
+        25.518714,
+        26.019081,
+        26.519448,
+        27.019815,
+        27.520181,
+        28.020548,
+        28.520915,
+        29.021282,
+        29.521649,
+        30.022016,
+        30.522383
+      ],
+      "coverage": {
+        "intervals": 8,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 197260653
+    },
+    {
+      "id": "video_301",
+      "publisher_split": "train",
+      "nominal_duration": 34.41659879311094,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              14.576442,
+              16.637757
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              9.239108,
+              14.502823
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              26.833904,
+              27.754134
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              8.68697,
+              9.202299
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              9.239108,
+              14.502823
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              20.392295,
+              24.404497
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              24.919826,
+              26.355385
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              17.116276,
+              19.876966
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              4.343485,
+              7.840359
+            ],
+            [
+              28.527127,
+              31.398244
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_301.mp4",
+      "source_sha256": "6603122ef9e504c640f45090bbbaf22f2911fd56a6b579ec15bc0162653b40ab",
+      "source_size": 15346473,
+      "indexed_sha256": "336e5a075819d521bce9097100a1f1d3275e8ce0ad4de35f98a4dfbaeb1db16f",
+      "samples": 67,
+      "actual_duration": 34.416756,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 37.313969154000006,
+      "pts": [
+        0.0,
+        0.515331,
+        1.030662,
+        1.545993,
+        2.061324,
+        2.576656,
+        3.091987,
+        3.607318,
+        4.122649,
+        4.63798,
+        5.153311,
+        5.668642,
+        6.183973,
+        6.699304,
+        7.214635,
+        7.729967,
+        8.245298,
+        8.760629,
+        9.27596,
+        9.791291,
+        10.306622,
+        10.821953,
+        11.337284,
+        11.852615,
+        12.367946,
+        12.883278,
+        13.398609,
+        13.91394,
+        14.429271,
+        14.944602,
+        15.459933,
+        15.975264,
+        16.490595,
+        17.005926,
+        17.521257,
+        18.036589,
+        18.55192,
+        19.067251,
+        19.582582,
+        20.097913,
+        20.613244,
+        21.128575,
+        21.643906,
+        22.159237,
+        22.674568,
+        23.1899,
+        23.705231,
+        24.220562,
+        24.735893,
+        25.251224,
+        25.766555,
+        26.281886,
+        26.797217,
+        27.312548,
+        27.827879,
+        28.343211,
+        28.858542,
+        29.373873,
+        29.889204,
+        30.404535,
+        30.919866,
+        31.435197,
+        31.950528,
+        32.465859,
+        32.98119,
+        33.496522,
+        34.011853
+      ],
+      "coverage": {
+        "intervals": 10,
+        "zero_samples": 0,
+        "less_than_two_samples": 2
+      },
+      "cumulative_transfer_bytes": 212649901
+    },
+    {
+      "id": "video_3318",
+      "publisher_split": "train",
+      "nominal_duration": 31.753110215919932,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              22.801436,
+              23.477034
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              16.754833,
+              22.767656
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              23.510814,
+              28.138661
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              15.707656,
+              16.721053
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to break something",
+          "intervals": [
+            [
+              3.006412,
+              12.599904
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              12.701244,
+              13.883541
+            ],
+            [
+              17.295311,
+              22.767656
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3318.mp4",
+      "source_sha256": "e4ac6f6aebf0dc7c7de1faef45332b10b1957b73a9a03ff3ab769b6b55a237f7",
+      "source_size": 15764937,
+      "indexed_sha256": "3c701fc47c49a207a9a09965e952fd01dd4c55e2748a98c1232df5acce797fb4",
+      "samples": 63,
+      "actual_duration": 31.753538,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 56.04789182700006,
+      "pts": [
+        0.0,
+        0.506705,
+        1.013411,
+        1.520116,
+        2.026822,
+        2.533527,
+        3.040232,
+        3.546938,
+        4.053643,
+        4.560349,
+        5.067054,
+        5.573759,
+        6.080465,
+        6.58717,
+        7.093876,
+        7.600581,
+        8.107286,
+        8.613992,
+        9.120697,
+        9.627403,
+        10.134108,
+        10.640813,
+        11.147519,
+        11.654224,
+        12.16093,
+        12.667635,
+        13.17434,
+        13.681046,
+        14.187751,
+        14.694457,
+        15.201162,
+        15.707867,
+        16.214573,
+        16.721278,
+        17.227984,
+        17.734689,
+        18.241394,
+        18.7481,
+        19.254805,
+        19.761511,
+        20.268216,
+        20.774921,
+        21.281627,
+        21.788332,
+        22.295038,
+        22.801743,
+        23.308448,
+        23.815154,
+        24.321859,
+        24.828565,
+        25.33527,
+        25.841975,
+        26.348681,
+        26.855386,
+        27.362092,
+        27.868797,
+        28.375502,
+        28.882208,
+        29.388913,
+        29.895619,
+        30.402324,
+        30.909029,
+        31.415735
+      ],
+      "coverage": {
+        "intervals": 7,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 228463063
+    },
+    {
+      "id": "video_9865",
+      "publisher_split": "train",
+      "nominal_duration": 34.96666666666667,
+      "queries": [
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              8.6,
+              10.266667
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              24.4,
+              25.633333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              29.266667,
+              30.033333
+            ],
+            [
+              32.466667,
+              34.933333
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              26.866667,
+              28.9
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              0.7,
+              2.666667
+            ],
+            [
+              3.6,
+              5.133333
+            ],
+            [
+              13.3,
+              14.366667
+            ],
+            [
+              16.333333,
+              17.833333
+            ],
+            [
+              21.066667,
+              22.766667
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9865.mp4",
+      "source_sha256": "7bb50afbc4542c94e9e22053adbecb44613b589ee27331df1049a3587a94f61a",
+      "source_size": 11678971,
+      "indexed_sha256": "f44e8ce3ba6fef1bebbb2bd75a9aa25a8c7af2904477b49b708d2e3f86362aa2",
+      "samples": 70,
+      "actual_duration": 34.966667,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 30.295603999000377,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0,
+        31.5,
+        32.0,
+        32.5,
+        33.0,
+        33.5,
+        34.0,
+        34.5
+      ],
+      "coverage": {
+        "intervals": 10,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 240170760
+    },
+    {
+      "id": "video_1454",
+      "publisher_split": "train",
+      "nominal_duration": 30.22532187354464,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              7.231417,
+              13.596396
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              13.663045,
+              15.32927
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              16.795548,
+              18.528422
+            ],
+            [
+              22.893932,
+              25.393269
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              15.629191,
+              16.36233
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              0.866437,
+              2.432689
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1454.mp4",
+      "source_sha256": "9d111d352aadd06e4a6ae4b5d2e9234b49e2b887e279c7a00c31667e23e31a74",
+      "source_size": 8298446,
+      "indexed_sha256": "881af222b70776c51287418a7db3f1b0deb2a8b9abb89880cddd88038c483bd3",
+      "samples": 57,
+      "actual_duration": 30.225273,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 33.68482977699932,
+      "pts": [
+        0.0,
+        0.533191,
+        1.066382,
+        1.599573,
+        2.132765,
+        2.665956,
+        3.199147,
+        3.732338,
+        4.265529,
+        4.79872,
+        5.331911,
+        5.865103,
+        6.398294,
+        6.931485,
+        7.464676,
+        7.997867,
+        8.531058,
+        9.06425,
+        9.597441,
+        10.130632,
+        10.663823,
+        11.197014,
+        11.730205,
+        12.263396,
+        12.796588,
+        13.329779,
+        13.86297,
+        14.396161,
+        14.929352,
+        15.462543,
+        15.995734,
+        16.528926,
+        17.062117,
+        17.595308,
+        18.128499,
+        18.66169,
+        19.194881,
+        19.728073,
+        20.261264,
+        20.794455,
+        21.327646,
+        21.860837,
+        22.394028,
+        22.927219,
+        23.460411,
+        23.993602,
+        24.526793,
+        25.059984,
+        25.593175,
+        26.126366,
+        26.659557,
+        27.192749,
+        27.72594,
+        28.259131,
+        28.792322,
+        29.325513,
+        29.858704
+      ],
+      "coverage": {
+        "intervals": 6,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 248481918
+    },
+    {
+      "id": "video_4500",
+      "publisher_split": "train",
+      "nominal_duration": 31.366666666666667,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              3.733333,
+              4.466667
+            ],
+            [
+              5.566667,
+              6.166667
+            ],
+            [
+              6.9,
+              7.566667
+            ],
+            [
+              8.5,
+              9.1
+            ],
+            [
+              9.7,
+              11.433333
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              15.966667,
+              22.4
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              24.133333,
+              29.133333
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.2,
+              3.3
+            ],
+            [
+              4.7,
+              5.533333
+            ],
+            [
+              6.4,
+              6.533333
+            ],
+            [
+              7.733333,
+              8.466667
+            ],
+            [
+              9.133333,
+              9.666667
+            ]
+          ]
+        },
+        {
+          "text": "Plugging something into something",
+          "intervals": [
+            [
+              11.633333,
+              15.7
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              27.666667,
+              30.266667
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              22.666667,
+              24.1
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4500.mp4",
+      "source_sha256": "e6deac8972640083b45e552808bce7127a96e9e858d3125a93858b62987a8bf8",
+      "source_size": 9629771,
+      "indexed_sha256": "7cdbbb8fb6091112ac37e90499f9d84e122b65616e3e285271cb9aff8dc7c954",
+      "samples": 63,
+      "actual_duration": 31.366667,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 92.03450250300011,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0
+      ],
+      "coverage": {
+        "intervals": 15,
+        "zero_samples": 0,
+        "less_than_two_samples": 5
+      },
+      "cumulative_transfer_bytes": 258119202
+    },
+    {
+      "id": "video_11567",
+      "publisher_split": "train",
+      "nominal_duration": 35.00000076366677,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              25.59104,
+              28.293614
+            ]
+          ]
+        },
+        {
+          "text": "Dropping something on top of something",
+          "intervals": [
+            [
+              19.318399,
+              19.51859
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              28.427074,
+              33.865587
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              33.598666,
+              34.93327
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.867493,
+              1.935176
+            ],
+            [
+              19.852241,
+              21.887512
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              9.876073,
+              18.350811
+            ],
+            [
+              21.920877,
+              25.557674
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.304099,
+              8.875119
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              2.102002,
+              2.93613
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              2.969495,
+              4.270734
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_11567.mp4",
+      "source_sha256": "5f79a08e5f033bf4e7a2275bd66fef23f0c755e98be9ac21e20b872b36c5ff3c",
+      "source_size": 10727673,
+      "indexed_sha256": "cd14cdc298e9d528d3e6d5c79129807e201466338d6a789d8d263368bccae4fc",
+      "samples": 70,
+      "actual_duration": 34.967135,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 47.267260566000914,
+      "pts": [
+        0.0,
+        0.500484,
+        1.000968,
+        1.501451,
+        2.001935,
+        2.502419,
+        3.002903,
+        3.503387,
+        4.00387,
+        4.504354,
+        5.004838,
+        5.505322,
+        6.005806,
+        6.506289,
+        7.006773,
+        7.507257,
+        8.007741,
+        8.508225,
+        9.008708,
+        9.509192,
+        10.009676,
+        10.51016,
+        11.010644,
+        11.511127,
+        12.011611,
+        12.512095,
+        13.012579,
+        13.513063,
+        14.013546,
+        14.51403,
+        15.014514,
+        15.514998,
+        16.015482,
+        16.515965,
+        17.016449,
+        17.516933,
+        18.017417,
+        18.517901,
+        19.018384,
+        19.518868,
+        20.019352,
+        20.519836,
+        21.02032,
+        21.520803,
+        22.021287,
+        22.521771,
+        23.022255,
+        23.522739,
+        24.023222,
+        24.523706,
+        25.02419,
+        25.524674,
+        26.025158,
+        26.525641,
+        27.026125,
+        27.526609,
+        28.027093,
+        28.527577,
+        29.02806,
+        29.528544,
+        30.029028,
+        30.529512,
+        31.029996,
+        31.530479,
+        32.030963,
+        32.531447,
+        33.031931,
+        33.532415,
+        34.032898,
+        34.533382
+      ],
+      "coverage": {
+        "intervals": 11,
+        "zero_samples": 1,
+        "less_than_two_samples": 2
+      },
+      "cumulative_transfer_bytes": 268871518
+    },
+    {
+      "id": "video_557",
+      "publisher_split": "train",
+      "nominal_duration": 35.010021618123204,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              20.067123,
+              33.952117
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              34.613307,
+              34.976962
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              20.067123,
+              23.406133
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to mix",
+          "intervals": [
+            [
+              27.571632,
+              29.323786
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              10.314567,
+              15.670208
+            ],
+            [
+              20.100182,
+              25.588061
+            ],
+            [
+              25.918656,
+              27.439393
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.248047,
+              9.223603
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_557.mp4",
+      "source_sha256": "451ce3c2b33d18b02bc28e80b64bff9f3963692f37f1f14b68d2da27cab3c92c",
+      "source_size": 19560414,
+      "indexed_sha256": "238c22f18cc86bf23b96b4a9fc2b45c05d0230f393a399b298ce82fc946b3bbd",
+      "samples": 67,
+      "actual_duration": 35.010579,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 24.553212585000438,
+      "pts": [
+        0.0,
+        0.528961,
+        1.057921,
+        1.586882,
+        2.115842,
+        2.644803,
+        3.173764,
+        3.702724,
+        4.231685,
+        4.760645,
+        5.289606,
+        5.818567,
+        6.347527,
+        6.876488,
+        7.405448,
+        7.934409,
+        8.463369,
+        8.99233,
+        9.521291,
+        10.050251,
+        10.579212,
+        11.108172,
+        11.637133,
+        12.166094,
+        12.695054,
+        13.224015,
+        13.752975,
+        14.281936,
+        14.810897,
+        15.339857,
+        15.868818,
+        16.397778,
+        16.926739,
+        17.4557,
+        17.98466,
+        18.513621,
+        19.042581,
+        19.571542,
+        20.100503,
+        20.629463,
+        21.158424,
+        21.687384,
+        22.216345,
+        22.745305,
+        23.274266,
+        23.803227,
+        24.332187,
+        24.861148,
+        25.390108,
+        25.919069,
+        26.44803,
+        26.97699,
+        27.505951,
+        28.034911,
+        28.563872,
+        29.092833,
+        29.621793,
+        30.150754,
+        30.679714,
+        31.208675,
+        31.737636,
+        32.266596,
+        32.795557,
+        33.324517,
+        33.853478,
+        34.382439,
+        34.911399
+      ],
+      "coverage": {
+        "intervals": 8,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 288492770
+    },
+    {
+      "id": "video_1912",
+      "publisher_split": "train",
+      "nominal_duration": 34.96666666666667,
+      "queries": [
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              27.866667,
+              34.933333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              9.0,
+              11.166667
+            ],
+            [
+              9.2,
+              9.766667
+            ],
+            [
+              15.6,
+              16.733333
+            ],
+            [
+              17.0,
+              17.433333
+            ],
+            [
+              17.633333,
+              19.066667
+            ],
+            [
+              19.366667,
+              20.266667
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.533333,
+              3.133333
+            ]
+          ]
+        },
+        {
+          "text": "Plugging something into something",
+          "intervals": [
+            [
+              9.866667,
+              14.833333
+            ]
+          ]
+        },
+        {
+          "text": "Pushing something",
+          "intervals": [
+            [
+              20.733333,
+              21.433333
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              3.266667,
+              5.066667
+            ],
+            [
+              5.233333,
+              6.4
+            ],
+            [
+              6.666667,
+              8.7
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              20.366667,
+              24.733333
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              26.5,
+              27.866667
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1912.mp4",
+      "source_sha256": "5e6ead321e9145bac0cbffd2e8944fd16b03d4c76b9c3ac135fcf976cc877cef",
+      "source_size": 13766500,
+      "indexed_sha256": "ee764974849c89fd47536587965b6937b7195cb3793d0079ff98049d65e5b3fb",
+      "samples": 70,
+      "actual_duration": 34.966667,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 15.410637034001411,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0,
+        31.5,
+        32.0,
+        32.5,
+        33.0,
+        33.5,
+        34.0,
+        34.5
+      ],
+      "coverage": {
+        "intervals": 15,
+        "zero_samples": 0,
+        "less_than_two_samples": 3
+      },
+      "cumulative_transfer_bytes": 302296464
+    },
+    {
+      "id": "video_9112",
+      "publisher_split": "train",
+      "nominal_duration": 32.20036656044497,
+      "queries": [
+        {
+          "text": "Cutting something with something",
+          "intervals": [
+            [
+              0.0,
+              1.964655
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              25.707014,
+              30.402208
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              21.910901,
+              24.708037
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              8.224913,
+              11.42164
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.031254,
+              4.029208
+            ],
+            [
+              4.961587,
+              7.492329
+            ],
+            [
+              13.685988,
+              19.979545
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              11.055348,
+              12.420617
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9112.mp4",
+      "source_sha256": "094b6a1feb04fb4620eebd92dc5d7cdcabfa285b94d3057170ce54281767baff",
+      "source_size": 16799484,
+      "indexed_sha256": "f064cc1eaba5fc6626f7a6a0cc6c2bda9542cff3cfe7ed7cf532e256f3520549",
+      "samples": 61,
+      "actual_duration": 32.20006,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 30.844943132999106,
+      "pts": [
+        0.0,
+        0.532783,
+        1.065566,
+        1.598348,
+        2.131131,
+        2.663914,
+        3.196697,
+        3.72948,
+        4.262262,
+        4.795045,
+        5.327828,
+        5.860611,
+        6.393393,
+        6.926176,
+        7.458959,
+        7.991742,
+        8.524525,
+        9.057307,
+        9.59009,
+        10.122873,
+        10.655656,
+        11.188439,
+        11.721221,
+        12.254004,
+        12.786787,
+        13.31957,
+        13.852353,
+        14.385135,
+        14.917918,
+        15.450701,
+        15.983484,
+        16.516267,
+        17.049049,
+        17.581832,
+        18.114615,
+        18.647398,
+        19.18018,
+        19.712963,
+        20.245746,
+        20.778529,
+        21.311312,
+        21.844094,
+        22.376877,
+        22.90966,
+        23.442443,
+        23.975226,
+        24.508008,
+        25.040791,
+        25.573574,
+        26.106357,
+        26.63914,
+        27.171922,
+        27.704705,
+        28.237488,
+        28.770271,
+        29.303054,
+        29.835836,
+        30.368619,
+        30.901402,
+        31.434185,
+        31.966967
+      ],
+      "coverage": {
+        "intervals": 8,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 319141873
+    },
+    {
+      "id": "video_7972",
+      "publisher_split": "train",
+      "nominal_duration": 35.00163349578344,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              23.8238,
+              24.758067
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              20.653967,
+              23.256567
+            ],
+            [
+              25.158467,
+              34.968267
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.535867,
+              3.336667
+            ],
+            [
+              18.351667,
+              19.085733
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              9.142467,
+              18.3183
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              7.474133,
+              8.5085
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              3.4034,
+              4.9049
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              4.971633,
+              7.4074
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_7972.mp4",
+      "source_sha256": "fe15ad62231d72db96b5638039fb73b22426453b3c35d61dcf851171c1cc31e5",
+      "source_size": 13974591,
+      "indexed_sha256": "e142ce05654ad08c9c65d52cf2403fb9417dfbbfedf6899b37fc2c7b8ec47449",
+      "samples": 70,
+      "actual_duration": 35.001668,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 22.063830050001343,
+      "pts": [
+        0.0,
+        0.500501,
+        1.001001,
+        1.501502,
+        2.002002,
+        2.502503,
+        3.003003,
+        3.503504,
+        4.004004,
+        4.504505,
+        5.005005,
+        5.505506,
+        6.006006,
+        6.506507,
+        7.007007,
+        7.507508,
+        8.008008,
+        8.508509,
+        9.009009,
+        9.50951,
+        10.01001,
+        10.510511,
+        11.011011,
+        11.511512,
+        12.012012,
+        12.512513,
+        13.013013,
+        13.513514,
+        14.014014,
+        14.514515,
+        15.015015,
+        15.515516,
+        16.016016,
+        16.516517,
+        17.017017,
+        17.517518,
+        18.018018,
+        18.518519,
+        19.019019,
+        19.51952,
+        20.02002,
+        20.520521,
+        21.021021,
+        21.521522,
+        22.022022,
+        22.522523,
+        23.023023,
+        23.523524,
+        24.024024,
+        24.524525,
+        25.025025,
+        25.525526,
+        26.026026,
+        26.526527,
+        27.027027,
+        27.527528,
+        28.028028,
+        28.528529,
+        29.029029,
+        29.52953,
+        30.03003,
+        30.530531,
+        31.031031,
+        31.531532,
+        32.032032,
+        32.532533,
+        33.033033,
+        33.533534,
+        34.034034,
+        34.534535
+      ],
+      "coverage": {
+        "intervals": 9,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 333154135
+    },
+    {
+      "id": "video_4097",
+      "publisher_split": "train",
+      "nominal_duration": 34.90838925139344,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              7.620611,
+              8.319445
+            ],
+            [
+              24.991612,
+              27.221223
+            ],
+            [
+              33.144667,
+              33.810223
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              9.717111,
+              10.415945
+            ],
+            [
+              10.449222,
+              11.381
+            ],
+            [
+              21.630556,
+              22.762
+            ],
+            [
+              22.861834,
+              23.094778
+            ],
+            [
+              23.128056,
+              23.327723
+            ],
+            [
+              23.394278,
+              23.593945
+            ],
+            [
+              23.6605,
+              24.658834
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              8.386,
+              11.214611
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              0.931778,
+              1.896833
+            ],
+            [
+              2.229611,
+              2.828611
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              4.725445,
+              7.554056
+            ],
+            [
+              17.537389,
+              21.530723
+            ],
+            [
+              32.678778,
+              33.144667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              33.876778,
+              34.442501
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              29.384278,
+              29.883445
+            ],
+            [
+              30.449167,
+              31.114723
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              27.720389,
+              29.184612
+            ],
+            [
+              29.983278,
+              30.415889
+            ]
+          ]
+        },
+        {
+          "text": "Unplugging something from something",
+          "intervals": [
+            [
+              12.712111,
+              16.372667
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4097.mp4",
+      "source_sha256": "0dba394702b443fac642c58fa45d4c9c4119647603e84316ab7185ae3d1984fd",
+      "source_size": 15678388,
+      "indexed_sha256": "60933710356fea95e6c7321bea2d3331a47954c6608ef48d052c7349a091cfda",
+      "samples": 66,
+      "actual_duration": 34.908486,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 21.35376837900003,
+      "pts": [
+        0.0,
+        0.532446,
+        1.064892,
+        1.597338,
+        2.129784,
+        2.66223,
+        3.194676,
+        3.727121,
+        4.259567,
+        4.792013,
+        5.324459,
+        5.856905,
+        6.389351,
+        6.921797,
+        7.454243,
+        7.986689,
+        8.519135,
+        9.051581,
+        9.584027,
+        10.116473,
+        10.648918,
+        11.181364,
+        11.71381,
+        12.246256,
+        12.778702,
+        13.311148,
+        13.843594,
+        14.37604,
+        14.908486,
+        15.440932,
+        15.973378,
+        16.505824,
+        17.03827,
+        17.570715,
+        18.103161,
+        18.635607,
+        19.168053,
+        19.700499,
+        20.232945,
+        20.765391,
+        21.297837,
+        21.830283,
+        22.362729,
+        22.895175,
+        23.427621,
+        23.960067,
+        24.492512,
+        25.024958,
+        25.557404,
+        26.08985,
+        26.622296,
+        27.154742,
+        27.687188,
+        28.219634,
+        28.75208,
+        29.284526,
+        29.816972,
+        30.349418,
+        30.881864,
+        31.414309,
+        31.946755,
+        32.479201,
+        33.011647,
+        33.544093,
+        34.076539,
+        34.608985
+      ],
+      "coverage": {
+        "intervals": 22,
+        "zero_samples": 1,
+        "less_than_two_samples": 12
+      },
+      "cumulative_transfer_bytes": 348840662
+    },
+    {
+      "id": "video_8877",
+      "publisher_split": "train",
+      "nominal_duration": 30.799610575001502,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              3.593848,
+              7.053346
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              22.671469,
+              26.869889
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.578606,
+              2.754164
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              20.118829,
+              22.40277
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              7.120521,
+              9.236524
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              10.378495,
+              19.782956
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              2.787751,
+              3.56026
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_8877.mp4",
+      "source_sha256": "8bab4b5cc529abfefbc70a80e7a021b034047d2c4255f758878d665fe0de89c7",
+      "source_size": 7612068,
+      "indexed_sha256": "90d95e70fc11f690cea11a890bf968b3fb3d0a83b71a5dad42ae86e121e50d74",
+      "samples": 62,
+      "actual_duration": 30.799718,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 11.826225684999372,
+      "pts": [
+        0.0,
+        0.503812,
+        1.007624,
+        1.511437,
+        2.015249,
+        2.519061,
+        3.022873,
+        3.526685,
+        4.030497,
+        4.53431,
+        5.038122,
+        5.541934,
+        6.045746,
+        6.549558,
+        7.053371,
+        7.557183,
+        8.060995,
+        8.564807,
+        9.068619,
+        9.572431,
+        10.076244,
+        10.580056,
+        11.083868,
+        11.58768,
+        12.091492,
+        12.595304,
+        13.099117,
+        13.602929,
+        14.106741,
+        14.610553,
+        15.114365,
+        15.618178,
+        16.12199,
+        16.625802,
+        17.129614,
+        17.633426,
+        18.137238,
+        18.641051,
+        19.144863,
+        19.648675,
+        20.152487,
+        20.656299,
+        21.160112,
+        21.663924,
+        22.167736,
+        22.671548,
+        23.17536,
+        23.679172,
+        24.182985,
+        24.686797,
+        25.190609,
+        25.694421,
+        26.198233,
+        26.702045,
+        27.205858,
+        27.70967,
+        28.213482,
+        28.717294,
+        29.221106,
+        29.724919,
+        30.228731,
+        30.732543
+      ],
+      "coverage": {
+        "intervals": 7,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 356465641
+    },
+    {
+      "id": "video_7293",
+      "publisher_split": "train",
+      "nominal_duration": 35.00163349578344,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              8.074733,
+              12.6126
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              21.6216,
+              26.359667
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              20.8208,
+              21.6216
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              1.768433,
+              2.9029
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              13.279933,
+              26.192833
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              3.7037,
+              4.6046
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              5.4054,
+              7.374033
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_7293.mp4",
+      "source_sha256": "9932d33d19a3e80ec5d197e73c8c56e1226cef7371c5a3f12079be45f555def3",
+      "source_size": 14446297,
+      "indexed_sha256": "2cfb49771a62e29a5497707b37c5dc2cb79bbc45a63e2260943b9d3b7a9fde00",
+      "samples": 70,
+      "actual_duration": 35.001668,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 24.700902430999122,
+      "pts": [
+        0.0,
+        0.500501,
+        1.001001,
+        1.501502,
+        2.002002,
+        2.502503,
+        3.003003,
+        3.503504,
+        4.004004,
+        4.504505,
+        5.005005,
+        5.505506,
+        6.006006,
+        6.506507,
+        7.007007,
+        7.507508,
+        8.008008,
+        8.508509,
+        9.009009,
+        9.50951,
+        10.01001,
+        10.510511,
+        11.011011,
+        11.511512,
+        12.012012,
+        12.512513,
+        13.013013,
+        13.513514,
+        14.014014,
+        14.514515,
+        15.015015,
+        15.515516,
+        16.016016,
+        16.516517,
+        17.017017,
+        17.517518,
+        18.018018,
+        18.518519,
+        19.019019,
+        19.51952,
+        20.02002,
+        20.520521,
+        21.021021,
+        21.521522,
+        22.022022,
+        22.522523,
+        23.023023,
+        23.523524,
+        24.024024,
+        24.524525,
+        25.025025,
+        25.525526,
+        26.026026,
+        26.526527,
+        27.027027,
+        27.527528,
+        28.028028,
+        28.528529,
+        29.029029,
+        29.52953,
+        30.03003,
+        30.530531,
+        31.031031,
+        31.531532,
+        32.032032,
+        32.532533,
+        33.033033,
+        33.533534,
+        34.034034,
+        34.534535
+      ],
+      "coverage": {
+        "intervals": 7,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 370950761
+    },
+    {
+      "id": "video_9799",
+      "publisher_split": "train",
+      "nominal_duration": 34.94429936968582,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              23.03222,
+              24.055141
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              27.189899,
+              32.601481
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              3.695714,
+              5.213597
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              18.445575,
+              19.633483
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              19.66648,
+              23.03222
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.744324,
+              9.206289
+            ],
+            [
+              9.569261,
+              12.506034
+            ],
+            [
+              12.605026,
+              14.353891
+            ],
+            [
+              14.419886,
+              17.884618
+            ],
+            [
+              24.517105,
+              26.859924
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              1.088916,
+              3.49773
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              5.774554,
+              7.226442
+            ],
+            [
+              7.259439,
+              8.711327
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_9799.mp4",
+      "source_sha256": "9ea058cafbda28cdf750767060709df062fa5f9cc90e83b87e1bcd3989504e8e",
+      "source_size": 8764592,
+      "indexed_sha256": "39e6777f9cf5d1e828af1216252751ee7777f250fa71592df2af98ea7cc029db",
+      "samples": 67,
+      "actual_duration": 34.944729,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 13.090838201000224,
+      "pts": [
+        0.0,
+        0.527966,
+        1.055931,
+        1.583897,
+        2.111863,
+        2.639828,
+        3.167794,
+        3.69576,
+        4.223725,
+        4.751691,
+        5.279657,
+        5.807623,
+        6.335588,
+        6.863554,
+        7.39152,
+        7.919485,
+        8.447451,
+        8.975417,
+        9.503382,
+        10.031348,
+        10.559314,
+        11.087279,
+        11.615245,
+        12.143211,
+        12.671176,
+        13.199142,
+        13.727108,
+        14.255073,
+        14.783039,
+        15.311005,
+        15.83897,
+        16.366936,
+        16.894902,
+        17.422868,
+        17.950833,
+        18.478799,
+        19.006765,
+        19.53473,
+        20.062696,
+        20.590662,
+        21.118627,
+        21.646593,
+        22.174559,
+        22.702524,
+        23.23049,
+        23.758456,
+        24.286421,
+        24.814387,
+        25.342353,
+        25.870318,
+        26.398284,
+        26.92625,
+        27.454215,
+        27.982181,
+        28.510147,
+        29.038113,
+        29.566078,
+        30.094044,
+        30.62201,
+        31.149975,
+        31.677941,
+        32.205907,
+        32.733872,
+        33.261838,
+        33.789804,
+        34.317769,
+        34.845735
+      ],
+      "coverage": {
+        "intervals": 13,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 379673588
+    },
+    {
+      "id": "video_3284",
+      "publisher_split": "train",
+      "nominal_duration": 35.00333321368081,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              4.905138,
+              5.972923
+            ],
+            [
+              8.642386,
+              15.18257
+            ],
+            [
+              25.760317,
+              28.296307
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              29.097146,
+              31.666504
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              3.003146,
+              4.87177
+            ],
+            [
+              8.075125,
+              8.609018
+            ],
+            [
+              24.759269,
+              25.726949
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to unplug something from something",
+          "intervals": [
+            [
+              15.749831,
+              19.08666
+            ]
+          ]
+        },
+        {
+          "text": "Rotating something",
+          "intervals": [
+            [
+              1.301363,
+              2.969778
+            ],
+            [
+              6.006292,
+              8.008389
+            ],
+            [
+              19.587184,
+              24.7259
+            ]
+          ]
+        },
+        {
+          "text": "Turning something on",
+          "intervals": [
+            [
+              29.931353,
+              31.432926
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3284.mp4",
+      "source_sha256": "ac141ebe0fdbbf071f57386a002b9bc1f77240d3b76f92d80214bfac5ad7d011",
+      "source_size": 22700830,
+      "indexed_sha256": "0a27f90c1a6ec1007777c7b8a145225eb4f12192e0a6d13f6520b4f87b1f034b",
+      "samples": 70,
+      "actual_duration": 35.002836,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 22.43835161500101,
+      "pts": [
+        0.0,
+        0.500517,
+        1.001034,
+        1.501552,
+        2.002069,
+        2.502586,
+        3.003103,
+        3.50362,
+        4.004138,
+        4.504655,
+        5.005172,
+        5.505689,
+        6.006206,
+        6.506724,
+        7.007241,
+        7.507758,
+        8.008275,
+        8.508792,
+        9.00931,
+        9.509827,
+        10.010344,
+        10.510861,
+        11.011378,
+        11.511896,
+        12.012413,
+        12.51293,
+        13.013447,
+        13.513964,
+        14.014482,
+        14.514999,
+        15.015516,
+        15.516033,
+        16.01655,
+        16.517068,
+        17.017585,
+        17.518102,
+        18.018619,
+        18.519136,
+        19.019654,
+        19.520171,
+        20.020688,
+        20.521205,
+        21.021722,
+        21.52224,
+        22.022757,
+        22.523274,
+        23.023791,
+        23.524308,
+        24.024826,
+        24.525343,
+        25.02586,
+        25.526377,
+        26.026894,
+        26.527412,
+        27.027929,
+        27.528446,
+        28.028963,
+        28.52948,
+        29.029998,
+        29.530515,
+        30.031032,
+        30.531549,
+        31.032066,
+        31.532584,
+        32.033101,
+        32.533618,
+        33.034135,
+        33.534652,
+        34.03517,
+        34.535687
+      ],
+      "coverage": {
+        "intervals": 12,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 402451549
+    },
+    {
+      "id": "video_5513",
+      "publisher_split": "train",
+      "nominal_duration": 34.73059918931526,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              9.784782,
+              12.7238
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              26.594535,
+              34.694757
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              11.361816,
+              12.257858
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              4.014269,
+              5.842196
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              13.261426,
+              22.616107
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              6.164771,
+              9.74894
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              2.508918,
+              4.910312
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              23.261258,
+              25.770176
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5513.mp4",
+      "source_sha256": "0e254aea9440e65023fa538adcfe5014934d680c4c15cd7e31b3e584636b9c8e",
+      "source_size": 23284343,
+      "indexed_sha256": "b0b5267d2149436ac80db0f5c5aa5997419256da555029a5b1cb02da339386f0",
+      "samples": 70,
+      "actual_duration": 34.731183,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 40.821448484999564,
+      "pts": [
+        0.0,
+        0.501792,
+        1.003584,
+        1.505376,
+        2.007168,
+        2.508961,
+        3.010753,
+        3.512545,
+        4.014337,
+        4.516129,
+        5.017921,
+        5.519713,
+        6.021505,
+        6.523297,
+        7.02509,
+        7.526882,
+        8.028674,
+        8.530466,
+        9.032258,
+        9.53405,
+        10.035842,
+        10.537634,
+        11.039427,
+        11.541219,
+        12.043011,
+        12.544803,
+        13.046595,
+        13.548387,
+        14.050179,
+        14.551971,
+        15.053763,
+        15.555556,
+        16.057348,
+        16.55914,
+        17.060932,
+        17.562724,
+        18.064516,
+        18.566308,
+        19.0681,
+        19.569892,
+        20.071685,
+        20.573477,
+        21.075269,
+        21.577061,
+        22.078853,
+        22.580645,
+        23.082437,
+        23.584229,
+        24.086022,
+        24.587814,
+        25.089606,
+        25.591398,
+        26.09319,
+        26.594982,
+        27.096774,
+        27.598566,
+        28.100358,
+        28.602151,
+        29.103943,
+        29.605735,
+        30.107527,
+        30.609319,
+        31.111111,
+        31.612903,
+        32.114695,
+        32.616487,
+        33.11828,
+        33.620072,
+        34.121864,
+        34.623656
+      ],
+      "coverage": {
+        "intervals": 8,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 425822232
+    },
+    {
+      "id": "video_8571",
+      "publisher_split": "train",
+      "nominal_duration": 34.9199990348998,
+      "queries": [
+        {
+          "text": "Browsing through something",
+          "intervals": [
+            [
+              1.930753,
+              24.600457
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              28.162364,
+              30.492583
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              24.933346,
+              25.865433
+            ],
+            [
+              25.9653,
+              26.2649
+            ],
+            [
+              26.298188,
+              26.664366
+            ],
+            [
+              26.697655,
+              26.997254
+            ],
+            [
+              27.030543,
+              28.062497
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              30.59245,
+              31.990581
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              33.18898,
+              34.88671
+            ]
+          ]
+        },
+        {
+          "text": "Turning something off",
+          "intervals": [
+            [
+              32.02387,
+              33.155691
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_8571.mp4",
+      "source_sha256": "16fa9bde0ec86b49a6999279b9ed223d55598ab3fc759ef3d3f1212ee306a2c3",
+      "source_size": 20633570,
+      "indexed_sha256": "e98ddcdde8fbeb33b534dbd7c59ffd4f67382f8ad5e1f61ff3a7a03d93ea75c3",
+      "samples": 66,
+      "actual_duration": 34.920107,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 43.95975519399872,
+      "pts": [
+        0.0,
+        0.532623,
+        1.065246,
+        1.59787,
+        2.130493,
+        2.663116,
+        3.195739,
+        3.728362,
+        4.260985,
+        4.793609,
+        5.326232,
+        5.858855,
+        6.391478,
+        6.924101,
+        7.456724,
+        7.989348,
+        8.521971,
+        9.054594,
+        9.587217,
+        10.11984,
+        10.652463,
+        11.185087,
+        11.71771,
+        12.250333,
+        12.782956,
+        13.315579,
+        13.848202,
+        14.380826,
+        14.913449,
+        15.446072,
+        15.978695,
+        16.511318,
+        17.043941,
+        17.576565,
+        18.109188,
+        18.641811,
+        19.174434,
+        19.707057,
+        20.23968,
+        20.772304,
+        21.304927,
+        21.83755,
+        22.370173,
+        22.902796,
+        23.435419,
+        23.968043,
+        24.500666,
+        25.033289,
+        25.565912,
+        26.098535,
+        26.631158,
+        27.163782,
+        27.696405,
+        28.229028,
+        28.761651,
+        29.294274,
+        29.826897,
+        30.359521,
+        30.892144,
+        31.424767,
+        31.95739,
+        32.490013,
+        33.022636,
+        33.55526,
+        34.087883,
+        34.620506
+      ],
+      "coverage": {
+        "intervals": 10,
+        "zero_samples": 1,
+        "less_than_two_samples": 3
+      },
+      "cumulative_transfer_bytes": 446483032
+    },
+    {
+      "id": "video_4504",
+      "publisher_split": "train",
+      "nominal_duration": 31.061944763823806,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              8.598693,
+              12.031505
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.19997,
+              1.699742
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              20.596869,
+              21.830015
+            ],
+            [
+              23.796383,
+              24.896216
+            ],
+            [
+              26.029377,
+              27.262523
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              12.69807,
+              18.697158
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              1.93304,
+              4.23269
+            ],
+            [
+              4.366003,
+              5.932432
+            ],
+            [
+              5.96576,
+              7.998784
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_4504.mp4",
+      "source_sha256": "5b5a03a40bc5e1f191baa95821e659f6e22031eddf6847a1e1b88232bf6c2cef",
+      "source_size": 19235089,
+      "indexed_sha256": "3e39d3696aeb28da084f38ebba420bf68242f3c5d5a9229ca2f1fdbf136ec1a0",
+      "samples": 59,
+      "actual_duration": 31.06149,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 23.72376310100117,
+      "pts": [
+        0.0,
+        0.533244,
+        1.066489,
+        1.599733,
+        2.132978,
+        2.666222,
+        3.199467,
+        3.732711,
+        4.265956,
+        4.7992,
+        5.332445,
+        5.865689,
+        6.398934,
+        6.932178,
+        7.465422,
+        7.998667,
+        8.531911,
+        9.065156,
+        9.5984,
+        10.131645,
+        10.664889,
+        11.198134,
+        11.731378,
+        12.264623,
+        12.797867,
+        13.331111,
+        13.864356,
+        14.3976,
+        14.930845,
+        15.464089,
+        15.997334,
+        16.530578,
+        17.063823,
+        17.597067,
+        18.130312,
+        18.663556,
+        19.196801,
+        19.730045,
+        20.263289,
+        20.796534,
+        21.329778,
+        21.863023,
+        22.396267,
+        22.929512,
+        23.462756,
+        23.996001,
+        24.529245,
+        25.06249,
+        25.595734,
+        26.128979,
+        26.662223,
+        27.195467,
+        27.728712,
+        28.261956,
+        28.795201,
+        29.328445,
+        29.86169,
+        30.394934,
+        30.928179
+      ],
+      "coverage": {
+        "intervals": 9,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 465780572
+    },
+    {
+      "id": "video_6466",
+      "publisher_split": "train",
+      "nominal_duration": 30.033333333333335,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              6.6,
+              8.3
+            ]
+          ]
+        },
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              18.433333,
+              18.7
+            ]
+          ]
+        },
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              1.466667,
+              3.833333
+            ],
+            [
+              3.866667,
+              4.1
+            ],
+            [
+              4.166667,
+              4.3
+            ],
+            [
+              4.366667,
+              4.5
+            ],
+            [
+              4.566667,
+              4.666667
+            ],
+            [
+              4.733333,
+              4.833333
+            ],
+            [
+              4.933333,
+              5.033333
+            ],
+            [
+              26.1,
+              27.466667
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              18.866667,
+              25.733333
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              12.7,
+              13.2
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.333333,
+              12.633333
+            ],
+            [
+              14.6,
+              18.233333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_6466.mp4",
+      "source_sha256": "fc7fc72fe33f24cb816bd202df445e64670909597812614ecbfa69b97221c601",
+      "source_size": 11074156,
+      "indexed_sha256": "2c7acfa1c9beb5a7202b831c3add41e682ba19cbc1255c56ce97bf4f47298c70",
+      "samples": 61,
+      "actual_duration": 30.033333,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 13.558042451000802,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0
+      ],
+      "coverage": {
+        "intervals": 14,
+        "zero_samples": 3,
+        "less_than_two_samples": 8
+      },
+      "cumulative_transfer_bytes": 476866556
+    },
+    {
+      "id": "video_1073",
+      "publisher_split": "train",
+      "nominal_duration": 33.10687874347265,
+      "queries": [
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              24.771813,
+              28.705964
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              15.436541,
+              20.337559
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to pour from something into something",
+          "intervals": [
+            [
+              20.837663,
+              24.538432
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              9.601995,
+              10.902265
+            ],
+            [
+              11.335689,
+              12.135855
+            ],
+            [
+              12.502598,
+              14.569694
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              2.467179,
+              3.734109
+            ],
+            [
+              4.467595,
+              7.001455
+            ],
+            [
+              7.7016,
+              9.135231
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_1073.mp4",
+      "source_sha256": "a057a3461305adcd7ee7e2f64db3ce85b6ec49ae3a7dad52d3923062ec4065a5",
+      "source_size": 7016321,
+      "indexed_sha256": "22cfbf2f7051911e7b3020009549ddf7b30d183073851d9e8d468a8c16de1b98",
+      "samples": 67,
+      "actual_duration": 33.106621,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 14.722599110998999,
+      "pts": [
+        0.0,
+        0.5001,
+        1.0002,
+        1.5003,
+        2.0004,
+        2.5005,
+        3.0006,
+        3.5007,
+        4.0008,
+        4.5009,
+        5.001,
+        5.5011,
+        6.0012,
+        6.5013,
+        7.0014,
+        7.5015,
+        8.0016,
+        8.5017,
+        9.0018,
+        9.5019,
+        10.002,
+        10.5021,
+        11.0022,
+        11.5023,
+        12.0024,
+        12.502501,
+        13.002601,
+        13.502701,
+        14.002801,
+        14.502901,
+        15.003001,
+        15.503101,
+        16.003201,
+        16.503301,
+        17.003401,
+        17.503501,
+        18.003601,
+        18.503701,
+        19.003801,
+        19.503901,
+        20.004001,
+        20.504101,
+        21.004201,
+        21.504301,
+        22.004401,
+        22.504501,
+        23.004601,
+        23.504701,
+        24.004801,
+        24.504901,
+        25.005001,
+        25.505101,
+        26.005201,
+        26.505301,
+        27.005401,
+        27.505501,
+        28.005601,
+        28.505701,
+        29.005801,
+        29.505901,
+        30.006001,
+        30.506101,
+        31.006201,
+        31.506301,
+        32.006401,
+        32.506501,
+        33.006601
+      ],
+      "coverage": {
+        "intervals": 9,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 483885741
+    },
+    {
+      "id": "video_3289",
+      "publisher_split": "train",
+      "nominal_duration": 31.666666666666668,
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              14.033333,
+              15.433333
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              1.2,
+              13.966667
+            ],
+            [
+              21.333333,
+              31.633333
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              21.766667,
+              22.566667
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.0,
+              1.166667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              19.4,
+              21.3
+            ],
+            [
+              23.3,
+              24.966667
+            ],
+            [
+              26.166667,
+              27.6
+            ]
+          ]
+        },
+        {
+          "text": "Showing something to the camera",
+          "intervals": [
+            [
+              15.466667,
+              18.9
+            ]
+          ]
+        },
+        {
+          "text": "Writing or drawing something on a piece of paper",
+          "intervals": [
+            [
+              1.966667,
+              6.3
+            ],
+            [
+              7.0,
+              10.1
+            ],
+            [
+              10.866667,
+              13.833333
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3289.mp4",
+      "source_sha256": "64d236576d808124106c9927311c8a05ae4d9a63e9e15fa53ebe8b6002351f08",
+      "source_size": 19801143,
+      "indexed_sha256": "ec307f218fa0416a9b58eed1f18f02185ba3f8a9ede7f1028a0c43d3ed716dd1",
+      "samples": 64,
+      "actual_duration": 31.666667,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 31.71638779100067,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0,
+        31.5
+      ],
+      "coverage": {
+        "intervals": 12,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 503753390
+    },
+    {
+      "id": "video_3768",
+      "publisher_split": "train",
+      "nominal_duration": 35.057566067870134,
+      "queries": [
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              28.792525,
+              34.857618
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              24.593615,
+              28.192681
+            ]
+          ]
+        },
+        {
+          "text": "Pretending to put something into something",
+          "intervals": [
+            [
+              20.561329,
+              24.293693
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              6.998183,
+              7.431404
+            ],
+            [
+              9.497534,
+              9.864106
+            ],
+            [
+              10.46395,
+              11.630314
+            ],
+            [
+              12.663379,
+              13.296548
+            ],
+            [
+              13.896392,
+              15.662601
+            ],
+            [
+              17.928679,
+              18.328575
+            ],
+            [
+              19.294991,
+              19.861511
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              1.332987,
+              4.465507
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              5.698521,
+              6.964859
+            ],
+            [
+              7.8313,
+              9.430885
+            ],
+            [
+              16.429068,
+              17.895354
+            ],
+            [
+              18.595173,
+              19.228342
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_3768.mp4",
+      "source_sha256": "63cb74eed9b77e3c386d4902305f046cb474a6b02b9f98112c33f23ab4dc23f0",
+      "source_size": 12305408,
+      "indexed_sha256": "f8c66a4d979632d21c82030cc5d46892d3f5b1908dc593ee4174c58e171d3e2f",
+      "samples": 66,
+      "actual_duration": 35.057318,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 18.37176470399936,
+      "pts": [
+        0.0,
+        0.533191,
+        1.066382,
+        1.599573,
+        2.132765,
+        2.665956,
+        3.199147,
+        3.732338,
+        4.265529,
+        4.79872,
+        5.331911,
+        5.865103,
+        6.398294,
+        6.931485,
+        7.464676,
+        7.997867,
+        8.531058,
+        9.06425,
+        9.597441,
+        10.130632,
+        10.663823,
+        11.197014,
+        11.730205,
+        12.263396,
+        12.796588,
+        13.329779,
+        13.86297,
+        14.396161,
+        14.929352,
+        15.462543,
+        15.995734,
+        16.528926,
+        17.062117,
+        17.595308,
+        18.128499,
+        18.66169,
+        19.194881,
+        19.728073,
+        20.261264,
+        20.794455,
+        21.327646,
+        21.860837,
+        22.394028,
+        22.927219,
+        23.460411,
+        23.993602,
+        24.526793,
+        25.059984,
+        25.593175,
+        26.126366,
+        26.659557,
+        27.192749,
+        27.72594,
+        28.259131,
+        28.792322,
+        29.325513,
+        29.858704,
+        30.391895,
+        30.925087,
+        31.458278,
+        31.991469,
+        32.52466,
+        33.057851,
+        33.591042,
+        34.124234,
+        34.657425
+      ],
+      "coverage": {
+        "intervals": 15,
+        "zero_samples": 1,
+        "less_than_two_samples": 5
+      },
+      "cumulative_transfer_bytes": 516085114
+    },
+    {
+      "id": "video_7754",
+      "publisher_split": "train",
+      "nominal_duration": 34.96666666666667,
+      "queries": [
+        {
+          "text": "Closing something",
+          "intervals": [
+            [
+              18.533333,
+              19.266667
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              29.533333,
+              34.9
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              13.866667,
+              15.066667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              6.066667,
+              7.966667
+            ],
+            [
+              15.233333,
+              18.366667
+            ],
+            [
+              20.7,
+              25.866667
+            ]
+          ]
+        },
+        {
+          "text": "Putting something on top of something",
+          "intervals": [
+            [
+              9.666667,
+              12.266667
+            ],
+            [
+              26.566667,
+              28.933333
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              0.733333,
+              2.933333
+            ],
+            [
+              3.733333,
+              4.5
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_7754.mp4",
+      "source_sha256": "35b98df84d226116eb2059697af2e183ca93e215f77007147dde9160754a03f2",
+      "source_size": 19284466,
+      "indexed_sha256": "5274787f620abe9bb3af1407ce0b6fc8a0a2ef44bdeb18ac2153b86b39580023",
+      "samples": 70,
+      "actual_duration": 34.966667,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 23.92940085599912,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0,
+        31.5,
+        32.0,
+        32.5,
+        33.0,
+        33.5,
+        34.0,
+        34.5
+      ],
+      "coverage": {
+        "intervals": 10,
+        "zero_samples": 0,
+        "less_than_two_samples": 1
+      },
+      "cumulative_transfer_bytes": 535431440
+    },
+    {
+      "id": "video_5412",
+      "publisher_split": "train",
+      "nominal_duration": 31.2,
+      "queries": [
+        {
+          "text": "Breaking something",
+          "intervals": [
+            [
+              4.533333,
+              8.733333
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              18.533333,
+              26.933333
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              8.766667,
+              11.166667
+            ],
+            [
+              16.1,
+              18.233333
+            ]
+          ]
+        },
+        {
+          "text": "Shuffling objects",
+          "intervals": [
+            [
+              12.533333,
+              14.966667
+            ]
+          ]
+        },
+        {
+          "text": "Taking something out of something",
+          "intervals": [
+            [
+              3.3,
+              4.5
+            ]
+          ]
+        }
+      ],
+      "negative_review": "not reviewed: missing annotation is not absence",
+      "member": "videos/video_5412.mp4",
+      "source_sha256": "0a7f8760bcf96145456d8c984c74a7898eab0d9c9d9855ef751f95d142a3140c",
+      "source_size": 4780443,
+      "indexed_sha256": "894f8452bba30a4912b4db6a7b8bddc853875ad6d5db4bc7f8bd2410100f58e2",
+      "samples": 63,
+      "actual_duration": 31.2,
+      "source_pts_max_error_s": 0.0,
+      "wall_s": 9.089958401998956,
+      "pts": [
+        0.0,
+        0.5,
+        1.0,
+        1.5,
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0,
+        13.5,
+        14.0,
+        14.5,
+        15.0,
+        15.5,
+        16.0,
+        16.5,
+        17.0,
+        17.5,
+        18.0,
+        18.5,
+        19.0,
+        19.5,
+        20.0,
+        20.5,
+        21.0,
+        21.5,
+        22.0,
+        22.5,
+        23.0,
+        23.5,
+        24.0,
+        24.5,
+        25.0,
+        25.5,
+        26.0,
+        26.5,
+        27.0,
+        27.5,
+        28.0,
+        28.5,
+        29.0,
+        29.5,
+        30.0,
+        30.5,
+        31.0
+      ],
+      "coverage": {
+        "intervals": 6,
+        "zero_samples": 0,
+        "less_than_two_samples": 0
+      },
+      "cumulative_transfer_bytes": 540208749
+    }
+  ],
+  "transferred": 540208749
+}

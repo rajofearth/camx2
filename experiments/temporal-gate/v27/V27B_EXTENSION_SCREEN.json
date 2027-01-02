@@ -1,0 +1,344 @@
+{
+  "status": "fit-only provider metadata scan, no extension footage acquired; all candidate groups repeat existing fit camera-days",
+  "base_manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+  "annotation_revision": "421841a75577b697c314e952e585aecbb1b99e17",
+  "eligible_count": 260,
+  "metadata_verified": 260,
+  "right_turn_candidates": [
+    {
+      "clip": "2018-03-11.11-25-01.11-30-01.bus.G505",
+      "date": "2018-03-11",
+      "camera": "G505",
+      "building": "bus",
+      "size": 155285772,
+      "etag": "becc7f3492e097a6e30d3263581b00f5-19",
+      "key": "drops-123-r13/2018-03-11/11/2018-03-11.11-25-01.11-30-01.bus.G505.r13.avi",
+      "blob": "bc062b90a73bc2b746498821742d42563478a0d4",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_starts": 1,
+        "vehicle_turns_right": 7
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.11-20-01.11-25-01.bus.G505",
+      "date": "2018-03-11",
+      "camera": "G505",
+      "building": "bus",
+      "size": 140801886,
+      "etag": "234b3ae95c7dea83cddf3ac24da200f7-17",
+      "key": "drops-123-r13/2018-03-11/11/2018-03-11.11-20-01.11-25-01.bus.G505.r13.avi",
+      "blob": "b0bbd47add9531b28773759707852e078e37dd5a",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_starts": 1,
+        "vehicle_stops": 1,
+        "vehicle_turns_left": 2,
+        "vehicle_turns_right": 2
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.14-20-01.14-25-01.bus.G505",
+      "date": "2018-03-11",
+      "camera": "G505",
+      "building": "bus",
+      "size": 137587278,
+      "etag": "6e6bf16805934b4d381c7e6b4cfdd0b2-17",
+      "key": "drops-123-r13/2018-03-11/14/2018-03-11.14-20-01.14-25-01.bus.G505.r13.avi",
+      "blob": "0de067ee92c4b85ee28e47092ef3fa5658b3a4d0",
+      "role": "fit-extension",
+      "good_counts": {
+        "person_talks_on_phone": 1,
+        "vehicle_makes_u_turn": 1,
+        "vehicle_starts": 1,
+        "vehicle_stops": 1,
+        "vehicle_turns_left": 3,
+        "vehicle_turns_right": 2
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.11-55-01.12-00-01.bus.G505",
+      "date": "2018-03-11",
+      "camera": "G505",
+      "building": "bus",
+      "size": 137506086,
+      "etag": "7b34fd4bdbbb66de64e3f757b4f3b254-17",
+      "key": "drops-123-r13/2018-03-11/12/2018-03-11.11-55-01.12-00-01.bus.G505.r13.avi",
+      "blob": "2edf04d6e41772e9b773f206772942a068d11916",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.14-05-01.14-10-01.bus.G505",
+      "date": "2018-03-11",
+      "camera": "G505",
+      "building": "bus",
+      "size": 146950590,
+      "etag": "e9c6c8b8369a951853ddb849045fe244-18",
+      "key": "drops-123-r13/2018-03-11/14/2018-03-11.14-05-01.14-10-01.bus.G505.r13.avi",
+      "blob": "f84d00f0b86b572cfc90492decce4d52215364de",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_makes_u_turn": 1,
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.17-20-00.17-25-00.bus.G505",
+      "date": "2018-03-11",
+      "camera": "G505",
+      "building": "bus",
+      "size": 125892904,
+      "etag": "e71632f4803c19173edfa9a5cfde49e7-16",
+      "key": "drops-123-r13/2018-03-11/17/2018-03-11.17-20-00.17-25-00.bus.G505.r13.avi",
+      "blob": "f5e1c4ef1d7c1ce4c830fec8d235b0b63d25baef",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.11-30-01.11-35-01.school.G639",
+      "date": "2018-03-11",
+      "camera": "G639",
+      "building": "school",
+      "size": 180271820,
+      "etag": "8c12f3152aec1cb35fcdb7b5f5eaad5b-22",
+      "key": "drops-123-r13/2018-03-11/11/2018-03-11.11-30-01.11-35-01.school.G639.r13.avi",
+      "blob": "b2bc6962013975049eaae4099b6a739816fc8732",
+      "role": "fit-extension",
+      "good_counts": {
+        "person_enters_scene_through_structure": 1,
+        "person_exits_scene_through_structure": 17,
+        "person_talks_on_phone": 1,
+        "person_talks_to_person": 3,
+        "person_texts_on_phone": 1,
+        "vehicle_turns_left": 2,
+        "vehicle_turns_right": 3
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.13-50-01.13-55-01.school.G639",
+      "date": "2018-03-11",
+      "camera": "G639",
+      "building": "school",
+      "size": 172333476,
+      "etag": "0279f2b7a85e4625b35df96192bd5699-21",
+      "key": "drops-123-r13/2018-03-11/13/2018-03-11.13-50-01.13-55-01.school.G639.r13.avi",
+      "blob": "9c5081a0d03705f56c0c94be27a9377490de1f6b",
+      "role": "fit-extension",
+      "good_counts": {
+        "person_exits_scene_through_structure": 18,
+        "person_talks_to_person": 3,
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.14-00-01.14-05-01.school.G639",
+      "date": "2018-03-11",
+      "camera": "G639",
+      "building": "school",
+      "size": 177592122,
+      "etag": "a94e9ae2a16bbfc4e4e7f535a711c6f7-22",
+      "key": "drops-123-r13/2018-03-11/14/2018-03-11.14-00-01.14-05-01.school.G639.r13.avi",
+      "blob": "3d185c9e8b0a34063856df8317312b39c6537941",
+      "role": "fit-extension",
+      "good_counts": {
+        "person_exits_scene_through_structure": 4,
+        "person_talks_to_person": 3,
+        "vehicle_makes_u_turn": 1,
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-11.14-20-01.14-25-01.school.G639",
+      "date": "2018-03-11",
+      "camera": "G639",
+      "building": "school",
+      "size": 183599782,
+      "etag": "0f96392004eade862496e32b79296ffd-22",
+      "key": "drops-123-r13/2018-03-11/14/2018-03-11.14-20-01.14-25-01.school.G639.r13.avi",
+      "blob": "05bece310aac6e46fb2c29f4c8f21a2141fc1056",
+      "role": "fit-extension",
+      "good_counts": {
+        "person_enters_scene_through_structure": 2,
+        "person_exits_scene_through_structure": 1,
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-12.10-50-00.10-55-00.bus.G505",
+      "date": "2018-03-12",
+      "camera": "G505",
+      "building": "bus",
+      "size": 192562894,
+      "etag": "acafdaa7f31bd3b26c00073c5b20d16c-23",
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-50-00.10-55-00.bus.G505.r13.avi",
+      "blob": "b4ebf1dace2805b0b47a3446982b42dfce437e00",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 2
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-12.10-55-00.11-00-00.bus.G505",
+      "date": "2018-03-12",
+      "camera": "G505",
+      "building": "bus",
+      "size": 192486102,
+      "etag": "d1e9792b74f3b6a1c7fa748b13b3b6c2-23",
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.10-55-00.11-00-00.bus.G505.r13.avi",
+      "blob": "de28bd4f00a3dd5f640171eb7863e873c5640743",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_turns_right": 2
+      },
+      "explicit_empty": false
+    },
+    {
+      "clip": "2018-03-12.10-15-01.10-20-01.school.G639",
+      "date": "2018-03-12",
+      "camera": "G639",
+      "building": "school",
+      "size": 98576924,
+      "etag": "5542dc5d1e48e2692ba1b97d6d353e3f-12",
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-15-01.10-20-01.school.G639.r13.avi",
+      "blob": "246c832ea0956ed5625194d663cc0b072a49c202",
+      "role": "fit-extension",
+      "good_counts": {
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false
+    }
+  ],
+  "right_turn_provider_intervals": 25,
+  "distinct_candidate_camera_days": 4,
+  "strictly_new_fit_camera_days": 0,
+  "all_historical_dev_excluded": [
+    "2018-03-07/G328",
+    "2018-03-07/G336",
+    "2018-03-07/G420",
+    "2018-03-12/G423",
+    "2018-03-12/G424",
+    "2018-03-12/G436",
+    "2018-03-13/G330",
+    "2018-03-13/G340",
+    "2018-03-13/G421",
+    "2018-03-13/G506",
+    "2018-03-13/G508"
+  ],
+  "decision": "Not admitted to V27; insufficient independent camera/day groups. No V27b fit extension approved or acquired.",
+  "external_candidate_metadata": {
+    "ngsim": {
+      "publisher": "US DOT FHWA",
+      "raw_video_sources": [
+        {
+          "site": "Lankershim Boulevard",
+          "date": "2005-06-16",
+          "camera_count": 5,
+          "asset_id": "uv3e-y54k",
+          "catalog": "https://catalog.data.gov/dataset/next-generation-simulation-ngsim-program-lankershim-boulevard-videos"
+        },
+        {
+          "site": "Peachtree Street",
+          "date": "2006-11-08",
+          "camera_count": 8,
+          "asset_id": "mupt-aksf",
+          "catalog": "https://catalog.data.gov/dataset/next-generation-simulation-ngsim-program-peachtree-street-videos"
+        }
+      ],
+      "raw_video_license": "CC BY-SA 4.0",
+      "trajectory_license": "CC BY-SA 3.0",
+      "trajectory_metadata": "https://data.transportation.gov/api/views/8ect-6jqj",
+      "movement_code_right_turn": 3,
+      "aggregate_query": "location,int_id,count(*) as rows where movement='3' and int_id != '0' grouped by location,int_id",
+      "right_turn_label_rows_not_events": [
+        {
+          "location": "peachtree",
+          "intersection": "4",
+          "rows": 442
+        },
+        {
+          "location": "peachtree",
+          "intersection": "5",
+          "rows": 7803
+        },
+        {
+          "location": "peachtree",
+          "intersection": "3",
+          "rows": 1277
+        },
+        {
+          "location": "lankershim",
+          "intersection": "3",
+          "rows": 3268
+        },
+        {
+          "location": "peachtree",
+          "intersection": "1",
+          "rows": 5137
+        },
+        {
+          "location": "lankershim",
+          "intersection": "4",
+          "rows": 2393
+        },
+        {
+          "location": "lankershim",
+          "intersection": "2",
+          "rows": 13976
+        },
+        {
+          "location": "lankershim",
+          "intersection": "1",
+          "rows": 25979
+        },
+        {
+          "location": "peachtree",
+          "intersection": "2",
+          "rows": 3968
+        }
+      ],
+      "raw_download_head": "Both official archive URLs redirected to HTTP 403. No media acquired. No bypass. Group independence and temporal camera/trajectory alignment unverified; share-alike implications need resolution before admitting."
+    },
+    "otw": {
+      "publisher": "STR",
+      "source": "https://github.com/stresearch/otw",
+      "license": "CC BY 4.0",
+      "right_turn_provider_count": 161,
+      "grouping": "Lots collected on-site; provider metadata has unique video IDs, not proven distinct camera-day groups; 48 GB compressed archive cannot be selectively assumed accessible. No media acquired."
+    },
+    "lisbon": {
+      "source": "https://zenodo.org/records/14041920",
+      "publisher": "Instituto Polit\u00e9cnico de Lisboa",
+      "license": "CC BY4.0 and MIT listed at record",
+      "status": "Separate exact MP4s with dates and MD5, but no verified turn annotations or camera/session provenance. Do not count provider intervals or admit as labelled corpus."
+    },
+    "minnesota": {
+      "source": "https://rosap.ntl.bts.gov/view/dot/94151",
+      "status": "CC0 content note with CC BY4 right statement, one elevated roundabout camera 30min; no explicit maneuver-event spans or independent groups. Not admitted."
+    },
+    "other_excluded": {
+      "glasgow": "https://researchdata.gla.ac.uk/2043/ (source explicitly unavailable to research sharing)",
+      "NVIDIA-TAR": "https://huggingface.co/datasets/nvidia/PhysicalAI-Traffic-Anomaly-Reasoning (annotations CC BY4 only, upstream video rights vary, official test split prohibited for training)",
+      "ROAD": "https://github.com/gurkirt/road-dataset (noncommercial and moving camera)"
+    }
+  }
+}

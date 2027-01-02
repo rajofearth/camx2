@@ -1,3 +1,4 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import type { NextRequest } from "next/server";
@@ -9,12 +10,15 @@ import {
   createSuccessResponse,
   generateRequestId,
 } from "./_lib/response";
+import { resolveWatchRequestRuntime } from "./_lib/watch-request-runtime";
 
 export const runtime = "nodejs";
 
-const DEBUG_DIR = path.join(process.cwd(), "tmp", "watch-debug");
+const DEBUG_DIR = path.join(process.env.CAMX2_DATA_DIR || path.join(process.cwd(),"tmp"), "watch-debug");
 
 export async function POST(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   const requestId = generateRequestId();
   const startTime = performance.now();
 
@@ -42,6 +46,7 @@ export async function POST(req: NextRequest): Promise<Response> {
     // - `original_frame` (original capture for debugging/audit) — optional
     const processedFile = formData.get("frame");
     const originalFile = formData.get("original_frame");
+    const watchRt = resolveWatchRequestRuntime(formData.get("model_config"));
 
     if (!processedFile || !(processedFile instanceof Blob)) {
       return createErrorResponse(
@@ -54,6 +59,9 @@ export async function POST(req: NextRequest): Promise<Response> {
       return createErrorResponse(requestId, "BAD_REQUEST", "Empty frame file");
     }
 
+    if (processedFile.size > 8 * 1024 * 1024 || (originalFile instanceof Blob && originalFile.size > 8 * 1024 * 1024)) {
+      return createErrorResponse(requestId, "BAD_REQUEST", "Frame exceeds the 8 MiB limit.");
+    }
     const mimeType = processedFile.type || "image/webp";
 
     const preprocessStart = performance.now();
@@ -147,13 +155,17 @@ export async function POST(req: NextRequest): Promise<Response> {
     let verificationModelKey = "";
     let verificationReason = "";
     let verificationApplied = false;
+    let verificationMatchesPrompt: boolean | null = null;
 
     try {
       const agentStart = performance.now();
-      const res = await runWatchLmStudio({
-        base64Image: finalBase64,
-        mimeType: finalMime,
-      });
+      const res = await runWatchLmStudio(
+        {
+          base64Image: finalBase64,
+          mimeType: finalMime,
+        },
+        watchRt,
+      );
       const agentEnd = performance.now();
       agentMs = agentEnd - agentStart;
       result = res.result;
@@ -164,6 +176,7 @@ export async function POST(req: NextRequest): Promise<Response> {
       verificationRawText = res.verification?.rawText ?? "";
       verificationModelKey = res.verification?.modelKey ?? "";
       verificationReason = res.verification?.reason ?? "";
+      verificationMatchesPrompt = res.verification?.matchesPrompt ?? null;
     } catch (err) {
       const errMsg = err instanceof Error ? err.message : String(err);
       // If the agent failed to load the processed image, retry once with the original capture.
@@ -176,10 +189,13 @@ export async function POST(req: NextRequest): Promise<Response> {
           `[WATCH] [${requestId}] Agent failed to load processed image; retrying with original image`,
         );
         const retryStart = performance.now();
-        const res2 = await runWatchLmStudio({
-          base64Image: originalBase64,
-          mimeType: originalMimeType,
-        });
+        const res2 = await runWatchLmStudio(
+          {
+            base64Image: originalBase64,
+            mimeType: originalMimeType,
+          },
+          watchRt,
+        );
         const retryEnd = performance.now();
         agentMs = retryEnd - retryStart;
         result = res2.result;
@@ -190,27 +206,28 @@ export async function POST(req: NextRequest): Promise<Response> {
         verificationRawText = res2.verification?.rawText ?? "";
         verificationModelKey = res2.verification?.modelKey ?? "";
         verificationReason = res2.verification?.reason ?? "";
+        verificationMatchesPrompt = res2.verification?.matchesPrompt ?? null;
       } else {
         // Not a recoverable load error or we already used the original; rethrow.
         throw err;
       }
     }
 
-    // Save debugging artifacts: original capture, processed (sent) image, and agent response metadata.
-    try {
+    // Raw debug captures are opt-in, not retained on every verification request.
+    if (process.env.CAMX2_SAVE_WATCH_DEBUG === "1") try {
       await fs.mkdir(DEBUG_DIR, { recursive: true });
 
       // Determine extensions for processed and original files
-      const processedExt =
-        mimeType?.includes("/") ? mimeType.split("/")[1] : "bin";
+      const processedExt = mimeType?.includes("/")
+        ? mimeType.split("/")[1]
+        : "bin";
       const originalMime =
         originalFile && originalFile instanceof Blob && originalFile.type
           ? (originalFile as Blob).type
           : mimeType;
-      const originalExt =
-        originalMime?.includes("/")
-          ? originalMime.split("/")[1]
-          : processedExt;
+      const originalExt = originalMime?.includes("/")
+        ? originalMime.split("/")[1]
+        : processedExt;
 
       const originalPath = path.join(
         DEBUG_DIR,
@@ -280,12 +297,12 @@ export async function POST(req: NextRequest): Promise<Response> {
       verification: verificationApplied
         ? {
             applied: true,
-            matchesPrompt: result.isHarm === true,
+            matchesPrompt: verificationMatchesPrompt ?? result.isHarm === true,
             reason: verificationReason,
             modelKey: verificationModelKey,
             latencyMs: verificationMs,
             rawText: verificationRawText,
-            overturned: result.isHarm !== true,
+            overturned: verificationMatchesPrompt === false,
           }
         : null,
     } as unknown as Parameters<typeof createSuccessResponse>[2]);

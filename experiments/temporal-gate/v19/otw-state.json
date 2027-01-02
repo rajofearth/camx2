@@ -1,0 +1,855 @@
+[
+  {
+    "member": "otw/homes/video/00321.mp4",
+    "size": 16181361,
+    "sha256": "901d820a29921c4c40b80a3a16aae66d0314f004861551c88aa286b94f0ef16f",
+    "split": "train-ingestion-only",
+    "group": "OTW-prefix-train-conservative-single-group",
+    "decoded_frames": 2160,
+    "sampled_frames": 135,
+    "sample_source_pts": [
+      0.0,
+      0.532659,
+      1.065317,
+      1.597976,
+      2.130635,
+      2.663293,
+      3.195952,
+      3.72861,
+      4.261269,
+      4.793928,
+      5.326586,
+      5.859245,
+      6.391904,
+      6.924562,
+      7.457221,
+      7.989879,
+      8.522538,
+      9.055197,
+      9.587855,
+      10.120514,
+      10.653173,
+      11.185831,
+      11.71849,
+      12.251149,
+      12.783807,
+      13.316466,
+      13.849124,
+      14.381783,
+      14.914442,
+      15.4471,
+      15.979759,
+      16.512418,
+      17.045076,
+      17.577735,
+      18.110394,
+      18.643052,
+      19.175711,
+      19.708369,
+      20.241028,
+      20.773687,
+      21.306345,
+      21.839004,
+      22.371663,
+      22.904321,
+      23.43698,
+      23.969638,
+      24.502297,
+      25.034956,
+      25.567614,
+      26.100273,
+      26.632932,
+      27.16559,
+      27.698249,
+      28.230908,
+      28.763566,
+      29.296225,
+      29.828883,
+      30.361542,
+      30.894201,
+      31.426859,
+      31.959518,
+      32.492177,
+      33.024835,
+      33.557494,
+      34.090152,
+      34.622811,
+      35.15547,
+      35.688128,
+      36.220787,
+      36.753446,
+      37.286104,
+      37.818763,
+      38.351422,
+      38.88408,
+      39.416739,
+      39.949397,
+      40.482056,
+      41.014715,
+      41.547373,
+      42.080032,
+      42.612691,
+      43.145349,
+      43.678008,
+      44.210666,
+      44.743325,
+      45.275984,
+      45.808642,
+      46.341301,
+      46.87396,
+      47.406618,
+      47.939277,
+      48.471936,
+      49.004594,
+      49.537253,
+      50.069911,
+      50.60257,
+      51.135229,
+      51.667887,
+      52.200546,
+      52.733205,
+      53.265863,
+      53.798522,
+      54.331181,
+      54.863839,
+      55.396498,
+      55.929156,
+      56.461815,
+      56.994474,
+      57.527132,
+      58.059791,
+      58.59245,
+      59.125108,
+      59.657767,
+      60.190425,
+      60.723084,
+      61.255743,
+      61.788401,
+      62.32106,
+      62.853719,
+      63.386377,
+      63.919036,
+      64.451695,
+      64.984353,
+      65.517012,
+      66.04967,
+      66.582329,
+      67.114988,
+      67.647646,
+      68.180305,
+      68.712964,
+      69.245622,
+      69.778281,
+      70.310939,
+      70.843598,
+      71.376257
+    ],
+    "first_pts": 0.0,
+    "last_pts": 71.875624,
+    "max_pts_error_s": 0.0,
+    "missing_source_pts": 0,
+    "excluded_samples_without_pts": 0,
+    "events": [
+      {
+        "activity": "carrying (small)",
+        "frame_range": [
+          198,
+          324
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 127,
+        "source_pts": [
+          6.591651,
+          10.786337
+        ]
+      },
+      {
+        "activity": "carrying (small)",
+        "frame_range": [
+          1979,
+          2129
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 151,
+        "source_pts": [
+          65.883215,
+          70.876889
+        ]
+      },
+      {
+        "activity": "unloading vehicle",
+        "frame_range": [
+          1892,
+          1982
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 91,
+        "source_pts": [
+          62.986883,
+          65.983088
+        ]
+      },
+      {
+        "activity": "loading vehicle",
+        "frame_range": [
+          324,
+          402
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 79,
+        "source_pts": [
+          10.786337,
+          13.383048
+        ]
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          273,
+          321
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 49,
+        "source_pts": [
+          9.088488,
+          10.686464
+        ]
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          961,
+          1003
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 43,
+        "source_pts": [
+          31.992809,
+          33.391038
+        ]
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          1276,
+          1339
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 64,
+        "source_pts": [
+          42.479526,
+          44.576869
+        ]
+      },
+      {
+        "activity": "opening door",
+        "frame_range": [
+          1844,
+          1889
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 46,
+        "source_pts": [
+          61.388907,
+          62.88701
+        ]
+      },
+      {
+        "activity": "talking on phone",
+        "frame_range": [
+          588,
+          895
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 308,
+        "source_pts": [
+          19.575205,
+          29.795592
+        ]
+      },
+      {
+        "activity": "talking on phone",
+        "frame_range": [
+          1504,
+          1658
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 155,
+        "source_pts": [
+          50.069911,
+          55.196751
+        ]
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          501,
+          579
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 79,
+        "source_pts": [
+          16.678873,
+          19.275584
+        ]
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          1423,
+          1495
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 73,
+        "source_pts": [
+          47.373327,
+          49.770291
+        ]
+      },
+      {
+        "activity": "texting on phone",
+        "frame_range": [
+          1793,
+          1826
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 34,
+        "source_pts": [
+          59.691058,
+          60.789666
+        ]
+      },
+      {
+        "activity": "exiting",
+        "frame_range": [
+          1342,
+          1366
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 25,
+        "source_pts": [
+          44.676743,
+          45.475731
+        ]
+      },
+      {
+        "activity": "entering",
+        "frame_range": [
+          1006,
+          1060
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 55,
+        "source_pts": [
+          33.490912,
+          35.288634
+        ]
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          426,
+          450
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 25,
+        "source_pts": [
+          14.182036,
+          14.981024
+        ]
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          1063,
+          1093
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 31,
+        "source_pts": [
+          35.388508,
+          36.387243
+        ]
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          1390,
+          1420
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 31,
+        "source_pts": [
+          46.274719,
+          47.273454
+        ]
+      },
+      {
+        "activity": "closing door",
+        "frame_range": [
+          2000,
+          2039
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 40,
+        "source_pts": [
+          66.582329,
+          67.880684
+        ]
+      }
+    ],
+    "excluded_event_count": 0,
+    "index_sha256": "253a8e4448f1bbfbeda3d053d985a33ee96769e4d73ae3699508b13bb3dd94ee",
+    "index_bytes": 131076,
+    "wall_s": 22.127100893000033,
+    "peak_rss_kib": 213800
+  },
+  {
+    "member": "otw/homes/video/00064.mp4",
+    "size": 7948949,
+    "sha256": "bcccffae630f0da143a1d42f13ff9b77db73b3a69342a3300370b3a71b97eb84",
+    "split": "train-ingestion-only",
+    "group": "OTW-prefix-train-conservative-single-group",
+    "decoded_frames": 1529,
+    "sampled_frames": 102,
+    "sample_source_pts": [
+      0.0,
+      0.5005,
+      1.001,
+      1.5015,
+      2.002,
+      2.5025,
+      3.003,
+      3.5035,
+      4.004,
+      4.5045,
+      5.005,
+      5.5055,
+      6.006,
+      6.5065,
+      7.007,
+      7.5075,
+      8.008,
+      8.5085,
+      9.009,
+      9.5095,
+      10.01,
+      10.5105,
+      11.011,
+      11.5115,
+      12.012,
+      12.5125,
+      13.013,
+      13.5135,
+      14.014,
+      14.5145,
+      15.015,
+      15.5155,
+      16.016,
+      16.5165,
+      17.017,
+      17.5175,
+      18.018,
+      18.5185,
+      19.019,
+      19.5195,
+      20.02,
+      20.5205,
+      21.021,
+      21.5215,
+      22.022,
+      22.5225,
+      23.023,
+      23.5235,
+      24.024,
+      24.5245,
+      25.025,
+      25.5255,
+      26.026,
+      26.5265,
+      27.027,
+      27.5275,
+      28.028,
+      28.5285,
+      29.029,
+      29.5295,
+      30.03,
+      30.5305,
+      31.031,
+      31.5315,
+      32.032,
+      32.5325,
+      33.033,
+      33.5335,
+      34.034,
+      34.5345,
+      35.035,
+      35.5355,
+      36.036,
+      36.5365,
+      37.037,
+      37.5375,
+      38.038,
+      38.5385,
+      39.039,
+      39.5395,
+      40.04,
+      40.5405,
+      41.041,
+      41.5415,
+      42.042,
+      42.5425,
+      43.043,
+      43.5435,
+      44.044,
+      44.5445,
+      45.045,
+      45.5455,
+      46.046,
+      46.5465,
+      47.047,
+      47.5475,
+      48.048,
+      48.5485,
+      49.049,
+      49.5495,
+      50.05,
+      50.5505
+    ],
+    "first_pts": 0.001,
+    "last_pts": 50.985267,
+    "max_pts_error_s": 0.0010000000000047748,
+    "missing_source_pts": 0,
+    "excluded_samples_without_pts": 0,
+    "events": [
+      {
+        "activity": "dismounting bike",
+        "frame_range": [
+          1324,
+          1441
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 118,
+        "source_pts": [
+          44.178467,
+          48.082367
+        ]
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          431,
+          431
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2,
+        "source_pts": [
+          14.382033,
+          14.382033
+        ]
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          1126,
+          1321
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 196,
+        "source_pts": [
+          37.571867,
+          44.078367
+        ]
+      }
+    ],
+    "excluded_event_count": 0,
+    "index_sha256": "e8afce1a0857019b8c5faee869c31dda084ac084bc67fdae779ad8b33519120c",
+    "index_bytes": 99482,
+    "wall_s": 36.53985343799991,
+    "peak_rss_kib": 214956
+  },
+  {
+    "member": "otw/homes/video/00077.mp4",
+    "size": 5865415,
+    "sha256": "b25e21d339b996889bdc5fcc9e087e0558ef3942395398276e5cd601f2bc2d75",
+    "split": "train-ingestion-only",
+    "group": "OTW-prefix-train-conservative-single-group",
+    "decoded_frames": 1323,
+    "sampled_frames": 89,
+    "sample_source_pts": [
+      0.0,
+      0.506637,
+      1.013274,
+      1.519911,
+      2.026548,
+      2.533185,
+      3.039822,
+      3.546459,
+      4.053096,
+      4.559732,
+      5.066369,
+      5.573006,
+      6.079643,
+      6.58628,
+      7.092917,
+      7.599554,
+      8.106191,
+      8.612828,
+      9.119465,
+      9.626102,
+      10.132739,
+      10.639376,
+      11.146013,
+      11.65265,
+      12.159287,
+      12.665924,
+      13.172561,
+      13.679197,
+      14.185834,
+      14.692471,
+      15.199108,
+      15.705745,
+      16.212382,
+      16.719019,
+      17.225656,
+      17.732293,
+      18.23893,
+      18.745567,
+      19.252204,
+      19.758841,
+      20.265478,
+      20.772115,
+      21.278752,
+      21.785389,
+      22.292026,
+      22.798662,
+      23.305299,
+      23.811936,
+      24.318573,
+      24.82521,
+      25.331847,
+      25.838484,
+      26.345121,
+      26.851758,
+      27.358395,
+      27.865032,
+      28.371669,
+      28.878306,
+      29.384943,
+      29.89158,
+      30.398217,
+      30.904854,
+      31.411491,
+      31.918127,
+      32.424764,
+      32.931401,
+      33.438038,
+      33.944675,
+      34.451312,
+      34.957949,
+      35.464586,
+      35.971223,
+      36.47786,
+      36.984497,
+      37.491134,
+      37.997771,
+      38.504408,
+      39.011045,
+      39.517682,
+      40.024319,
+      40.530956,
+      41.037592,
+      41.544229,
+      42.050866,
+      42.557503,
+      43.06414,
+      43.570777,
+      44.077414,
+      44.584051
+    ],
+    "first_pts": 0.0,
+    "last_pts": 44.651603,
+    "max_pts_error_s": 0.0,
+    "missing_source_pts": 0,
+    "excluded_samples_without_pts": 0,
+    "events": [
+      {
+        "activity": "dismounting bike",
+        "frame_range": [
+          1133,
+          1320
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 188,
+        "source_pts": [
+          38.267977,
+          44.584051
+        ]
+      },
+      {
+        "activity": "mounting bike",
+        "frame_range": [
+          38,
+          192
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 155,
+        "source_pts": [
+          1.28348,
+          6.484953
+        ]
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          195,
+          287
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2,
+        "source_pts": [
+          6.58628,
+          9.693654
+        ]
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          1086,
+          1130
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2,
+        "source_pts": [
+          36.680515,
+          38.16665
+        ]
+      }
+    ],
+    "excluded_event_count": 0,
+    "index_sha256": "bd62457dac9abe852666285b8dc375965cdd2bbc1c83f8dc0eac87da1c061810",
+    "index_bytes": 87311,
+    "wall_s": 8.51725985500002,
+    "peak_rss_kib": 215504
+  },
+  {
+    "member": "otw/homes/video/00094.mp4",
+    "size": 19713543,
+    "sha256": "7fcb461ae796ab506307dd44bf03b5044c9e8dde507c263af9b2e7207cd1e7d4",
+    "split": "train-ingestion-only",
+    "group": "OTW-prefix-train-conservative-single-group",
+    "decoded_frames": 856,
+    "sampled_frames": 58,
+    "sample_source_pts": [
+      0.0,
+      0.5,
+      1.0,
+      1.5,
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0,
+      8.5,
+      9.0,
+      9.5,
+      10.0,
+      10.5,
+      11.0,
+      11.5,
+      12.0,
+      12.5,
+      13.0,
+      13.5,
+      14.0,
+      14.5,
+      15.0,
+      15.5,
+      16.0,
+      16.5,
+      17.0,
+      17.5,
+      18.0,
+      18.5,
+      19.0,
+      19.5,
+      20.0,
+      20.5,
+      21.0,
+      21.5,
+      22.0,
+      22.5,
+      23.0,
+      23.5,
+      24.0,
+      24.5,
+      25.0,
+      25.5,
+      26.0,
+      26.5,
+      27.0,
+      27.5,
+      28.0,
+      28.5
+    ],
+    "first_pts": 0.0,
+    "last_pts": 28.5,
+    "max_pts_error_s": 0.0,
+    "missing_source_pts": 0,
+    "excluded_samples_without_pts": 0,
+    "events": [
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          144,
+          144
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2,
+        "source_pts": [
+          4.8,
+          4.8
+        ]
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          564,
+          579
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 16,
+        "source_pts": [
+          18.8,
+          19.3
+        ]
+      },
+      {
+        "activity": "riding bike",
+        "frame_range": [
+          660,
+          786
+        ],
+        "human_labeled_rows": 2,
+        "total_rows": 2,
+        "source_pts": [
+          22.0,
+          26.2
+        ]
+      }
+    ],
+    "excluded_event_count": 0,
+    "index_sha256": "df481373aefc7e055d8f30720593da63aaf382c4c09766d1e2f846ec3f9ecf91",
+    "index_bytes": 56700,
+    "wall_s": 36.04330510099999,
+    "peak_rss_kib": 216068
+  }
+]

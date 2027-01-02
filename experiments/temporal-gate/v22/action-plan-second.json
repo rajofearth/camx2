@@ -1,0 +1,213 @@
+{
+  "status": "stage two fit-only additional camera/day groups, excludes synchronised intervals >20 seconds with prior and new; frozen before dev scoring",
+  "sources": [
+    {
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-00-01.11-05-00.school.G419.r13.avi",
+      "size": 72761452,
+      "etag": "be6bbda3d746227346e9a01f4c5d2372-9",
+      "clip": "2018-03-12.11-00-01.11-05-00.school.G419",
+      "blob": "ac029b373fad283c1fb44ec03821124735a52299",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G419",
+      "split": "unassigned-training-eligible",
+      "good_counts": {},
+      "explicit_empty": true,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-05/14/2018-03-05.14-00-00.14-05-00.school.G423.r13.avi",
+      "size": 77097784,
+      "etag": "246d8b9494b94b5bd5f592fbb5be119e-10",
+      "clip": "2018-03-05.14-00-00.14-05-00.school.G423",
+      "blob": "dcad37011fcea7b437ac42fe200c1a3cba7f286f",
+      "date": "2018-03-05",
+      "building": "school",
+      "camera": "G423",
+      "split": "unassigned-training-eligible",
+      "good_counts": {},
+      "explicit_empty": true,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-11/17/2018-03-11.17-20-02.17-25-02.school.G424.r13.avi",
+      "size": 92806686,
+      "etag": "9f50d273ca5ca25c962b8aa5f888bf05-12",
+      "clip": "2018-03-11.17-20-02.17-25-02.school.G424",
+      "blob": "54133f822e0919ec166709dbe344563941551411",
+      "date": "2018-03-11",
+      "building": "school",
+      "camera": "G424",
+      "split": "unassigned-training-eligible",
+      "good_counts": {},
+      "explicit_empty": true,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-05/13/2018-03-05.13-10-00.13-15-00.school.G424.r13.avi",
+      "size": 187190118,
+      "etag": "3bc306bf155d2336d39903adf2794fcd-23",
+      "clip": "2018-03-05.13-10-00.13-15-00.school.G424",
+      "blob": "c0b7f27d837f515c23ddca2f6d1f1ce6a3e726c4",
+      "date": "2018-03-05",
+      "building": "school",
+      "camera": "G424",
+      "split": "unassigned-training-eligible",
+      "good_counts": {
+        "person_closes_vehicle_door": 1,
+        "person_enters_vehicle": 1,
+        "person_exits_scene_through_structure": 1,
+        "person_opens_facility_door": 1,
+        "person_opens_vehicle_door": 1,
+        "person_talks_to_person": 1,
+        "vehicle_reverses": 1,
+        "vehicle_stops": 1
+      },
+      "explicit_empty": false,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-12/10/2018-03-12.10-40-00.10-45-00.bus.G505.r13.avi",
+      "size": 180132458,
+      "etag": "d3cb2c5ad629cb5a9d1a7b0e5663028a-22",
+      "clip": "2018-03-12.10-40-00.10-45-00.bus.G505",
+      "blob": "7671d3adbc0b53ef4068b8b83e907bd349610f69",
+      "date": "2018-03-12",
+      "building": "bus",
+      "camera": "G505",
+      "split": "unassigned-training-eligible",
+      "good_counts": {
+        "vehicle_turns_left": 4,
+        "vehicle_turns_right": 6
+      },
+      "explicit_empty": false,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-09/10/2018-03-09.10-35-00.10-40-00.school.G419.r13.avi",
+      "size": 84703126,
+      "etag": "1a53277debc8f85c6722ffcde3218580-11",
+      "clip": "2018-03-09.10-35-00.10-40-00.school.G419",
+      "blob": "9b875fe03735e632a5b9cb214edff12b8f6956c7",
+      "date": "2018-03-09",
+      "building": "school",
+      "camera": "G419",
+      "split": "unassigned-training-eligible",
+      "good_counts": {
+        "person_exits_scene_through_structure": 7,
+        "person_opens_facility_door": 7,
+        "person_talks_to_person": 1,
+        "person_texts_on_phone": 2
+      },
+      "explicit_empty": false,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-12/11/2018-03-12.11-10-01.11-15-01.school.G639.r13.avi",
+      "size": 119558828,
+      "etag": "9556f3f04b4430bd441b87b9fc030c7f-15",
+      "clip": "2018-03-12.11-10-01.11-15-01.school.G639",
+      "blob": "6c875f636b32e4bc76d8132cb0712bf20f56f307",
+      "date": "2018-03-12",
+      "building": "school",
+      "camera": "G639",
+      "split": "unassigned-training-eligible",
+      "good_counts": {
+        "person_enters_scene_through_structure": 8,
+        "vehicle_turns_left": 1,
+        "vehicle_turns_right": 1
+      },
+      "explicit_empty": false,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-11/14/2018-03-11.14-15-04.14-20-04.school.G300.r13.avi",
+      "size": 150810904,
+      "etag": "11983ad4cce803241d665ee8f812dfdf-18",
+      "clip": "2018-03-11.14-15-04.14-20-04.school.G300",
+      "blob": "619adfff0dc5f5c9670c215b9b607a98c455be30",
+      "date": "2018-03-11",
+      "building": "school",
+      "camera": "G300",
+      "split": "unassigned-training-eligible",
+      "good_counts": {
+        "person_talks_to_person": 3
+      },
+      "explicit_empty": false,
+      "role": "fit-new"
+    },
+    {
+      "key": "drops-123-r13/2018-03-11/11/2018-03-11.11-50-01.11-55-01.bus.G505.r13.avi",
+      "size": 133762248,
+      "etag": "11774751b5ae5250cfcb2d43fac457b5-16",
+      "clip": "2018-03-11.11-50-01.11-55-01.bus.G505",
+      "blob": "d59898ab0ed490cdf616a3d5af75b3d6236df428",
+      "date": "2018-03-11",
+      "building": "bus",
+      "camera": "G505",
+      "split": "unassigned-training-eligible",
+      "good_counts": {
+        "vehicle_makes_u_turn": 1
+      },
+      "explicit_empty": false,
+      "role": "fit-new"
+    }
+  ],
+  "total_bytes": 1098823604,
+  "window_seconds": 2,
+  "stride_seconds": 1,
+  "sample_interval": 0.2,
+  "teacher_region_use": "fit source only; dev inference no geometry",
+  "eligible_sources": 354,
+  "candidate_annotations": 79,
+  "reserved_dates": [
+    "2018-03-07",
+    "2018-03-13",
+    "2018-03-15"
+  ],
+  "reserved_cameras": [
+    "G326",
+    "G328",
+    "G330",
+    "G336",
+    "G339",
+    "G340",
+    "G341",
+    "G420",
+    "G421",
+    "G506",
+    "G508",
+    "G509"
+  ],
+  "group_support": {
+    "hand_interacts_with_person": 3,
+    "person_carries_heavy_object": 2,
+    "person_closes_vehicle_door": 9,
+    "person_embraces_person": 2,
+    "person_enters_scene_through_structure": 9,
+    "person_enters_vehicle": 7,
+    "person_exits_scene_through_structure": 8,
+    "person_exits_vehicle": 5,
+    "person_opens_facility_door": 7,
+    "person_opens_vehicle_door": 9,
+    "person_picks_up_object": 5,
+    "person_purchases": 1,
+    "person_puts_down_object": 5,
+    "person_reads_document": 1,
+    "person_sits_down": 4,
+    "person_stands_up": 4,
+    "person_steals_object": 1,
+    "person_talks_on_phone": 7,
+    "person_talks_to_person": 14,
+    "person_texts_on_phone": 9,
+    "person_transfers_object": 4,
+    "vehicle_drops_off_person": 1,
+    "vehicle_makes_u_turn": 4,
+    "vehicle_picks_up_person": 1,
+    "vehicle_reverses": 3,
+    "vehicle_starts": 6,
+    "vehicle_stops": 7,
+    "vehicle_turns_left": 7,
+    "vehicle_turns_right": 8
+  }
+}

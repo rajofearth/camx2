@@ -13,82 +13,51 @@ import { AnimatePresence, motion } from "motion/react";
 import type React from "react";
 import { startTransition, useEffect, useRef, useState } from "react";
 import {
-  askVideoWatchQuestion,
-  clearVideoWatchCache,
-  fetchVideoWatchStatus,
-  uploadVideoForWatch,
-} from "@/app/lib/video-watch-client";
-import type {
-  VideoWatchChatMessage,
-  VideoWatchJob,
-  VideoWatchPhase,
-} from "@/app/lib/video-watch-types";
+  askVideoAnalysisQuestion,
+  clearVideoAnalysisJob,
+  createVideoAnalysisJob,
+  fetchVideoAnalysisJob,
+  type VideoAnalysisUiPhase,
+} from "@/app/lib/video-analysis-client";
 import GridLoader from "@/components/grid-loader";
+import type {
+  VideoAnalysisChatMessage,
+  VideoAnalysisJob,
+} from "@/types/video-analysis";
 import { SiteNav } from "./SiteNav";
 
+type RecordingChoice = { jobId:string; sourceFileName:string; updatedAt:string; completedFrames:number; totalFrames:number };
+type Citation = { id:string; jobId:string; recordingName:string; frameIndex:number; timestampLabel:string; timestampMs:number; observation:string };
 type ChatMessage = {
   id: string;
   role: "user" | "assistant";
   content: string;
   isThinking?: boolean;
+  citations?: Citation[];
 };
 
 const ATTACHMENT_ITEMS = [
-  {
-    label: "Video file",
-    icon: Film,
-    action: "video",
-  },
-  {
-    label: "Snapshots",
-    icon: ImageIcon,
-    action: "snapshots",
-  },
-  {
-    label: "Notes",
-    icon: FileText,
-    action: "notes",
-  },
+  { label: "Video file", icon: Film, action: "video" },
+  { label: "Snapshots", icon: ImageIcon, action: "snapshots" },
+  { label: "Notes", icon: FileText, action: "notes" },
 ] as const;
 
-const LOCAL_CACHE_PREFIX = "video-watch:fingerprint:";
+const LOCAL_CACHE_PREFIX = "video-analysis:fingerprint:";
 
 function getPhaseLabel(
-  job: VideoWatchJob | null,
-  uploadPhase: VideoWatchPhase,
+  job: VideoAnalysisJob | null,
+  uploadPhase: VideoAnalysisUiPhase,
 ) {
-  if (uploadPhase === "checking_cache") {
-    return "Checking cache...";
-  }
-
-  if (uploadPhase === "uploading") {
-    return "Uploading video...";
-  }
-
-  if (!job) {
-    return "Upload a video file to begin";
-  }
-
-  if (job.status === "extracting") {
-    return "Extracting frames...";
-  }
-
+  if (uploadPhase === "checking_cache") return "Checking cache...";
+  if (uploadPhase === "uploading") return "Uploading video...";
+  if (!job) return "Upload a video file to begin";
+  if (job.status === "extracting") return "Extracting frames...";
   if (job.status === "analyzing") {
-    return `${job.analyzedFrames}/${job.totalFrames} frames analyzed`;
+    return `${job.progress.completedFrames}/${job.progress.totalFrames} frames analyzed`;
   }
-
-  if (job.status === "combining") {
-    return "Combining timeline...";
-  }
-
-  if (job.status === "completed") {
-    return "Ready to chat";
-  }
-
-  if (job.status === "error") {
-    return "Analysis failed";
-  }
-
+  if (job.status === "summarizing") return "Summarizing timeline...";
+  if (job.status === "completed") return "Ready to chat";
+  if (job.status === "error") return "Analysis failed";
   return "Preparing analysis...";
 }
 
@@ -104,11 +73,9 @@ function formatEtaLabel(seconds: number | null): string | null {
   if (seconds === null || !Number.isFinite(seconds) || seconds < 0) {
     return null;
   }
-
   if (seconds < 60) {
     return `${Math.max(1, Math.round(seconds))}s`;
   }
-
   const minutes = Math.floor(seconds / 60);
   const remainingSeconds = Math.round(seconds % 60);
   return `${minutes}m ${String(remainingSeconds).padStart(2, "0")}s`;
@@ -117,53 +84,40 @@ function formatEtaLabel(seconds: number | null): string | null {
 function getInputPlaceholder(input: {
   readonly hasVideo: boolean;
   readonly isVideoReady: boolean;
-  readonly uploadPhase: VideoWatchPhase;
-  readonly jobStatus?: VideoWatchPhase;
+  readonly uploadPhase: VideoAnalysisUiPhase;
+  readonly jobStatus?: VideoAnalysisJob["status"];
 }): string {
-  if (input.isVideoReady) {
-    return "Ask about the uploaded footage...";
-  }
-
-  if (!input.hasVideo) {
+  if (input.isVideoReady) return "Ask about the uploaded footage...";
+  if (!input.hasVideo)
     return "Upload a video and wait until analysis is ready...";
-  }
-
-  if (input.uploadPhase === "checking_cache") {
-    return "Checking whether this video was already analyzed...";
-  }
-
-  if (input.uploadPhase === "uploading") {
+  if (input.uploadPhase === "checking_cache")
+    return "Checking for an existing analysis...";
+  if (input.uploadPhase === "uploading")
     return "Uploading your video for analysis...";
-  }
-
-  if (input.jobStatus === "extracting") {
+  if (input.jobStatus === "extracting")
     return "Extracting frames from your uploaded video...";
-  }
-
-  if (input.jobStatus === "analyzing") {
+  if (input.jobStatus === "analyzing")
     return "Analyzing your uploaded video frames...";
-  }
-
-  if (input.jobStatus === "combining") {
-    return "Combining frame descriptions into a timeline...";
-  }
-
-  if (input.jobStatus === "error") {
+  if (input.jobStatus === "summarizing")
+    return "Summarizing the analyzed footage...";
+  if (input.jobStatus === "error")
     return "Analysis failed. Clear cache or try a fresh run.";
-  }
-
   return "Preparing your uploaded video...";
 }
 
 export function VideoChatExperience(): React.JSX.Element {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
+  const [recordings,setRecordings] = useState<RecordingChoice[]>([]);
+  const [additionalIds,setAdditionalIds] = useState<string[]>([]);
+  const [showRecordings,setShowRecordings] = useState(false);
+  const [evidenceOnly,setEvidenceOnly] = useState(false);
   const [inputValue, setInputValue] = useState("");
   const [isInputFocused, setIsInputFocused] = useState(false);
   const [isReplyProcessing, setIsReplyProcessing] = useState(false);
   const [isAttachmentMenuOpen, setIsAttachmentMenuOpen] = useState(false);
   const [selectedVideo, setSelectedVideo] = useState<File | null>(null);
-  const [job, setJob] = useState<VideoWatchJob | null>(null);
-  const [uploadPhase, setUploadPhase] = useState<VideoWatchPhase>("idle");
+  const [job, setJob] = useState<VideoAnalysisJob | null>(null);
+  const [uploadPhase, setUploadPhase] = useState<VideoAnalysisUiPhase>("idle");
   const [error, setError] = useState<string | null>(null);
   const [isCacheActionPending, setIsCacheActionPending] = useState(false);
   const [forceFreshUploads, setForceFreshUploads] = useState(false);
@@ -180,16 +134,20 @@ export function VideoChatExperience(): React.JSX.Element {
   const chatEndRef = useRef<HTMLDivElement>(null);
 
   const hasMessages = messages.length > 0;
-  const isVideoReady = job?.status === "completed";
-  const phaseLabel = getPhaseLabel(job, uploadPhase);
+  const primaryId = job?.status === "completed" ? job.jobId : null;
+  const selectedIds = [...new Set([...(primaryId ? [primaryId] : []),...additionalIds])];
+  const readyForComparison = selectedIds.length > 0;
+  const isVideoReady = !!primaryId || readyForComparison;
+  const useEvidence = evidenceOnly || additionalIds.length>0 || !primaryId;
+  const phaseLabel = selectedIds.length && !job ? `${selectedIds.length} recording${selectedIds.length===1?"":"s"} ready` : getPhaseLabel(job, uploadPhase);
   const hasVideo = !!selectedVideo;
   const isAnalyzing =
     uploadPhase === "checking_cache" ||
     uploadPhase === "uploading" ||
     (!!job && job.status !== "completed" && job.status !== "error");
   const selectedVideoName = selectedVideo?.name ?? "";
-  const analyzedFrames = job?.analyzedFrames ?? 0;
-  const totalFrames = job?.totalFrames ?? 0;
+  const analyzedFrames = job?.progress.completedFrames ?? 0;
+  const totalFrames = job?.progress.totalFrames ?? 0;
   const etaSeconds =
     job?.status === "analyzing" &&
     analysisStartedAt !== null &&
@@ -199,7 +157,7 @@ export function VideoChatExperience(): React.JSX.Element {
         (totalFrames - analyzedFrames)
       : null;
   const etaLabel = formatEtaLabel(etaSeconds);
-  const inputPlaceholder = getInputPlaceholder({
+  const inputPlaceholder = useEvidence && selectedIds.length ? "Ask about the selected recordings..." : getInputPlaceholder({
     hasVideo,
     isVideoReady: !!isVideoReady,
     uploadPhase,
@@ -217,19 +175,13 @@ export function VideoChatExperience(): React.JSX.Element {
   const ButtonIcon = !hasVideo ? Paperclip : isAnalyzing ? Film : Paperclip;
 
   useEffect(() => {
-    if (!messages.length) {
-      return;
-    }
-
+    if (!messages.length) return;
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
   useEffect(() => {
     void inputValue;
-    if (!textareaRef.current) {
-      return;
-    }
-
+    if (!textareaRef.current) return;
     textareaRef.current.style.height = "auto";
     textareaRef.current.style.height = `${Math.min(
       textareaRef.current.scrollHeight,
@@ -242,7 +194,6 @@ export function VideoChatExperience(): React.JSX.Element {
       setAnalysisStartedAt(Date.now());
       return;
     }
-
     if (job?.status !== "analyzing") {
       setAnalysisStartedAt(null);
     }
@@ -252,17 +203,15 @@ export function VideoChatExperience(): React.JSX.Element {
     if (!job || job.status === "completed" || job.status === "error") {
       return;
     }
-
     const interval = window.setInterval(async () => {
-      const next = await fetchVideoWatchStatus({ jobId: job.jobId });
+      const next = await fetchVideoAnalysisJob(job.jobId);
       if (next.ok) {
         startTransition(() => {
           setJob(next);
           setUploadPhase(next.status);
           setError(next.error ?? null);
         });
-
-        if (next.status === "completed" && clientFingerprint) {
+        if (clientFingerprint) {
           window.localStorage.setItem(
             `${LOCAL_CACHE_PREFIX}${clientFingerprint}`,
             next.jobId,
@@ -281,27 +230,34 @@ export function VideoChatExperience(): React.JSX.Element {
     };
   }, [clientFingerprint, job]);
 
+  useEffect(()=>{
+    let cancelled = false;
+    fetch("/api/video-analysis/recordings",{cache:"no-store"}).then(r=>r.json()).then(data=>{
+      if (!cancelled && data.ok && Array.isArray(data.recordings)) {
+        setRecordings(data.recordings);
+        const valid = new Set(data.recordings.map((recording:RecordingChoice)=>recording.jobId));
+        setAdditionalIds(ids=>ids.filter(id=>valid.has(id)));
+      }
+    }).catch(()=>{});
+    return ()=>{cancelled=true;};
+  },[job?.status,job?.jobId,showRecordings]);
+
   const openVideoPicker = () => {
     hiddenFileInputRef.current?.click();
   };
 
   const clearLocalCacheEntry = (fingerprint: string | null) => {
-    if (!fingerprint) {
-      return;
-    }
-
+    if (!fingerprint) return;
     window.localStorage.removeItem(`${LOCAL_CACHE_PREFIX}${fingerprint}`);
   };
 
   const uploadSelectedVideo = async (
     file: File,
     fingerprint: string,
-    options?: {
-      readonly forceRefresh?: boolean;
-    },
+    options?: { readonly forceRefresh?: boolean },
   ) => {
     setUploadPhase("uploading");
-    const uploaded = await uploadVideoForWatch(file, fingerprint, options);
+    const uploaded = await createVideoAnalysisJob(file, fingerprint, options);
     if (!uploaded.ok) {
       setError(uploaded.message);
       setUploadPhase("error");
@@ -321,10 +277,7 @@ export function VideoChatExperience(): React.JSX.Element {
   ) => {
     const file = event.target.files?.[0] ?? null;
     event.target.value = "";
-
-    if (!file) {
-      return;
-    }
+    if (!file) return;
 
     setSelectedVideo(file);
     setJob(null);
@@ -339,18 +292,6 @@ export function VideoChatExperience(): React.JSX.Element {
     try {
       const fingerprint = await hashFileSha256(file);
       setClientFingerprint(fingerprint);
-
-      const cachedStatus = await fetchVideoWatchStatus({ fingerprint });
-      if (cachedStatus.ok) {
-        setJob(cachedStatus);
-        setUploadPhase(cachedStatus.status);
-        window.localStorage.setItem(
-          `${LOCAL_CACHE_PREFIX}${fingerprint}`,
-          cachedStatus.jobId,
-        );
-        return;
-      }
-
       await uploadSelectedVideo(file, fingerprint, {
         forceRefresh: forceFreshUploads,
       });
@@ -363,22 +304,14 @@ export function VideoChatExperience(): React.JSX.Element {
   };
 
   const handleClearCache = async () => {
-    if (!clientFingerprint && !job?.jobId) {
-      return;
-    }
-
+    if (!job?.jobId) return;
     setIsCacheActionPending(true);
     try {
-      const response = await clearVideoWatchCache({
-        fingerprint: clientFingerprint ?? undefined,
-        jobId: job?.jobId,
-      });
-
-      if (!response.ok) {
+      const response = await clearVideoAnalysisJob(job.jobId);
+      if (response.ok !== true) {
         setError(response.message);
         return;
       }
-
       clearLocalCacheEntry(response.fingerprint);
       setJob(null);
       setMessages([]);
@@ -397,10 +330,7 @@ export function VideoChatExperience(): React.JSX.Element {
   };
 
   const handleFreshRun = async () => {
-    if (!selectedVideo || !clientFingerprint) {
-      return;
-    }
-
+    if (!selectedVideo || !clientFingerprint) return;
     setIsCacheActionPending(true);
     try {
       clearLocalCacheEntry(clientFingerprint);
@@ -424,7 +354,7 @@ export function VideoChatExperience(): React.JSX.Element {
   };
 
   const handleSend = async () => {
-    if (!inputValue.trim() || !isVideoReady || !job || isReplyProcessing) {
+    if (!inputValue.trim() || !isVideoReady || isReplyProcessing) {
       return;
     }
 
@@ -447,7 +377,7 @@ export function VideoChatExperience(): React.JSX.Element {
     setIsReplyProcessing(true);
 
     try {
-      const conversation: VideoWatchChatMessage[] = [
+      const conversation: VideoAnalysisChatMessage[] = [
         ...messages
           .filter((message) => !message.isThinking)
           .map(({ content, role }) => ({ content, role })),
@@ -456,11 +386,16 @@ export function VideoChatExperience(): React.JSX.Element {
           content: userMessage.content,
         },
       ];
-      const response = await askVideoWatchQuestion({
-        jobId: job.jobId,
-        question,
-        messages: conversation,
-      });
+      const response = useEvidence
+        ? await fetch("/api/video-analysis/recordings/chat",{
+            method:"POST",headers:{"content-type":"application/json"},
+            body:JSON.stringify({jobIds:selectedIds,question}),
+          }).then(r=>r.json())
+        : await askVideoAnalysisQuestion({
+            jobId:primaryId!,
+            question,
+            messages:conversation,
+          });
 
       setMessages((current) =>
         current.map((message) =>
@@ -468,6 +403,7 @@ export function VideoChatExperience(): React.JSX.Element {
             ? {
                 ...message,
                 isThinking: false,
+                citations: response.ok === true && Array.isArray(response.citations) ? response.citations : undefined,
                 content:
                   response.ok === true
                     ? response.answer
@@ -503,7 +439,7 @@ export function VideoChatExperience(): React.JSX.Element {
   };
 
   return (
-    <div className="relative flex min-h-screen w-full flex-col overflow-hidden bg-[#000000] text-white antialiased">
+    <div className="relative flex h-full min-h-0 w-full flex-col overflow-hidden bg-[#000000] text-white antialiased">
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
         <div className="absolute top-0 left-1/2 h-150 w-25 -translate-x-1/2 rounded-full bg-blue-500/10 opacity-50 blur-[120px]" />
         <div className="absolute inset-x-0 bottom-0 h-64 bg-linear-to-t from-black via-black/80 to-transparent" />
@@ -552,8 +488,8 @@ export function VideoChatExperience(): React.JSX.Element {
                     Chat with recorded footage
                   </h1>
                   <p className="mx-auto max-w-2xl text-sm leading-6 text-neutral-500">
-                    Upload a video once, let the frame pipeline build a cached
-                    timeline, and then ask questions about the footage.
+                    Upload a video once, let the analysis pipeline build a
+                    cached timeline, and then ask questions about the footage.
                   </p>
                 </div>
               </motion.div>
@@ -586,6 +522,9 @@ export function VideoChatExperience(): React.JSX.Element {
                     ) : (
                       <div className="text-base whitespace-pre-wrap text-neutral-400">
                         {message.content}
+                        {message.citations?.length ? <div className="mt-3 flex flex-wrap gap-2">
+                          {message.citations.map(citation=><a key={citation.id} className="rounded-md border border-white/10 bg-white/[0.04] px-2 py-1 text-xs text-neutral-300 hover:border-blue-400/50" title={"Open sampled frame: "+citation.observation} href={`/api/video-analysis/recordings/${encodeURIComponent(citation.jobId)}/sample/${citation.frameIndex}`} target="_blank" rel="noopener noreferrer">{citation.recordingName} · {citation.timestampLabel}</a>)}
+                        </div> : null}
                       </div>
                     )}
                   </div>
@@ -622,6 +561,23 @@ export function VideoChatExperience(): React.JSX.Element {
             <div className="absolute inset-x-8 top-0 h-px bg-linear-to-r from-transparent via-blue-500/70 to-transparent" />
 
             <div className="flex flex-col px-0">
+              <div className="border-b border-white/5 px-5 py-2 text-xs text-neutral-400">
+                <button type="button" className="rounded-md px-2 py-1 text-neutral-200 hover:bg-white/5" onClick={()=>setShowRecordings(v=>!v)} aria-expanded={showRecordings}>
+                  Compare recordings ({selectedIds.length} selected)
+                </button>
+                <label className="ml-3 inline-flex items-center gap-1.5">
+                  <input type="checkbox" checked={evidenceOnly || additionalIds.length>0} disabled={additionalIds.length>0} onChange={event=>setEvidenceOnly(event.target.checked)}/>
+                  Evidence only
+                </label>
+                {showRecordings && <div className="mt-2 max-h-48 space-y-2 overflow-y-auto rounded-md border border-white/10 p-2">
+                  <p>Choose previously analyzed recordings. Answers show unverified sampled observations, not verified events.</p>
+                  {recordings.length===0 && <p>No completed recordings yet. Attach a video first.</p>}
+                  {recordings.map(r=><label key={r.jobId} className="flex items-center gap-2">
+                    <input type="checkbox" checked={r.jobId===primaryId || additionalIds.includes(r.jobId)} disabled={r.jobId===primaryId || (!additionalIds.includes(r.jobId) && additionalIds.length>=7)} onChange={e=>setAdditionalIds(ids=>e.target.checked?[...ids,r.jobId]:ids.filter(id=>id!==r.jobId))}/>
+                    <span className="truncate">{r.sourceFileName}</span><span className="ml-auto shrink-0 text-neutral-500">{r.completedFrames}/{r.totalFrames} samples</span>
+                  </label>)}
+                </div>}
+              </div>
               <div className="mb-1 flex min-h-6 items-end gap-3 rounded-2xl border-b border-[#121212] bg-black/80 px-5 py-4">
                 <textarea
                   ref={textareaRef}
@@ -780,7 +736,7 @@ export function VideoChatExperience(): React.JSX.Element {
                         Fresh upload
                       </label>
 
-                      {clientFingerprint || job?.jobId ? (
+                      {job?.jobId ? (
                         <button
                           type="button"
                           onClick={() => {

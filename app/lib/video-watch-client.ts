@@ -1,3 +1,4 @@
+import { MODEL_CONFIGURATION_STORAGE_KEY } from "@/app/lib/model-configuration-shared";
 import {
   parseVideoWatchChatResponse,
   parseVideoWatchResponse,
@@ -10,12 +11,19 @@ import {
 export async function uploadVideoForWatch(
   video: File,
   clientFingerprint?: string,
-  options?: { readonly forceRefresh?: boolean }
+  options?: { readonly forceRefresh?: boolean },
 ): Promise<VideoWatchResponse> {
   const formData = new FormData();
   formData.append("video", video);
-  if (clientFingerprint) formData.append("clientFingerprint", clientFingerprint);
+  if (clientFingerprint)
+    formData.append("clientFingerprint", clientFingerprint);
   if (options?.forceRefresh) formData.append("forceRefresh", "true");
+  if (typeof window !== "undefined") {
+    const raw = window.localStorage.getItem(MODEL_CONFIGURATION_STORAGE_KEY);
+    if (raw) {
+      formData.append("model_config", raw);
+    }
+  }
 
   const res = await fetch("/api/video-watch", {
     method: "POST",
@@ -44,7 +52,8 @@ export async function clearVideoWatchCache(input: {
   }
   return {
     ok: false,
-    message: typeof json.message === "string" ? json.message : "Failed to clear cache",
+    message:
+      typeof json.message === "string" ? json.message : "Failed to clear cache",
   };
 }
 

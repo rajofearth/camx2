@@ -1,0 +1,26 @@
+{
+ "review_method":"Assistant nominal 1Hz front-camera contact sheet review of full episode duration; conservative visible event cores, approx ±1s boundary granularity, not exact publisher or human-reviewed GT. Publisher pedal-marked active subtask tables retained separately and not copied blindly. Negative cases sampled across full source, no exhaustive frame-level absence assertion.",
+ "group":"habit-shared-lab-conservative",
+ "episodes":{
+  "0":{
+   "note":"Front view clearly shows box flaps and grippers; exocentric view participant obstructs workspace.",
+   "events":[["Robot grippers spread cardboard box flaps outward",6,17],["Human places organizing basket into cardboard box",19,22],["Human closes cardboard box and rotates it",26,30],["Robot grippers press the closed box while human seals it",33,48],["Human applies tape to cardboard box",38,46]],
+   "negative":["Robot lifts a printed circuit board","Human hands a beverage can to the robot","Robot pulls a loose power cable across the tabletop"]
+  },
+  "25":{
+   "note":"Cord emerges behind wood partition; front view verifies grasp and rightward drag. Human's actual plug insertion is obscured, excluded.",
+   "events":[["Power cable emerges from below wooden partition",13,18],["Robot gripper reaches down and grasps cable",18,27],["Robot drags loose cable toward right edge of table",28,36]],
+   "negative":["Human seals cardboard box with tape","Robot lifts a beverage can","Robot places a printed circuit board into a tray"]
+  },
+  "30":{
+   "note":"Front view demonstrates PCB handovers and writing; exocentric view hides hands.",
+   "events":[["Robot lifts green printed circuit board and carries it toward the human",11,18],["Human receives green printed circuit board from the robot gripper",17,20],["Human examines green circuit board above clipboard",20,25],["Human extends green circuit board toward the second robot gripper",25,32],["Robot lowers green circuit board into black tray",33,39],["Human writes on clipboard",33,41]],
+   "negative":["Human seals cardboard box with tape","Human hands a beverage can to the robot","Robot pulls a loose power cable across the tabletop"]
+  },
+  "37":{
+   "note":"Repeated can handover and dispenser loading; use generic can actions because fine product branding is not confidently resolved in sampled view.",
+   "events":[["Human carries blue basket toward robot workspace",8,11],["Human holds a beverage can out for robot gripper",14,21],["Human holds a beverage can out for robot gripper",34,41],["Human holds a beverage can out for robot gripper",54,64],["Robot lowers beverage can into can dispenser",23,29],["Robot lowers beverage can into can dispenser",44,52],["Robot lowers beverage can into can dispenser",65,77],["Robot grasps beverage can offered by human",16,21],["Robot grasps beverage can offered by human",37,43],["Robot grasps beverage can offered by human",57,64],["Human selects beverage can from blue basket",12,15],["Human selects beverage can from blue basket",32,35],["Human selects beverage can from blue basket",53,56]],
+   "negative":["Human writes on clipboard","Robot closes cardboard box","Human ties shoelaces"]
+  }
+ }
+}

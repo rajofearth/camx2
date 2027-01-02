@@ -1,0 +1,3037 @@
+{
+  "status": "same_script_training_only_no_independent_evaluation",
+  "sources": [
+    {
+      "file": "video_10993.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "9ccfbf39dade7e6108b610e37eb7d478a3b5ad5463d169dfd3ad69dbbfd1921b",
+      "indexed_sha256": "6e6f7337f71e3038dc75300bc0dcb6b3253f2e0d0d4a81be6344d44831360847",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Clapping hands",
+          "intervals": [
+            [
+              0.371515,
+              1.89135
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              18.541983,
+              31.038401
+            ]
+          ]
+        },
+        {
+          "text": "Moving object(s) around",
+          "intervals": [
+            [
+              17.292341,
+              18.238016
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              2.533058,
+              4.390633
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              7.464077,
+              14.995702
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              4.52573,
+              6.619724
+            ],
+            [
+              15.941377,
+              16.887052
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 998,
+        "sample_frames": 34,
+        "duration_s": 33.707106,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.000506999999998925,
+        "annotation_endpoint_median_error_s": 0.00018349999999989208,
+        "repeated_labels": 1
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification."
+    },
+    {
+      "file": "video_2564.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "43aa9f4c7eec12c0599c915fc3e6fe29b8825bc1c9d09ebe5ad96d4082b55950",
+      "indexed_sha256": "bdd2f36f7545451ca867d182ebff8ec31fe2886c7a53f2828e017ba6de926bce",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Covering something with something",
+          "intervals": [
+            [
+              29.182726,
+              30.117642
+            ]
+          ]
+        },
+        {
+          "text": "Cutting something with something",
+          "intervals": [
+            [
+              6.243901,
+              14.090515
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              0.267119,
+              5.776443
+            ],
+            [
+              6.177122,
+              14.023736
+            ],
+            [
+              14.557973,
+              21.83696
+            ],
+            [
+              26.478148,
+              29.149336
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              28.548319,
+              31.720354
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.10017,
+              0.901526
+            ],
+            [
+              25.643402,
+              26.444759
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              15.659838,
+              23.506452
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              1.135255,
+              5.208816
+            ],
+            [
+              26.511538,
+              28.514929
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 951,
+        "sample_frames": 32,
+        "duration_s": 31.753982,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.00023799999999951638,
+        "annotation_endpoint_median_error_s": 0.00013999999999825263,
+        "repeated_labels": 3
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification."
+    },
+    {
+      "file": "video_874.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "208eb2914766296d4af10361c3683381d330480b9edb5fbff20238740af18a0e",
+      "indexed_sha256": "886ebf346c66df12138b071c3d101be43f3f71470f361111af33b6535eb9ab12",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              21.413584,
+              26.817643
+            ]
+          ]
+        },
+        {
+          "text": "Lifting something and placing it back down",
+          "intervals": [
+            [
+              8.477618,
+              10.50414
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              19.319511,
+              26.412339
+            ],
+            [
+              32.89721,
+              35.025058
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.675507,
+              2.634479
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              10.402814,
+              19.116859
+            ],
+            [
+              29.789876,
+              32.627007
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.465602,
+              7.126603
+            ]
+          ]
+        },
+        {
+          "text": "Tearing something into pieces",
+          "intervals": [
+            [
+              27.459375,
+              29.317021
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 1038,
+        "sample_frames": 35,
+        "duration_s": 35.059277,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.0004429999999970846,
+        "annotation_endpoint_median_error_s": 0.00025750000000179796,
+        "repeated_labels": 2
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification."
+    },
+    {
+      "file": "video_3501.mp4",
+      "publisher_split": "train",
+      "group": "perception-test-script-hot-drink",
+      "source_sha256": "8de619c6bc3ae7b7f676b3d33fba85b954a69a544c4245bf3b3282ec380a4d16",
+      "indexed_sha256": "1921b4583d80409fb875838f63138593cafe6571d2678f19e76853dfb5a8aabf",
+      "attribution": "DeepMind Perception Test, CC BY 4.0",
+      "queries": [
+        {
+          "text": "Hitting something against/with something",
+          "intervals": [
+            [
+              17.861399,
+              20.127397
+            ]
+          ]
+        },
+        {
+          "text": "Holding something in a state",
+          "intervals": [
+            [
+              33.856681,
+              34.923033
+            ]
+          ]
+        },
+        {
+          "text": "Mixing something with something",
+          "intervals": [
+            [
+              29.124743,
+              34.923033
+            ]
+          ]
+        },
+        {
+          "text": "Opening something",
+          "intervals": [
+            [
+              0.266588,
+              4.032144
+            ],
+            [
+              21.060455,
+              22.493366
+            ]
+          ]
+        },
+        {
+          "text": "Pouring something from something into something",
+          "intervals": [
+            [
+              7.764377,
+              17.794752
+            ]
+          ]
+        },
+        {
+          "text": "Putting something into something",
+          "intervals": [
+            [
+              2.66588,
+              7.297848
+            ],
+            [
+              21.726925,
+              31.324095
+            ]
+          ]
+        },
+        {
+          "text": "A car driving through the kitchen",
+          "intervals": []
+        },
+        {
+          "text": "An aircraft flying across the scene",
+          "intervals": []
+        },
+        {
+          "text": "A dog running across the kitchen counter",
+          "intervals": []
+        }
+      ],
+      "pts_audit": {
+        "source_frames": 1049,
+        "sample_frames": 34,
+        "duration_s": 34.95618,
+        "source_sample_max_error_s": 0.0,
+        "annotation_endpoint_max_error_s": 0.00017699999999365446,
+        "annotation_endpoint_median_error_s": 0.00010400000000032605,
+        "repeated_labels": 2
+      },
+      "negative_review": "Manually reviewed full-duration 1 Hz contact sheet; scene-level obvious negatives only; not dense frame verification."
+    }
+  ],
+  "train_groups": 1,
+  "validation_groups": 0,
+  "heldout_groups": 0,
+  "results": {
+    "ordered": {
+      "training_only": {
+        "positive_queries": 26,
+        "negative_queries": 12,
+        "positive_queries_iou_ge_0_3": 17,
+        "mean_best_event_iou": 0.46633573572627085,
+        "negative_queries_with_candidates": 2,
+        "median_head_wall_ms": 0.5033549999780007,
+        "queries": [
+          {
+            "file": "video_10993.mp4",
+            "query": "Clapping hands",
+            "expected": [
+              [
+                0.371515,
+                1.89135
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.5242089999910604
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                18.541983,
+                31.038401
+              ]
+            ],
+            "candidates": [
+              [
+                4.559578500000001,
+                6.5860579999999995
+              ],
+              [
+                7.5992975000000005,
+                13.6787355
+              ],
+              [
+                18.744934,
+                30.90381
+              ]
+            ],
+            "best_iou": [
+              0.9729888996990975
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.6758409999747528
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Moving object(s) around",
+            "expected": [
+              [
+                17.292341,
+                18.238016
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.30688200001804944
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                2.533058,
+                4.390633
+              ]
+            ],
+            "candidates": [
+              [
+                2.533099,
+                5.572818
+              ],
+              [
+                8.612537,
+                11.652256
+              ],
+              [
+                12.665496000000001,
+                14.691975
+              ]
+            ],
+            "best_iou": [
+              0.6110791641445378
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5003840000199489
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                7.464077,
+                14.995702
+              ]
+            ],
+            "candidates": [
+              [
+                4.559578500000001,
+                6.5860579999999995
+              ],
+              [
+                7.5992975000000005,
+                11.652256
+              ],
+              [
+                12.665496000000001,
+                14.691975
+              ]
+            ],
+            "best_iou": [
+              0.538125371350804
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.538355000003321
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                4.52573,
+                6.619724
+              ],
+              [
+                15.941377,
+                16.887052
+              ]
+            ],
+            "candidates": [
+              [
+                3.546339,
+                5.572818
+              ]
+            ],
+            "best_iou": [
+              0.3406953570737151,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.506255000004785
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [
+              [
+                2.533099,
+                6.5860579999999995
+              ],
+              [
+                10.6390165,
+                14.691975
+              ],
+              [
+                18.744934,
+                23.811132
+              ],
+              [
+                24.824371999999997,
+                30.90381
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.6019240000796344
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.23796400000719586
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2283459999716797
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Covering something with something",
+            "expected": [
+              [
+                29.182726,
+                30.117642
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.49689700006183557
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Cutting something with something",
+            "expected": [
+              [
+                6.243901,
+                14.090515
+              ]
+            ],
+            "candidates": [
+              [
+                1.5025545,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                14.524692
+              ],
+              [
+                15.526394500000002,
+                20.5349095
+              ],
+              [
+                25.5434235,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.9153046490365472
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.59207599997535
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Holding something in a state",
+            "expected": [
+              [
+                0.267119,
+                5.776443
+              ],
+              [
+                6.177122,
+                14.023736
+              ],
+              [
+                14.557973,
+                21.83696
+              ],
+              [
+                26.478148,
+                29.149336
+              ]
+            ],
+            "candidates": [
+              [
+                0.5008515,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                23.540018
+              ],
+              [
+                25.5434235,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.9090977404850393,
+              0.4326851638113826,
+              0.427447799994944,
+              0.4848448546670474
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 2.7831869999772607
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                28.548319,
+                31.720354
+              ]
+            ],
+            "candidates": [
+              [
+                2.5042575,
+                4.507663
+              ],
+              [
+                15.526394500000002,
+                22.5383155
+              ],
+              [
+                26.545126500000002,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.38715583034755474
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.560156000005918
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.10017,
+                0.901526
+              ],
+              [
+                25.643402,
+                26.444759
+              ]
+            ],
+            "candidates": [
+              [
+                1.5025545,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                13.5229895
+              ],
+              [
+                16.5280975,
+                18.5315035
+              ],
+              [
+                26.545126500000002,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.0,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.5638229999931355
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                15.659838,
+                23.506452
+              ]
+            ],
+            "candidates": [
+              [
+                1.5025545,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                12.5212865
+              ],
+              [
+                15.526394500000002,
+                23.540018
+              ],
+              [
+                26.545126500000002,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.9791593029046101
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5638830000407324
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                1.135255,
+                5.208816
+              ],
+              [
+                26.511538,
+                28.514929
+              ]
+            ],
+            "candidates": [
+              [
+                1.5025545,
+                5.5093654999999995
+              ],
+              [
+                26.545126500000002,
+                29.5502355
+              ]
+            ],
+            "best_iou": [
+              0.8473177575189289,
+              0.6482390892808507
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.507337000044572
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [
+              [
+                1.5025545,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                14.524692
+              ],
+              [
+                16.5280975,
+                18.5315035
+              ],
+              [
+                25.5434235,
+                27.5468295
+              ],
+              [
+                28.5485325,
+                30.5519385
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.5383850000271195
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.22506999994220678
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.21010199998272583
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Hitting something against/with something",
+            "expected": [
+              [
+                21.413584,
+                26.817643
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.32346399996185937
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Lifting something and placing it back down",
+            "expected": [
+              [
+                8.477618,
+                10.50414
+              ]
+            ],
+            "candidates": [
+              [
+                8.612828,
+                10.639376
+              ]
+            ],
+            "best_iou": [
+              0.8748953398113936
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4926800000930598
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                19.319511,
+                26.412339
+              ],
+              [
+                32.89721,
+                35.025058
+              ]
+            ],
+            "candidates": [
+              [
+                19.758841,
+                26.851758
+              ],
+              [
+                32.931401,
+                34.451312
+              ]
+            ],
+            "best_iou": [
+              0.8833350791603086,
+              0.7142949120425897
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5643230000487165
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.675507,
+                2.634479
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.24487700000008772
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                10.402814,
+                19.116859
+              ],
+              [
+                29.789876,
+                32.627007
+              ]
+            ],
+            "candidates": [
+              [
+                0.506637,
+                2.533185
+              ],
+              [
+                10.639376,
+                18.745567
+              ],
+              [
+                19.758841,
+                26.851758
+              ],
+              [
+                30.904854,
+                34.451312
+              ]
+            ],
+            "best_iou": [
+              0.9302443354377904,
+              0.36944688289188093
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5462889999989784
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                2.465602,
+                7.126603
+              ]
+            ],
+            "candidates": [
+              [
+                3.546459,
+                7.599554
+              ],
+              [
+                21.785389000000002,
+                26.851758
+              ]
+            ],
+            "best_iou": [
+              0.6973466055000124
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5274139999755789
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Tearing something into pieces",
+            "expected": [
+              [
+                27.459375,
+                29.317021
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.24827300001106778
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3025839999963864
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.22407899996323977
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2270129999715209
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Hitting something against/with something",
+            "expected": [
+              [
+                17.861399,
+                20.127397
+              ]
+            ],
+            "candidates": [
+              [
+                29.4411675,
+                31.507214500000003
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.5995789999815315
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Holding something in a state",
+            "expected": [
+              [
+                33.856681,
+                34.923033
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4921390000163228
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                29.124743,
+                34.923033
+              ]
+            ],
+            "candidates": [
+              [
+                17.0448865,
+                19.1109335
+              ],
+              [
+                28.4081445,
+                34.089773
+              ]
+            ],
+            "best_iou": [
+              0.7621051381002152
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5294290000392721
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.266588,
+                4.032144
+              ],
+              [
+                21.060455,
+                22.493366
+              ]
+            ],
+            "candidates": [
+              [
+                0.5165115,
+                3.6155820000000003
+              ]
+            ],
+            "best_iou": [
+              0.823004756800855,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5004549999512165
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                7.764377,
+                17.794752
+              ]
+            ],
+            "candidates": [
+              [
+                6.7146525,
+                20.143957
+              ],
+              [
+                28.4081445,
+                32.540238
+              ]
+            ],
+            "best_iou": [
+              0.7469020454484444
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5241080000359943
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                2.66588,
+                7.297848
+              ],
+              [
+                21.726925,
+                31.324095
+              ]
+            ],
+            "candidates": [
+              [
+                1.549535,
+                9.8137225
+              ],
+              [
+                10.846746,
+                16.011862999999998
+              ],
+              [
+                17.0448865,
+                19.1109335
+              ],
+              [
+                22.2100035,
+                31.507214500000003
+              ]
+            ],
+            "best_iou": [
+              0.5604867992164989,
+              0.9318836114207047
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5242380000254343
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2709560000084821
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.25022700003773934
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.26527600005010754
+          }
+        ]
+      },
+      "objective": [
+        {
+          "epoch": 1,
+          "objective": 0.7127981191277504
+        },
+        {
+          "epoch": 70,
+          "objective": 0.49784829092025756
+        }
+      ],
+      "model_parameters": 2334,
+      "train_windows": 843,
+      "fit_s": 0.10528535700007069
+    },
+    "center": {
+      "training_only": {
+        "positive_queries": 26,
+        "negative_queries": 12,
+        "positive_queries_iou_ge_0_3": 13,
+        "mean_best_event_iou": 0.35263892599442476,
+        "negative_queries_with_candidates": 2,
+        "median_head_wall_ms": 0.4078714999877775,
+        "queries": [
+          {
+            "file": "video_10993.mp4",
+            "query": "Clapping hands",
+            "expected": [
+              [
+                0.371515,
+                1.89135
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4207749999523003
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                18.541983,
+                31.038401
+              ]
+            ],
+            "candidates": [
+              [
+                7.5992975000000005,
+                14.691975
+              ],
+              [
+                18.744934,
+                30.90381
+              ]
+            ],
+            "best_iou": [
+              0.9729888996990975
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4808380000440593
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Moving object(s) around",
+            "expected": [
+              [
+                17.292341,
+                18.238016
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2218650000713751
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                2.533058,
+                4.390633
+              ]
+            ],
+            "candidates": [
+              [
+                3.546339,
+                5.572818
+              ],
+              [
+                10.6390165,
+                13.6787355
+              ]
+            ],
+            "best_iou": [
+              0.27775021712240444
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.46874499992100027
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                7.464077,
+                14.995702
+              ]
+            ],
+            "candidates": [
+              [
+                2.533099,
+                6.5860579999999995
+              ],
+              [
+                7.5992975000000005,
+                9.625777
+              ],
+              [
+                10.6390165,
+                13.6787355
+              ]
+            ],
+            "best_iou": [
+              0.403594045109787
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.42407199998706346
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                4.52573,
+                6.619724
+              ],
+              [
+                15.941377,
+                16.887052
+              ]
+            ],
+            "candidates": [
+              [
+                24.824371999999997,
+                26.850851
+              ]
+            ],
+            "best_iou": [
+              0.0,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4521040000327048
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [
+              [
+                2.533099,
+                6.5860579999999995
+              ],
+              [
+                10.6390165,
+                13.6787355
+              ],
+              [
+                24.824371999999997,
+                26.850851
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.41049599997222685
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1876810000567275
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2916440000717557
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Covering something with something",
+            "expected": [
+              [
+                29.182726,
+                30.117642
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.37973900009546924
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Cutting something with something",
+            "expected": [
+              [
+                6.243901,
+                14.090515
+              ]
+            ],
+            "candidates": [
+              [
+                0.5008515,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                14.524692
+              ],
+              [
+                15.526394500000002,
+                18.5315035
+              ],
+              [
+                19.5332065,
+                23.540018
+              ],
+              [
+                26.545126500000002,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.9153046490365472
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4435980000607742
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Holding something in a state",
+            "expected": [
+              [
+                0.267119,
+                5.776443
+              ],
+              [
+                6.177122,
+                14.023736
+              ],
+              [
+                14.557973,
+                21.83696
+              ],
+              [
+                26.478148,
+                29.149336
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.9075215491609626,
+              0.30200867369672235,
+              0.2965964306945623,
+              0.10884273134629129
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.39790300002096046
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                28.548319,
+                31.720354
+              ]
+            ],
+            "candidates": [
+              [
+                16.5280975,
+                18.5315035
+              ],
+              [
+                19.5332065,
+                21.5366125
+              ],
+              [
+                27.5468295,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.4800785283517563
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.3988350000554419
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.10017,
+                0.901526
+              ],
+              [
+                25.643402,
+                26.444759
+              ]
+            ],
+            "candidates": [
+              [
+                8.5144745,
+                10.5178805
+              ],
+              [
+                27.5468295,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.0,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4412829999864698
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                15.659838,
+                23.506452
+              ]
+            ],
+            "candidates": [
+              [
+                1.5025545,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                11.5195835
+              ],
+              [
+                12.5212865,
+                14.524692
+              ],
+              [
+                15.526394500000002,
+                22.5383155
+              ],
+              [
+                26.545126500000002,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.8619583881444465
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4283700000087265
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                1.135255,
+                5.208816
+              ],
+              [
+                26.511538,
+                28.514929
+              ]
+            ],
+            "candidates": [
+              [
+                8.5144745,
+                10.5178805
+              ],
+              [
+                27.5468295,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.0,
+              0.23960483620373726
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.45423799997479364
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [
+              [
+                6.5110685,
+                14.524692
+              ],
+              [
+                27.5468295,
+                31.05279
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.40046700007678737
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.16676199993526097
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.15739399998437875
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Hitting something against/with something",
+            "expected": [
+              [
+                21.413584,
+                26.817643
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4958460000352716
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Lifting something and placing it back down",
+            "expected": [
+              [
+                8.477618,
+                10.50414
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.411318000033134
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                19.319511,
+                26.412339
+              ],
+              [
+                32.89721,
+                35.025058
+              ]
+            ],
+            "candidates": [
+              [
+                19.758841,
+                26.851758
+              ],
+              [
+                29.891579999999998,
+                34.451312
+              ]
+            ],
+            "best_iou": [
+              0.8833350791603086,
+              0.30273861113264716
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.45244500006447197
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.675507,
+                2.634479
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.18164900006922835
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                10.402814,
+                19.116859
+              ],
+              [
+                29.789876,
+                32.627007
+              ]
+            ],
+            "candidates": [
+              [
+                10.639376,
+                18.745567
+              ],
+              [
+                21.785389000000002,
+                26.851758
+              ],
+              [
+                30.904854,
+                33.944675000000004
+              ]
+            ],
+            "best_iou": [
+              0.9302443354377904,
+              0.4144973078120017
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.40524700000332814
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                2.465602,
+                7.126603
+              ]
+            ],
+            "candidates": [
+              [
+                3.546459,
+                6.58628
+              ],
+              [
+                21.785389000000002,
+                26.851758
+              ]
+            ],
+            "best_iou": [
+              0.6521820098300772
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5034700000123848
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Tearing something into pieces",
+            "expected": [
+              [
+                27.459375,
+                29.317021
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.18866200002776168
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.16423600004600303
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.15767399997912435
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.20562400004564552
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Hitting something against/with something",
+            "expected": [
+              [
+                17.861399,
+                20.127397
+              ]
+            ],
+            "candidates": [
+              [
+                28.4081445,
+                30.474190999999998
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4118390000940053
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Holding something in a state",
+            "expected": [
+              [
+                33.856681,
+                34.923033
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3883250000171756
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                29.124743,
+                34.923033
+              ]
+            ],
+            "candidates": [
+              [
+                2.5825585,
+                6.7146525
+              ],
+              [
+                7.7476755,
+                9.8137225
+              ],
+              [
+                14.9788395,
+                17.0448865
+              ],
+              [
+                28.4081445,
+                34.089773
+              ]
+            ],
+            "best_iou": [
+              0.7621051381002152
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.590110999951321
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.266588,
+                4.032144
+              ],
+              [
+                21.060455,
+                22.493366
+              ]
+            ],
+            "candidates": [
+              [
+                0.5165115,
+                3.6155820000000003
+              ],
+              [
+                21.1769805,
+                23.243026999999998
+              ]
+            ],
+            "best_iou": [
+              0.823004756800855,
+              0.6031349710341765
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.45638300002792676
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                7.764377,
+                17.794752
+              ]
+            ],
+            "candidates": [
+              [
+                4.6486055,
+                18.077910000000003
+              ],
+              [
+                21.1769805,
+                23.243026999999998
+              ],
+              [
+                28.4081445,
+                32.540238
+              ]
+            ],
+            "best_iou": [
+              0.7469020454484444
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.48538600003666943
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                2.66588,
+                7.297848
+              ],
+              [
+                21.726925,
+                31.324095
+              ]
+            ],
+            "candidates": [
+              [
+                0.5165115,
+                11.8797695
+              ],
+              [
+                12.912793,
+                17.0448865
+              ],
+              [
+                18.077910000000003,
+                20.143957
+              ],
+              [
+                21.1769805,
+                25.309074000000003
+              ],
+              [
+                26.3420975,
+                34.089773
+              ]
+            ],
+            "best_iou": [
+              0.4076267563404792,
+              0.4029813761359841
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4518640000696905
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2317519999905926
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.18801100009113725
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.17046900006789656
+          }
+        ]
+      },
+      "objective": [
+        {
+          "epoch": 1,
+          "objective": 0.7076605563759804
+        },
+        {
+          "epoch": 70,
+          "objective": 0.5382702980041504
+        }
+      ],
+      "model_parameters": 2334,
+      "train_windows": 843,
+      "fit_s": 0.07018789500000366
+    },
+    "shuffled": {
+      "training_only": {
+        "positive_queries": 26,
+        "negative_queries": 12,
+        "positive_queries_iou_ge_0_3": 15,
+        "mean_best_event_iou": 0.5001429163054196,
+        "negative_queries_with_candidates": 2,
+        "median_head_wall_ms": 0.39374549999138253,
+        "queries": [
+          {
+            "file": "video_10993.mp4",
+            "query": "Clapping hands",
+            "expected": [
+              [
+                0.371515,
+                1.89135
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.37265599996771925
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                18.541983,
+                31.038401
+              ]
+            ],
+            "candidates": [
+              [
+                18.744934,
+                30.90381
+              ]
+            ],
+            "best_iou": [
+              0.9729888996990975
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.501054999972439
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Moving object(s) around",
+            "expected": [
+              [
+                17.292341,
+                18.238016
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.20893999999316293
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                2.533058,
+                4.390633
+              ]
+            ],
+            "candidates": [
+              [
+                2.533099,
+                4.559578500000001
+              ]
+            ],
+            "best_iou": [
+              0.916612489239561
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.40765099993222975
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                7.464077,
+                14.995702
+              ]
+            ],
+            "candidates": [
+              [
+                2.533099,
+                4.559578500000001
+              ],
+              [
+                6.5860579999999995,
+                13.6787355
+              ]
+            ],
+            "best_iou": [
+              0.7389918645783342
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.44639400005053176
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                4.52573,
+                6.619724
+              ],
+              [
+                15.941377,
+                16.887052
+              ]
+            ],
+            "candidates": [
+              [
+                21.784653,
+                23.811132
+              ]
+            ],
+            "best_iou": [
+              0.0,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3950679999888962
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [
+              [
+                2.533099,
+                5.572818
+              ],
+              [
+                6.5860579999999995,
+                8.612537
+              ],
+              [
+                9.625777,
+                13.6787355
+              ],
+              [
+                19.758173499999998,
+                22.7978925
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4324179999457556
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1938010000230861
+          },
+          {
+            "file": "video_10993.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.17031800007316633
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Covering something with something",
+            "expected": [
+              [
+                29.182726,
+                30.117642
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3682970000227215
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Cutting something with something",
+            "expected": [
+              [
+                6.243901,
+                14.090515
+              ]
+            ],
+            "candidates": [
+              [
+                4.507663,
+                14.524692
+              ],
+              [
+                15.526394500000002,
+                19.5332065
+              ],
+              [
+                28.5485325,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.7833274716485297
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.5111540000370951
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Holding something in a state",
+            "expected": [
+              [
+                0.267119,
+                5.776443
+              ],
+              [
+                6.177122,
+                14.023736
+              ],
+              [
+                14.557973,
+                21.83696
+              ],
+              [
+                26.478148,
+                29.149336
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                5.5093654999999995
+              ],
+              [
+                6.5110685,
+                13.5229895
+              ],
+              [
+                14.524692,
+                23.540018
+              ],
+              [
+                26.545126500000002,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.9075215491609626,
+              0.8936237974749361,
+              0.8074014184290174,
+              0.6392595544616252
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4084629999852041
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                28.548319,
+                31.720354
+              ]
+            ],
+            "candidates": [
+              [
+                27.5468295,
+                31.05279
+              ]
+            ],
+            "best_iou": [
+              0.6000853714887747
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4358239999646685
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.10017,
+                0.901526
+              ],
+              [
+                25.643402,
+                26.444759
+              ]
+            ],
+            "candidates": [
+              [
+                2.5042575,
+                5.5093654999999995
+              ],
+              [
+                25.5434235,
+                28.5485325
+              ]
+            ],
+            "best_iou": [
+              0.0,
+              0.2666648697268561
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.39242299999386887
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                15.659838,
+                23.506452
+              ]
+            ],
+            "candidates": [
+              [
+                8.5144745,
+                13.5229895
+              ],
+              [
+                14.524692,
+                23.540018
+              ],
+              [
+                26.545126500000002,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.8703638670415247
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4305139999587482
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                1.135255,
+                5.208816
+              ],
+              [
+                26.511538,
+                28.514929
+              ]
+            ],
+            "candidates": [
+              [
+                1.5025545,
+                5.5093654999999995
+              ],
+              [
+                8.5144745,
+                12.5212865
+              ],
+              [
+                15.526394500000002,
+                17.5298005
+              ],
+              [
+                26.545126500000002,
+                30.5519385
+              ]
+            ],
+            "best_iou": [
+              0.8473177575189289,
+              0.4875265459451354
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.41365200002019265
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [
+              [
+                4.507663,
+                7.5127715
+              ],
+              [
+                8.5144745,
+                10.5178805
+              ],
+              [
+                11.5195835,
+                13.5229895
+              ],
+              [
+                14.524692,
+                17.5298005
+              ],
+              [
+                29.5502355,
+                31.05279
+              ]
+            ],
+            "best_iou": [],
+            "negative_false_positive": true,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3878539999959685
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.23624100003871717
+          },
+          {
+            "file": "video_2564.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.16878500002803776
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Hitting something against/with something",
+            "expected": [
+              [
+                21.413584,
+                26.817643
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1865980000275158
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Lifting something and placing it back down",
+            "expected": [
+              [
+                8.477618,
+                10.50414
+              ]
+            ],
+            "candidates": [
+              [
+                30.904854,
+                32.931401
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.698213999953623
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                19.319511,
+                26.412339
+              ],
+              [
+                32.89721,
+                35.025058
+              ]
+            ],
+            "candidates": [
+              [
+                19.758841,
+                26.851758
+              ],
+              [
+                32.931401,
+                34.451312
+              ]
+            ],
+            "best_iou": [
+              0.8833350791603086,
+              0.7142949120425897
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4158770000231016
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.675507,
+                2.634479
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.191728000004332
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                10.402814,
+                19.116859
+              ],
+              [
+                29.789876,
+                32.627007
+              ]
+            ],
+            "candidates": [
+              [
+                10.639376,
+                18.745567
+              ],
+              [
+                21.785389000000002,
+                25.838484
+              ],
+              [
+                30.904854,
+                32.931401
+              ]
+            ],
+            "best_iou": [
+              0.9302443354377904,
+              0.5481901305894423
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4479759999185262
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                2.465602,
+                7.126603
+              ]
+            ],
+            "candidates": [
+              [
+                2.533185,
+                7.599554
+              ],
+              [
+                22.7986625,
+                26.851758
+              ]
+            ],
+            "best_iou": [
+              0.894713857862325
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.39738099997066456
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "Tearing something into pieces",
+            "expected": [
+              [
+                27.459375,
+                29.317021
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.18648799994025467
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.2426529999866034
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1825900000085312
+          },
+          {
+            "file": "video_874.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1791350000530656
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Hitting something against/with something",
+            "expected": [
+              [
+                17.861399,
+                20.127397
+              ]
+            ],
+            "candidates": [
+              [
+                30.474190999999998,
+                32.540238
+              ]
+            ],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.3709520000256816
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Holding something in a state",
+            "expected": [
+              [
+                33.856681,
+                34.923033
+              ]
+            ],
+            "candidates": [],
+            "best_iou": [
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.4534160000275733
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Mixing something with something",
+            "expected": [
+              [
+                29.124743,
+                34.923033
+              ]
+            ],
+            "candidates": [
+              [
+                2.5825585,
+                5.681629
+              ],
+              [
+                25.309074000000003,
+                27.375121
+              ],
+              [
+                29.4411675,
+                34.089773
+              ]
+            ],
+            "best_iou": [
+              0.8017200760914001
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.54811300003621
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Opening something",
+            "expected": [
+              [
+                0.266588,
+                4.032144
+              ],
+              [
+                21.060455,
+                22.493366
+              ]
+            ],
+            "candidates": [
+              [
+                0.0,
+                3.6155820000000003
+              ]
+            ],
+            "best_iou": [
+              0.830574007277518,
+              0.0
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.6764029999430932
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Pouring something from something into something",
+            "expected": [
+              [
+                7.764377,
+                17.794752
+              ]
+            ],
+            "candidates": [
+              [
+                4.6486055,
+                6.7146525
+              ],
+              [
+                7.7476755,
+                19.1109335
+              ],
+              [
+                32.540238,
+                34.089773
+              ]
+            ],
+            "best_iou": [
+              0.8827023904587925
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4065690000061295
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "Putting something into something",
+            "expected": [
+              [
+                2.66588,
+                7.297848
+              ],
+              [
+                21.726925,
+                31.324095
+              ]
+            ],
+            "candidates": [
+              [
+                2.5825585,
+                6.7146525
+              ],
+              [
+                10.846746,
+                13.9458165
+              ],
+              [
+                16.011862999999998,
+                18.077910000000003
+              ],
+              [
+                21.1769805,
+                31.507214500000003
+              ]
+            ],
+            "best_iou": [
+              0.8586477033912766,
+              0.9290370382703813
+            ],
+            "negative_false_positive": false,
+            "positive_query_hit": true,
+            "head_wall_ms": 0.4587659999515381
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "A car driving through the kitchen",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.18560699993486196
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "An aircraft flying across the scene",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.1665510000066206
+          },
+          {
+            "file": "video_3501.mp4",
+            "query": "A dog running across the kitchen counter",
+            "expected": [],
+            "candidates": [],
+            "best_iou": [],
+            "negative_false_positive": false,
+            "positive_query_hit": false,
+            "head_wall_ms": 0.16597000001183915
+          }
+        ]
+      },
+      "objective": [
+        {
+          "epoch": 1,
+          "objective": 0.70224177891016
+        },
+        {
+          "epoch": 70,
+          "objective": 0.45270879864692687
+        }
+      ],
+      "model_parameters": 2334,
+      "train_windows": 843,
+      "fit_s": 0.06847554700004821
+    }
+  }
+}

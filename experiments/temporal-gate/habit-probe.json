@@ -1,0 +1,347 @@
+{
+  "status": "metadata_and_source_PTS_alignment_only",
+  "dataset": "https://huggingface.co/datasets/configinc/HABIT",
+  "publisher_revision": "bae97d251907743f8fb6db7e70c61d361df4dc1e",
+  "license": "CC BY 4.0",
+  "sample_split": {
+    "train": "0:60"
+  },
+  "source_rows": [
+    {
+      "episode_index": 0,
+      "scenario": "S5696",
+      "recording_unit": "ds-teleop-0001-05",
+      "task": "Pack the gift set into the box.",
+      "publisher_split": "train",
+      "media_sha256": "328c5c09fb58cb3c942b7bdb969280675c50f18a4e2d996f754c3dcc5367daf2",
+      "annotation_sha256": "42bf404fc435c0dd058ec0f7ed1d6da62b1131725676041cfed5bc2eba3f66d0",
+      "bytes": 5127566,
+      "duration_s": 51.3,
+      "frame_count": 513,
+      "max_timestamp_error_s": 1.5258789076710855e-06,
+      "active_subtask_runs": [
+        {
+          "agent": "Robot",
+          "label_index": 10,
+          "description": "Place both hands on the side flaps of the Package Box and spread them outward.",
+          "start_s": 0.0,
+          "end_s": 20.0,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 11,
+          "description": "Lift both hands away from the flaps of the Package Box.",
+          "start_s": 20.0,
+          "end_s": 25.8,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 12,
+          "description": "Press and hold the closed box until the human finishes sealing it.",
+          "start_s": 25.8,
+          "end_s": 51.3,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 13,
+          "description": "The human places all items except the paper tape into the organizing basket.",
+          "start_s": 0.0,
+          "end_s": 15.8,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 14,
+          "description": "The human picks up the organizing basket and places the organizing basket into the package box on the robot table.",
+          "start_s": 15.8,
+          "end_s": 22.7,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 15,
+          "description": "The human closes the box and rotates the box by 90 degrees.",
+          "start_s": 22.7,
+          "end_s": 31.0,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 16,
+          "description": "The human picks up the paper tape from the human table and packs the box.",
+          "start_s": 31.0,
+          "end_s": 51.3,
+          "review": "publisher_active_subtask_pending_visual_check"
+        }
+      ],
+      "review": "publisher pedal-marked subtask active periods; exact visual onset/absence not independently verified"
+    },
+    {
+      "episode_index": 25,
+      "scenario": "S6759",
+      "recording_unit": "ds-teleop-0001-04",
+      "task": "Perform cable management.",
+      "publisher_split": "train",
+      "media_sha256": "fd930e2798860fa4a702bcc9a6b5ec4216a461924ba4280c6c58e12a17ac6dd2",
+      "annotation_sha256": "697bdcc14f3fa691553d23b58a8e62d64219c2f92338c1e3913b55d05b4faafb",
+      "bytes": 5145101,
+      "duration_s": 56.3,
+      "frame_count": 563,
+      "max_timestamp_error_s": 1.5258789076710855e-06,
+      "active_subtask_runs": [
+        {
+          "agent": "Robot",
+          "label_index": 50,
+          "description": "When the cord part of the Power Cable appears at the lower middle area of the table and stops, grasp the cord part of the Power Cable.",
+          "start_s": 0.0,
+          "end_s": 26.4,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 51,
+          "description": "Pull the grasped Power Cable to the location of the Power Strip.",
+          "start_s": 26.4,
+          "end_s": 36.5,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 52,
+          "description": "Release the Power Cable when the human grasps it.",
+          "start_s": 36.5,
+          "end_s": 56.3,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 54,
+          "description": "Pass the Power Cable under the Serving Table.",
+          "start_s": 0.0,
+          "end_s": 15.6,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 55,
+          "description": "Grasp the Power Cable when the robot holds it and stops moving to the left of the robot table.",
+          "start_s": 15.6,
+          "end_s": 42.3,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 56,
+          "description": "Plug the Power Cable into the Power Strip.",
+          "start_s": 42.3,
+          "end_s": 56.3,
+          "review": "publisher_active_subtask_pending_visual_check"
+        }
+      ],
+      "review": "publisher pedal-marked subtask active periods; exact visual onset/absence not independently verified"
+    },
+    {
+      "episode_index": 30,
+      "scenario": "S6760",
+      "recording_unit": "ds-teleop-0001-03",
+      "task": "Inspect the PCB.",
+      "publisher_split": "train",
+      "media_sha256": "5ec9ffdc8d43a2b3f39220578d4ad20fe2132790d6e68d23d2991d6d73b43773",
+      "annotation_sha256": "50b4d78296f6fb808bed460d9a5a7df77fc87803f86fedaf9bdd3e49d35fbcfb",
+      "bytes": 4234885,
+      "duration_s": 42.1,
+      "frame_count": 421,
+      "max_timestamp_error_s": 1.5258789076710855e-06,
+      "active_subtask_runs": [
+        {
+          "agent": "Robot",
+          "label_index": 36,
+          "description": "Pick up the Blank PCB and present it to the human.",
+          "start_s": 0.0,
+          "end_s": 15.9,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 37,
+          "description": "Release the Blank PCB you were holding.",
+          "start_s": 15.9,
+          "end_s": 20.5,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 38,
+          "description": "Pick up the Blank PCB that the human is holding.",
+          "start_s": 20.5,
+          "end_s": 30.8,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 39,
+          "description": "Place the Blank PCB in the ESD tray.",
+          "start_s": 30.8,
+          "end_s": 42.1,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 40,
+          "description": "Pick up the PCB presented by the robot.",
+          "start_s": 0.0,
+          "end_s": 18.5,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 41,
+          "description": "Inspect the PCB placed by the robot, then hold it out in front of the robot.",
+          "start_s": 18.5,
+          "end_s": 25.6,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 42,
+          "description": "Release the PCB you were holding.",
+          "start_s": 25.6,
+          "end_s": 32.6,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 43,
+          "description": "Record the PCB status on the paper.",
+          "start_s": 32.6,
+          "end_s": 42.1,
+          "review": "publisher_active_subtask_pending_visual_check"
+        }
+      ],
+      "review": "publisher pedal-marked subtask active periods; exact visual onset/absence not independently verified"
+    },
+    {
+      "episode_index": 37,
+      "scenario": "S9242",
+      "recording_unit": "ds-teleop-0001-02",
+      "task": "Fill the beverage cans into the dispenser.",
+      "publisher_split": "train",
+      "media_sha256": "bad7071ef58d818e3b978b13b3eaa4dc723efc4a355200f75ef38a54881860f2",
+      "annotation_sha256": "52b70fc091d746c98beba3f5a2f2fa99b84e46db2c403597501c7858dd9c2297",
+      "bytes": 6591232,
+      "duration_s": 79.1,
+      "frame_count": 791,
+      "max_timestamp_error_s": 3.051757815342171e-06,
+      "active_subtask_runs": [
+        {
+          "agent": "Robot",
+          "label_index": 109,
+          "description": "Pick up the Pepsi coke handed by the human.",
+          "start_s": 0.0,
+          "end_s": 20.7,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 110,
+          "description": "Place the picked Pepsi coke in the line of the Automatic Can Dispenser with the same cans.",
+          "start_s": 20.7,
+          "end_s": 28.8,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 111,
+          "description": "Pick up the Ionic drink handed by the human.",
+          "start_s": 28.8,
+          "end_s": 41.6,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 112,
+          "description": "Place the picked Ionic drink in the line of the Automatic Can Dispenser with the same cans.",
+          "start_s": 41.6,
+          "end_s": 51.6,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 113,
+          "description": "Pick up the Sprite handed by the human.",
+          "start_s": 51.6,
+          "end_s": 64.6,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Robot",
+          "label_index": 114,
+          "description": "Place the picked Sprite in the line of the Automatic Can Dispenser with the same cans.",
+          "start_s": 64.6,
+          "end_s": 79.1,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 117,
+          "description": "Pick up the pantry basket and stand in front of the robot table.",
+          "start_s": 0.0,
+          "end_s": 10.5,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 118,
+          "description": "Pick up the Pepsi can and hand it to the robot.",
+          "start_s": 10.5,
+          "end_s": 15.6,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 119,
+          "description": "Release the Pepsi can you were holding.",
+          "start_s": 15.6,
+          "end_s": 22.4,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 120,
+          "description": "Pick up the Ionic drink can and hand it to the robot.",
+          "start_s": 22.4,
+          "end_s": 35.2,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 121,
+          "description": "Release the Ionic drink can you were holding.",
+          "start_s": 35.2,
+          "end_s": 43.4,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 122,
+          "description": "Pick up the Sprite can and hand it to the robot.",
+          "start_s": 43.4,
+          "end_s": 56.2,
+          "review": "publisher_active_subtask_pending_visual_check"
+        },
+        {
+          "agent": "Human",
+          "label_index": 123,
+          "description": "Release the Sprite can you were holding.",
+          "start_s": 56.2,
+          "end_s": 79.1,
+          "review": "publisher_active_subtask_pending_visual_check"
+        }
+      ],
+      "review": "publisher pedal-marked subtask active periods; exact visual onset/absence not independently verified"
+    }
+  ]
+}

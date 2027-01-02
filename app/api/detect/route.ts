@@ -1,5 +1,6 @@
+import { guardLocalRequest } from "@/app/lib/local-api";
 import type { NextRequest } from "next/server";
-import type { DetectionModel } from "@/app/lib/types";
+import type { Detection, DetectionModel } from "@/app/lib/types";
 import { BadRequestError, InferenceError } from "./_lib/errors";
 import { getInputName, getOutputNames, getSession } from "./_lib/model";
 import { postprocessRfDetr, postprocessYolo } from "./_lib/postprocess";
@@ -15,7 +16,8 @@ export const runtime = "nodejs";
 // Parse and validate the detection model, defaulting to "rfdetr"
 function parseDetectionModel(value: FormDataEntryValue | null): DetectionModel {
   if (value === null) return "rfdetr";
-  if (typeof value !== "string") throw new BadRequestError("Invalid 'model' field");
+  if (typeof value !== "string")
+    throw new BadRequestError("Invalid 'model' field");
   const normalized = value.trim().toLowerCase();
   if (normalized === "" || normalized === "rfdetr") return "rfdetr";
   if (normalized === "yolo") return "yolo";
@@ -25,7 +27,22 @@ function parseDetectionModel(value: FormDataEntryValue | null): DetectionModel {
   });
 }
 
+function isDetectErrorLike(error: unknown): error is {
+  readonly errorCode: string;
+  readonly message?: string;
+  readonly details?: unknown;
+} {
+  return (
+    typeof error === "object" &&
+    error !== null &&
+    "errorCode" in error &&
+    typeof error.errorCode === "string"
+  );
+}
+
 export async function POST(req: NextRequest): Promise<Response> {
+  const rejected = guardLocalRequest(req);
+  if (rejected) return rejected;
   const requestId = generateRequestId();
   const startTime = performance.now();
 
@@ -35,7 +52,7 @@ export async function POST(req: NextRequest): Promise<Response> {
       return createErrorResponse(
         requestId,
         "BAD_REQUEST",
-        "Content-Type must be multipart/form-data"
+        "Content-Type must be multipart/form-data",
       );
     }
 
@@ -44,7 +61,8 @@ export async function POST(req: NextRequest): Promise<Response> {
     try {
       formData = await req.formData();
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Failed to parse form data";
+      const message =
+        error instanceof Error ? error.message : "Failed to parse form data";
       return createErrorResponse(requestId, "BAD_REQUEST", message);
     }
 
@@ -54,16 +72,19 @@ export async function POST(req: NextRequest): Promise<Response> {
       return createErrorResponse(
         requestId,
         "BAD_REQUEST",
-        !file ? "Missing 'frame' field" : "Empty frame file"
+        !file ? "Missing 'frame' field" : "Empty frame file",
       );
     }
+
+    if (file.size > 8 * 1024 * 1024) return createErrorResponse(requestId, "BAD_REQUEST", "Frame exceeds the 8 MiB limit.");
 
     // Read file buffer
     let buffer: Buffer;
     try {
       buffer = Buffer.from(await file.arrayBuffer());
     } catch (error) {
-      const message = error instanceof Error ? error.message : "Failed to read frame data";
+      const message =
+        error instanceof Error ? error.message : "Failed to read frame data";
       return createErrorResponse(requestId, "BAD_REQUEST", message);
     }
 
@@ -75,7 +96,7 @@ export async function POST(req: NextRequest): Promise<Response> {
     const inputName = getInputName(session, detectionModel);
     const results = await session.run({ [inputName]: tensor });
 
-    let detections;
+    let detections: Detection[] | Response;
     if (detectionModel === "rfdetr") {
       const outputNames = getOutputNames(session, "rfdetr");
       const predBoxes = results[outputNames.boxes];
@@ -123,7 +144,7 @@ export async function POST(req: NextRequest): Promise<Response> {
       requestId,
       detections,
       { width: image.origWidth, height: image.origHeight },
-      { latencyMs }
+      { latencyMs },
     );
   } catch (error) {
     const latencyMs = performance.now() - startTime;
@@ -138,13 +159,8 @@ export async function POST(req: NextRequest): Promise<Response> {
       );
     }
 
-    if (
-      error &&
-      typeof error === "object" &&
-      "errorCode" in error &&
-      typeof (error as any).errorCode === "string"
-    ) {
-      const detectError = error as { errorCode: string; message?: string; details?: unknown };
+    if (isDetectErrorLike(error)) {
+      const detectError = error;
       return createErrorResponse(
         requestId,
         detectError.errorCode as BadRequestError["errorCode"],

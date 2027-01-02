@@ -1,0 +1,61 @@
+{
+  "status": "timing_only_unverified_candidate_cache",
+  "source": "habit_000000.mp4",
+  "source_sha256": "5fc2ff4b058564a4abff19c2cd1a62b31e8d841256086dc6c200f683abee533e",
+  "pts": [
+    19.2,
+    20.1,
+    21.0,
+    21.9
+  ],
+  "model_init_s": 5.423285188999216,
+  "model_hashes": {
+    "vision_encoder_q4.onnx": "253d225bf96b6203118d16e57bb2890c2dc542dd989d484cb9541dc4d4ae719b",
+    "embed_tokens_int8.onnx": "e2cdc3690af5719c7463254f96c3b665a9e24add2a1fa6f594347d67a422710a",
+    "decoder_model_merged_int8.onnx": "03304ea9501d2d72c3858d668a56f54fc42fc54132759c389e54ff706f3d37c1",
+    "tokenizer.json": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a"
+  },
+  "input_preprocess": "ffmpeg exact PTS select abs<20us, 512x512 lanczos RGB, [0,1]*2-1, Q4 global 64 visual tokens per frame; verifier-v10",
+  "exact_visual_tensor_parity": true,
+  "exact_logit_parity": true,
+  "timings": [
+    {
+      "hit": false,
+      "wall_s": 30.092692318001355,
+      "decode_s": 3.253083356999923,
+      "vision_s": 26.777749594999477,
+      "bytes": 549386,
+      "decoder_s": [
+        2.413958573000855,
+        1.129180075999102
+      ],
+      "end_to_end_s": 33.63696488300047
+    },
+    {
+      "hit": true,
+      "wall_s": 0.031235167998602265,
+      "decode_s": 0.0,
+      "vision_s": 0.0,
+      "bytes": 549386,
+      "decoder_s": [
+        0.9298801790009747,
+        0.8556173129982199
+      ],
+      "end_to_end_s": 1.8173764920011308
+    },
+    {
+      "hit": true,
+      "wall_s": 0.008343498000613181,
+      "decode_s": 0.0,
+      "vision_s": 0.0,
+      "bytes": 549386,
+      "decoder_s": [
+        0.8742496710001433,
+        1.345401053000387
+      ],
+      "end_to_end_s": 2.2293255379991024
+    }
+  ],
+  "peak_rss_kib": 1050468,
+  "score_status": "no validated presence or absence; cache may contain incorrect semantic output"
+}

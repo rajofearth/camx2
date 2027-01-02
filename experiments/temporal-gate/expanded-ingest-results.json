@@ -1,0 +1,282 @@
+{
+  "stereo_desk_wrist.mp4.bridge.json": {
+    "frames": 133,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.019553930000256514,
+    "forward_infer_s": 5.295756690999951,
+    "reverse_infer_s": 5.948434356000689,
+    "full_diagnostic_wall_s": 69.98531892500068,
+    "peak_rss_kib": 82368
+  },
+  "stereo_desk_wrist.mp4.clip.json": {
+    "dense_samples": 133,
+    "adaptive_samples": 72,
+    "duration_s": 35.466667,
+    "paired_wall_s": 52.95154343599961,
+    "paired_peak_rss_kib": 207704,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "stereo_desk_wrist.mp4.pooled.json": {
+    "source_duration_s": 35.466667,
+    "samples": 133,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "wall_s": 47.150313400000414,
+    "peak_rss_kib": 82576,
+    "feature_dimension": 480,
+    "bytes": 10881
+  },
+  "stereo_repair.mp4.bridge.json": {
+    "frames": 225,
+    "windows": 30,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.019736698999622604,
+    "forward_infer_s": 5.153713523995066,
+    "reverse_infer_s": 3.8140659039981983,
+    "full_diagnostic_wall_s": 55.67271435599923,
+    "peak_rss_kib": 82688
+  },
+  "stereo_repair.mp4.clip.json": {
+    "dense_samples": 225,
+    "adaptive_samples": 120,
+    "duration_s": 59.966667,
+    "paired_wall_s": 107.53282486399985,
+    "paired_peak_rss_kib": 209424,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "stereo_repair.mp4.pooled.json": {
+    "source_duration_s": 59.966667,
+    "samples": 225,
+    "windows": 30,
+    "max_buffered_frames": 8,
+    "wall_s": 64.3632026560008,
+    "peak_rss_kib": 82700,
+    "feature_dimension": 480,
+    "bytes": 17823
+  },
+  "video_10243.mp4.bridge.json": {
+    "frames": 116,
+    "windows": 16,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.027183951000097295,
+    "forward_infer_s": 4.11497180600054,
+    "reverse_infer_s": 2.799471975998131,
+    "full_diagnostic_wall_s": 38.539187679000406,
+    "peak_rss_kib": 82620
+  },
+  "video_10243.mp4.clip.json": {
+    "dense_samples": 116,
+    "adaptive_samples": 63,
+    "duration_s": 30.804659,
+    "paired_wall_s": 43.35677193900028,
+    "paired_peak_rss_kib": 216060,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_10243.mp4.pooled.json": {
+    "source_duration_s": 30.804659,
+    "samples": 116,
+    "windows": 16,
+    "max_buffered_frames": 8,
+    "wall_s": 21.659024057999886,
+    "peak_rss_kib": 82720,
+    "feature_dimension": 480,
+    "bytes": 10343
+  },
+  "video_4091.mp4.bridge.json": {
+    "frames": 132,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.023151354999754403,
+    "forward_infer_s": 5.661899284997162,
+    "reverse_infer_s": 3.00236257099823,
+    "full_diagnostic_wall_s": 32.50407746699966,
+    "peak_rss_kib": 82068
+  },
+  "video_4091.mp4.clip.json": {
+    "dense_samples": 132,
+    "adaptive_samples": 64,
+    "duration_s": 35.001668,
+    "paired_wall_s": 59.06111437399977,
+    "paired_peak_rss_kib": 206724,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_4091.mp4.pooled.json": {
+    "source_duration_s": 35.001668,
+    "samples": 132,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "wall_s": 31.348448302999714,
+    "peak_rss_kib": 82356,
+    "feature_dimension": 480,
+    "bytes": 11138
+  },
+  "video_5689.mp4.bridge.json": {
+    "frames": 132,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.07237660300052084,
+    "forward_infer_s": 4.915592054996523,
+    "reverse_infer_s": 3.7108286529974066,
+    "full_diagnostic_wall_s": 27.83755841400034,
+    "peak_rss_kib": 82280
+  },
+  "video_5689.mp4.clip.json": {
+    "dense_samples": 132,
+    "adaptive_samples": 72,
+    "duration_s": 35.033968,
+    "paired_wall_s": 50.803922477000015,
+    "paired_peak_rss_kib": 205728,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_5689.mp4.pooled.json": {
+    "source_duration_s": 35.033968,
+    "samples": 132,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "wall_s": 15.600291429000208,
+    "peak_rss_kib": 82528,
+    "feature_dimension": 480,
+    "bytes": 11299
+  },
+  "video_6418.mp4.bridge.json": {
+    "frames": 132,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.03471919399999024,
+    "forward_infer_s": 3.8644168339969838,
+    "reverse_infer_s": 2.5256451799969,
+    "full_diagnostic_wall_s": 27.048770404000607,
+    "peak_rss_kib": 82420
+  },
+  "video_6418.mp4.clip.json": {
+    "dense_samples": 132,
+    "adaptive_samples": 68,
+    "duration_s": 35.023994,
+    "paired_wall_s": 59.28233856499992,
+    "paired_peak_rss_kib": 206256,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_6418.mp4.pooled.json": {
+    "source_duration_s": 35.023994,
+    "samples": 132,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "wall_s": 20.1838596030002,
+    "peak_rss_kib": 82608,
+    "feature_dimension": 480,
+    "bytes": 11329
+  },
+  "video_7351.mp4.bridge.json": {
+    "frames": 126,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.05158617399956711,
+    "forward_infer_s": 2.1200059180000608,
+    "reverse_infer_s": 1.908652614998573,
+    "full_diagnostic_wall_s": 10.019671676000144,
+    "peak_rss_kib": 82420
+  },
+  "video_7351.mp4.clip.json": {
+    "dense_samples": 126,
+    "adaptive_samples": 67,
+    "duration_s": 33.362218,
+    "paired_wall_s": 28.518967195000187,
+    "paired_peak_rss_kib": 212508,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_7351.mp4.pooled.json": {
+    "source_duration_s": 33.362218,
+    "samples": 126,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "wall_s": 8.345816587000627,
+    "peak_rss_kib": 82804,
+    "feature_dimension": 480,
+    "bytes": 10210
+  },
+  "video_7882.mp4.bridge.json": {
+    "frames": 122,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.20172460900084843,
+    "forward_infer_s": 1.8534073769988026,
+    "reverse_infer_s": 1.915601132998745,
+    "full_diagnostic_wall_s": 10.26307979900048,
+    "peak_rss_kib": 82276
+  },
+  "video_7882.mp4.clip.json": {
+    "dense_samples": 122,
+    "adaptive_samples": 66,
+    "duration_s": 32.691341,
+    "paired_wall_s": 22.083866662999753,
+    "paired_peak_rss_kib": 205344,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_7882.mp4.pooled.json": {
+    "source_duration_s": 32.691341,
+    "samples": 122,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "wall_s": 25.086138638999728,
+    "peak_rss_kib": 81944,
+    "feature_dimension": 480,
+    "bytes": 9948
+  },
+  "video_8514.mp4.bridge.json": {
+    "frames": 130,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.017289480999352236,
+    "forward_infer_s": 3.6996330659994783,
+    "reverse_infer_s": 2.3615806409979996,
+    "full_diagnostic_wall_s": 16.848525791999236,
+    "peak_rss_kib": 82628
+  },
+  "video_8514.mp4.clip.json": {
+    "dense_samples": 130,
+    "adaptive_samples": 70,
+    "duration_s": 34.922022,
+    "paired_wall_s": 18.852280340000107,
+    "paired_peak_rss_kib": 207912,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_8514.mp4.pooled.json": {
+    "source_duration_s": 34.922022,
+    "samples": 130,
+    "windows": 18,
+    "max_buffered_frames": 8,
+    "wall_s": 12.295087104000231,
+    "peak_rss_kib": 82584,
+    "feature_dimension": 480,
+    "bytes": 11805
+  },
+  "video_9924.mp4.bridge.json": {
+    "frames": 127,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "model_load_s": 0.02352853199954552,
+    "forward_infer_s": 4.033159904001877,
+    "reverse_infer_s": 2.9539617729988095,
+    "full_diagnostic_wall_s": 12.893538670999988,
+    "peak_rss_kib": 82560
+  },
+  "video_9924.mp4.clip.json": {
+    "dense_samples": 127,
+    "adaptive_samples": 66,
+    "duration_s": 33.885291,
+    "paired_wall_s": 19.66407136500038,
+    "paired_peak_rss_kib": 206044,
+    "note": "paired offline index reuse; not standalone adaptive latency"
+  },
+  "video_9924.mp4.pooled.json": {
+    "source_duration_s": 33.885291,
+    "samples": 127,
+    "windows": 17,
+    "max_buffered_frames": 8,
+    "wall_s": 10.500210098000025,
+    "peak_rss_kib": 82688,
+    "feature_dimension": 480,
+    "bytes": 11371
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "status": "real fit-cache integration forward/backward only, no optimizer or weight changes",
+  "manifest_sha256": "b5ce6f62b9aafe3ba422cc39b697b3a3a2aba2e7457cdc230f0c7b9db2cb098e",
+  "sources": [
+    {
+      "clip": "2018-03-05.14-10-01.14-15-01.bus.G331",
+      "actual_anchor_count": 297,
+      "positive_by_class": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reviewed_negative_rows": 60,
+      "weight_positive_rows": 1782,
+      "loss": 1.3387632369995117,
+      "gradient_finite": true
+    },
+    {
+      "clip": "2018-03-11.16-35-00.16-40-00.school.G639",
+      "actual_anchor_count": 297,
+      "positive_by_class": [
+        3,
+        52,
+        6,
+        3,
+        70,
+        6
+      ],
+      "reviewed_negative_rows": 0,
+      "weight_positive_rows": 678,
+      "loss": 3.6483542919158936,
+      "gradient_finite": true
+    }
+  ],
+  "parameters": 26271,
+  "wall_s": 0.21649768399947789,
+  "peak_rss_kib": 314516
+}
