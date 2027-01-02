@@ -82,14 +82,23 @@ def main():
     ap.add_argument('--epochs',type=int,default=8)
     ap.add_argument('--output-dir',type=pathlib.Path,required=True)
     ap.add_argument('--inspect-only',action='store_true')
+    ap.add_argument('--freeze-record',type=pathlib.Path,help='Required exact exploratory freeze before full optimizer run')
     args=ap.parse_args(); assert 1<=args.epochs<=12
     torch.manual_seed(2702); torch.set_num_threads(4); torch.set_num_interop_threads(1)
     eligible, sources=verified_sources(); counts=tally(sources); print(json.dumps(counts),flush=True)
     if args.inspect_only: return
     if args.output_dir.exists():raise ValueError('refusing to overwrite existing output directory')
+    freeze_sha=None
     if args.pilot:
+        if args.freeze_record is not None:raise ValueError('pilot cannot claim a full fit freeze')
         if counts['clips']<6 or counts['groups']<4: raise ValueError('pilot requires >=6 verified fit clips and >=4 camera/day groups')
     else:
+        if args.freeze_record is None:raise ValueError('full fit requires exact predeclared exploratory freeze')
+        from fit_freeze import make_freeze
+        expected_freeze=make_freeze(eligible,sources)
+        supplied=json.loads(args.freeze_record.read_text())
+        if supplied!=expected_freeze or args.epochs!=supplied['training']['epochs']:raise ValueError('fit freeze or epoch schedule changed')
+        freeze_sha=digest(args.freeze_record)
         if counts['clips']!=len(eligible):raise ValueError('full fit requires every frozen fit source')
         supported=[c for c in CLASSES if counts['per_class'][c]['provisional_support']]
         if not supported:raise ValueError('full fit requires eligible class supervision')
@@ -112,8 +121,8 @@ def main():
     args.output_dir.mkdir(parents=True,exist_ok=False)
     weight=args.output_dir/'fit.pt'
     state={k:v.detach().cpu() for k,v in net.state_dict().items()}
-    torch.save(dict(state=state,manifest_sha256=MANIFEST,encoder_sha256=EXPECTED,pilot=args.pilot,classes=CLASSES,seed=2702,epochs=args.epochs),weight)
-    report=dict(status='fit-only pilot, not eligible for held evaluation or release' if args.pilot else 'full fit; no held evaluation or release',manifest_sha256=MANIFEST,encoder_sha256=EXPECTED,weights_sha256=digest(weight),weights_bytes=weight.stat().st_size,parameters=sum(p.numel() for p in net.parameters()),wall_s=time.monotonic()-start,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,counts=counts,metrics=metrics,source_cache_ids=[dict(clip=m['clip'],source_sha256=m['source_sha256'],cache_sha256=m['cache_sha256']) for m,_,_ in sources])
+    torch.save(dict(state=state,manifest_sha256=MANIFEST,encoder_sha256=EXPECTED,pilot=args.pilot,classes=CLASSES,seed=2702,epochs=args.epochs,exploratory_freeze_sha256=freeze_sha),weight)
+    report=dict(status='fit-only pilot, not eligible for held evaluation or release' if args.pilot else 'exploratory full fit; no held evaluation or release',exploratory_freeze_sha256=freeze_sha,manifest_sha256=MANIFEST,encoder_sha256=EXPECTED,weights_sha256=digest(weight),weights_bytes=weight.stat().st_size,parameters=sum(p.numel() for p in net.parameters()),wall_s=time.monotonic()-start,peak_rss_kib=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,counts=counts,metrics=metrics,source_cache_ids=[dict(clip=m['clip'],source_sha256=m['source_sha256'],cache_sha256=m['cache_sha256']) for m,_,_ in sources])
     (args.output_dir/'fit-report.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps({k:v for k,v in report.items() if k not in ('metrics','source_cache_ids')}),flush=True)
 if __name__=='__main__':main()
