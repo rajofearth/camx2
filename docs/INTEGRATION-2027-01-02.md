@@ -22,6 +22,18 @@ No branch deleted, no force push, no raw research media or new weights added; or
 - Authentic application screenshot: [evidence workspace](media/evidence-workspace.png), [query](media/query-workspace.png) and [abstention](media/query-abstention.png). Captured against the production build, generated test pattern and red/blue fixture. No real camera or private files accessed.
 - Raw recordings / private checkpoints excluded. Existing public model files are LFS pointers; no new model binaries are included. Simple credential-pattern scan found no matches; this is not a complete security audit.
 
+### Simulated loading-yard display fixture
+
+To make the public product preview relevant to a fixed-camera workflow without exposing personal footage, a deterministic original synthetic scene was generated with Pillow/NumPy: five one-second frames with a simulated moving van, parked vehicles, warehouse and painted pavement. The exact original generator is [create-simulated-yard.py](../scripts/create-simulated-yard.py); no generated video or raw frames are committed. The synthetic label is part of the source imagery.
+
+```sh
+python -m pip install Pillow numpy
+CAMX2_YARD_RENDER=/tmp/camx2-yard python scripts/create-simulated-yard.py
+ffmpeg -framerate 1 -i /tmp/camx2-yard/yard-%02d.png -vf fps=8 -c:v libx264 -pix_fmt yuv420p -an /tmp/camx2-yard/simulated-loading-yard.mp4
+```
+
+Actual fresh production evidence job with verified YOLO26n sampled all five times from 0 to 4 s; browser sought 2.000 s and asked the timestamp-specific question. Returned gray 93.7%, green 4.7%, brightness 32.9%, pixel change 3.7% (cause unknown); no above-threshold non-person detection candidates, explicitly not an absence claim. The [workspace](media/yard-workspace.png) and [query](media/yard-query.png) are genuine application screenshots. This proves the data/run/seek/query flow on this controlled synthetic fixture, not vehicle recognition or CCTV localization accuracy. The prior test-pattern capture remains above for reproduction.
+
 No actual Docker daemon, physical device, full generative provider or model quality gate was run in this consolidation pass. Existing reports remain evidence of their respective runs, not new tests of those models. No paid compute.
 
 ## README design references

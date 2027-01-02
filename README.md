@@ -6,9 +6,9 @@ CamX2 combines a live camera workspace with recorded-video analysis and timestam
 
 [Quick start](#quick-start) · [How it works](#how-it-works) · [Research and results](#research-and-results) · [Full setup guide](docs/GETTING-STARTED.md)
 
-![CamX2 actual recorded evidence mode: bundled synthetic test pattern playing at one second with four sampled observations](docs/media/evidence-workspace.png)
+![CamX2 actual recorded analysis UI on a simulated fixed-camera loading yard, showing playback at two seconds and a completed five-sample evidence pipeline](docs/media/yard-workspace.png)
 
-*Actual application capture using the bundled synthetic recording; not a generated dashboard or model-accuracy demonstration.*
+*Actual CamX2 workspace with a simulated loading-yard recording. Five decoded timestamps, source playback, and measured sample changes; the scene is synthetic, not real CCTV or a model-accuracy benchmark.*
 
 ## One workspace, two workflows
 
@@ -70,7 +70,7 @@ Routes: `/` live grid · `/monitor` operations overview · `/analysis` recorded 
 
 The consolidated standalone build passed **34/34** unit and contract tests, all eight main HTTP routes, and actual browser checks with camera access disabled. With checksum-verified model files, the original YOLO11n / RF-DETR and optional YOLO26n returned real inference responses. The optional evidence profile analyzed a three-sample synthetic video in **2.55 s**; four bounded queries returned in **15–31 ms** on the shared Linux x64 CPU. These are fixture smoke times, not general CCTV throughput or model accuracy.
 
-[See a real timestamp query and explicit abstention](docs/media/query-abstention.png) · [Integration report and exact branch provenance](docs/INTEGRATION-2027-01-02.md)
+[Inspect the simulated-yard timestamp query](docs/media/yard-query.png) · [See explicit abstention](docs/media/query-abstention.png) · [Integration report and exact branch provenance](docs/INTEGRATION-2027-01-02.md)
 
 ## Research and results
 
